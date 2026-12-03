@@ -24,7 +24,7 @@ use pikapro_rl::series::SERIES_WIDTH;
 use pikapro_rl::vec::{Autoreset, FinalOut, MaskLayout, Observation, Opponent, PreviewMode, StepOut, SwitchBy, Teams};
 use pikapro_view::{HpReport, PlayerView};
 
-use crate::game::Game;
+use crate::game::{Game, describe};
 use crate::python::{PyActionSpace, PyBattle, PyChoice, PyRandomTeams, arg, err, format_arg, py_choice, teams_arg};
 
 pub(crate) fn array<'py, T: Element>(py: Python<'py>, v: Vec<T>, shape: Vec<usize>) -> PyResult<Bound<'py, PyAny>> {
@@ -140,10 +140,21 @@ impl PyTeamPool {
         Ok(PyTeamPool { format, sheets: sheets.into(), labels: kept, rejected })
     }
 
-    /// The format id the pool was validated for.
+    /// The format the pool was validated for, as a format id that
+    /// `pikapro.Battle` and `VecEnv` read back as it: `championsvgc` and
+    /// `championsbss` in the current Champions regulation, a regulation's
+    /// Showdown id in another (`gen9championsvgc2026regmc`), a preset's id
+    /// elsewhere.
     #[getter]
     fn format(&self) -> &'static str {
-        self.format.id
+        self.format.lookup_id()
+    }
+
+    /// The Champions regulation the pool was validated for (`"M-D"`), or
+    /// `None` outside Champions.
+    #[getter]
+    fn regulation(&self) -> Option<&'static str> {
+        self.format.regulation.map(|r| r.name())
     }
 
     fn __len__(&self) -> usize {
@@ -180,7 +191,12 @@ impl PyTeamPool {
     }
 
     fn __repr__(&self) -> String {
-        format!("TeamPool({:?}, {} teams, {} rejected)", self.format.id, self.sheets.len(), self.rejected.len())
+        format!(
+            "TeamPool({:?}, {} teams, {} rejected)",
+            self.format.lookup_id(),
+            self.sheets.len(),
+            self.rejected.len()
+        )
     }
 }
 
@@ -188,9 +204,12 @@ impl PyTeamPool {
 /// draw from it), two `TeamPool`s (one per player), a pair of team texts,
 /// or a list of pairs.
 fn teams_source(teams: &Bound<'_, PyAny>, format: &Format) -> PyResult<Teams> {
+    // A pool or generator is for the environment's rules, its Champions
+    // regulation included (a pool of one regulation may hold what another
+    // bans).
     let check_pool = |p: &PyTeamPool| -> PyResult<Arc<[TeamSheet]>> {
-        if p.format.id != format.id {
-            return Err(err(format!("a {} team pool in a {} environment", p.format.id, format.id)));
+        if !p.format.same_rules(format) {
+            return Err(err(format!("a {} team pool in a {} environment", describe(&p.format), describe(format))));
         }
         if p.sheets.is_empty() {
             return Err(err("an empty team pool".into()));
@@ -199,8 +218,12 @@ fn teams_source(teams: &Bound<'_, PyAny>, format: &Format) -> PyResult<Teams> {
     };
     if let Ok(random) = teams.cast::<PyRandomTeams>() {
         let generator = random.get().generator.clone();
-        if generator.format().id != format.id {
-            return Err(err(format!("RandomTeams for {} in a {} environment", generator.format().id, format.id)));
+        if !generator.format().same_rules(format) {
+            return Err(err(format!(
+                "RandomTeams for {} in a {} environment",
+                describe(generator.format()),
+                describe(format)
+            )));
         }
         return Ok(Teams::Generator(generator));
     }
@@ -587,9 +610,11 @@ impl PyVecEnv {
         self.env.threads()
     }
 
+    /// The format id, which `VecEnv` and `pikapro.Battle` read back as the
+    /// same format and Champions regulation (`TeamPool.format`).
     #[getter]
     fn format(&self) -> &'static str {
-        self.env.config().format.id
+        self.env.config().format.lookup_id()
     }
 
     #[getter]
@@ -622,7 +647,7 @@ impl PyVecEnv {
     fn config<'py>(&self, py: Python<'py>) -> PyResult<Bound<'py, PyDict>> {
         let c = self.env.config();
         let d = PyDict::new(py);
-        d.set_item("format", c.format.id)?;
+        d.set_item("format", c.format.lookup_id())?;
         d.set_item("n", c.n)?;
         // The base seed of the episodes under way (`reset(seed=)` changes it).
         d.set_item("seed", self.env.seed())?;
@@ -988,7 +1013,7 @@ impl PyVecEnv {
         let c = self.env.config();
         format!(
             "VecEnv({:?}, n={}, threads={}, observation={:?})",
-            c.format.id,
+            c.format.lookup_id(),
             c.n,
             self.env.threads(),
             self.info.kind

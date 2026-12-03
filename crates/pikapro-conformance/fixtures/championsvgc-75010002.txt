@@ -1,0 +1,684 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed e76f 1454 94a3 d85c
+genders drawn
+team p1
+Blaziken (M) @ Blazikenite
+Ability: Blaze
+Level: 50
+Tera Type: Stellar
+EVs: 21 HP / 8 Atk / 26 SpA / 11 SpD
+Quiet Nature
+- Imprison
+- Steel Wing
+- Flare Blitz
+- Double Shock
+
+Mr. Bubbles (Maushold-Four)
+Ability: Cheek Pouch
+Level: 50
+Tera Type: Psychic
+EVs: 21 HP / 17 Atk / 6 SpA / 22 Spe
+Bold Nature
+- Luster Purge
+- Trick
+- Aurora Veil
+
+Grumpig (M)
+Ability: Thick Fat
+Level: 50
+Tera Type: Dark
+EVs: 3 HP / 2 Atk / 4 Def / 2 SpA / 20 SpD / 9 Spe
+Hasty Nature
+- Encore
+
+Scizor (F) @ Payapa Berry
+Ability: Swarm
+Level: 50
+Tera Type: Flying
+EVs: 9 HP / 5 Def / 20 SpA / 5 SpD / 27 Spe
+Bold Nature
+- Barb Barrage
+- Steel Wing
+- Chilly Reception
+
+Sir Hops-a-Lot (Lopunny) @ Lopunnite
+Ability: Limber
+Level: 50
+Tera Type: Fairy
+EVs: 4 HP / 10 Atk / 25 SpA / 6 SpD / 21 Spe
+Bold Nature
+- Meteor Beam
+
+Heatran (M) @ Metal Coat
+Ability: Flash Fire
+Level: 50
+Tera Type: Rock
+EVs: 5 HP / 7 Atk / 7 Def / 29 SpD / 18 Spe
+Mild Nature
+- Dig
+end
+team p2
+Altaria @ Altarianite
+Ability: Natural Cure
+Level: 50
+Tera Type: Flying
+EVs: 5 HP / 1 Atk / 1 Def / 3 SpA / 27 SpD / 29 Spe
+Rash Nature
+- Air Cutter
+- Inferno
+- Aqua Step
+- Trailblaze
+
+Zoë (Gourgeist) (M)
+Ability: Frisk
+Level: 50
+Tera Type: Ground
+EVs: 26 HP / 1 Atk / 14 Def / 2 SpA / 1 SpD / 12 Spe
+Bashful Nature
+- Tearful Look
+- Role Play
+- Ice Shard
+
+Gallade @ Galladite
+Ability: Sharpness
+Level: 50
+Tera Type: Ice
+EVs: 15 HP / 8 Atk / 16 Def / 14 SpA / 3 SpD / 4 Spe
+Quirky Nature
+- Leech Seed
+- Endure
+
+Gholdengo @ Rawst Berry
+Ability: Good as Gold
+Level: 50
+Tera Type: Ghost
+EVs: 28 HP / 4 Atk / 1 Def / 31 Spe
+Adamant Nature
+- Blizzard
+
+Pikachu (Rotom) @ Poison Barb
+Ability: Levitate
+Level: 50
+Tera Type: Stellar
+EVs: 4 HP / 4 Atk / 11 Def / 6 SpA / 19 SpD / 20 Spe
+Lax Nature
+- Psych Up
+- Flail
+- Minimize
+- Giga Impact
+
+Scovillain @ Scovillainite
+Ability: Chlorophyll
+Level: 50
+Tera Type: Rock
+EVs: 4 HP / 10 Atk / 3 Def / 5 SpA / 12 SpD / 12 Spe
+Bashful Nature
+- Beak Blast
+- Rapid Spin
+end
+choice p1 team 4351
+choice p2 team 4, 1, 2, 3
+choice p1 move barbbarrage -2 ,  switch 4
+choice p2 switch 3 ,  move aquastep mega -1
+choice p1 move 2 1, move 3 1
+choice p2 move 3 2, move Inferno -1
+choice p2 switch 4, pass
+choice p1 move 1 1, move 1 mega
+choice p2 move leechseed +2 ,  move 3 +2
+choice p1 move 1 -2, move 2 2
+choice p2 move 1 -2, move 3 -1
+choice p1 pass, switch 4
+choice p2 pass, switch 3
+choice p1 move 2 1, switch 3
+choice p2 move 2 ,  move 1
+choice p1 move barbbarrage -2,move meteorbeam -1
+choice p2 move 1 1, move 1
+choice p1 switch 3, move 1
+choice p2 move 1 -2, move 1
+choice p1 pass, switch 3
+choice p2 move 2, move 1
+choice p1 move 1 2, move 1 2
+choice p2 move 2, move 1
+choice p1 move 1 2, move 2 1
+choice p2 move leechseed 2,move blizzard
+choice p1 move 1 2, move 1 2
+choice p2 move 1 1, move 1
+choice p1 move 1 -2, move 2 2
+choice p2 move 1 -2, move 1
+choice p1 move 1 2, pass
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|0
+expect |player|p1|p1||
+expect |rng|2|1
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Blaziken, L50, M|
+expect |poke|p1|Maushold-Four, L50|
+expect |poke|p1|Grumpig, L50, M|
+expect |poke|p1|Scizor, L50, F|
+expect |poke|p1|Lopunny, L50, M|
+expect |poke|p1|Heatran, L50, M|
+expect |poke|p2|Altaria, L50, F|
+expect |poke|p2|Gourgeist, L50, M|
+expect |poke|p2|Gallade, L50, M|
+expect |poke|p2|Gholdengo, L50|
+expect |poke|p2|Rotom, L50|
+expect |poke|p2|Scovillain, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Scizor|Scizor, L50, F|154/154
+expect |switch|p1a: Scizor|Scizor, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Grumpig|Grumpig, L50, M|158/158
+expect |switch|p1b: Grumpig|Grumpig, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Gholdengo|Gholdengo, L50|190/190
+expect |switch|p2a: Gholdengo|Gholdengo, L50|100/100
+expect |split|p2
+expect |switch|p2b: Altaria|Altaria, L50, F|155/155
+expect |switch|p2b: Altaria|Altaria, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Zoë|Gourgeist, L50, M|166/166
+expect |switch|p2a: Zoë|Gourgeist, L50, M|100/100
+expect |-item|p1a: Scizor|Payapa Berry|[from] ability: Frisk|[of] p2a: Zoë
+expect |split|p1
+expect |switch|p1b: Blaziken|Blaziken, L50, M|176/176
+expect |switch|p1b: Blaziken|Blaziken, L50, M|100/100
+expect |detailschange|p2b: Altaria|Altaria-Mega, L50, F
+expect |-mega|p2b: Altaria|Altaria|Altarianite
+expect |move|p2b: Altaria|Aqua Step|p2a: Zoë
+expect |rng|100|78
+expect |rng|24|10
+expect |rng|16|12
+expect |-resisted|p2a: Zoë|1
+expect |split|p2
+expect |-damage|p2a: Zoë|153/166
+expect |-damage|p2a: Zoë|92/100
+expect |rng|100|24
+expect |-boost|p2b: Altaria|spe|1
+expect |move|p1a: Scizor|Barb Barrage|p1b: Blaziken
+expect |rng|100|38
+expect |rng|24|20
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1b: Blaziken|140/176
+expect |-damage|p1b: Blaziken|79/100
+expect |rng|100|94
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p2a: Zoë|Ice Shard|p1b: Blaziken
+expect |rng|100|93
+expect |rng|24|23
+expect |rng|16|9
+expect |-resisted|p1b: Blaziken|1
+expect |split|p1
+expect |-damage|p1b: Blaziken|130/176
+expect |-damage|p1b: Blaziken|73/100
+expect |move|p2b: Altaria|Inferno|p2a: Zoë
+expect |rng|100|43
+expect |rng|24|16
+expect |rng|16|11
+expect |-supereffective|p2a: Zoë|1
+expect |split|p2
+expect |-damage|p2a: Zoë|33/166
+expect |-damage|p2a: Zoë|19/100
+expect |rng|100|84
+expect |-status|p2a: Zoë|brn
+expect |move|p1a: Scizor|Steel Wing|p2a: Zoë
+expect |rng|100|47
+expect |rng|24|13
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Zoë|0 fnt
+expect |-damage|p2a: Zoë|0 fnt
+expect |rng|100|29
+expect |faint|p2a: Zoë
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Blaziken|Flare Blitz|p2b: Altaria
+expect |rng|100|77
+expect |rng|24|7
+expect |rng|16|7
+expect |-resisted|p2b: Altaria|1
+expect |split|p2
+expect |-damage|p2b: Altaria|113/155
+expect |-damage|p2b: Altaria|72/100
+expect |rng|100|8
+expect |-status|p2b: Altaria|brn
+expect |split|p1
+expect |-damage|p1b: Blaziken|116/176|[from] Recoil
+expect |-damage|p1b: Blaziken|65/100|[from] Recoil
+expect |
+expect |split|p2
+expect |-damage|p2b: Altaria|104/155 brn|[from] brn
+expect |-damage|p2b: Altaria|67/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gallade|Gallade, L50, M|158/158
+expect |switch|p2a: Gallade|Gallade, L50, M|100/100
+expect |turn|3
+expect |
+expect |t:|
+expect |detailschange|p1b: Blaziken|Blaziken-Mega, L50, M
+expect |-mega|p1b: Blaziken|Blaziken|Blazikenite
+expect |move|p2b: Altaria|Aqua Step|p1b: Blaziken
+expect |rng|100|84
+expect |rng|24|7
+expect |rng|16|3
+expect |-supereffective|p1b: Blaziken|1
+expect |split|p1
+expect |-damage|p1b: Blaziken|70/176
+expect |-damage|p1b: Blaziken|39/100
+expect |rng|100|2
+expect |-boost|p2b: Altaria|spe|1
+expect |move|p1a: Scizor|Barb Barrage|p2a: Gallade
+expect |rng|100|11
+expect |rng|24|23
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Gallade|127/158
+expect |-damage|p2a: Gallade|80/100
+expect |rng|100|69
+expect |move|p1b: Blaziken|Imprison|p1b: Blaziken
+expect |-start|p1b: Blaziken|move: Imprison
+expect |move|p2a: Gallade|Leech Seed|p1b: Blaziken
+expect |rng|100|62
+expect |-start|p1b: Blaziken|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1b: Blaziken|48/176|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p1b: Blaziken|27/100|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|149/158|[silent]
+expect |-heal|p2a: Gallade|94/100|[silent]
+expect |split|p2
+expect |-damage|p2b: Altaria|95/155 brn|[from] brn
+expect |-damage|p2b: Altaria|61/100 brn|[from] brn
+expect |-ability|p1b: Blaziken|Speed Boost|boost
+expect |-boost|p1b: Blaziken|spe|1
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p2b: Altaria|Aqua Step|p2a: Gallade
+expect |rng|100|76
+expect |rng|24|19
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Gallade|126/158
+expect |-damage|p2a: Gallade|79/100
+expect |rng|100|98
+expect |-boost|p2b: Altaria|spe|1
+expect |move|p1b: Blaziken|Steel Wing|p2b: Altaria
+expect |rng|100|65
+expect |rng|24|17
+expect |rng|16|0
+expect |-supereffective|p2b: Altaria|1
+expect |split|p2
+expect |-damage|p2b: Altaria|3/155 brn
+expect |-damage|p2b: Altaria|1/100 brn
+expect |rng|100|10
+expect |move|p1a: Scizor|Barb Barrage|p1b: Blaziken
+expect |rng|100|78
+expect |rng|24|19
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: Blaziken|16/176
+expect |-damage|p1b: Blaziken|9/100
+expect |rng|100|32
+expect |-status|p1b: Blaziken|psn
+expect |move|p2a: Gallade|Leech Seed|p2b: Altaria
+expect |rng|100|1
+expect |-start|p2b: Altaria|move: Leech Seed
+expect |
+expect |split|p2
+expect |-damage|p2b: Altaria|0 fnt|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p2b: Altaria|0 fnt|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|129/158|[silent]
+expect |-heal|p2a: Gallade|81/100|[silent]
+expect |faint|p2b: Altaria
+expect |split|p1
+expect |-damage|p1b: Blaziken|0 fnt|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p1b: Blaziken|0 fnt|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|145/158|[silent]
+expect |-heal|p2a: Gallade|91/100|[silent]
+expect |faint|p1b: Blaziken
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Gholdengo|Gholdengo, L50|190/190
+expect |switch|p2b: Gholdengo|Gholdengo, L50|100/100
+expect |split|p1
+expect |switch|p1b: Grumpig|Grumpig, L50, M|158/158
+expect |switch|p1b: Grumpig|Grumpig, L50, M|100/100
+expect |turn|5
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Sir Hops-a-Lot|Lopunny, L50, M|144/144
+expect |switch|p1b: Sir Hops-a-Lot|Lopunny, L50, M|100/100
+expect |rng|2|1
+expect |move|p2a: Gallade|Endure|p2a: Gallade
+expect |-singleturn|p2a: Gallade|move: Endure
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Gholdengo|Blizzard|p1b: Sir Hops-a-Lot|[spread] p1a,p1b
+expect |rng|100|15
+expect |rng|100|14
+expect |rng|24|13
+expect |rng|16|10
+expect |-resisted|p1a: Scizor|1
+expect |rng|24|8
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1a: Scizor|132/154
+expect |-damage|p1a: Scizor|85/100
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|106/144
+expect |-damage|p1b: Sir Hops-a-Lot|73/100
+expect |rng|100|55
+expect |rng|100|34
+expect |move|p1a: Scizor|Steel Wing|p2a: Gallade
+expect |rng|100|53
+expect |rng|24|19
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Gallade|87/158
+expect |-damage|p2a: Gallade|55/100
+expect |rng|100|9
+expect |-boost|p1a: Scizor|def|1
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |turn|6
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p1b: Sir Hops-a-Lot|Meteor Beam||[still]
+expect |-prepare|p1b: Sir Hops-a-Lot|Meteor Beam
+expect |-boost|p1b: Sir Hops-a-Lot|spa|1
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2b: Gholdengo|Blizzard|p1b: Sir Hops-a-Lot|[spread] p1a,p1b
+expect |rng|100|67
+expect |rng|100|28
+expect |rng|24|10
+expect |rng|16|15
+expect |-resisted|p1a: Scizor|1
+expect |rng|24|0
+expect |rng|16|14
+expect |-crit|p1b: Sir Hops-a-Lot
+expect |split|p1
+expect |-damage|p1a: Scizor|112/154
+expect |-damage|p1a: Scizor|72/100
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|52/144
+expect |-damage|p1b: Sir Hops-a-Lot|36/100
+expect |rng|100|86
+expect |rng|100|62
+expect |move|p1a: Scizor|Barb Barrage|p1b: Sir Hops-a-Lot
+expect |rng|100|21
+expect |rng|24|16
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|20/144
+expect |-damage|p1b: Sir Hops-a-Lot|13/100
+expect |rng|100|48
+expect |-status|p1b: Sir Hops-a-Lot|psn
+expect |move|p2a: Gallade|Leech Seed|p1a: Scizor
+expect |rng|100|29
+expect |-start|p1a: Scizor|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1a: Scizor|93/154|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p1a: Scizor|60/100|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|106/158|[silent]
+expect |-heal|p2a: Gallade|67/100|[silent]
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|2/144 psn|[from] psn
+expect |-damage|p1b: Sir Hops-a-Lot|1/100 psn|[from] psn
+expect |upkeep
+expect |turn|7
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Grumpig|Grumpig, L50, M|158/158
+expect |switch|p1a: Grumpig|Grumpig, L50, M|100/100
+expect |rng|2|0
+expect |move|p1b: Sir Hops-a-Lot|Meteor Beam|p1a: Grumpig|[from] lockedmove
+expect |rng|100|53
+expect |rng|24|8
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Grumpig|108/158
+expect |-damage|p1a: Grumpig|68/100
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Gholdengo|Blizzard|p1a: Grumpig|[spread] p1a,p1b
+expect |rng|100|64
+expect |rng|100|57
+expect |rng|24|18
+expect |rng|16|1
+expect |rng|24|22
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1a: Grumpig|92/158
+expect |-damage|p1a: Grumpig|58/100
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|0 fnt
+expect |-damage|p1b: Sir Hops-a-Lot|0 fnt
+expect |rng|100|4
+expect |-status|p1a: Grumpig|frz
+expect |rng|100|14
+expect |faint|p1b: Sir Hops-a-Lot
+expect |move|p2a: Gallade|Leech Seed|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo|[from] ability: Good as Gold
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Scizor|Scizor, L50, F|93/154
+expect |switch|p1b: Scizor|Scizor, L50, F|60/100
+expect |turn|8
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2a: Gallade|Endure|p2a: Gallade
+expect |-singleturn|p2a: Gallade|move: Endure
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Gholdengo|Blizzard|p1b: Scizor|[spread] p1a,p1b
+expect |rng|100|44
+expect |rng|100|52
+expect |rng|24|0
+expect |rng|16|15
+expect |-crit|p1a: Grumpig
+expect |rng|24|0
+expect |rng|16|10
+expect |-resisted|p1b: Scizor|1
+expect |-crit|p1b: Scizor
+expect |split|p1
+expect |-damage|p1a: Grumpig|71/158 frz
+expect |-damage|p1a: Grumpig|44/100 frz
+expect |split|p1
+expect |-damage|p1b: Scizor|61/154
+expect |-damage|p1b: Scizor|39/100
+expect |rng|100|69
+expect |rng|100|66
+expect |rng|4|0
+expect |-curestatus|p1a: Grumpig|frz|[msg]
+expect |move|p1a: Grumpig|Encore|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo|[from] ability: Good as Gold
+expect |move|p1b: Scizor|Barb Barrage|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |turn|9
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2a: Gallade|Endure|p2a: Gallade
+expect |rng|3|0
+expect |-singleturn|p2a: Gallade|move: Endure
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Gholdengo|Blizzard|p1a: Grumpig|[spread] p1b
+expect |rng|100|84
+expect |-miss|p2b: Gholdengo|p1a: Grumpig
+expect |rng|100|0
+expect |rng|24|23
+expect |rng|16|2
+expect |-resisted|p1b: Scizor|1
+expect |split|p1
+expect |-damage|p1b: Scizor|37/154
+expect |-damage|p1b: Scizor|24/100
+expect |rng|100|18
+expect |move|p1a: Grumpig|Encore|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo|[from] ability: Good as Gold
+expect |move|p1b: Scizor|Steel Wing|p2a: Gallade
+expect |rng|100|38
+expect |rng|24|0
+expect |rng|16|7
+expect |-crit|p2a: Gallade
+expect |split|p2
+expect |-damage|p2a: Gallade|18/158
+expect |-damage|p2a: Gallade|11/100
+expect |rng|100|69
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |turn|10
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Gholdengo|Blizzard|p1b: Scizor|[spread] p1a
+expect |rng|100|26
+expect |rng|100|81
+expect |-miss|p2b: Gholdengo|p1b: Scizor
+expect |rng|24|10
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Grumpig|56/158
+expect |-damage|p1a: Grumpig|35/100
+expect |rng|100|43
+expect |move|p1a: Grumpig|Encore|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo|[from] ability: Good as Gold
+expect |move|p1b: Scizor|Barb Barrage|p2b: Gholdengo
+expect |-immune|p2b: Gholdengo
+expect |move|p2a: Gallade|Leech Seed|p1b: Scizor
+expect |rng|100|16
+expect |-start|p1b: Scizor|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1b: Scizor|18/154|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p1b: Scizor|11/100|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|37/158|[silent]
+expect |-heal|p2a: Gallade|23/100|[silent]
+expect |upkeep
+expect |turn|11
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Gholdengo|Blizzard|p1a: Grumpig|[spread] p1a,p1b
+expect |rng|100|27
+expect |rng|100|60
+expect |rng|24|23
+expect |rng|16|5
+expect |rng|24|15
+expect |rng|16|1
+expect |-resisted|p1b: Scizor|1
+expect |split|p1
+expect |-damage|p1a: Grumpig|40/158
+expect |-damage|p1a: Grumpig|25/100
+expect |split|p1
+expect |-damage|p1b: Scizor|0 fnt
+expect |-damage|p1b: Scizor|0 fnt
+expect |rng|100|67
+expect |rng|100|11
+expect |faint|p1b: Scizor
+expect |move|p1a: Grumpig|Encore|p1: Scizor|[notarget]
+expect |-fail|p1a: Grumpig
+expect |move|p2a: Gallade|Leech Seed|p1a: Grumpig
+expect |rng|100|12
+expect |-start|p1a: Grumpig|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1a: Grumpig|21/158|[from] Leech Seed|[of] p2a: Gallade
+expect |-damage|p1a: Grumpig|13/100|[from] Leech Seed|[of] p2a: Gallade
+expect |split|p2
+expect |-heal|p2a: Gallade|56/158|[silent]
+expect |-heal|p2a: Gallade|35/100|[silent]
+expect |upkeep
+expect |turn|12
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2b: Gholdengo|Blizzard|p1a: Grumpig
+expect |rng|100|69
+expect |rng|24|10
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Grumpig|0 fnt
+expect |-damage|p1a: Grumpig|0 fnt
+expect |rng|100|28
+expect |faint|p1a: Grumpig
+expect |
+expect |win|p2

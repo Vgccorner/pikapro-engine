@@ -1,0 +1,562 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed eb21 fd1a 839b 6eed
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Serperior (M) @ Miracle Seed
+Ability: Contrary
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Synthesis
+- Leaf Storm
+- Dragon Pulse
+- Glare
+
+Infernape (M) @ Life Orb
+Ability: Blaze
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Grass Knot
+- Overheat
+- Close Combat
+- Stealth Rock
+
+Sir Hops-a-Lot (Maushold-Four) @ Wide Lens
+Ability: Technician
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Tidy Up
+- Population Bomb
+- Bite
+- Encore
+
+Victreebel-Mega (M) @ Victreebelite
+Ability: Innards Out
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Strength Sap
+- Giga Drain
+- Knock Off
+- Sludge Bomb
+
+Chomp (Baxcalibur) (M) @ Leftovers
+Ability: Thermal Exchange
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Dragon Dance
+- Icicle Crash
+- Glaive Rush
+- Earthquake
+
+Tauros-Paldea-Blaze (M) @ Choice Scarf
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Wild Charge
+- Close Combat
+- Stone Edge
+- Flare Blitz
+end
+team p2
+Banette (M) @ Life Orb
+Ability: Insomnia
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Poltergeist
+- Shadow Sneak
+- Swords Dance
+- Gunk Shot
+
+Zoë (Hydrapple) (M) @ Leftovers
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Earth Power
+- Giga Drain
+- Fickle Beam
+- Recover
+
+Sir Hops-a-Lot (Starmie-Mega) @ Starminite
+Ability: Natural Cure
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Bulk Up
+- Liquidation
+- Zen Headbutt
+- Ice Spinner
+
+Chomp (Steelix-Mega) (F) @ Steelixite
+Ability: Sturdy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Stealth Rock
+- Dragon Tail
+- Heavy Slam
+- Earthquake
+
+Pidgeot-Mega (F) @ Pidgeotite
+Ability: Big Pecks
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- U-turn
+- Heat Wave
+- Roost
+- Hurricane
+
+Polteageist @ White Herb
+Ability: Cursed Body
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shell Smash
+- Stored Power
+- Shadow Ball
+- Giga Drain
+end
+choice p1 team 1, 6, 2, 3
+choice p2 team 2614
+choice p1 move 3 -2, move 3 2
+choice p2 switch 3,move 4 +2
+choice p1 move 4 1, switch 3
+choice p2 move 3, move 4 -1
+choice p1 move 3 -2, move 1 2
+choice p2 move 2 2, move 4 -1
+choice p1 pass, switch 4
+choice p2 switch 4 ,  skip
+choice p1 switch 3, move 4 2
+choice p2 switch 3, move 4 1
+choice p1 move 2 2, move 2 1
+choice p2 move 1 2, move 4 2
+choice p1 move 2 +1, move 4 +1
+choice p2 move 1 1, move 4 1
+choice p1 switch 3, pass
+choice p2 switch 3, pass
+choice p1 move 2 2,move populationbomb +2
+choice p2 move Heavy Slam mega +1 ,  move 1
+choice p1 move 4 2, move 3 1
+choice p2 move 2 -2, move 2 -1
+choice p1 default
+choice p2 move 3 1, move 2 -1
+choice p1 move 3 2, move 4 2
+choice p2 pass, move 4 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Serperior, L50, M|
+expect |poke|p1|Infernape, L50, M|
+expect |poke|p1|Maushold-Four, L50|
+expect |poke|p1|Victreebel, L50, M|
+expect |poke|p1|Baxcalibur, L50, M|
+expect |poke|p1|Tauros-Paldea-Blaze, L50, M|
+expect |poke|p2|Banette, L50, M|
+expect |poke|p2|Hydrapple, L50, M|
+expect |poke|p2|Starmie, L50|
+expect |poke|p2|Steelix, L50, F|
+expect |poke|p2|Pidgeot, L50, F|
+expect |poke|p2|Polteageist, L50|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Serperior|Serperior, L50, M|152/152
+expect |switch|p1a: Serperior|Serperior, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Tauros|Tauros-Paldea-Blaze, L50, M|152/152
+expect |switch|p1b: Tauros|Tauros-Paldea-Blaze, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Zoë|Hydrapple, L50, M|213/213
+expect |switch|p2a: Zoë|Hydrapple, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Polteageist|Polteageist, L50|137/137
+expect |switch|p2b: Polteageist|Polteageist, L50|100/100
+expect |-ability|p1b: Tauros|Intimidate|boost
+expect |-unboost|p2a: Zoë|atk|1
+expect |-unboost|p2b: Polteageist|atk|1
+expect |-enditem|p2b: Polteageist|White Herb
+expect |-clearnegativeboost|p2b: Polteageist|[silent]
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Banette|Banette, L50, M|141/141
+expect |switch|p2a: Banette|Banette, L50, M|100/100
+expect |move|p1b: Tauros|Stone Edge|p2b: Polteageist
+expect |rng|100|60
+expect |rng|8|4
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Polteageist|60/137
+expect |-damage|p2b: Polteageist|43/100
+expect |rng|10|2
+expect |-start|p1b: Tauros|Disable|Stone Edge|[from] ability: Cursed Body|[of] p2b: Polteageist
+expect |move|p1a: Serperior|Dragon Pulse|p1b: Tauros
+expect |rng|100|18
+expect |rng|24|22
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Tauros|100/152
+expect |-damage|p1b: Tauros|65/100
+expect |move|p2b: Polteageist|Giga Drain|p1b: Tauros
+expect |rng|100|91
+expect |rng|24|18
+expect |rng|16|4
+expect |-resisted|p1b: Tauros|1
+expect |split|p1
+expect |-damage|p1b: Tauros|64/152
+expect |-damage|p1b: Tauros|42/100
+expect |split|p2
+expect |-heal|p2b: Polteageist|78/137|[from] drain|[of] p1b: Tauros
+expect |-heal|p2b: Polteageist|56/100|[from] drain|[of] p1b: Tauros
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Infernape|Infernape, L50, M|183/183
+expect |switch|p1b: Infernape|Infernape, L50, M|100/100
+expect |move|p1a: Serperior|Glare|p2a: Banette
+expect |rng|100|5
+expect |-status|p2a: Banette|par
+expect |move|p2b: Polteageist|Giga Drain|p2a: Banette
+expect |rng|100|53
+expect |rng|24|7
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Banette|59/141 par
+expect |-damage|p2a: Banette|41/100 par
+expect |split|p2
+expect |-heal|p2b: Polteageist|119/137|[from] drain|[of] p2a: Banette
+expect |-heal|p2b: Polteageist|86/100|[from] drain|[of] p2a: Banette
+expect |rng|8|1
+expect |move|p2a: Banette|Swords Dance|p2a: Banette
+expect |-boost|p2a: Banette|atk|2
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |rng|8|7
+expect |move|p2a: Banette|Shadow Sneak|p1b: Infernape
+expect |rng|100|77
+expect |rng|24|14
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Infernape|50/183
+expect |-damage|p1b: Infernape|27/100
+expect |split|p2
+expect |-damage|p2a: Banette|45/141 par|[from] item: Life Orb
+expect |-damage|p2a: Banette|31/100 par|[from] item: Life Orb
+expect |move|p1a: Serperior|Dragon Pulse|p1b: Infernape
+expect |rng|100|6
+expect |rng|24|5
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Infernape|0 fnt
+expect |-damage|p1b: Infernape|0 fnt
+expect |faint|p1b: Infernape
+expect |move|p2b: Polteageist|Giga Drain|p2a: Banette
+expect |rng|100|73
+expect |rng|24|19
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Banette|0 fnt
+expect |-damage|p2a: Banette|0 fnt
+expect |split|p2
+expect |-heal|p2b: Polteageist|137/137|[from] drain|[of] p2a: Banette
+expect |-heal|p2b: Polteageist|100/100|[from] drain|[of] p2a: Banette
+expect |faint|p2a: Banette
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Sir Hops-a-Lot|Maushold-Four, L50|151/151
+expect |switch|p1b: Sir Hops-a-Lot|Maushold-Four, L50|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Steelix, L50, F|182/182
+expect |switch|p2a: Chomp|Steelix, L50, F|100/100
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Tauros|Tauros-Paldea-Blaze, L50, M|64/152
+expect |switch|p1a: Tauros|Tauros-Paldea-Blaze, L50, M|42/100
+expect |-ability|p1a: Tauros|Intimidate|boost
+expect |-unboost|p2a: Chomp|atk|1
+expect |-unboost|p2b: Polteageist|atk|1
+expect |split|p2
+expect |switch|p2a: Zoë|Hydrapple, L50, M|213/213
+expect |switch|p2a: Zoë|Hydrapple, L50, M|100/100
+expect |move|p1b: Sir Hops-a-Lot|Encore|p2b: Polteageist
+expect |rng|100|39
+expect |-start|p2b: Polteageist|Encore
+expect |move|p2b: Polteageist|Giga Drain|p1a: Tauros
+expect |rng|100|9
+expect |rng|24|8
+expect |rng|16|14
+expect |-resisted|p1a: Tauros|1
+expect |split|p1
+expect |-damage|p1a: Tauros|32/152
+expect |-damage|p1a: Tauros|21/100
+expect |
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Tauros|Close Combat|p2b: Polteageist
+expect |-immune|p2b: Polteageist
+expect |move|p1b: Sir Hops-a-Lot|Population Bomb|p2a: Zoë
+expect |rng|100|74
+expect |rng|24|11
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Zoë|194/213
+expect |-damage|p2a: Zoë|91/100
+expect |rng|100|17
+expect |rng|24|19
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Zoë|175/213
+expect |-damage|p2a: Zoë|82/100
+expect |rng|100|98
+expect |rng|24|23
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Zoë|154/213
+expect |-damage|p2a: Zoë|72/100
+expect |rng|100|77
+expect |rng|24|18
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2a: Zoë|133/213
+expect |-damage|p2a: Zoë|62/100
+expect |rng|100|17
+expect |rng|24|17
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Zoë|112/213
+expect |-damage|p2a: Zoë|52/100
+expect |rng|100|8
+expect |rng|24|8
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Zoë|93/213
+expect |-damage|p2a: Zoë|43/100
+expect |rng|100|11
+expect |rng|24|2
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Zoë|72/213
+expect |-damage|p2a: Zoë|33/100
+expect |rng|100|31
+expect |rng|24|0
+expect |rng|16|1
+expect |-crit|p2a: Zoë
+expect |split|p2
+expect |-damage|p2a: Zoë|41/213
+expect |-damage|p2a: Zoë|19/100
+expect |rng|100|54
+expect |rng|24|21
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Zoë|23/213
+expect |-damage|p2a: Zoë|10/100
+expect |rng|100|79
+expect |rng|24|12
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Zoë|1/213
+expect |-damage|p2a: Zoë|1/100
+expect |-hitcount|p2a: Zoë|10
+expect |move|p2b: Polteageist|Giga Drain|p1b: Sir Hops-a-Lot
+expect |rng|100|17
+expect |rng|24|4
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|88/151
+expect |-damage|p1b: Sir Hops-a-Lot|58/100
+expect |move|p2a: Zoë|Earth Power|p1b: Sir Hops-a-Lot
+expect |rng|100|95
+expect |rng|24|4
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|12/151
+expect |-damage|p1b: Sir Hops-a-Lot|7/100
+expect |rng|100|43
+expect |
+expect |split|p2
+expect |-heal|p2a: Zoë|14/213|[from] item: Leftovers
+expect |-heal|p2a: Zoë|6/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p1a: Tauros|Close Combat|p2a: Zoë
+expect |rng|100|76
+expect |rng|24|10
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Zoë|0 fnt
+expect |-damage|p2a: Zoë|0 fnt
+expect |rng|100|10
+expect |-unboost|p1a: Tauros|def|1
+expect |-unboost|p1a: Tauros|spd|1
+expect |faint|p2a: Zoë
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Sir Hops-a-Lot|Encore||[still]
+expect |rng|100|94
+expect |-fail|p1b: Sir Hops-a-Lot
+expect |move|p2b: Polteageist|Giga Drain|p1a: Tauros
+expect |rng|100|78
+expect |rng|24|10
+expect |rng|16|3
+expect |-resisted|p1a: Tauros|1
+expect |split|p1
+expect |-damage|p1a: Tauros|0 fnt
+expect |-damage|p1a: Tauros|0 fnt
+expect |faint|p1a: Tauros
+expect |rng|1|0
+expect |
+expect |-end|p2b: Polteageist|Encore
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Serperior|Serperior, L50, M|152/152
+expect |switch|p1a: Serperior|Serperior, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Steelix, L50, F|182/182
+expect |switch|p2a: Chomp|Steelix, L50, F|100/100
+expect |turn|7
+expect |
+expect |t:|
+expect |detailschange|p2a: Chomp|Steelix-Mega, L50, F
+expect |-mega|p2a: Chomp|Steelix|Steelixite
+expect |move|p1a: Serperior|Leaf Storm|p2b: Polteageist
+expect |rng|100|4
+expect |rng|24|23
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2b: Polteageist|44/137
+expect |-damage|p2b: Polteageist|32/100
+expect |rng|100|2
+expect |-boost|p1a: Serperior|spa|2
+expect |rng|10|0
+expect |-start|p1a: Serperior|Disable|Leaf Storm|[from] ability: Cursed Body|[of] p2b: Polteageist
+expect |move|p1b: Sir Hops-a-Lot|Population Bomb|p2b: Polteageist
+expect |-immune|p2b: Polteageist
+expect |move|p2b: Polteageist|Shell Smash|p2b: Polteageist
+expect |-unboost|p2b: Polteageist|def|1
+expect |-unboost|p2b: Polteageist|spd|1
+expect |-boost|p2b: Polteageist|atk|2
+expect |-boost|p2b: Polteageist|spa|2
+expect |-boost|p2b: Polteageist|spe|2
+expect |move|p2a: Chomp|Heavy Slam|p1a: Serperior
+expect |rng|100|69
+expect |rng|24|8
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1a: Serperior|34/152
+expect |-damage|p1a: Serperior|22/100
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2b: Polteageist|Stored Power|p2a: Chomp
+expect |rng|100|17
+expect |rng|24|23
+expect |rng|16|1
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|89/182
+expect |-damage|p2a: Chomp|48/100
+expect |move|p1a: Serperior|Glare|p2b: Polteageist
+expect |rng|100|8
+expect |-status|p2b: Polteageist|par
+expect |move|p1b: Sir Hops-a-Lot|Bite|p2a: Chomp
+expect |rng|100|61
+expect |rng|24|10
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Chomp|69/182
+expect |-damage|p2a: Chomp|37/100
+expect |rng|100|4
+expect |cant|p2a: Chomp|flinch
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p1a: Serperior|Synthesis|p1a: Serperior
+expect |split|p1
+expect |-heal|p1a: Serperior|110/152
+expect |-heal|p1a: Serperior|72/100
+expect |move|p1b: Sir Hops-a-Lot|Tidy Up|p1b: Sir Hops-a-Lot
+expect |-boost|p1b: Sir Hops-a-Lot|atk|1
+expect |-boost|p1b: Sir Hops-a-Lot|spe|1
+expect |rng|8|4
+expect |move|p2b: Polteageist|Stored Power|p2a: Chomp
+expect |rng|100|16
+expect |rng|24|20
+expect |rng|16|15
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |faint|p2a: Chomp
+expect |
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p1b: Sir Hops-a-Lot|Encore|p2b: Polteageist
+expect |rng|100|84
+expect |-start|p2b: Polteageist|Encore
+expect |rng|2|1
+expect |move|p1a: Serperior|Dragon Pulse|p2b: Polteageist
+expect |rng|100|42
+expect |rng|24|10
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2b: Polteageist|0 fnt
+expect |-damage|p2b: Polteageist|0 fnt
+expect |faint|p2b: Polteageist
+expect |
+expect |win|p1

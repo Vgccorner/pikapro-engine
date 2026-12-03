@@ -755,7 +755,7 @@ impl<'a> Generator<'a> {
             (&[mv::THUNDERBOLT], &[mv::DISCHARGE]),
             (&[mv::GUNK_SHOT], &[mv::DIRE_CLAW, mv::POISON_JAB, mv::SLUDGE_BOMB]),
             (&[mv::AURA_SPHERE], &[mv::FOCUS_BLAST]),
-            (&[mv::CLOSE_COMBAT], &[mv::DRAIN_PUNCH]),
+            (&[mv::CLOSE_COMBAT], &[mv::DRAIN_PUNCH, mv::THUNDEROUS_KICK]),
             (&[mv::DRAGON_PULSE, mv::SPACIAL_REND], &[mv::DRACO_METEOR]),
             (&[mv::DRAGON_CLAW], &[mv::OUTRAGE]),
             (&[mv::HEAVY_SLAM], &[mv::FLASH_CANNON]),
@@ -857,13 +857,13 @@ impl<'a> Generator<'a> {
                 none(POISON)
             }
             PSYCHIC => {
-                if (ctx.doubles || ctx.species.id == sp::BRUXISH) && in_pool(mv::PSYCHIC_FANGS) {
+                if ctx.doubles && in_pool(mv::PSYCHIC_FANGS) {
                     return true;
                 }
                 if ctx.species.id == sp::HOOPA_UNBOUND && in_pool(mv::PSYCHIC) {
                     return true;
                 }
-                if [DARK, STEEL, WATER].iter().any(|&t| ctx.has_type(t)) {
+                if [DARK, STEEL].iter().any(|&t| ctx.has_type(t)) {
                     return false;
                 }
                 none(PSYCHIC)
@@ -939,6 +939,10 @@ impl<'a> Generator<'a> {
         }
         if species.id == sp::SMEARGLE && pool.contains(&mv::SPORE) {
             counter = self.add_move(mv::SPORE, &mut moves, pool, ctx)?;
+        }
+        // Flip Turn on Qwilfish, in singles and doubles.
+        if species.id == sp::QWILFISH && pool.contains(&mv::FLIP_TURN) {
+            counter = self.add_move(mv::FLIP_TURN, &mut moves, pool, ctx)?;
         }
         if ctx.doubles {
             for m in [mv::MORTAL_SPIN, mv::SPORE] {
@@ -1312,7 +1316,7 @@ impl<'a> Generator<'a> {
             let items = [it::EXPERT_BELT, it::LUM_BERRY, it::SCOPE_LENS, it::SITRUS_BERRY];
             return Ok(Pick::item(self.sample(&items, "getPriorityItem Anger Shell")?));
         }
-        if has(mv::DRAGON_DANCE) && doubles {
+        if has(mv::DRAGON_DANCE) && doubles && !has(mv::SCALE_SHOT) {
             return Ok(Pick::item(it::CLEAR_AMULET));
         }
         if counter.get(Key::SkillLink) != 0 && ability != ab::SKILL_LINK && id != sp::BRELOOM {
@@ -1893,8 +1897,9 @@ impl<'a> Generator<'a> {
         let mut max_level = 0u32;
         let (pool, mut base_pool) = self.pokemon_pool();
         let mut leads = if doubles { 2 } else { 1 };
-        // `Math.round(maxTeamSize / 6) || 1`.
-        let limit = 1;
+        // `limit(base)`: `Math.max(1, Math.round(base * maxTeamSize / 6))`,
+        // the base itself for six Pokémon.
+        let limit = |base: u32| base;
         while !base_pool.is_empty() && team.len() < MAX_TEAM_SIZE {
             let base = self.sample_no_replace(&mut base_pool, "randomTeam base species").expect("not empty");
             let entry: &Entry = self.sample(&pool[base].1, "randomTeam species")?;
@@ -1913,17 +1918,17 @@ impl<'a> Generator<'a> {
             let weak_to_freeze_dry = ice > 0 || (ice > -2 && types.contains(&WATER));
             // Limit two of any type, three weak to any type, one doubly
             // weak to any type.
-            if types.iter().any(|&t| type_count[t as usize] >= 2 * limit) {
+            if types.iter().any(|&t| type_count[t as usize] >= limit(2)) {
                 continue;
             }
             let mut skip = false;
             for t in 0..TYPE_COUNT as u8 {
                 let e = effectiveness(t, species);
-                if e > 0 && weaknesses[t as usize] >= 3 * limit {
+                if e > 0 && weaknesses[t as usize] >= limit(3) {
                     skip = true;
                     break;
                 }
-                if e > 1 && double_weaknesses[t as usize] >= limit {
+                if e > 1 && double_weaknesses[t as usize] >= limit(1) {
                     skip = true;
                     break;
                 }
@@ -1932,14 +1937,14 @@ impl<'a> Generator<'a> {
                 continue;
             }
             let fire_absorbing = species.abilities.iter().any(|&a| a == ab::DRY_SKIN || a == ab::FLUFFY);
-            if effectiveness(FIRE, species) == 0 && fire_absorbing && weaknesses[FIRE as usize] >= 3 * limit {
+            if effectiveness(FIRE, species) == 0 && fire_absorbing && weaknesses[FIRE as usize] >= limit(3) {
                 continue;
             }
-            if weak_to_freeze_dry && freeze_dry >= 4 * limit {
+            if weak_to_freeze_dry && freeze_dry >= limit(4) {
                 continue;
             }
             // One level-100 Pokémon at most.
-            if Self::level(entry) == 100 && max_level >= limit {
+            if Self::level(entry) == 100 && max_level >= limit(1) {
                 continue;
             }
             if !self.compatible(species.id, &team) {

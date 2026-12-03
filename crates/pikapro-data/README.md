@@ -6,13 +6,15 @@ abilities, items, natures and the type chart, generated from
 [Pokémon Showdown](https://github.com/smogon/pokemon-showdown)'s data at
 the commit pikapro is checked against. Two dexes share one ID space:
 `gen9` (Scarlet/Violet) and `champions` (Showdown's Pokémon Champions
-mod). The `legality` feature adds learnsets, events and the rest of what
+mod), and Pokémon Champions' regulations (`Regulation`: Showdown format
+ids and banlists). The `legality` feature adds learnsets, events and the rest of what
 team validation needs.
 
 The crate holds data only, no behaviour; the simulator is the
 [`pikapro`](https://crates.io/crates/pikapro) crate. It is `no_std` (with
 `alloc`) and has no dependencies. Every entry has a compact ID and a
-constant naming it.
+constant naming it. IDs are append-only: a later Showdown version adds
+entries at the end of a table, and an existing ID never changes meaning.
 
 ```rust
 use pikapro_data::gen9::{moves, species};

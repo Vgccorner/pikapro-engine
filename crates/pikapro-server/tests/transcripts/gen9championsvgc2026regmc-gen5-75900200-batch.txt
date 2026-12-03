@@ -1,0 +1,1988 @@
+# gen9championsvgc2026regmc-gen5-75900200-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmc","seed":"gen5,6dddb7eb23b6971a"}
+>player p1 {"name":"Alice","team":[{"name":"ThisNameIsFarTooLongToKeep","species":"Seviper","item":"Haban Berry","ability":"Shed Skin","moves":["Magma Storm"],"nature":"Bashful","evs":{"hp":1,"atk":28,"def":4,"spa":7,"spd":4,"spe":21},"level":50,"happiness":255,"hpType":"","pokeball":"Master Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison"},{"name":"Pidgeot","species":"Pidgeot","item":"Pidgeotite","ability":"Big Pecks","moves":["Rock Blast","Seed Bomb"],"nature":"Sassy","evs":{"hp":14,"atk":32,"def":0,"spa":19,"spd":0,"spe":1},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass"},{"name":"Alcremie-Ruby-Cream","species":"Alcremie-Ruby-Cream","item":"","ability":"Sweet Veil","moves":["Liquidation"],"nature":"Jolly","evs":{"hp":1,"atk":24,"def":3,"spa":12,"spd":5,"spe":16},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Strange Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground"},{"name":"Big Tony's Pal","species":"Pangoro","item":"","ability":"Iron Fist","moves":["Sludge Bomb","Pound","Lock-On","Beat Up"],"nature":"Quiet","evs":{"hp":2,"atk":5,"def":29,"spa":12,"spd":7,"spe":8},"shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass"},{"name":"Grumpig","species":"Grumpig","item":"Focus Band","ability":"Thick Fat","moves":["Quiver Dance","Quick Attack","Body Slam","Substitute"],"nature":"Careful","evs":{"hp":2,"atk":10,"def":0,"spa":16,"spd":19,"spe":6},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy"},{"name":"Chomp","species":"Cinderace","item":"Payapa Berry","ability":"Libero","moves":["Throat Chop","Struggle Bug"],"nature":"Bold","evs":{"hp":8,"atk":26,"def":3,"spa":0,"spd":0,"spe":29},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"}]}
+>reseed gen5,95a443d7b3b6d809
+>player p2 {"name":"Bob","team":[{"name":"Farfetch’d","species":"Farfetch’d","item":"","ability":"Inner Focus","moves":["Storm Throw","Weather Ball","No Retreat"],"nature":"Jolly","evs":{"hp":14,"atk":1,"def":4,"spa":30,"spd":3,"spe":13},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"},{"name":"Passimian","species":"Passimian","item":"","ability":"Receiver","moves":["Torch Song"],"nature":"Mild","evs":{"hp":2,"atk":10,"def":9,"spa":10,"spd":19,"spe":16},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Dragon"},{"name":"Arcanine-Hisui","species":"Arcanine-Hisui","item":"Expert Belt","ability":"Flash Fire","moves":["Double Team","Toxic"],"nature":"Relaxed","evs":{"hp":3,"atk":14,"def":23,"spa":16,"spd":2,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water"},{"name":"Heliolisk","species":"Heliolisk","item":"","ability":"Solar Power","moves":["Iron Head","Bullet Punch","Meteor Assault"],"nature":"Hardy","evs":{"hp":0,"atk":1,"def":16,"spa":18,"spd":4,"spe":17},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying"},{"name":"Dondozo","species":"Dondozo","item":"Red Card","ability":"Water Veil","moves":["Jaw Lock"],"nature":"Quirky","evs":{"hp":6,"atk":19,"def":18,"spa":13,"spd":10,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire"},{"name":"Excadrill","species":"Excadrill","item":"Excadrite","ability":"Mold Breaker","moves":["Megahorn","Revival Blessing","Covet","Crunch"],"nature":"Calm","evs":{"hp":4,"atk":4,"def":2,"spa":23,"spd":1,"spe":28},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Electric"}]}
+
+>p2 team 2654
+>p1 team [3, 4, 2, 6]
+>p1 undo
+@write
+# a comment
+>p1 switch 4, move 4 1
+@write
+>p2 switch 4, move 3 -1
+# a comment
+>p1 move 1 2, move 4 2
+>p2 move 1 -2, move 1 2
+>p2 move 2 -2, move 3 2 mega
+
+>p1 move 1 -2, move 4 -1
+# a comment
+>p1 undo
+>p2 move Iron Head -2,move Crunch 2
+@write
+>p1 switch 4, move 4 2
+>p2 switch 4, switch 3
+# a comment
+>p1 move 1 -2, move 2 2
+>p2 switch Passimian
+>p2 move 1 1, move 1 -1
+>p1 move 1 2, move 2 1 mega
+>p2 move torchsong +2,move 1 -1
+>p1 default
+@write
+>p2 move torchsong +1, move 1 +1
+>p1 move liquidation +1,move 2 -1
+>p2 testfight
+>p2 move 1 -2, move 1 2
+>p1 move 1 -2,move 1 +1
+@write
+>p2 move 1 -2, move 1 -1
+>p1 move 1
+>p2 skip, move Jaw Lock +2
+# a comment
+>p2 skip, move Jaw Lock +2
+@write
+>p1 switch 3, move 2 2
+# a comment
+>p1 pass, switch 4
+>p1 move 3 2, switch 3
+>p2 pass, move 1 1
+@write
+>p2 skip,move Jaw Lock +2
+>p1 move Sludge Bomb -2, switch Chomp
+
+>p2 pass, move 1 2
+
+>p1 move 4 -2, switch 3
+>p1 skip
+>p1 pass, switch 3
+@write
+# a comment
+>p1 move 4 2, move 2
+>p2 pass, move 1 1
+@message
+update
+|t:|
+|gametype|doubles
+|player|p1|Alice||
+|message|The battle's RNG was reset.
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Seviper, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Alcremie-Ruby-Cream, L50, F|
+|poke|p1|Pangoro, L50, M, shiny|
+|poke|p1|Grumpig, L50, M|
+|poke|p1|Cinderace, L50, M|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Passimian, L50, F|
+|poke|p2|Arcanine-Hisui, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|poke|p2|Dondozo, L50, F|
+|poke|p2|Excadrill, L50, M|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|split|p1
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|172/172
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|100/100
+|split|p2
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|split|p2
+|switch|p2b: Excadrill|Excadrill, L50, M|189/189
+|switch|p2b: Excadrill|Excadrill, L50, M|100/100
+|-ability|p2b: Excadrill|Mold Breaker
+|turn|1
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"172/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"163/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill, L50, M","condition":"189/189","active":true,"stats":{"atk":143,"def":82,"spa":93,"spd":94,"spe":136},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"moldbreaker","item":"excadrite","pokeball":"pokeball","ability":"moldbreaker","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"137/137","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, F|137/137
+|switch|p2a: Heliolisk|Heliolisk, L50, F|100/100
+|split|p1
+|switch|p1a: Chomp|Cinderace, L50, M|163/163
+|switch|p1a: Chomp|Cinderace, L50, M|100/100
+|move|p2b: Excadrill|Covet|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|98/137
+|-damage|p2a: Heliolisk|71/100
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|82/137
+|-damage|p2a: Heliolisk|59/100
+|split|p2
+|-damage|p2a: Heliolisk|63/137
+|-damage|p2a: Heliolisk|45/100
+|split|p2
+|-damage|p2a: Heliolisk|48/137
+|-damage|p2a: Heliolisk|35/100
+|split|p2
+|-damage|p2a: Heliolisk|36/137
+|-damage|p2a: Heliolisk|26/100
+|-hitcount|p2a: Heliolisk|4
+|
+|upkeep
+|turn|2
+|
+|t:|
+|move|p1a: Chomp|Throat Chop|p2b: Excadrill
+|-start|p1a: Chomp|typechange|Dark|[from] ability: Libero
+|split|p2
+|-damage|p2b: Excadrill|96/189
+|-damage|p2b: Excadrill|50/100g
+|-start|p2b: Excadrill|Throat Chop|[silent]
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|split|p2
+|-damage|p2b: Excadrill|81/189
+|-damage|p2b: Excadrill|42/100
+|move|p2b: Excadrill|Megahorn|p1b: Big Tony's Pal
+|split|p1
+|-damage|p1b: Big Tony's Pal|114/172
+|-damage|p1b: Big Tony's Pal|66/100
+|move|p1b: Big Tony's Pal|Beat Up|p2b: Excadrill
+|split|p2
+|-damage|p2b: Excadrill|62/189
+|-damage|p2b: Excadrill|32/100
+|split|p2
+|-damage|p2b: Excadrill|43/189
+|-damage|p2b: Excadrill|22/100
+|split|p2
+|-damage|p2b: Excadrill|27/189
+|-damage|p2b: Excadrill|14/100
+|split|p2
+|-damage|p2b: Excadrill|15/189
+|-damage|p2b: Excadrill|7/100
+|-hitcount|p2b: Excadrill|4
+|
+|upkeep
+|turn|3
+|
+|t:|
+|detailschange|p2b: Excadrill|Excadrill-Mega, L50, M
+|-mega|p2b: Excadrill|Excadrill|Excadrite
+|move|p2a: Heliolisk|Bullet Punch|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-crit|p2b: Excadrill
+|split|p2
+|-damage|p2b: Excadrill|7/189
+|-damage|p2b: Excadrill|3/100
+|move|p1a: Chomp|Throat Chop|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|split|p1
+|-damage|p1b: Big Tony's Pal|101/172
+|-damage|p1b: Big Tony's Pal|58/100
+|-start|p1b: Big Tony's Pal|Throat Chop|[silent]
+|move|p2b: Excadrill|Covet|p1b: Big Tony's Pal
+|split|p1
+|-damage|p1b: Big Tony's Pal|69/172
+|-damage|p1b: Big Tony's Pal|40/100
+|move|p1b: Big Tony's Pal|Beat Up|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|split|p1
+|-damage|p1a: Chomp|157/163
+|-damage|p1a: Chomp|96/100
+|-resisted|p1a: Chomp|1
+|split|p1
+|-damage|p1a: Chomp|149/163
+|-damage|p1a: Chomp|91/100
+|-resisted|p1a: Chomp|1
+|split|p1
+|-damage|p1a: Chomp|143/163
+|-damage|p1a: Chomp|87/100
+|-resisted|p1a: Chomp|1
+|split|p1
+|-damage|p1a: Chomp|138/163
+|-damage|p1a: Chomp|84/100
+|-hitcount|p1a: Chomp|4
+|
+|-end|p2b: Excadrill|Throat Chop|[silent]
+|upkeep
+|turn|4
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":9,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"69/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Iron Head","id":"ironhead","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Bullet Punch","id":"bulletpunch","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Meteor Assault","id":"meteorassault","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"36/137","active":true,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"7/189","active":true,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":false,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|move|p2b: Excadrill|Crunch|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|split|p1
+|-damage|p1b: Big Tony's Pal|58/172
+|-damage|p1b: Big Tony's Pal|33/100
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|split|p2
+|-damage|p2b: Excadrill|0 fnt
+|-damage|p2b: Excadrill|0 fnt
+|faint|p2b: Excadrill
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-crit|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|17/137
+|-damage|p2a: Heliolisk|12/100
+|split|p2
+|-damage|p2a: Heliolisk|0 fnt
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|-hitcount|p2: Heliolisk|2
+|
+|-end|p1b: Big Tony's Pal|Throat Chop|[silent]
+|upkeep
+|
+|t:|
+|split|p2
+|switch|p2b: Dondozo|Dondozo, L50, F|231/231
+|switch|p2b: Dondozo|Dondozo, L50, F|100/100
+|split|p2
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|turn|5
+|
+|t:|
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|124/141
+|-damage|p1a: Alcremie|87/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Big Tony's Pal
+|split|p1
+|-damage|p1b: Big Tony's Pal|27/172
+|-damage|p1b: Big Tony's Pal|15/100
+|move|p1b: Big Tony's Pal|Pound|p2b: Dondozo
+|split|p2
+|-damage|p2b: Dondozo|215/231
+|-damage|p2b: Dondozo|93/100
+|-enditem|p2b: Dondozo|Red Card|[of] p1b: Big Tony's Pal
+|split|p1
+|drag|p1b: Pidgeot|Pidgeot, L50, M|172/172
+|drag|p1b: Pidgeot|Pidgeot, L50, M|100/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|split|p2
+|-damage|p2a: Passimian|157/177
+|-damage|p2a: Passimian|88/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p2a: Passimian|trapped
+|
+|upkeep
+|turn|6
+|
+|t:|
+|detailschange|p1b: Pidgeot|Pidgeot-Mega, L50, M
+|-mega|p1b: Pidgeot|Pidgeot|Pidgeotite
+|move|p1b: Pidgeot|Seed Bomb|p2a: Passimian
+|split|p2
+|-damage|p2a: Passimian|117/177
+|-damage|p2a: Passimian|66/100
+|move|p2a: Passimian|Torch Song|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|136/172
+|-damage|p1b: Pidgeot|79/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|split|p2
+|-damage|p2b: Dondozo|203/231
+|-damage|p2b: Dondozo|87/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|split|p2
+|-damage|p2a: Passimian|98/177
+|-damage|p2a: Passimian|55/100
+|
+|upkeep
+|turn|7
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":10,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"124/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"136/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":10,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":10,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"98/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"203/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Passimian's Fight button is known to be safe
+@message
+update
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2b: Dondozo
+|split|p2
+|-damage|p2b: Dondozo|193/231
+|-damage|p2b: Dondozo|83/100
+|split|p2
+|-damage|p2b: Dondozo|184/231
+|-damage|p2b: Dondozo|79/100
+|split|p2
+|-damage|p2b: Dondozo|174/231
+|-damage|p2b: Dondozo|75/100
+|split|p2
+|-damage|p2b: Dondozo|164/231
+|-damage|p2b: Dondozo|70/100
+|-hitcount|p2b: Dondozo|4
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|86/141
+|-damage|p1a: Alcremie|60/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|split|p2
+|-damage|p2a: Passimian|61/177
+|-damage|p2a: Passimian|34/100
+|move|p2b: Dondozo|Jaw Lock|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|split|p1
+|-damage|p1a: Alcremie|63/141
+|-damage|p1a: Alcremie|44/100
+|
+|upkeep
+|turn|8
+|
+|t:|
+|move|p1b: Pidgeot|Seed Bomb|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|22/141
+|-damage|p1a: Alcremie|15/100
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|split|p2
+|-damage|p2b: Dondozo|132/231
+|-damage|p2b: Dondozo|57/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|split|p2
+|-damage|p2a: Passimian|27/177
+|-damage|p2a: Passimian|15/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|91/172
+|-damage|p1b: Pidgeot|52/100
+|
+|upkeep
+|turn|9
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":14,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"91/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":8,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"27/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"132/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Liquidation needs a target
+@message
+update
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|split|p2
+|-damage|p2a: Passimian|21/177
+|-damage|p2a: Passimian|11/100
+|-resisted|p2a: Passimian|1
+|split|p2
+|-damage|p2a: Passimian|14/177
+|-damage|p2a: Passimian|7/100
+|-hitcount|p2a: Passimian|2
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-crit|p2b: Dondozo
+|split|p2
+|-damage|p2b: Dondozo|73/231
+|-damage|p2b: Dondozo|31/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|52/172
+|-damage|p1b: Pidgeot|30/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|split|p2
+|-damage|p2a: Passimian|0 fnt
+|-damage|p2a: Passimian|0 fnt
+|faint|p2a: Passimian
+|
+|upkeep
+|turn|10
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":14,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"52/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":7,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"73/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|27/172
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|15/100
+|move|p1b: Pidgeot|Seed Bomb|p2b: Dondozo
+|-supereffective|p2b: Dondozo|1
+|split|p2
+|-damage|p2b: Dondozo|17/231
+|-damage|p2b: Dondozo|7/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-crit|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|0 fnt
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|upkeep
+|
+|t:|
+|split|p1
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|turn|11
+|
+|t:|
+|split|p1
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Lock-On|p2b: Dondozo
+|-activate|p1a: Big Tony's Pal|move: Lock-On|[of] p2b: Dondozo
+|move|p2b: Dondozo|Jaw Lock|p1a: Big Tony's Pal
+|-resisted|p1a: Big Tony's Pal|2
+|split|p1
+|-damage|p1a: Big Tony's Pal|18/172
+|-damage|p1a: Big Tony's Pal|10/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p1a: Big Tony's Pal|trapped
+|
+|upkeep
+|turn|12
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":7,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":8,"maxpp":12,"target":"normal","disabled":false}],"trapped":true},{"moves":[{"move":"Liquidation","id":"liquidation","pp":7,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":5,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Incomplete choice: skip - missing other pokemon
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|move|p1a: Big Tony's Pal|Sludge Bomb|p1b: Chomp
+|split|p1
+|-damage|p1b: Chomp|97/163
+|-damage|p1b: Chomp|59/100
+|-status|p1b: Chomp|psn
+|move|p2b: Dondozo|Jaw Lock|p1b: Chomp
+|split|p1
+|-damage|p1b: Chomp|55/163 psn
+|-damage|p1b: Chomp|33/100 psn
+|
+|split|p1
+|-damage|p1b: Chomp|35/163 psn|[from] psn
+|-damage|p1b: Chomp|21/100 psn|[from] psn
+|upkeep
+|turn|13
+|
+|t:|
+|split|p1
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Beat Up|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|split|p1
+|-damage|p1b: Alcremie|13/141
+|-damage|p1b: Alcremie|9/100
+|-resisted|p1b: Alcremie|1
+|split|p1
+|-damage|p1b: Alcremie|8/141
+|-damage|p1b: Alcremie|5/100
+|-hitcount|p1b: Alcremie|2
+|move|p2b: Dondozo|Jaw Lock|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|upkeep
+|
+|t:|
+|split|p1
+|switch|p1b: Chomp|Cinderace, L50, M|35/163 psn
+|switch|p1b: Chomp|Cinderace, L50, M|21/100 psn
+|turn|14
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":7,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"35/163 psn","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"0 fnt","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":3,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Chomp|Struggle Bug|p2b: Dondozo
+|-start|p1b: Chomp|typechange|Bug|[from] ability: Libero
+|split|p2
+|-damage|p2b: Dondozo|0 fnt
+|-damage|p2b: Dondozo|0 fnt
+|faint|p2b: Dondozo
+|
+|win|Alice
+@message
+end
+{"winner":"Alice","seed":"gen5,6dddb7eb23b6971a","turns":14,"p1":"Alice","p2":"Bob","p1team":[{"name":"ThisNameIsFarTooLongToKeep","species":"Seviper","item":"Haban Berry","ability":"Shed Skin","moves":["Magma Storm"],"nature":"Bashful","evs":{"hp":1,"atk":28,"def":4,"spa":7,"spd":4,"spe":21},"level":50,"happiness":255,"hpType":"","pokeball":"Master Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Pidgeot","species":"Pidgeot","item":"Pidgeotite","ability":"Big Pecks","moves":["Rock Blast","Seed Bomb"],"nature":"Sassy","evs":{"hp":14,"atk":32,"def":0,"spa":19,"spd":0,"spe":1},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Alcremie","species":"Alcremie-Ruby-Cream","item":"","ability":"Sweet Veil","moves":["Liquidation"],"nature":"Jolly","evs":{"hp":1,"atk":24,"def":3,"spa":12,"spd":5,"spe":16},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Strange Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Big Tony's Pal","species":"Pangoro","item":"","ability":"Iron Fist","moves":["Sludge Bomb","Pound","Lock-On","Beat Up"],"nature":"Quiet","evs":{"hp":2,"atk":5,"def":29,"spa":12,"spd":7,"spe":8},"shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Grumpig","species":"Grumpig","item":"Focus Band","ability":"Thick Fat","moves":["Quiver Dance","Quick Attack","Body Slam","Substitute"],"nature":"Careful","evs":{"hp":2,"atk":10,"def":0,"spa":16,"spd":19,"spe":6},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Chomp","species":"Cinderace","item":"Payapa Berry","ability":"Libero","moves":["Throat Chop","Struggle Bug"],"nature":"Bold","evs":{"hp":8,"atk":26,"def":3,"spa":0,"spd":0,"spe":29},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Farfetch’d","species":"Farfetch’d","item":"","ability":"Inner Focus","moves":["Storm Throw","Weather Ball","No Retreat"],"nature":"Jolly","evs":{"hp":14,"atk":1,"def":4,"spa":30,"spd":3,"spe":13},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Passimian","species":"Passimian","item":"","ability":"Receiver","moves":["Torch Song"],"nature":"Mild","evs":{"hp":2,"atk":10,"def":9,"spa":10,"spd":19,"spe":16},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Dragon","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Arcanine","species":"Arcanine-Hisui","item":"Expert Belt","ability":"Flash Fire","moves":["Double Team","Toxic"],"nature":"Relaxed","evs":{"hp":3,"atk":14,"def":23,"spa":16,"spd":2,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Heliolisk","species":"Heliolisk","item":"","ability":"Solar Power","moves":["Iron Head","Bullet Punch","Meteor Assault"],"nature":"Hardy","evs":{"hp":0,"atk":1,"def":16,"spa":18,"spd":4,"spe":17},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Dondozo","species":"Dondozo","item":"Red Card","ability":"Water Veil","moves":["Jaw Lock"],"nature":"Quirky","evs":{"hp":6,"atk":19,"def":18,"spa":13,"spd":10,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Excadrill","species":"Excadrill","item":"Excadrite","ability":"Mold Breaker","moves":["Megahorn","Revival Blessing","Covet","Crunch"],"nature":"Calm","evs":{"hp":4,"atk":4,"def":2,"spa":23,"spd":1,"spe":28},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Electric","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[2,0],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmc\",\"seed\":\"gen5,6dddb7eb23b6971a\"}",">player p1 {\"name\":\"Alice\",\"team\":\"ThisNameIsFarTooLongToKeep|Seviper|HabanBerry|ShedSkin|MagmaStorm|Bashful|1,28,4,7,4,21||||50|,,MasterBall,,,Poison]Pidgeot||Pidgeotite|BigPecks|RockBlast,SeedBomb|Sassy|14,32,,19,,1||||50|,,,,,Grass]Alcremie|AlcremieRubyCream||SweetVeil|Liquidation|Jolly|1,24,3,12,5,16|F|||50|,,StrangeBall,,,Ground]Big Tony's Pal|Pangoro||IronFist|SludgeBomb,Pound,LockOn,BeatUp|Quiet|2,5,29,12,7,8|||S|50|,,,,,Grass]Grumpig||FocusBand|ThickFat|QuiverDance,QuickAttack,BodySlam,Substitute|Careful|2,10,,16,19,6||||50|,,,,,Fairy]Chomp|Cinderace|PayapaBerry|Libero|ThroatChop,StruggleBug|Bold|8,26,3,,,29||||50|,,,,,Psychic\"}",">reseed 38308,17367,46006,55305",">player p2 {\"name\":\"Bob\",\"team\":\"Farfetch’d|||InnerFocus|StormThrow,WeatherBall,NoRetreat|Jolly|14,1,4,30,3,13||||50|,,,,,Psychic]Passimian|||Receiver|TorchSong|Mild|2,10,9,10,19,16||||50|,,,,,Dragon]Arcanine|ArcanineHisui|ExpertBelt|FlashFire|DoubleTeam,Toxic|Relaxed|3,14,23,16,2,5||||50|,,,,,Water]Heliolisk|||SolarPower|IronHead,BulletPunch,MeteorAssault|Hardy|,1,16,18,4,17||||50|,,,,,Flying]Dondozo||RedCard|WaterVeil|JawLock|Quirky|6,19,18,13,10,||||50|,,,,,Fire]Excadrill||Excadrite|MoldBreaker|Megahorn,RevivalBlessing,Covet,Crunch|Calm|4,4,2,23,1,28|M|||50|,,,,,Electric\"}",">p1 team 3, 4, 2, 6",">p2 team 2, 6, 5, 4",">p1 switch 4, move beatup +1",">p2 switch 4, move covet -1",">p1 move throatchop +2, move beatup +2",">p2 move ironhead -2, move megahorn +2",">p1 move throatchop -2, move beatup -1",">p2 move bulletpunch -2, move covet +2 mega",">p1 switch 4, move beatup +2",">p2 move ironhead -2, move crunch +2",">p2 switch 4, switch 3",">p1 move liquidation -2, move pound +2",">p2 move torchsong +1, move jawlock -1",">p1 move liquidation +2, move seedbomb +1 mega",">p2 move torchsong +2, move jawlock -1",">p1 move liquidation, move rockblast",">p2 move torchsong +1, move jawlock +1",">p1 move liquidation +1, move seedbomb -1",">p2 move torchsong -2, move jawlock +2",">p1 move liquidation -2, move rockblast +1",">p2 move torchsong -2, move jawlock -1",">p1 switch 3, move seedbomb +2",">p2 pass, move jawlock +2",">p1 pass, switch 4",">p1 move lockon +2, switch 3",">p2 pass, move jawlock +1",">p1 move sludgebomb -2, switch 3",">p2 pass, move jawlock +2",">p1 move beatup -2, switch 3",">p2 pass, move jawlock +2",">p1 pass, switch 3",">p1 move beatup +2, move strugglebug",">p2 pass, move jawlock +1"]}
+@channel-write omniscient
+>start {"formatid":"gen9championsvgc2026regmc","seed":"gen5,6dddb7eb23b6971a"}
+@channel-write omniscient
+>player p1 {"name":"Alice","team":[{"name":"ThisNameIsFarTooLongToKeep","species":"Seviper","item":"Haban Berry","ability":"Shed Skin","moves":["Magma Storm"],"nature":"Bashful","evs":{"hp":1,"atk":28,"def":4,"spa":7,"spd":4,"spe":21},"level":50,"happiness":255,"hpType":"","pokeball":"Master Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison"},{"name":"Pidgeot","species":"Pidgeot","item":"Pidgeotite","ability":"Big Pecks","moves":["Rock Blast","Seed Bomb"],"nature":"Sassy","evs":{"hp":14,"atk":32,"def":0,"spa":19,"spd":0,"spe":1},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass"},{"name":"Alcremie-Ruby-Cream","species":"Alcremie-Ruby-Cream","item":"","ability":"Sweet Veil","moves":["Liquidation"],"nature":"Jolly","evs":{"hp":1,"atk":24,"def":3,"spa":12,"spd":5,"spe":16},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Strange Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground"},{"name":"Big Tony's Pal","species":"Pangoro","item":"","ability":"Iron Fist","moves":["Sludge Bomb","Pound","Lock-On","Beat Up"],"nature":"Quiet","evs":{"hp":2,"atk":5,"def":29,"spa":12,"spd":7,"spe":8},"shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass"},{"name":"Grumpig","species":"Grumpig","item":"Focus Band","ability":"Thick Fat","moves":["Quiver Dance","Quick Attack","Body Slam","Substitute"],"nature":"Careful","evs":{"hp":2,"atk":10,"def":0,"spa":16,"spd":19,"spe":6},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy"},{"name":"Chomp","species":"Cinderace","item":"Payapa Berry","ability":"Libero","moves":["Throat Chop","Struggle Bug"],"nature":"Bold","evs":{"hp":8,"atk":26,"def":3,"spa":0,"spd":0,"spe":29},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"}]}
+@channel-write omniscient
+>reseed gen5,95a443d7b3b6d809
+@channel-write omniscient
+>player p2 {"name":"Bob","team":[{"name":"Farfetch’d","species":"Farfetch’d","item":"","ability":"Inner Focus","moves":["Storm Throw","Weather Ball","No Retreat"],"nature":"Jolly","evs":{"hp":14,"atk":1,"def":4,"spa":30,"spd":3,"spe":13},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"},{"name":"Passimian","species":"Passimian","item":"","ability":"Receiver","moves":["Torch Song"],"nature":"Mild","evs":{"hp":2,"atk":10,"def":9,"spa":10,"spd":19,"spe":16},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Dragon"},{"name":"Arcanine-Hisui","species":"Arcanine-Hisui","item":"Expert Belt","ability":"Flash Fire","moves":["Double Team","Toxic"],"nature":"Relaxed","evs":{"hp":3,"atk":14,"def":23,"spa":16,"spd":2,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water"},{"name":"Heliolisk","species":"Heliolisk","item":"","ability":"Solar Power","moves":["Iron Head","Bullet Punch","Meteor Assault"],"nature":"Hardy","evs":{"hp":0,"atk":1,"def":16,"spa":18,"spd":4,"spe":17},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying"},{"name":"Dondozo","species":"Dondozo","item":"Red Card","ability":"Water Veil","moves":["Jaw Lock"],"nature":"Quirky","evs":{"hp":6,"atk":19,"def":18,"spa":13,"spd":10,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire"},{"name":"Excadrill","species":"Excadrill","item":"Excadrite","ability":"Mold Breaker","moves":["Megahorn","Revival Blessing","Covet","Crunch"],"nature":"Calm","evs":{"hp":4,"atk":4,"def":2,"spa":23,"spd":1,"spe":28},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Electric"}]}
+@channel-write p2
+team 2654
+@channel-write p1
+team [3, 4, 2, 6]
+@channel-write p1
+undo
+@channel-write p1
+switch 4, move 4 1
+@channel-write p2
+switch 4, move 3 -1
+@channel-write p1
+move 1 2, move 4 2
+@channel-write p2
+move 1 -2, move 1 2
+@channel-write p2
+move 2 -2, move 3 2 mega
+@channel-write p1
+move 1 -2, move 4 -1
+@channel-write p1
+undo
+@channel-write p2
+move Iron Head -2,move Crunch 2
+@channel-write p1
+switch 4, move 4 2
+@channel-write p2
+switch 4, switch 3
+@channel-write p1
+move 1 -2, move 2 2
+@channel-write p2
+switch Passimian
+@channel-write p2
+move 1 1, move 1 -1
+@channel-write p1
+move 1 2, move 2 1 mega
+@channel-write p2
+move torchsong +2,move 1 -1
+@channel-write p1
+default
+@channel-write p2
+move torchsong +1, move 1 +1
+@channel-write p1
+move liquidation +1,move 2 -1
+@channel-write p2
+testfight
+@channel-write p2
+move 1 -2, move 1 2
+@channel-write p1
+move 1 -2,move 1 +1
+@channel-write p2
+move 1 -2, move 1 -1
+@channel-write p1
+move 1
+@channel-write p2
+skip, move Jaw Lock +2
+@channel-write p2
+skip, move Jaw Lock +2
+@channel-write p1
+switch 3, move 2 2
+@channel-write p1
+pass, switch 4
+@channel-write p1
+move 3 2, switch 3
+@channel-write p2
+pass, move 1 1
+@channel-write p2
+skip,move Jaw Lock +2
+@channel-write p1
+move Sludge Bomb -2, switch Chomp
+@channel-write p2
+pass, move 1 2
+@channel-write p1
+move 4 -2, switch 3
+@channel-write p1
+skip
+@channel-write p1
+pass, switch 3
+@channel-write p1
+move 4 2, move 2
+@channel-write p2
+pass, move 1 1
+@channel omniscient
+|t:|
+|gametype|doubles
+@channel omniscient
+|player|p1|Alice||
+@channel omniscient
+|message|The battle's RNG was reset.
+@channel omniscient
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Seviper, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Alcremie-Ruby-Cream, L50, F|
+|poke|p1|Pangoro, L50, M, shiny|
+|poke|p1|Grumpig, L50, M|
+|poke|p1|Cinderace, L50, M|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Passimian, L50, F|
+|poke|p2|Arcanine-Hisui, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|poke|p2|Dondozo, L50, F|
+|poke|p2|Excadrill, L50, M|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+@channel omniscient
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|uhtmlchange|otsrequest|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|172/172
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|switch|p2b: Excadrill|Excadrill, L50, M|189/189
+|-ability|p2b: Excadrill|Mold Breaker
+|turn|1
+@channel omniscient
+|
+|t:|
+|switch|p2a: Heliolisk|Heliolisk, L50, F|137/137
+|switch|p1a: Chomp|Cinderace, L50, M|163/163
+|move|p2b: Excadrill|Covet|p2a: Heliolisk
+|-damage|p2a: Heliolisk|98/137
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-damage|p2a: Heliolisk|82/137
+|-damage|p2a: Heliolisk|63/137
+|-damage|p2a: Heliolisk|48/137
+|-damage|p2a: Heliolisk|36/137
+|-hitcount|p2a: Heliolisk|4
+|
+|upkeep
+|turn|2
+@channel omniscient
+|
+|t:|
+|move|p1a: Chomp|Throat Chop|p2b: Excadrill
+|-start|p1a: Chomp|typechange|Dark|[from] ability: Libero
+|-damage|p2b: Excadrill|96/189
+|-start|p2b: Excadrill|Throat Chop|[silent]
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|81/189
+|move|p2b: Excadrill|Megahorn|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|114/172
+|move|p1b: Big Tony's Pal|Beat Up|p2b: Excadrill
+|-damage|p2b: Excadrill|62/189
+|-damage|p2b: Excadrill|43/189
+|-damage|p2b: Excadrill|27/189
+|-damage|p2b: Excadrill|15/189
+|-hitcount|p2b: Excadrill|4
+|
+|upkeep
+|turn|3
+@channel omniscient
+|
+|t:|
+|detailschange|p2b: Excadrill|Excadrill-Mega, L50, M
+|-mega|p2b: Excadrill|Excadrill|Excadrite
+|move|p2a: Heliolisk|Bullet Punch|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-crit|p2b: Excadrill
+|-damage|p2b: Excadrill|7/189
+|move|p1a: Chomp|Throat Chop|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|101/172
+|-start|p1b: Big Tony's Pal|Throat Chop|[silent]
+|move|p2b: Excadrill|Covet|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|69/172
+|move|p1b: Big Tony's Pal|Beat Up|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|157/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|149/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|143/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|138/163
+|-hitcount|p1a: Chomp|4
+|
+|-end|p2b: Excadrill|Throat Chop|[silent]
+|upkeep
+|turn|4
+@channel omniscient
+|
+|t:|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|move|p2b: Excadrill|Crunch|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|58/172
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|0 fnt
+|faint|p2b: Excadrill
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-crit|p2a: Heliolisk
+|-damage|p2a: Heliolisk|17/137
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|-hitcount|p2: Heliolisk|2
+|
+|-end|p1b: Big Tony's Pal|Throat Chop|[silent]
+|upkeep
+@channel omniscient
+|
+|t:|
+|switch|p2b: Dondozo|Dondozo, L50, F|231/231
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|turn|5
+@channel omniscient
+|
+|t:|
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|124/141
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|27/172
+|move|p1b: Big Tony's Pal|Pound|p2b: Dondozo
+|-damage|p2b: Dondozo|215/231
+|-enditem|p2b: Dondozo|Red Card|[of] p1b: Big Tony's Pal
+|drag|p1b: Pidgeot|Pidgeot, L50, M|172/172
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|157/177
+|-activate|p2b: Dondozo|trapped
+|-activate|p2a: Passimian|trapped
+|
+|upkeep
+|turn|6
+@channel omniscient
+|
+|t:|
+|detailschange|p1b: Pidgeot|Pidgeot-Mega, L50, M
+|-mega|p1b: Pidgeot|Pidgeot|Pidgeotite
+|move|p1b: Pidgeot|Seed Bomb|p2a: Passimian
+|-damage|p2a: Passimian|117/177
+|move|p2a: Passimian|Torch Song|p1b: Pidgeot
+|-damage|p1b: Pidgeot|136/172
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|203/231
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|98/177
+|
+|upkeep
+|turn|7
+@channel omniscient
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2b: Dondozo
+|-damage|p2b: Dondozo|193/231
+|-damage|p2b: Dondozo|184/231
+|-damage|p2b: Dondozo|174/231
+|-damage|p2b: Dondozo|164/231
+|-hitcount|p2b: Dondozo|4
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|86/141
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|61/177
+|move|p2b: Dondozo|Jaw Lock|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|-damage|p1a: Alcremie|63/141
+|
+|upkeep
+|turn|8
+@channel omniscient
+|
+|t:|
+|move|p1b: Pidgeot|Seed Bomb|p1a: Alcremie
+|-damage|p1a: Alcremie|22/141
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|132/231
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|27/177
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-damage|p1b: Pidgeot|91/172
+|
+|upkeep
+|turn|9
+@channel omniscient
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|21/177
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|14/177
+|-hitcount|p2a: Passimian|2
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-crit|p2b: Dondozo
+|-damage|p2b: Dondozo|73/231
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Pidgeot
+|-damage|p1b: Pidgeot|52/172
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|0 fnt
+|faint|p2a: Passimian
+|
+|upkeep
+|turn|10
+@channel omniscient
+|
+|t:|
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|27/172
+|move|p1b: Pidgeot|Seed Bomb|p2b: Dondozo
+|-supereffective|p2b: Dondozo|1
+|-damage|p2b: Dondozo|17/231
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-crit|p1b: Pidgeot
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|upkeep
+@channel omniscient
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|turn|11
+@channel omniscient
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|move|p1a: Big Tony's Pal|Lock-On|p2b: Dondozo
+|-activate|p1a: Big Tony's Pal|move: Lock-On|[of] p2b: Dondozo
+|move|p2b: Dondozo|Jaw Lock|p1a: Big Tony's Pal
+|-resisted|p1a: Big Tony's Pal|2
+|-damage|p1a: Big Tony's Pal|18/172
+|-activate|p2b: Dondozo|trapped
+|-activate|p1a: Big Tony's Pal|trapped
+|
+|upkeep
+|turn|12
+@channel omniscient
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|move|p1a: Big Tony's Pal|Sludge Bomb|p1b: Chomp
+|-damage|p1b: Chomp|97/163
+|-status|p1b: Chomp|psn
+|move|p2b: Dondozo|Jaw Lock|p1b: Chomp
+|-damage|p1b: Chomp|55/163 psn
+|
+|-damage|p1b: Chomp|35/163 psn|[from] psn
+|upkeep
+|turn|13
+@channel omniscient
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|move|p1a: Big Tony's Pal|Beat Up|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|13/141
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|8/141
+|-hitcount|p1b: Alcremie|2
+|move|p2b: Dondozo|Jaw Lock|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|upkeep
+@channel omniscient
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|35/163 psn
+|turn|14
+@channel omniscient
+|
+|t:|
+|move|p1b: Chomp|Struggle Bug|p2b: Dondozo
+|-start|p1b: Chomp|typechange|Bug|[from] ability: Libero
+|-damage|p2b: Dondozo|0 fnt
+|faint|p2b: Dondozo
+|
+|win|Alice
+@channel spectator
+|t:|
+|gametype|doubles
+@channel spectator
+|player|p1|Alice||
+@channel spectator
+|message|The battle's RNG was reset.
+@channel spectator
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Seviper, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Alcremie-Ruby-Cream, L50, F|
+|poke|p1|Pangoro, L50, M, shiny|
+|poke|p1|Grumpig, L50, M|
+|poke|p1|Cinderace, L50, M|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Passimian, L50, F|
+|poke|p2|Arcanine-Hisui, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|poke|p2|Dondozo, L50, F|
+|poke|p2|Excadrill, L50, M|
+|teampreview|4
+@channel spectator
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|100/100
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|switch|p2b: Excadrill|Excadrill, L50, M|100/100
+|-ability|p2b: Excadrill|Mold Breaker
+|turn|1
+@channel spectator
+|
+|t:|
+|switch|p2a: Heliolisk|Heliolisk, L50, F|100/100
+|switch|p1a: Chomp|Cinderace, L50, M|100/100
+|move|p2b: Excadrill|Covet|p2a: Heliolisk
+|-damage|p2a: Heliolisk|71/100
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-damage|p2a: Heliolisk|59/100
+|-damage|p2a: Heliolisk|45/100
+|-damage|p2a: Heliolisk|35/100
+|-damage|p2a: Heliolisk|26/100
+|-hitcount|p2a: Heliolisk|4
+|
+|upkeep
+|turn|2
+@channel spectator
+|
+|t:|
+|move|p1a: Chomp|Throat Chop|p2b: Excadrill
+|-start|p1a: Chomp|typechange|Dark|[from] ability: Libero
+|-damage|p2b: Excadrill|50/100g
+|-start|p2b: Excadrill|Throat Chop|[silent]
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|42/100
+|move|p2b: Excadrill|Megahorn|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|66/100
+|move|p1b: Big Tony's Pal|Beat Up|p2b: Excadrill
+|-damage|p2b: Excadrill|32/100
+|-damage|p2b: Excadrill|22/100
+|-damage|p2b: Excadrill|14/100
+|-damage|p2b: Excadrill|7/100
+|-hitcount|p2b: Excadrill|4
+|
+|upkeep
+|turn|3
+@channel spectator
+|
+|t:|
+|detailschange|p2b: Excadrill|Excadrill-Mega, L50, M
+|-mega|p2b: Excadrill|Excadrill|Excadrite
+|move|p2a: Heliolisk|Bullet Punch|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-crit|p2b: Excadrill
+|-damage|p2b: Excadrill|3/100
+|move|p1a: Chomp|Throat Chop|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|58/100
+|-start|p1b: Big Tony's Pal|Throat Chop|[silent]
+|move|p2b: Excadrill|Covet|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|40/100
+|move|p1b: Big Tony's Pal|Beat Up|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|96/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|91/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|87/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|84/100
+|-hitcount|p1a: Chomp|4
+|
+|-end|p2b: Excadrill|Throat Chop|[silent]
+|upkeep
+|turn|4
+@channel spectator
+|
+|t:|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|move|p2b: Excadrill|Crunch|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|33/100
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|0 fnt
+|faint|p2b: Excadrill
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-crit|p2a: Heliolisk
+|-damage|p2a: Heliolisk|12/100
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|-hitcount|p2: Heliolisk|2
+|
+|-end|p1b: Big Tony's Pal|Throat Chop|[silent]
+|upkeep
+@channel spectator
+|
+|t:|
+|switch|p2b: Dondozo|Dondozo, L50, F|100/100
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|turn|5
+@channel spectator
+|
+|t:|
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|87/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|15/100
+|move|p1b: Big Tony's Pal|Pound|p2b: Dondozo
+|-damage|p2b: Dondozo|93/100
+|-enditem|p2b: Dondozo|Red Card|[of] p1b: Big Tony's Pal
+|drag|p1b: Pidgeot|Pidgeot, L50, M|100/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|88/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p2a: Passimian|trapped
+|
+|upkeep
+|turn|6
+@channel spectator
+|
+|t:|
+|detailschange|p1b: Pidgeot|Pidgeot-Mega, L50, M
+|-mega|p1b: Pidgeot|Pidgeot|Pidgeotite
+|move|p1b: Pidgeot|Seed Bomb|p2a: Passimian
+|-damage|p2a: Passimian|66/100
+|move|p2a: Passimian|Torch Song|p1b: Pidgeot
+|-damage|p1b: Pidgeot|79/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|87/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|55/100
+|
+|upkeep
+|turn|7
+@channel spectator
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2b: Dondozo
+|-damage|p2b: Dondozo|83/100
+|-damage|p2b: Dondozo|79/100
+|-damage|p2b: Dondozo|75/100
+|-damage|p2b: Dondozo|70/100
+|-hitcount|p2b: Dondozo|4
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|60/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|34/100
+|move|p2b: Dondozo|Jaw Lock|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|-damage|p1a: Alcremie|44/100
+|
+|upkeep
+|turn|8
+@channel spectator
+|
+|t:|
+|move|p1b: Pidgeot|Seed Bomb|p1a: Alcremie
+|-damage|p1a: Alcremie|15/100
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|57/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|15/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-damage|p1b: Pidgeot|52/100
+|
+|upkeep
+|turn|9
+@channel spectator
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|11/100
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|7/100
+|-hitcount|p2a: Passimian|2
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-crit|p2b: Dondozo
+|-damage|p2b: Dondozo|31/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Pidgeot
+|-damage|p1b: Pidgeot|30/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|0 fnt
+|faint|p2a: Passimian
+|
+|upkeep
+|turn|10
+@channel spectator
+|
+|t:|
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|15/100
+|move|p1b: Pidgeot|Seed Bomb|p2b: Dondozo
+|-supereffective|p2b: Dondozo|1
+|-damage|p2b: Dondozo|7/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-crit|p1b: Pidgeot
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|upkeep
+@channel spectator
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|turn|11
+@channel spectator
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Lock-On|p2b: Dondozo
+|-activate|p1a: Big Tony's Pal|move: Lock-On|[of] p2b: Dondozo
+|move|p2b: Dondozo|Jaw Lock|p1a: Big Tony's Pal
+|-resisted|p1a: Big Tony's Pal|2
+|-damage|p1a: Big Tony's Pal|10/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p1a: Big Tony's Pal|trapped
+|
+|upkeep
+|turn|12
+@channel spectator
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|move|p1a: Big Tony's Pal|Sludge Bomb|p1b: Chomp
+|-damage|p1b: Chomp|59/100
+|-status|p1b: Chomp|psn
+|move|p2b: Dondozo|Jaw Lock|p1b: Chomp
+|-damage|p1b: Chomp|33/100 psn
+|
+|-damage|p1b: Chomp|21/100 psn|[from] psn
+|upkeep
+|turn|13
+@channel spectator
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Beat Up|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|9/100
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|5/100
+|-hitcount|p1b: Alcremie|2
+|move|p2b: Dondozo|Jaw Lock|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|upkeep
+@channel spectator
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|21/100 psn
+|turn|14
+@channel spectator
+|
+|t:|
+|move|p1b: Chomp|Struggle Bug|p2b: Dondozo
+|-start|p1b: Chomp|typechange|Bug|[from] ability: Libero
+|-damage|p2b: Dondozo|0 fnt
+|faint|p2b: Dondozo
+|
+|win|Alice
+@channel p1
+|t:|
+|gametype|doubles
+@channel p1
+|player|p1|Alice||
+@channel p1
+|message|The battle's RNG was reset.
+@channel p1
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Seviper, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Alcremie-Ruby-Cream, L50, F|
+|poke|p1|Pangoro, L50, M, shiny|
+|poke|p1|Grumpig, L50, M|
+|poke|p1|Cinderace, L50, M|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Passimian, L50, F|
+|poke|p2|Arcanine-Hisui, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|poke|p2|Dondozo, L50, F|
+|poke|p2|Excadrill, L50, M|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+@channel p1
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: ThisNameIsFarTooLong","details":"Seviper, L50, F","condition":"149/149","active":true,"stats":{"atk":148,"def":84,"spa":127,"spd":84,"spe":106},"moves":["magmastorm"],"baseAbility":"shedskin","item":"habanberry","pokeball":"masterball","ability":"shedskin","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":true,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"172/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Grumpig","details":"Grumpig, L50, M","condition":"157/157","active":false,"stats":{"atk":75,"def":85,"spa":113,"spd":163,"spe":106},"moves":["quiverdance","quickattack","bodyslam","substitute"],"baseAbility":"thickfat","item":"focusband","pokeball":"pokeball","ability":"thickfat","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"163/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|172/172
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|switch|p2b: Excadrill|Excadrill, L50, M|100/100
+|-ability|p2b: Excadrill|Mold Breaker
+|turn|1
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"172/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"163/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p2a: Heliolisk|Heliolisk, L50, F|100/100
+|switch|p1a: Chomp|Cinderace, L50, M|163/163
+|move|p2b: Excadrill|Covet|p2a: Heliolisk
+|-damage|p2a: Heliolisk|71/100
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-damage|p2a: Heliolisk|59/100
+|-damage|p2a: Heliolisk|45/100
+|-damage|p2a: Heliolisk|35/100
+|-damage|p2a: Heliolisk|26/100
+|-hitcount|p2a: Heliolisk|4
+|
+|upkeep
+|turn|2
+@channel p1
+|request|{"active":[{"moves":[{"move":"Throat Chop","id":"throatchop","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"163/163","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"172/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p1a: Chomp|Throat Chop|p2b: Excadrill
+|-start|p1a: Chomp|typechange|Dark|[from] ability: Libero
+|-damage|p2b: Excadrill|50/100g
+|-start|p2b: Excadrill|Throat Chop|[silent]
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|42/100
+|move|p2b: Excadrill|Megahorn|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|114/172
+|move|p1b: Big Tony's Pal|Beat Up|p2b: Excadrill
+|-damage|p2b: Excadrill|32/100
+|-damage|p2b: Excadrill|22/100
+|-damage|p2b: Excadrill|14/100
+|-damage|p2b: Excadrill|7/100
+|-hitcount|p2b: Excadrill|4
+|
+|upkeep
+|turn|3
+@channel p1
+|request|{"active":[{"moves":[{"move":"Throat Chop","id":"throatchop","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":10,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"163/163","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"114/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|detailschange|p2b: Excadrill|Excadrill-Mega, L50, M
+|-mega|p2b: Excadrill|Excadrill|Excadrite
+|move|p2a: Heliolisk|Bullet Punch|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-crit|p2b: Excadrill
+|-damage|p2b: Excadrill|3/100
+|move|p1a: Chomp|Throat Chop|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|101/172
+|-start|p1b: Big Tony's Pal|Throat Chop|[silent]
+|move|p2b: Excadrill|Covet|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|69/172
+|move|p1b: Big Tony's Pal|Beat Up|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|157/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|149/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|143/163
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|138/163
+|-hitcount|p1a: Chomp|4
+|
+|-end|p2b: Excadrill|Throat Chop|[silent]
+|upkeep
+|turn|4
+@channel p1
+|request|{"active":[{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":9,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"69/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|141/141
+|move|p2b: Excadrill|Crunch|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|58/172
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|0 fnt
+|faint|p2b: Excadrill
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-crit|p2a: Heliolisk
+|-damage|p2a: Heliolisk|12/100
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|-hitcount|p2: Heliolisk|2
+|
+|-end|p1b: Big Tony's Pal|Throat Chop|[silent]
+|upkeep
+@channel p1
+|request|{"wait":true,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"58/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p2b: Dondozo|Dondozo, L50, F|100/100
+|switch|p2a: Passimian|Passimian, L50, F|100/100
+|turn|5
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":8,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"141/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"58/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":false,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|124/141
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|27/172
+|move|p1b: Big Tony's Pal|Pound|p2b: Dondozo
+|-damage|p2b: Dondozo|93/100
+|-enditem|p2b: Dondozo|Red Card|[of] p1b: Big Tony's Pal
+|drag|p1b: Pidgeot|Pidgeot, L50, M|172/172
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|88/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p2a: Passimian|trapped
+|
+|upkeep
+|turn|6
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":11,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":16,"maxpp":16,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"124/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot, L50, M","condition":"172/172","active":true,"stats":{"atk":132,"def":95,"spa":109,"spd":99,"spe":109},"moves":["rockblast","seedbomb"],"baseAbility":"bigpecks","item":"pidgeotite","pokeball":"pokeball","ability":"bigpecks","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|detailschange|p1b: Pidgeot|Pidgeot-Mega, L50, M
+|-mega|p1b: Pidgeot|Pidgeot|Pidgeotite
+|move|p1b: Pidgeot|Seed Bomb|p2a: Passimian
+|-damage|p2a: Passimian|66/100
+|move|p2a: Passimian|Torch Song|p1b: Pidgeot
+|-damage|p1b: Pidgeot|136/172
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|87/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|55/100
+|
+|upkeep
+|turn|7
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":10,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"124/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"136/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2b: Dondozo
+|-damage|p2b: Dondozo|83/100
+|-damage|p2b: Dondozo|79/100
+|-damage|p2b: Dondozo|75/100
+|-damage|p2b: Dondozo|70/100
+|-hitcount|p2b: Dondozo|4
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|86/141
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|34/100
+|move|p2b: Dondozo|Jaw Lock|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|-damage|p1a: Alcremie|63/141
+|
+|upkeep
+|turn|8
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":9,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"63/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"136/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p1b: Pidgeot|Seed Bomb|p1a: Alcremie
+|-damage|p1a: Alcremie|22/141
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|57/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|15/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-damage|p1b: Pidgeot|91/172
+|
+|upkeep
+|turn|9
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":14,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"91/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|11/100
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|7/100
+|-hitcount|p2a: Passimian|2
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-crit|p2b: Dondozo
+|-damage|p2b: Dondozo|31/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Pidgeot
+|-damage|p1b: Pidgeot|52/172
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|0 fnt
+|faint|p2a: Passimian
+|
+|upkeep
+|turn|10
+@channel p1
+|request|{"active":[{"moves":[{"move":"Liquidation","id":"liquidation","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Rock Blast","id":"rockblast","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Seed Bomb","id":"seedbomb","pp":14,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"52/172","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":false,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]}}
+@channel p1
+|error|[Invalid choice] Can't move: Liquidation needs a target
+@channel p1
+|
+|t:|
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|27/172
+|move|p1b: Pidgeot|Seed Bomb|p2b: Dondozo
+|-supereffective|p2b: Dondozo|1
+|-damage|p2b: Dondozo|7/100
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-crit|p1b: Pidgeot
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|upkeep
+@channel p1
+|request|{"forceSwitch":[false,true],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":true,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false}]},"noCancel":true}
+@channel p1
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|turn|11
+@channel p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"27/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|move|p1a: Big Tony's Pal|Lock-On|p2b: Dondozo
+|-activate|p1a: Big Tony's Pal|move: Lock-On|[of] p2b: Dondozo
+|move|p2b: Dondozo|Jaw Lock|p1a: Big Tony's Pal
+|-resisted|p1a: Big Tony's Pal|2
+|-damage|p1a: Big Tony's Pal|18/172
+|-activate|p2b: Dondozo|trapped
+|-activate|p1a: Big Tony's Pal|trapped
+|
+|upkeep
+|turn|12
+@channel p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":7,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":8,"maxpp":12,"target":"normal","disabled":false}],"trapped":true},{"moves":[{"move":"Liquidation","id":"liquidation","pp":7,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"138/163","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|138/163
+|move|p1a: Big Tony's Pal|Sludge Bomb|p1b: Chomp
+|-damage|p1b: Chomp|97/163
+|-status|p1b: Chomp|psn
+|move|p2b: Dondozo|Jaw Lock|p1b: Chomp
+|-damage|p1b: Chomp|55/163 psn
+|
+|-damage|p1b: Chomp|35/163 psn|[from] psn
+|upkeep
+|turn|13
+@channel p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":7,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":8,"maxpp":12,"target":"normal","disabled":false}],"trapped":true},{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"35/163 psn","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"22/141","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|22/141
+|move|p1a: Big Tony's Pal|Beat Up|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|13/141
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|8/141
+|-hitcount|p1b: Alcremie|2
+|move|p2b: Dondozo|Jaw Lock|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|upkeep
+@channel p1
+|request|{"forceSwitch":[false,true],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"0 fnt","active":true,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"35/163 psn","active":false,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]},"noCancel":true}
+@channel p1
+|error|[Invalid choice] Incomplete choice: skip - missing other pokemon
+@channel p1
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|35/163 psn
+|turn|14
+@channel p1
+|request|{"active":[{"moves":[{"move":"Sludge Bomb","id":"sludgebomb","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Pound","id":"pound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Lock-On","id":"lockon","pp":7,"maxpp":8,"target":"normal","disabled":false},{"move":"Beat Up","id":"beatup","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Throat Chop","id":"throatchop","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Big Tony's Pal","details":"Pangoro, L50, M, shiny","condition":"18/172","active":true,"stats":{"atk":149,"def":127,"spa":111,"spd":98,"spe":77},"moves":["sludgebomb","pound","lockon","beatup"],"baseAbility":"ironfist","item":"","pokeball":"pokeball","ability":"ironfist","commanding":false,"reviving":false},{"ident":"p1: Chomp","details":"Cinderace, L50, M","condition":"35/163 psn","active":true,"stats":{"atk":145,"def":107,"spa":85,"spd":95,"spe":168},"moves":["throatchop","strugglebug"],"baseAbility":"libero","item":"payapaberry","pokeball":"pokeball","ability":"libero","commanding":false,"reviving":false},{"ident":"p1: Alcremie","details":"Alcremie-Ruby-Cream, L50, F","condition":"0 fnt","active":false,"stats":{"atk":104,"def":98,"spa":127,"spd":146,"spe":110},"moves":["liquidation"],"baseAbility":"sweetveil","item":"","pokeball":"strangeball","ability":"sweetveil","commanding":false,"reviving":false},{"ident":"p1: Pidgeot","details":"Pidgeot-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":132,"def":100,"spa":174,"spd":110,"spe":127},"moves":["rockblast","seedbomb"],"baseAbility":"noguard","item":"pidgeotite","pokeball":"pokeball","ability":"noguard","commanding":false,"reviving":false}]}}
+@channel p1
+|
+|t:|
+|move|p1b: Chomp|Struggle Bug|p2b: Dondozo
+|-start|p1b: Chomp|typechange|Bug|[from] ability: Libero
+|-damage|p2b: Dondozo|0 fnt
+|faint|p2b: Dondozo
+|
+|win|Alice
+@channel p2
+|t:|
+|gametype|doubles
+@channel p2
+|player|p1|Alice||
+@channel p2
+|message|The battle's RNG was reset.
+@channel p2
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Seviper, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Alcremie-Ruby-Cream, L50, F|
+|poke|p1|Pangoro, L50, M, shiny|
+|poke|p1|Grumpig, L50, M|
+|poke|p1|Cinderace, L50, M|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Passimian, L50, F|
+|poke|p2|Arcanine-Hisui, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|poke|p2|Dondozo, L50, F|
+|poke|p2|Excadrill, L50, M|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+@channel p2
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Farfetch’d","details":"Farfetch’d, L50, F","condition":"141/141","active":true,"stats":{"atk":111,"def":79,"spa":97,"spd":85,"spe":102},"moves":["stormthrow","weatherball","noretreat"],"baseAbility":"innerfocus","item":"","pokeball":"pokeball","ability":"innerfocus","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Arcanine","details":"Arcanine-Hisui, L50, F","condition":"173/173","active":false,"stats":{"atk":149,"def":135,"spa":131,"spd":102,"spe":103},"moves":["doubleteam","toxic"],"baseAbility":"flashfire","item":"expertbelt","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"137/137","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill, L50, M","condition":"189/189","active":false,"stats":{"atk":143,"def":82,"spa":93,"spd":94,"spe":136},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"moldbreaker","item":"excadrite","pokeball":"pokeball","ability":"moldbreaker","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|switch|p1b: Big Tony's Pal|Pangoro, L50, M, shiny|100/100
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|switch|p2b: Excadrill|Excadrill, L50, M|189/189
+|-ability|p2b: Excadrill|Mold Breaker
+|turn|1
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill, L50, M","condition":"189/189","active":true,"stats":{"atk":143,"def":82,"spa":93,"spd":94,"spe":136},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"moldbreaker","item":"excadrite","pokeball":"pokeball","ability":"moldbreaker","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"137/137","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p2a: Heliolisk|Heliolisk, L50, F|137/137
+|switch|p1a: Chomp|Cinderace, L50, M|100/100
+|move|p2b: Excadrill|Covet|p2a: Heliolisk
+|-damage|p2a: Heliolisk|98/137
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-damage|p2a: Heliolisk|82/137
+|-damage|p2a: Heliolisk|63/137
+|-damage|p2a: Heliolisk|48/137
+|-damage|p2a: Heliolisk|36/137
+|-hitcount|p2a: Heliolisk|4
+|
+|upkeep
+|turn|2
+@channel p2
+|request|{"active":[{"moves":[{"move":"Iron Head","id":"ironhead","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Bullet Punch","id":"bulletpunch","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Meteor Assault","id":"meteorassault","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"36/137","active":true,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill, L50, M","condition":"189/189","active":true,"stats":{"atk":143,"def":82,"spa":93,"spd":94,"spe":136},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"moldbreaker","item":"excadrite","pokeball":"pokeball","ability":"moldbreaker","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":false,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|move|p1a: Chomp|Throat Chop|p2b: Excadrill
+|-start|p1a: Chomp|typechange|Dark|[from] ability: Libero
+|-damage|p2b: Excadrill|96/189
+|-start|p2b: Excadrill|Throat Chop|[silent]
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|81/189
+|move|p2b: Excadrill|Megahorn|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|66/100
+|move|p1b: Big Tony's Pal|Beat Up|p2b: Excadrill
+|-damage|p2b: Excadrill|62/189
+|-damage|p2b: Excadrill|43/189
+|-damage|p2b: Excadrill|27/189
+|-damage|p2b: Excadrill|15/189
+|-hitcount|p2b: Excadrill|4
+|
+|upkeep
+|turn|3
+@channel p2
+|request|{"active":[{"moves":[{"move":"Iron Head","id":"ironhead","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Bullet Punch","id":"bulletpunch","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Meteor Assault","id":"meteorassault","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"36/137","active":true,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill, L50, M","condition":"15/189","active":true,"stats":{"atk":143,"def":82,"spa":93,"spd":94,"spe":136},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"moldbreaker","item":"excadrite","pokeball":"pokeball","ability":"moldbreaker","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":false,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|detailschange|p2b: Excadrill|Excadrill-Mega, L50, M
+|-mega|p2b: Excadrill|Excadrill|Excadrite
+|move|p2a: Heliolisk|Bullet Punch|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-crit|p2b: Excadrill
+|-damage|p2b: Excadrill|7/189
+|move|p1a: Chomp|Throat Chop|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|58/100
+|-start|p1b: Big Tony's Pal|Throat Chop|[silent]
+|move|p2b: Excadrill|Covet|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|40/100
+|move|p1b: Big Tony's Pal|Beat Up|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|96/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|91/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|87/100
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|84/100
+|-hitcount|p1a: Chomp|4
+|
+|-end|p2b: Excadrill|Throat Chop|[silent]
+|upkeep
+|turn|4
+@channel p2
+|request|{"active":[{"moves":[{"move":"Iron Head","id":"ironhead","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Bullet Punch","id":"bulletpunch","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Meteor Assault","id":"meteorassault","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Megahorn","id":"megahorn","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Revival Blessing","id":"revivalblessing","pp":1,"maxpp":1,"target":"self","disabled":false},{"move":"Covet","id":"covet","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"Crunch","id":"crunch","pp":16,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"36/137","active":true,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"7/189","active":true,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":false,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1a: Alcremie|Alcremie-Ruby-Cream, L50, F|100/100
+|move|p2b: Excadrill|Crunch|p1b: Big Tony's Pal
+|-resisted|p1b: Big Tony's Pal|2
+|-damage|p1b: Big Tony's Pal|33/100
+|move|p2a: Heliolisk|Iron Head|p2b: Excadrill
+|-resisted|p2b: Excadrill|1
+|-damage|p2b: Excadrill|0 fnt
+|faint|p2b: Excadrill
+|move|p1b: Big Tony's Pal|Beat Up|p2a: Heliolisk
+|-crit|p2a: Heliolisk
+|-damage|p2a: Heliolisk|17/137
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|-hitcount|p2: Heliolisk|2
+|
+|-end|p1b: Big Tony's Pal|Throat Chop|[silent]
+|upkeep
+@channel p2
+|request|{"forceSwitch":[true,true],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":true,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":true,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":false,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":false,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false}]},"noCancel":true}
+@channel p2
+|
+|t:|
+|switch|p2b: Dondozo|Dondozo, L50, F|231/231
+|switch|p2a: Passimian|Passimian, L50, F|177/177
+|turn|5
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"177/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"231/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"redcard","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@channel p2
+|
+|t:|
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|87/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|15/100
+|move|p1b: Big Tony's Pal|Pound|p2b: Dondozo
+|-damage|p2b: Dondozo|215/231
+|-enditem|p2b: Dondozo|Red Card|[of] p1b: Big Tony's Pal
+|drag|p1b: Pidgeot|Pidgeot, L50, M|100/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|157/177
+|-activate|p2b: Dondozo|trapped
+|-activate|p2a: Passimian|trapped
+|
+|upkeep
+|turn|6
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":11,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"157/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"215/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|detailschange|p1b: Pidgeot|Pidgeot-Mega, L50, M
+|-mega|p1b: Pidgeot|Pidgeot|Pidgeotite
+|move|p1b: Pidgeot|Seed Bomb|p2a: Passimian
+|-damage|p2a: Passimian|117/177
+|move|p2a: Passimian|Torch Song|p1b: Pidgeot
+|-damage|p1b: Pidgeot|79/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|203/231
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|98/177
+|
+|upkeep
+|turn|7
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":10,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":10,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"98/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"203/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2b: Dondozo
+|-damage|p2b: Dondozo|193/231
+|-damage|p2b: Dondozo|184/231
+|-damage|p2b: Dondozo|174/231
+|-damage|p2b: Dondozo|164/231
+|-hitcount|p2b: Dondozo|4
+|move|p2a: Passimian|Torch Song|p1a: Alcremie
+|-damage|p1a: Alcremie|60/100
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|61/177
+|move|p2b: Dondozo|Jaw Lock|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|-damage|p1a: Alcremie|44/100
+|
+|upkeep
+|turn|8
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":9,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":9,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"61/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"164/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|error|[Invalid choice] Can't move: Passimian's Fight button is known to be safe
+@channel p2
+|
+|t:|
+|move|p1b: Pidgeot|Seed Bomb|p1a: Alcremie
+|-damage|p1a: Alcremie|15/100
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-damage|p2b: Dondozo|132/231
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p2a: Passimian
+|-damage|p2a: Passimian|27/177
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-damage|p1b: Pidgeot|52/100
+|
+|upkeep
+|turn|9
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":8,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"27/177","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"132/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|move|p1b: Pidgeot|Rock Blast|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|21/177
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|14/177
+|-hitcount|p2a: Passimian|2
+|move|p2a: Passimian|Torch Song|p2b: Dondozo
+|-resisted|p2b: Dondozo|1
+|-crit|p2b: Dondozo
+|-damage|p2b: Dondozo|73/231
+|-boost|p2a: Passimian|spa|1
+|move|p1a: Alcremie|Liquidation|p1b: Pidgeot
+|-damage|p1b: Pidgeot|30/100
+|move|p2b: Dondozo|Jaw Lock|p2a: Passimian
+|-resisted|p2a: Passimian|1
+|-damage|p2a: Passimian|0 fnt
+|faint|p2a: Passimian
+|
+|upkeep
+|turn|10
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":7,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"73/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1a: Big Tony's Pal|Pangoro, L50, M, shiny|15/100
+|move|p1b: Pidgeot|Seed Bomb|p2b: Dondozo
+|-supereffective|p2b: Dondozo|1
+|-damage|p2b: Dondozo|17/231
+|move|p2b: Dondozo|Jaw Lock|p1b: Pidgeot
+|-crit|p1b: Pidgeot
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|upkeep
+@channel p2
+|request|{"wait":true,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|turn|11
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":6,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Lock-On|p2b: Dondozo
+|-activate|p1a: Big Tony's Pal|move: Lock-On|[of] p2b: Dondozo
+|move|p2b: Dondozo|Jaw Lock|p1a: Big Tony's Pal
+|-resisted|p1a: Big Tony's Pal|2
+|-damage|p1a: Big Tony's Pal|10/100
+|-activate|p2b: Dondozo|trapped
+|-activate|p1a: Big Tony's Pal|trapped
+|
+|upkeep
+|turn|12
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":5,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|84/100
+|move|p1a: Big Tony's Pal|Sludge Bomb|p1b: Chomp
+|-damage|p1b: Chomp|59/100
+|-status|p1b: Chomp|psn
+|move|p2b: Dondozo|Jaw Lock|p1b: Chomp
+|-damage|p1b: Chomp|33/100 psn
+|
+|-damage|p1b: Chomp|21/100 psn|[from] psn
+|upkeep
+|turn|13
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":4,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1b: Alcremie|Alcremie-Ruby-Cream, L50, F|15/100
+|move|p1a: Big Tony's Pal|Beat Up|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|9/100
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|5/100
+|-hitcount|p1b: Alcremie|2
+|move|p2b: Dondozo|Jaw Lock|p1b: Alcremie
+|-resisted|p1b: Alcremie|1
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|upkeep
+@channel p2
+|request|{"wait":true,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|switch|p1b: Chomp|Cinderace, L50, M|21/100 psn
+|turn|14
+@channel p2
+|request|{"active":[{"moves":[{"move":"Torch Song","id":"torchsong","pp":7,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":3,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Passimian","details":"Passimian, L50, F","condition":"0 fnt","active":true,"stats":{"atk":150,"def":107,"spa":77,"spd":99,"spe":116},"moves":["torchsong"],"baseAbility":"receiver","item":"","pokeball":"pokeball","ability":"receiver","commanding":false,"reviving":false},{"ident":"p2: Dondozo","details":"Dondozo, L50, F","condition":"17/231","active":true,"stats":{"atk":139,"def":153,"spa":98,"spd":95,"spe":55},"moves":["jawlock"],"baseAbility":"waterveil","item":"","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p2: Excadrill","details":"Excadrill-Mega, L50, M","condition":"0 fnt","active":false,"stats":{"atk":170,"def":122,"spa":108,"spd":94,"spe":151},"moves":["megahorn","revivalblessing","covet","crunch"],"baseAbility":"piercingdrill","item":"excadrite","pokeball":"pokeball","ability":"piercingdrill","commanding":false,"reviving":false},{"ident":"p2: Heliolisk","details":"Heliolisk, L50, F","condition":"0 fnt","active":false,"stats":{"atk":76,"def":88,"spa":147,"spd":118,"spe":146},"moves":["ironhead","bulletpunch","meteorassault"],"baseAbility":"solarpower","item":"","pokeball":"pokeball","ability":"solarpower","commanding":false,"reviving":false}]}}
+@channel p2
+|
+|t:|
+|move|p1b: Chomp|Struggle Bug|p2b: Dondozo
+|-start|p1b: Chomp|typechange|Bug|[from] ability: Libero
+|-damage|p2b: Dondozo|0 fnt
+|faint|p2b: Dondozo
+|
+|win|Alice

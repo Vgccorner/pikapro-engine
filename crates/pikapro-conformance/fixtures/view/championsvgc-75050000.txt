@@ -1,0 +1,772 @@
+# Recorded by view_conformance. Do not edit by hand.
+format championsvgc
+seed 75050000
+source knockoff
+checks soundness leak meta=3
+team p1
+Simipour (M) @ King's Rock
+Ability: Gluttony
+Level: 50
+Tera Type: Stellar
+EVs: 16 HP / 17 Def / 2 SpA / 31 Spe
+Sassy Nature
+- Gastro Acid
+- Spit Up
+- Hammer Arm
+- Conversion
+
+Latias (F) @ Latiasite
+Ability: Levitate
+Level: 50
+Tera Type: Fighting
+EVs: 12 HP / 15 Atk / 11 Def / 26 SpD / 1 Spe
+Quiet Nature
+- Quick Attack
+- Dive
+- Sparkling Aria
+- Pin Missile
+
+Meganium (F) @ Meganiumite
+Ability: Overgrow
+Level: 50
+Tera Type: Water
+EVs: 23 HP / 4 Atk / 1 Def / 4 SpA / 21 SpD / 8 Spe
+Impish Nature
+- Knock Off
+- Crabhammer
+- Round
+- Strength Sap
+
+Pawmot
+Ability: Volt Absorb
+Level: 50
+Tera Type: Ground
+EVs: 31 HP / 4 Atk / 15 SpA / 2 SpD / 14 Spe
+Relaxed Nature
+- Knock Off
+- Blizzard
+- Avalanche
+
+Pikachu (Steelix)
+Ability: Sturdy
+Level: 50
+Shiny: Yes
+Tera Type: Dark
+EVs: 6 HP / 6 Atk / 32 Def / 2 SpA / 6 SpD / 13 Spe
+Impish Nature
+- Rock Wrecker
+
+Tatsugiri-Droopy (F) @ Light Ball
+Ability: Commander
+Level: 50
+Tera Type: Fire
+EVs: 9 HP / 21 Atk / 16 Def / 6 SpA / 1 SpD / 12 Spe
+Adamant Nature
+- Night Daze
+end
+team p2
+Oranguru (F)
+Ability: Telepathy
+Level: 50
+Shiny: Yes
+Tera Type: Grass
+EVs: 31 Atk / 8 Def / 25 SpA / 1 SpD
+Hasty Nature
+- Bitter Malice
+- No Retreat
+
+Arcanine-Hisui @ Passho Berry
+Ability: Flash Fire
+Level: 50
+Tera Type: Fire
+EVs: 25 HP / 2 Atk / 30 SpA / 9 SpD
+Mild Nature
+- Knock Off
+- Dragon Claw
+
+Vanilluxe (F)
+Ability: Ice Body
+Level: 50
+Shiny: Yes
+Tera Type: Fire
+EVs: 19 HP / 5 Atk / 9 Def / 7 SpA / 26 Spe
+Rash Nature
+- Luster Purge
+- Rest
+
+Sparky (Pincurchin)
+Ability: Electric Surge
+Level: 50
+Tera Type: Electric
+EVs: 20 HP / 15 Atk / 7 Def / 5 SpA / 5 SpD / 4 Spe
+Brave Nature
+- Slack Off
+- Stockpile
+- Bitter Malice
+
+X (Swampert) (F) @ Swampertite
+Ability: Damp
+Level: 50
+Tera Type: Psychic
+EVs: 10 HP / 18 Atk / 7 Def / 14 SpA / 17 Spe
+Brave Nature
+- Knock Off
+- Night Slash
+- Brave Bird
+- Swallow
+
+Chomp (Morpeko) @ Tanga Berry
+Ability: Hunger Switch
+Level: 50
+Tera Type: Dark
+EVs: 4 Atk / 12 Def / 25 SpA / 9 SpD / 16 Spe
+Sassy Nature
+- Dragon Energy
+end
+choice p1 team 1246
+choice p2 team 3462
+choice p1 switch 4, move 4 2
+choice p2 move 1 2, switch 4
+choice p1 move 1 1, move 4 -1
+choice p2 switch 3, switch 4
+choice p1 switch 3, move 1 2 mega
+choice p2 switch 4, move 1
+choice p1 move 3 -2, move 1 2
+choice p2 move 2 1, move 3 1
+choice p1 move 3 -2, move 4 2
+choice p2 move 1 1, move 3 1
+choice p1 move 3 -2, switch 4
+choice p2 move 2 1, move 2
+choice p1 switch 4, pass
+choice p2 move 2 2, move 2
+choice p1 move 4 1, move 1 1
+choice p2 switch 3, move 1
+choice p1 move 4 2, move 3 -1
+choice p2 move 1 -2, move 3 1
+choice p1 move 4 1, move 3 1
+choice p1 switch 3, pass
+choice p2 move 1 -2, switch 3
+choice p1 move 1 1, move 4
+choice p2 switch 4, pass
+choice p1 move 1 1, move 2 -1
+choice p2 switch 3, move 1 1
+choice p1 move 1 1, move 3 1
+choice p2 move 2, move 2 2
+choice p2 switch 3, pass
+choice p1 move 1 2, move 4
+choice p2 move 1, move 2 -1
+choice p1 pass, move 3 1
+choice p2 move 1, move 2 -1
+records 19
+view p1 0 finished=false
+view p1 0 force_switch.0=false
+view p1 0 force_switch.1=false
+view p1 0 opponent_preview.0="oranguru"
+view p1 0 opponent_preview.1="arcaninehisui"
+view p1 0 opponent_preview.2="vanilluxe"
+view p1 0 opponent_preview.3="pincurchin"
+view p1 0 opponent_preview.4="swampert"
+view p1 0 opponent_preview.5="morpeko"
+view p1 0 opponent_used_mega=false
+view p1 0 opponent_used_tera=false
+view p1 0 role="p1"
+view p1 0 team.p1: Latias.ability="levitate"
+view p1 0 team.p1: Latias.active=true
+view p1 0 team.p1: Latias.fainted=false
+view p1 0 team.p1: Latias.forme="latias"
+view p1 0 team.p1: Latias.gender="F"
+view p1 0 team.p1: Latias.hp=167
+view p1 0 team.p1: Latias.item="latiasite"
+view p1 0 team.p1: Latias.level=50
+view p1 0 team.p1: Latias.max_hp=167
+view p1 0 team.p1: Latias.mega=false
+view p1 0 team.p1: Latias.moves.0="quickattack"
+view p1 0 team.p1: Latias.moves.1="dive"
+view p1 0 team.p1: Latias.moves.2="sparklingaria"
+view p1 0 team.p1: Latias.moves.3="pinmissile"
+view p1 0 team.p1: Latias.revealed=false
+view p1 0 team.p1: Latias.species="latias"
+view p1 0 team.p1: Latias.tera_type="dragon"
+view p1 0 team.p1: Latias.terastallized=false
+view p1 0 team.p1: Meganium.ability="overgrow"
+view p1 0 team.p1: Meganium.active=false
+view p1 0 team.p1: Meganium.fainted=false
+view p1 0 team.p1: Meganium.forme="meganium"
+view p1 0 team.p1: Meganium.gender="F"
+view p1 0 team.p1: Meganium.hp=178
+view p1 0 team.p1: Meganium.item="meganiumite"
+view p1 0 team.p1: Meganium.level=50
+view p1 0 team.p1: Meganium.max_hp=178
+view p1 0 team.p1: Meganium.mega=false
+view p1 0 team.p1: Meganium.moves.0="knockoff"
+view p1 0 team.p1: Meganium.moves.1="crabhammer"
+view p1 0 team.p1: Meganium.moves.2="round"
+view p1 0 team.p1: Meganium.moves.3="strengthsap"
+view p1 0 team.p1: Meganium.revealed=false
+view p1 0 team.p1: Meganium.species="meganium"
+view p1 0 team.p1: Meganium.tera_type="grass"
+view p1 0 team.p1: Meganium.terastallized=false
+view p1 0 team.p1: Pawmot.ability="voltabsorb"
+view p1 0 team.p1: Pawmot.active=false
+view p1 0 team.p1: Pawmot.fainted=false
+view p1 0 team.p1: Pawmot.forme="pawmot"
+view p1 0 team.p1: Pawmot.gender="M"
+view p1 0 team.p1: Pawmot.hp=176
+view p1 0 team.p1: Pawmot.level=50
+view p1 0 team.p1: Pawmot.max_hp=176
+view p1 0 team.p1: Pawmot.mega=false
+view p1 0 team.p1: Pawmot.moves.0="knockoff"
+view p1 0 team.p1: Pawmot.moves.1="blizzard"
+view p1 0 team.p1: Pawmot.moves.2="avalanche"
+view p1 0 team.p1: Pawmot.revealed=false
+view p1 0 team.p1: Pawmot.species="pawmot"
+view p1 0 team.p1: Pawmot.tera_type="electric"
+view p1 0 team.p1: Pawmot.terastallized=false
+view p1 0 team.p1: Pikachu.ability="sturdy"
+view p1 0 team.p1: Pikachu.active=false
+view p1 0 team.p1: Pikachu.fainted=false
+view p1 0 team.p1: Pikachu.forme="steelix"
+view p1 0 team.p1: Pikachu.gender="M"
+view p1 0 team.p1: Pikachu.hp=156
+view p1 0 team.p1: Pikachu.level=50
+view p1 0 team.p1: Pikachu.max_hp=156
+view p1 0 team.p1: Pikachu.mega=false
+view p1 0 team.p1: Pikachu.moves.0="rockwrecker"
+view p1 0 team.p1: Pikachu.revealed=false
+view p1 0 team.p1: Pikachu.species="steelix"
+view p1 0 team.p1: Pikachu.tera_type="steel"
+view p1 0 team.p1: Pikachu.terastallized=false
+view p1 0 team.p1: Simipour.ability="gluttony"
+view p1 0 team.p1: Simipour.active=true
+view p1 0 team.p1: Simipour.fainted=false
+view p1 0 team.p1: Simipour.forme="simipour"
+view p1 0 team.p1: Simipour.gender="M"
+view p1 0 team.p1: Simipour.hp=166
+view p1 0 team.p1: Simipour.item="kingsrock"
+view p1 0 team.p1: Simipour.level=50
+view p1 0 team.p1: Simipour.max_hp=166
+view p1 0 team.p1: Simipour.mega=false
+view p1 0 team.p1: Simipour.moves.0="gastroacid"
+view p1 0 team.p1: Simipour.moves.1="spitup"
+view p1 0 team.p1: Simipour.moves.2="hammerarm"
+view p1 0 team.p1: Simipour.moves.3="conversion"
+view p1 0 team.p1: Simipour.revealed=false
+view p1 0 team.p1: Simipour.species="simipour"
+view p1 0 team.p1: Simipour.tera_type="water"
+view p1 0 team.p1: Simipour.terastallized=false
+view p1 0 team.p1: Tatsugiri.ability="commander"
+view p1 0 team.p1: Tatsugiri.active=false
+view p1 0 team.p1: Tatsugiri.fainted=false
+view p1 0 team.p1: Tatsugiri.forme="tatsugiridroopy"
+view p1 0 team.p1: Tatsugiri.gender="F"
+view p1 0 team.p1: Tatsugiri.hp=152
+view p1 0 team.p1: Tatsugiri.item="lightball"
+view p1 0 team.p1: Tatsugiri.level=50
+view p1 0 team.p1: Tatsugiri.max_hp=152
+view p1 0 team.p1: Tatsugiri.mega=false
+view p1 0 team.p1: Tatsugiri.moves.0="nightdaze"
+view p1 0 team.p1: Tatsugiri.revealed=false
+view p1 0 team.p1: Tatsugiri.species="tatsugiridroopy"
+view p1 0 team.p1: Tatsugiri.tera_type="dragon"
+view p1 0 team.p1: Tatsugiri.terastallized=false
+view p1 0 teampreview=true
+view p1 0 turn=0
+view p1 0 used_mega=false
+view p1 0 used_tera=false
+view p1 0 wait=false
+view p1 1 active.0="p1: Simipour"
+view p1 1 active.1="p1: Latias"
+view p1 1 opponent_active.0="p2: Vanilluxe"
+view p1 1 opponent_active.1="p2: Sparky"
+view p1 1 opponent_team.p2: Sparky.ability="electricsurge"
+view p1 1 opponent_team.p2: Sparky.active=true
+view p1 1 opponent_team.p2: Sparky.fainted=false
+view p1 1 opponent_team.p2: Sparky.forme="pincurchin"
+view p1 1 opponent_team.p2: Sparky.gender="F"
+view p1 1 opponent_team.p2: Sparky.hp=100
+view p1 1 opponent_team.p2: Sparky.level=50
+view p1 1 opponent_team.p2: Sparky.max_hp=100
+view p1 1 opponent_team.p2: Sparky.mega=false
+view p1 1 opponent_team.p2: Sparky.revealed=true
+view p1 1 opponent_team.p2: Sparky.species="pincurchin"
+view p1 1 opponent_team.p2: Sparky.terastallized=false
+view p1 1 opponent_team.p2: Vanilluxe.active=true
+view p1 1 opponent_team.p2: Vanilluxe.fainted=false
+view p1 1 opponent_team.p2: Vanilluxe.forme="vanilluxe"
+view p1 1 opponent_team.p2: Vanilluxe.gender="F"
+view p1 1 opponent_team.p2: Vanilluxe.hp=100
+view p1 1 opponent_team.p2: Vanilluxe.level=50
+view p1 1 opponent_team.p2: Vanilluxe.max_hp=100
+view p1 1 opponent_team.p2: Vanilluxe.mega=false
+view p1 1 opponent_team.p2: Vanilluxe.revealed=true
+view p1 1 opponent_team.p2: Vanilluxe.species="vanilluxe"
+view p1 1 opponent_team.p2: Vanilluxe.terastallized=false
+view p1 1 team.p1: Latias.revealed=true
+view p1 1 team.p1: Simipour.revealed=true
+view p1 1 teampreview=false
+view p1 1 turn=1
+view p1 2 active.0="p1: Tatsugiri"
+view p1 2 opponent_active.1="p2: Arcanine"
+view p1 2 opponent_team.p2: Arcanine.active=true
+view p1 2 opponent_team.p2: Arcanine.fainted=false
+view p1 2 opponent_team.p2: Arcanine.forme="arcaninehisui"
+view p1 2 opponent_team.p2: Arcanine.gender="M"
+view p1 2 opponent_team.p2: Arcanine.hp=89
+view p1 2 opponent_team.p2: Arcanine.level=50
+view p1 2 opponent_team.p2: Arcanine.max_hp=100
+view p1 2 opponent_team.p2: Arcanine.mega=false
+view p1 2 opponent_team.p2: Arcanine.revealed=true
+view p1 2 opponent_team.p2: Arcanine.species="arcaninehisui"
+view p1 2 opponent_team.p2: Arcanine.terastallized=false
+view p1 2 opponent_team.p2: Sparky.active=false
+view p1 2 opponent_team.p2: Vanilluxe.moves.0="lusterpurge"
+view p1 2 team.p1: Latias.hp=149
+view p1 2 team.p1: Simipour.active=false
+view p1 2 team.p1: Tatsugiri.active=true
+view p1 2 team.p1: Tatsugiri.revealed=true
+view p1 2 turn=2
+view p1 3 opponent_active.0="p2: Chomp"
+view p1 3 opponent_active.1="p2: Sparky"
+view p1 3 opponent_team.p2: Arcanine.active=false
+view p1 3 opponent_team.p2: Chomp.ability="hungerswitch"
+view p1 3 opponent_team.p2: Chomp.active=true
+view p1 3 opponent_team.p2: Chomp.fainted=false
+view p1 3 opponent_team.p2: Chomp.forme="morpekohangry"
+view p1 3 opponent_team.p2: Chomp.gender="M"
+view p1 3 opponent_team.p2: Chomp.hp=79
+view p1 3 opponent_team.p2: Chomp.level=50
+view p1 3 opponent_team.p2: Chomp.max_hp=100
+view p1 3 opponent_team.p2: Chomp.mega=false
+view p1 3 opponent_team.p2: Chomp.revealed=true
+view p1 3 opponent_team.p2: Chomp.species="morpeko"
+view p1 3 opponent_team.p2: Chomp.terastallized=false
+view p1 3 opponent_team.p2: Sparky.active=true
+view p1 3 opponent_team.p2: Vanilluxe.active=false
+view p1 3 team.p1: Tatsugiri.hp=111
+view p1 3 turn=3
+view p1 4 active.0="p1: Pawmot"
+view p1 4 opponent_active.0="p2: Arcanine"
+view p1 4 opponent_team.p2: Arcanine.active=true
+view p1 4 opponent_team.p2: Chomp.active=false
+view p1 4 opponent_team.p2: Chomp.forme="morpeko"
+view p1 4 opponent_team.p2: Sparky.moves.0="slackoff"
+view p1 4 team.p1: Latias.forme="latiasmega"
+view p1 4 team.p1: Latias.mega=true
+view p1 4 team.p1: Latias.species="latiasmega"
+view p1 4 team.p1: Pawmot.active=true
+view p1 4 team.p1: Pawmot.revealed=true
+view p1 4 team.p1: Tatsugiri.active=false
+view p1 4 turn=4
+view p1 4 used_mega=true
+view p1 5 opponent_team.p2: Arcanine.moves.0="dragonclaw"
+view p1 5 opponent_team.p2: Sparky.hp=86
+view p1 5 opponent_team.p2: Sparky.moves.1="bittermalice"
+view p1 5 team.p1: Latias.hp=71
+view p1 5 team.p1: Pawmot.boosts.atk=-1
+view p1 5 team.p1: Pawmot.hp=89
+view p1 5 turn=5
+view p1 6 opponent_team.p2: Arcanine.moves.1="knockoff"
+view p1 6 opponent_team.p2: Sparky.hp=68
+view p1 6 team.p1: Latias.hp=47
+view p1 6 team.p1: Pawmot.boosts.atk=-2
+view p1 6 team.p1: Pawmot.hp=13
+view p1 6 turn=6
+view p1 7 active.1="p1: Simipour"
+view p1 7 force_switch.0=true
+view p1 7 opponent_team.p2: Sparky.boosts.def=1
+view p1 7 opponent_team.p2: Sparky.boosts.spd=1
+view p1 7 opponent_team.p2: Sparky.moves.2="stockpile"
+view p1 7 team.p1: Latias.active=false
+view p1 7 team.p1: Pawmot.fainted=true
+view p1 7 team.p1: Pawmot.hp=0
+view p1 7 team.p1: Pawmot.status="fnt"
+view p1 7 team.p1: Simipour.active=true
+drop p1 7 active.0
+drop p1 7 team.p1: Pawmot.boosts.atk
+view p1 8 active.0="p1: Latias"
+view p1 8 force_switch.0=false
+view p1 8 team.p1: Latias.active=true
+view p1 8 team.p1: Pawmot.active=false
+view p1 8 turn=7
+view p1 9 opponent_team.p2: Arcanine.hp=73
+view p1 9 opponent_team.p2: Sparky.boosts.def=2
+view p1 9 opponent_team.p2: Sparky.boosts.spd=2
+view p1 9 team.p1: Simipour.hp=116
+view p1 9 turn=8
+view p1 10 opponent_active.0="p2: Vanilluxe"
+view p1 10 opponent_team.p2: Arcanine.active=false
+view p1 10 opponent_team.p2: Sparky.hp=100
+view p1 10 opponent_team.p2: Vanilluxe.active=true
+view p1 10 team.p1: Latias.hp=29
+view p1 10 team.p1: Simipour.boosts.spe=-1
+view p1 10 turn=9
+view p1 11 force_switch.0=true
+view p1 11 opponent_team.p2: Sparky.boosts.spd=1
+view p1 11 opponent_team.p2: Sparky.hp=80
+view p1 11 opponent_team.p2: Vanilluxe.hp=11
+view p1 11 team.p1: Latias.fainted=true
+view p1 11 team.p1: Latias.hp=0
+view p1 11 team.p1: Latias.status="fnt"
+view p1 11 team.p1: Simipour.boosts.spe=-2
+drop p1 11 active.0
+view p1 12 active.0="p1: Tatsugiri"
+view p1 12 force_switch.0=false
+view p1 12 team.p1: Latias.active=false
+view p1 12 team.p1: Tatsugiri.active=true
+view p1 12 turn=10
+view p1 13 opponent_active.0="p2: Chomp"
+view p1 13 opponent_active.1="p2: Arcanine"
+view p1 13 opponent_team.p2: Arcanine.active=true
+view p1 13 opponent_team.p2: Arcanine.boosts.spd=-1
+view p1 13 opponent_team.p2: Arcanine.hp=47
+view p1 13 opponent_team.p2: Chomp.active=true
+view p1 13 opponent_team.p2: Sparky.active=false
+view p1 13 opponent_team.p2: Vanilluxe.active=false
+view p1 13 opponent_team.p2: Vanilluxe.fainted=true
+view p1 13 opponent_team.p2: Vanilluxe.hp=0
+view p1 13 opponent_team.p2: Vanilluxe.status="fnt"
+view p1 13 turn=11
+drop p1 13 opponent_team.p2: Sparky.boosts.def
+drop p1 13 opponent_team.p2: Sparky.boosts.spd
+view p1 14 opponent_active.0="p2: Sparky"
+view p1 14 opponent_team.p2: Chomp.active=false
+view p1 14 opponent_team.p2: Sparky.active=true
+view p1 14 opponent_team.p2: Sparky.hp=48
+view p1 14 team.p1: Tatsugiri.hp=31
+view p1 14 turn=12
+drop p1 14 team.p1: Tatsugiri.item
+view p1 15 opponent_team.p2: Sparky.fainted=true
+view p1 15 opponent_team.p2: Sparky.hp=0
+view p1 15 opponent_team.p2: Sparky.status="fnt"
+view p1 15 team.p1: Simipour.boosts.spe=-3
+view p1 15 team.p1: Simipour.hp=69
+view p1 15 wait=true
+drop p1 15 opponent_active.0
+view p1 16 opponent_active.0="p2: Chomp"
+view p1 16 opponent_team.p2: Chomp.active=true
+view p1 16 opponent_team.p2: Sparky.active=false
+view p1 16 turn=13
+view p1 16 wait=false
+view p1 17 opponent_team.p2: Chomp.forme="morpekohangry"
+view p1 17 opponent_team.p2: Chomp.hp=42
+view p1 17 opponent_team.p2: Chomp.moves.0="dragonenergy"
+view p1 17 team.p1: Simipour.hp=20
+view p1 17 team.p1: Tatsugiri.fainted=true
+view p1 17 team.p1: Tatsugiri.hp=0
+view p1 17 team.p1: Tatsugiri.status="fnt"
+view p1 17 turn=14
+drop p1 17 active.0
+view p1 18 finished=true
+view p1 18 team.p1: Simipour.fainted=true
+view p1 18 team.p1: Simipour.hp=0
+view p1 18 team.p1: Simipour.status="fnt"
+view p1 18 won=false
+drop p1 18 active.1
+drop p1 18 team.p1: Simipour.boosts.spe
+view p2 0 finished=false
+view p2 0 force_switch.0=false
+view p2 0 force_switch.1=false
+view p2 0 opponent_preview.0="simipour"
+view p2 0 opponent_preview.1="latias"
+view p2 0 opponent_preview.2="meganium"
+view p2 0 opponent_preview.3="pawmot"
+view p2 0 opponent_preview.4="steelix"
+view p2 0 opponent_preview.5="tatsugiridroopy"
+view p2 0 opponent_used_mega=false
+view p2 0 opponent_used_tera=false
+view p2 0 role="p2"
+view p2 0 team.p2: Arcanine.ability="flashfire"
+view p2 0 team.p2: Arcanine.active=true
+view p2 0 team.p2: Arcanine.fainted=false
+view p2 0 team.p2: Arcanine.forme="arcaninehisui"
+view p2 0 team.p2: Arcanine.gender="M"
+view p2 0 team.p2: Arcanine.hp=195
+view p2 0 team.p2: Arcanine.item="passhoberry"
+view p2 0 team.p2: Arcanine.level=50
+view p2 0 team.p2: Arcanine.max_hp=195
+view p2 0 team.p2: Arcanine.mega=false
+view p2 0 team.p2: Arcanine.moves.0="knockoff"
+view p2 0 team.p2: Arcanine.moves.1="dragonclaw"
+view p2 0 team.p2: Arcanine.revealed=false
+view p2 0 team.p2: Arcanine.species="arcaninehisui"
+view p2 0 team.p2: Arcanine.tera_type="fire"
+view p2 0 team.p2: Arcanine.terastallized=false
+view p2 0 team.p2: Chomp.ability="hungerswitch"
+view p2 0 team.p2: Chomp.active=false
+view p2 0 team.p2: Chomp.fainted=false
+view p2 0 team.p2: Chomp.forme="morpeko"
+view p2 0 team.p2: Chomp.gender="M"
+view p2 0 team.p2: Chomp.hp=133
+view p2 0 team.p2: Chomp.item="tangaberry"
+view p2 0 team.p2: Chomp.level=50
+view p2 0 team.p2: Chomp.max_hp=133
+view p2 0 team.p2: Chomp.mega=false
+view p2 0 team.p2: Chomp.moves.0="dragonenergy"
+view p2 0 team.p2: Chomp.revealed=false
+view p2 0 team.p2: Chomp.species="morpeko"
+view p2 0 team.p2: Chomp.tera_type="electric"
+view p2 0 team.p2: Chomp.terastallized=false
+view p2 0 team.p2: Oranguru.ability="telepathy"
+view p2 0 team.p2: Oranguru.active=true
+view p2 0 team.p2: Oranguru.fainted=false
+view p2 0 team.p2: Oranguru.forme="oranguru"
+view p2 0 team.p2: Oranguru.gender="F"
+view p2 0 team.p2: Oranguru.hp=165
+view p2 0 team.p2: Oranguru.level=50
+view p2 0 team.p2: Oranguru.max_hp=165
+view p2 0 team.p2: Oranguru.mega=false
+view p2 0 team.p2: Oranguru.moves.0="bittermalice"
+view p2 0 team.p2: Oranguru.moves.1="noretreat"
+view p2 0 team.p2: Oranguru.revealed=false
+view p2 0 team.p2: Oranguru.species="oranguru"
+view p2 0 team.p2: Oranguru.tera_type="normal"
+view p2 0 team.p2: Oranguru.terastallized=false
+view p2 0 team.p2: Sparky.ability="electricsurge"
+view p2 0 team.p2: Sparky.active=false
+view p2 0 team.p2: Sparky.fainted=false
+view p2 0 team.p2: Sparky.forme="pincurchin"
+view p2 0 team.p2: Sparky.gender="F"
+view p2 0 team.p2: Sparky.hp=143
+view p2 0 team.p2: Sparky.level=50
+view p2 0 team.p2: Sparky.max_hp=143
+view p2 0 team.p2: Sparky.mega=false
+view p2 0 team.p2: Sparky.moves.0="slackoff"
+view p2 0 team.p2: Sparky.moves.1="stockpile"
+view p2 0 team.p2: Sparky.moves.2="bittermalice"
+view p2 0 team.p2: Sparky.revealed=false
+view p2 0 team.p2: Sparky.species="pincurchin"
+view p2 0 team.p2: Sparky.tera_type="electric"
+view p2 0 team.p2: Sparky.terastallized=false
+view p2 0 team.p2: Vanilluxe.ability="icebody"
+view p2 0 team.p2: Vanilluxe.active=false
+view p2 0 team.p2: Vanilluxe.fainted=false
+view p2 0 team.p2: Vanilluxe.forme="vanilluxe"
+view p2 0 team.p2: Vanilluxe.gender="F"
+view p2 0 team.p2: Vanilluxe.hp=165
+view p2 0 team.p2: Vanilluxe.level=50
+view p2 0 team.p2: Vanilluxe.max_hp=165
+view p2 0 team.p2: Vanilluxe.mega=false
+view p2 0 team.p2: Vanilluxe.moves.0="lusterpurge"
+view p2 0 team.p2: Vanilluxe.moves.1="rest"
+view p2 0 team.p2: Vanilluxe.revealed=false
+view p2 0 team.p2: Vanilluxe.species="vanilluxe"
+view p2 0 team.p2: Vanilluxe.tera_type="ice"
+view p2 0 team.p2: Vanilluxe.terastallized=false
+view p2 0 team.p2: X.ability="damp"
+view p2 0 team.p2: X.active=false
+view p2 0 team.p2: X.fainted=false
+view p2 0 team.p2: X.forme="swampert"
+view p2 0 team.p2: X.gender="F"
+view p2 0 team.p2: X.hp=185
+view p2 0 team.p2: X.item="swampertite"
+view p2 0 team.p2: X.level=50
+view p2 0 team.p2: X.max_hp=185
+view p2 0 team.p2: X.mega=false
+view p2 0 team.p2: X.moves.0="knockoff"
+view p2 0 team.p2: X.moves.1="nightslash"
+view p2 0 team.p2: X.moves.2="bravebird"
+view p2 0 team.p2: X.moves.3="swallow"
+view p2 0 team.p2: X.revealed=false
+view p2 0 team.p2: X.species="swampert"
+view p2 0 team.p2: X.tera_type="water"
+view p2 0 team.p2: X.terastallized=false
+view p2 0 teampreview=true
+view p2 0 turn=0
+view p2 0 used_mega=false
+view p2 0 used_tera=false
+view p2 0 wait=false
+view p2 1 active.0="p2: Vanilluxe"
+view p2 1 active.1="p2: Sparky"
+view p2 1 opponent_active.0="p1: Simipour"
+view p2 1 opponent_active.1="p1: Latias"
+view p2 1 opponent_team.p1: Latias.ability="levitate"
+view p2 1 opponent_team.p1: Latias.active=true
+view p2 1 opponent_team.p1: Latias.fainted=false
+view p2 1 opponent_team.p1: Latias.forme="latias"
+view p2 1 opponent_team.p1: Latias.gender="F"
+view p2 1 opponent_team.p1: Latias.hp=100
+view p2 1 opponent_team.p1: Latias.level=50
+view p2 1 opponent_team.p1: Latias.max_hp=100
+view p2 1 opponent_team.p1: Latias.mega=false
+view p2 1 opponent_team.p1: Latias.revealed=true
+view p2 1 opponent_team.p1: Latias.species="latias"
+view p2 1 opponent_team.p1: Latias.terastallized=false
+view p2 1 opponent_team.p1: Simipour.active=true
+view p2 1 opponent_team.p1: Simipour.fainted=false
+view p2 1 opponent_team.p1: Simipour.forme="simipour"
+view p2 1 opponent_team.p1: Simipour.gender="M"
+view p2 1 opponent_team.p1: Simipour.hp=100
+view p2 1 opponent_team.p1: Simipour.level=50
+view p2 1 opponent_team.p1: Simipour.max_hp=100
+view p2 1 opponent_team.p1: Simipour.mega=false
+view p2 1 opponent_team.p1: Simipour.revealed=true
+view p2 1 opponent_team.p1: Simipour.species="simipour"
+view p2 1 opponent_team.p1: Simipour.terastallized=false
+view p2 1 team.p2: Arcanine.active=false
+view p2 1 team.p2: Sparky.active=true
+view p2 1 team.p2: Sparky.revealed=true
+view p2 1 team.p2: Vanilluxe.active=true
+view p2 1 team.p2: Vanilluxe.revealed=true
+view p2 1 teampreview=false
+view p2 1 turn=1
+view p2 2 active.1="p2: Arcanine"
+view p2 2 opponent_active.0="p1: Tatsugiri"
+view p2 2 opponent_team.p1: Latias.hp=89
+view p2 2 opponent_team.p1: Latias.moves.0="pinmissile"
+view p2 2 opponent_team.p1: Simipour.active=false
+view p2 2 opponent_team.p1: Tatsugiri.active=true
+view p2 2 opponent_team.p1: Tatsugiri.fainted=false
+view p2 2 opponent_team.p1: Tatsugiri.forme="tatsugiridroopy"
+view p2 2 opponent_team.p1: Tatsugiri.gender="F"
+view p2 2 opponent_team.p1: Tatsugiri.hp=100
+view p2 2 opponent_team.p1: Tatsugiri.level=50
+view p2 2 opponent_team.p1: Tatsugiri.max_hp=100
+view p2 2 opponent_team.p1: Tatsugiri.mega=false
+view p2 2 opponent_team.p1: Tatsugiri.revealed=true
+view p2 2 opponent_team.p1: Tatsugiri.species="tatsugiridroopy"
+view p2 2 opponent_team.p1: Tatsugiri.terastallized=false
+view p2 2 team.p2: Arcanine.active=true
+view p2 2 team.p2: Arcanine.hp=175
+view p2 2 team.p2: Arcanine.revealed=true
+view p2 2 team.p2: Sparky.active=false
+view p2 2 turn=2
+view p2 3 active.0="p2: Chomp"
+view p2 3 active.1="p2: Sparky"
+view p2 3 opponent_team.p1: Tatsugiri.hp=73
+view p2 3 opponent_team.p1: Tatsugiri.moves.0="nightdaze"
+view p2 3 team.p2: Arcanine.active=false
+view p2 3 team.p2: Chomp.active=true
+view p2 3 team.p2: Chomp.forme="morpekohangry"
+view p2 3 team.p2: Chomp.hp=106
+view p2 3 team.p2: Chomp.revealed=true
+view p2 3 team.p2: Sparky.active=true
+view p2 3 team.p2: Vanilluxe.active=false
+view p2 3 turn=3
+view p2 4 active.0="p2: Arcanine"
+view p2 4 opponent_active.0="p1: Pawmot"
+view p2 4 opponent_team.p1: Latias.forme="latiasmega"
+view p2 4 opponent_team.p1: Latias.item="latiasite"
+view p2 4 opponent_team.p1: Latias.mega=true
+view p2 4 opponent_team.p1: Latias.moves.1="quickattack"
+view p2 4 opponent_team.p1: Latias.species="latiasmega"
+view p2 4 opponent_team.p1: Pawmot.active=true
+view p2 4 opponent_team.p1: Pawmot.fainted=false
+view p2 4 opponent_team.p1: Pawmot.forme="pawmot"
+view p2 4 opponent_team.p1: Pawmot.gender="M"
+view p2 4 opponent_team.p1: Pawmot.hp=100
+view p2 4 opponent_team.p1: Pawmot.level=50
+view p2 4 opponent_team.p1: Pawmot.max_hp=100
+view p2 4 opponent_team.p1: Pawmot.mega=false
+view p2 4 opponent_team.p1: Pawmot.revealed=true
+view p2 4 opponent_team.p1: Pawmot.species="pawmot"
+view p2 4 opponent_team.p1: Pawmot.terastallized=false
+view p2 4 opponent_team.p1: Tatsugiri.active=false
+view p2 4 opponent_used_mega=true
+view p2 4 team.p2: Arcanine.active=true
+view p2 4 team.p2: Chomp.active=false
+view p2 4 team.p2: Chomp.forme="morpeko"
+view p2 4 turn=4
+view p2 5 opponent_team.p1: Latias.hp=42
+view p2 5 opponent_team.p1: Pawmot.boosts.atk=-1
+view p2 5 opponent_team.p1: Pawmot.hp=50
+view p2 5 opponent_team.p1: Pawmot.moves.0="avalanche"
+view p2 5 team.p2: Sparky.hp=124
+view p2 5 turn=5
+view p2 6 opponent_team.p1: Latias.hp=28
+view p2 6 opponent_team.p1: Pawmot.boosts.atk=-2
+view p2 6 opponent_team.p1: Pawmot.hp=7
+view p2 6 team.p2: Sparky.hp=98
+view p2 6 turn=6
+view p2 7 opponent_active.1="p1: Simipour"
+view p2 7 opponent_team.p1: Latias.active=false
+view p2 7 opponent_team.p1: Pawmot.fainted=true
+view p2 7 opponent_team.p1: Pawmot.hp=0
+view p2 7 opponent_team.p1: Pawmot.status="fnt"
+view p2 7 opponent_team.p1: Simipour.active=true
+view p2 7 team.p2: Sparky.boosts.def=1
+view p2 7 team.p2: Sparky.boosts.spd=1
+view p2 7 wait=true
+drop p2 7 opponent_active.0
+drop p2 7 opponent_team.p1: Pawmot.boosts.atk
+view p2 8 opponent_active.0="p1: Latias"
+view p2 8 opponent_team.p1: Latias.active=true
+view p2 8 opponent_team.p1: Pawmot.active=false
+view p2 8 turn=7
+view p2 8 wait=false
+view p2 9 opponent_team.p1: Simipour.hp=69
+view p2 9 opponent_team.p1: Simipour.moves.0="gastroacid"
+view p2 9 team.p2: Arcanine.hp=144
+view p2 9 team.p2: Sparky.boosts.def=2
+view p2 9 team.p2: Sparky.boosts.spd=2
+view p2 9 turn=8
+view p2 10 active.0="p2: Vanilluxe"
+view p2 10 opponent_team.p1: Latias.hp=17
+view p2 10 opponent_team.p1: Simipour.boosts.spe=-1
+view p2 10 opponent_team.p1: Simipour.moves.1="hammerarm"
+view p2 10 team.p2: Arcanine.active=false
+view p2 10 team.p2: Sparky.hp=143
+view p2 10 team.p2: Vanilluxe.active=true
+view p2 10 turn=9
+view p2 11 opponent_team.p1: Latias.fainted=true
+view p2 11 opponent_team.p1: Latias.hp=0
+view p2 11 opponent_team.p1: Latias.status="fnt"
+view p2 11 opponent_team.p1: Simipour.boosts.spe=-2
+view p2 11 team.p2: Sparky.boosts.spd=1
+view p2 11 team.p2: Sparky.hp=115
+view p2 11 team.p2: Vanilluxe.hp=19
+view p2 11 wait=true
+drop p2 11 opponent_active.0
+view p2 12 opponent_active.0="p1: Tatsugiri"
+view p2 12 opponent_team.p1: Latias.active=false
+view p2 12 opponent_team.p1: Tatsugiri.active=true
+view p2 12 turn=10
+view p2 12 wait=false
+view p2 13 active.0="p2: Chomp"
+view p2 13 active.1="p2: Arcanine"
+view p2 13 opponent_team.p1: Simipour.moves.2="conversion"
+view p2 13 team.p2: Arcanine.active=true
+view p2 13 team.p2: Arcanine.boosts.spd=-1
+view p2 13 team.p2: Arcanine.hp=92
+view p2 13 team.p2: Chomp.active=true
+view p2 13 team.p2: Sparky.active=false
+view p2 13 team.p2: Vanilluxe.active=false
+view p2 13 team.p2: Vanilluxe.fainted=true
+view p2 13 team.p2: Vanilluxe.hp=0
+view p2 13 team.p2: Vanilluxe.status="fnt"
+view p2 13 turn=11
+drop p2 13 team.p2: Sparky.boosts.def
+drop p2 13 team.p2: Sparky.boosts.spd
+view p2 14 active.0="p2: Sparky"
+view p2 14 opponent_team.p1: Simipour.moves.3="spitup"
+view p2 14 opponent_team.p1: Tatsugiri.hp=20
+view p2 14 team.p2: Chomp.active=false
+view p2 14 team.p2: Sparky.active=true
+view p2 14 team.p2: Sparky.hp=70
+view p2 14 turn=12
+view p2 15 force_switch.0=true
+view p2 15 opponent_team.p1: Simipour.boosts.spe=-3
+view p2 15 opponent_team.p1: Simipour.hp=41
+view p2 15 team.p2: Sparky.fainted=true
+view p2 15 team.p2: Sparky.hp=0
+view p2 15 team.p2: Sparky.status="fnt"
+drop p2 15 active.0
+view p2 16 active.0="p2: Chomp"
+view p2 16 force_switch.0=false
+view p2 16 team.p2: Chomp.active=true
+view p2 16 team.p2: Sparky.active=false
+view p2 16 turn=13
+view p2 17 opponent_team.p1: Simipour.hp=12
+view p2 17 opponent_team.p1: Tatsugiri.fainted=true
+view p2 17 opponent_team.p1: Tatsugiri.hp=0
+view p2 17 opponent_team.p1: Tatsugiri.status="fnt"
+view p2 17 team.p2: Chomp.forme="morpekohangry"
+view p2 17 team.p2: Chomp.hp=57
+view p2 17 turn=14
+drop p2 17 opponent_active.0
+view p2 18 finished=true
+view p2 18 opponent_team.p1: Simipour.fainted=true
+view p2 18 opponent_team.p1: Simipour.hp=0
+view p2 18 opponent_team.p1: Simipour.status="fnt"
+view p2 18 won=true
+drop p2 18 opponent_active.1
+drop p2 18 opponent_team.p1: Simipour.boosts.spe

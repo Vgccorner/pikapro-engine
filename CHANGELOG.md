@@ -4,6 +4,124 @@ Changes to the Rust crates. Before 1.0, a minor version may break the
 API, and breaking changes are listed under "Changed (breaking)". The Python
 package has its own [changelog](crates/pikapro-py/CHANGELOG.md).
 
+## 0.3.0 (2026-12-02)
+
+### Changed (breaking)
+
+- `championsvgc` and `championsbss` are the current Champions
+  regulation, Reg M-D (Showdown's `[Gen 9 Champions] VGC 2026 Reg M-D` and
+  `BSS Reg M-D`), up from Reg M-C: the battle header, validation and the
+  conformance oracle's format follow.
+- `Format` has a new public field, `regulation: Option<Regulation>`: the
+  Champions regulation whose teams the format allows (`None` elsewhere).
+  A struct literal of `Format` needs it (or `..Format::champions_vgc()`
+  and the like). Every regulation's formats keep the family id,
+  `championsvgc` or `championsbss`.
+- Reg M-B (`gen9championsvgc2026regmb` and its best-of-3) is refused
+  everywhere: pikapro-server's stream, the channel reader,
+  `ChannelSession` and the CLI's `--format` say it runs on Showdown's
+  frozen `championsregmb` mod, which pikapro doesn't model. 0.2.0 played
+  it as `championsvgc` with Wish and Strength Sap at 10 PP
+  (`pikapro_server::format::reg_mb_dex`, now removed). BSS Reg M-B,
+  which Showdown removed, isn't read either.
+- pikapro-validate's `rules::Target` and `ProblemKind` have a new
+  variant each, `Target::Unported` and `ProblemKind::UnportedBan`: a
+  regulation's ban of a kind the validator doesn't check (`Ban` is
+  non-exhaustive: a newer pikapro-data's) fails every team with a message
+  saying so, rather than panicking. An exhaustive `match` on either needs
+  the new arm.
+- `ValidationFormat::champions_vgc_2026_reg_mc` and `champions_bss_reg_mc`
+  ban Reg M-C's twelve items, as Showdown now does: a team holding one
+  of them fails there.
+- `ValidationFormat::all` gives Reg M-D's Champions formats where it gave
+  Reg M-C's, and `ValidationFormat::for_preset` / `preset_id` map
+  `championsvgc` and `championsbss` to `gen9championsvgc2026regmd` and
+  `gen9championsbssregmd`.
+
+### Added
+
+- Champions validation is per regulation. `pikapro_data::Regulation`
+  (re-exported by `pikapro`) has one value per regulation Showdown plays
+  on its `champions` mod, M-C and M-D for now, with its Showdown formats
+  (`RegulationFormatKind`: VGC, VGC best-of-3, BSS), their rulesets and
+  its banlist (`RegulationInfo`, `Ban`), generated from Showdown's
+  `config/formats.ts`. `Regulation::CURRENT` is M-D.
+- `Format::for_regulation` (a regulation's VGC or BSS format:
+  `championsvgc` or `championsbss` in it; `None` for its best-of-3, a
+  series), its shorthands `Format::champions_vgc_reg` and
+  `Format::champions_bss_reg`, and `Format::regulation_format` (the
+  regulation and Showdown format a format plays). `Format::by_id` also
+  reads every regulation's Showdown VGC and BSS ids.
+- `ValidationFormat::for_regulation` and `ValidationFormat::for_format`
+  (a format's validation format, by its regulation), and
+  `ValidationFormat::by_id` and `for_preset` for every regulation's ids.
+  A best-of-3 id validates as its regulation's VGC format. The battle
+  header, pikapro-server's stream, the channel reader and
+  pikapro-showdown-server map each regulation's Showdown ids to it; the
+  server offers Reg M-D and Reg M-C, each validated as itself.
+- `pikapro_protocol::channel::unsupported_reason` and
+  `unsupported_format`: why a Showdown format id is refused, and the
+  error message saying so (Reg M-B, with a server's suffixes such as
+  `…regmbots`).
+- `Format::lookup_id`: an id `Format::by_id` reads back as the same
+  format and regulation (`championsvgc` in the current regulation,
+  `gen9championsvgc2026regmc` in Reg M-C). Use it for file names and
+  saved configurations; `Format::id` doesn't carry the regulation.
+- `pikapro_data::gen9::abilities::SPECIAL_ORDER` (Tatsugiri's Megas: +1
+  Special Attack on switch-in).
+
+### Changed
+
+- Dex IDs are append-only across Showdown versions: the ID ledgers in
+  `crates/pikapro-data/src/ids/` fix every ID given out, a new species,
+  move, ability or item gets the next ID of its table, and an entry
+  Showdown removes keeps its ID. Special Order is `AbilityId(318)`; no
+  other ID changed.
+- Checked against Pokémon Showdown's master at commit `fa76963`
+  (2026-12-02), up from `5b88c47`. Battles follow Showdown's changes
+  since then:
+  - Ghost types' immunity to trapping is checked by the moves that trap
+    (`runTrappingImmunity`): Block, Mean Look and Spider Web say
+    `-immune` against a Ghost type instead of failing, Jaw Lock traps
+    neither Pokémon if either is a Ghost type or already trapped, and
+    No Retreat gives a Ghost type the `trapped` volatile, which doesn't
+    keep it from switching. Trapping no longer runs the `Immunity`
+    event.
+  - Champions (the December 2026 balance changes): Flash Fire's boost
+    also works for a Mega and survives Mega Evolution, with no `-start`
+    or `-end` line, and Baton Pass passes it; Stalwart's moves go through
+    a substitute; Toxic Boost doubles physical moves; Frost Breath, Metal
+    Sound, Screech and Steel Wing have 100% accuracy and Rock Slide 95%
+    with a 20% flinch chance.
+  - Champions: a move aimed at a Tatsugiri commanding from inside its
+    Dondozo is redirected, as if the Tatsugiri had fainted.
+  - Champions: Greninja-Bond Mega Evolves with Greninjite. Heatran-Mega's
+    ability is Water Compaction.
+- Data follows Showdown: Champions v1.3.0 makes 32 species legal
+  (Heatran, Latias, Latios, Tatsugiri's formes and their Megas, the
+  Regis, Cobalion, Terrakion, Virizion, Dondozo, Greninja-Bond and
+  others), ten moves (Conversion, Conversion 2, Crush Grip, Doodle,
+  Dragon Energy, Luster Purge, Magma Storm, Mist Ball, Order Up, Thunder
+  Cage) and twelve items (Adrenaline Orb, Assault Vest, Choice Band,
+  Choice Specs, Flame Orb, Heatranite, Latiasite, Latiosite, Mirror
+  Herb, Tatsugirinite, Toxic Orb, Weakness Policy); 57 Champions
+  learnsets change. Roaring Moon is in the Uber tier again (`gen9ou`
+  validation). The random-battle generator and its sets follow
+  Showdown's (Qwilfish's Flip Turn, Psychic coverage, Sheer Force
+  counting moves with several secondaries).
+- pikapro-teams' teams for a seed (`Mode::Sets` and `Mode::Uniform`)
+  differ from 0.2.0's.
+
+### Fixed
+
+- pikapro-view: Slow Start's count (`ObservedCounters::slow_start_turns`)
+  no longer counts the residuals of the turn its holder came in, as
+  Showdown's doesn't (`activeTurns` is 0): it was one too high for a
+  Pokémon that switched in during a turn.
+- pikapro-view: a berry Cud Chew eats again (one a Fling fed it, say) is
+  no longer taken for the held item when its effect shows (Leppa Berry's
+  `-activate|...|[consumed]`): the item stays what it was.
+
 ## 0.2.0 (2026-11-19)
 
 ### Changed

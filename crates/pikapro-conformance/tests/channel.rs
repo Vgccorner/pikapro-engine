@@ -47,6 +47,29 @@ fn golden_channels_replay() {
     assert!(decisions > 1000, "{decisions}");
 }
 
+/// A channel fixture of a regulation other than the current one names it
+/// by its Showdown id (`championsvgc` is the current one's) and reads back
+/// in it.
+#[test]
+fn a_regulations_channel_fixture_reads_back_in_that_regulation() {
+    let format = Format::champions_vgc_reg(pikapro::Regulation::MC);
+    let f = channel_fixture::Fixture {
+        format: format.clone(),
+        source: "showdown".into(),
+        seed: 1,
+        masks: MaskLayout::Factored,
+        switch_by: SwitchBy::Row,
+        hp: pikapro_view::HpReport::Percent,
+        players: [vec![("|init|battle".into(), None)], vec![("|init|battle".into(), Some(7))]],
+    };
+    let text = channel_fixture::write(&f);
+    assert!(text.contains("\nformat gen9championsvgc2026regmc\n"), "{text}");
+    let back = channel_fixture::parse(&text).expect("parses");
+    assert!(back.format.same_rules(&format));
+    assert_eq!(back.players, f.players);
+    assert_eq!(channel_fixture::write(&back), text);
+}
+
 #[test]
 fn battles_round_trip() {
     for format in Format::presets() {
@@ -99,16 +122,16 @@ fn targets_round_trip() {
     }
 }
 
-/// Two fainted Pokémon named alike (Tauros-Paldea-Combat and -Aqua, both
-/// "Tauros"), one revived: `|-heal|p1: Tauros|49/100|[from] move: Revival
-/// Blessing` names it off the field, which no client can tell apart, so
-/// the battle is excused from there (`channel::named_alike`), not failed
-/// (`--source targets`, championsvgc 10,603,586: Illusion).
+/// Two fainted Pokémon named alike (both "Watchog"), one revived:
+/// `|-heal|p2: Watchog|49/100|[from] move: Revival Blessing` names it off
+/// the field, which no client can tell apart, so the battle is excused
+/// from there (`channel::named_alike`), not failed (`--source
+/// revivalblessing`, championsvgc 75,061,332).
 #[test]
 fn a_revived_one_of_two_alike_is_excused() {
     let format = Format::champions_vgc();
-    let g = Generator::new(&format, Source::Target(Target::Illusion)).expect("a generator");
-    let stats = roundtrip(&g.setup(10_603_586), &Options::default()).unwrap_or_else(|f| panic!("{f}"));
+    let g = Generator::new(&format, Source::Target(Target::RevivalBlessing)).expect("a generator");
+    let stats = roundtrip(&g.setup(75_061_332), &Options::default()).unwrap_or_else(|f| panic!("{f}"));
     assert!(stats.skipped);
 }
 

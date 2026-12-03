@@ -9,8 +9,9 @@ validator.
 
 | pikapro preset | validated as |
 |---|---|
-| `championsvgc` | `gen9championsvgc2026regmc` ([Gen 9 Champions] VGC 2026 Reg M-C) |
-| `championsbss` | `gen9championsbssregmc` ([Gen 9 Champions] BSS Reg M-C) |
+| `championsvgc` | the current regulation (Reg M-D): `gen9championsvgc2026regmd` ([Gen 9 Champions] VGC 2026 Reg M-D) |
+| `championsbss` | the current regulation (Reg M-D): `gen9championsbssregmd` ([Gen 9 Champions] BSS Reg M-D) |
+| a Champions regulation's format (`Format::for_regulation`) | that regulation's (`ValidationFormat::for_regulation`: Reg M-C bans twelve items; a best-of-3 validates as its VGC format) |
 | `gen9vgc` | `gen9vgc2025regi` ([Gen 9] VGC 2025 Reg I) |
 | `gen9ou` | `gen9ou` ([Gen 9] OU: the Uber and AG tiers and the format's bans; OHKO, Evasion and Sleep Moves Clauses) |
 | `gen9singles`, `gen9doubles` | `gen9anythinggoes@@@Species Clause` (Smogon's legality floor, no tier bans) |

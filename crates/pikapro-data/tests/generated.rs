@@ -99,3 +99,51 @@ fn names_resolve_to_constants() {
     assert_eq!(gen9::DEX.item_by_name("King's Rock"), Some(i::KINGS_ROCK));
     assert_eq!(gen9::DEX.ability_by_name("Good as Gold"), Some(a::GOOD_AS_GOLD));
 }
+
+/// The regulations as Showdown's `config/formats.ts` has them at the pin:
+/// Reg M-C bans twelve items in each of its formats, Reg M-D nothing.
+#[test]
+fn regulations() {
+    use pikapro_data::{Ban, Regulation, RegulationFormatKind};
+    assert_eq!(Regulation::ALL, &[Regulation::MC, Regulation::MD]);
+    assert_eq!(Regulation::CURRENT, Regulation::MD);
+    let mc = Regulation::MC.info();
+    assert_eq!(mc.name, "M-C");
+    assert_eq!(
+        mc.bans,
+        &[
+            i::ADRENALINE_ORB,
+            i::ASSAULT_VEST,
+            i::CHOICE_BAND,
+            i::CHOICE_SPECS,
+            i::FLAME_ORB,
+            i::HEATRANITE,
+            i::LATIASITE,
+            i::LATIOSITE,
+            i::MIRROR_HERB,
+            i::TATSUGIRINITE,
+            i::TOXIC_ORB,
+            i::WEAKNESS_POLICY,
+        ]
+        .map(Ban::Item)
+    );
+    assert!(Regulation::MD.info().bans.is_empty());
+    let md = Regulation::MD;
+    assert_eq!(md.showdown_id(RegulationFormatKind::Vgc), "gen9championsvgc2026regmd");
+    assert_eq!(md.showdown_id(RegulationFormatKind::VgcBestOf3), "gen9championsvgc2026regmdbo3");
+    assert_eq!(md.showdown_id(RegulationFormatKind::Bss), "gen9championsbssregmd");
+    assert_eq!(md.format(RegulationFormatKind::Vgc).name, "[Gen 9 Champions] VGC 2026 Reg M-D");
+    assert_eq!(md.format(RegulationFormatKind::Vgc).ruleset, &["Flat Rules", "VGC Timer", "Open Team Sheets"]);
+    assert_eq!(md.format(RegulationFormatKind::Bss).ruleset, &["Flat Rules", "VGC Timer"]);
+    // Each Showdown id names its regulation and format; Reg M-B isn't one.
+    for &r in Regulation::ALL {
+        for k in RegulationFormatKind::ALL {
+            assert_eq!(Regulation::from_showdown_id(r.showdown_id(k)), Some((r, k)));
+        }
+    }
+    assert_eq!(
+        Regulation::from_showdown_id("[Gen 9 Champions] BSS Reg M-C"),
+        Some((Regulation::MC, RegulationFormatKind::Bss))
+    );
+    assert_eq!(Regulation::from_showdown_id("gen9championsvgc2026regmb"), None);
+}

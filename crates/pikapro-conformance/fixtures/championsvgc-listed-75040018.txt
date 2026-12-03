@@ -1,0 +1,1293 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed f666 c7b9 3e80 7954
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Arboliva (M) @ Sitrus Berry
+Ability: Harvest
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Substitute
+- Leech Seed
+- Protect
+- Hyper Voice
+
+Hawlucha (F) @ White Herb
+Ability: Unburden
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Brave Bird
+- Swords Dance
+- Encore
+
+Lycanroc-Midnight (F) @ Life Orb
+Ability: No Guard
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Stealth Rock
+- Close Combat
+- Stone Edge
+- Play Rough
+
+Barbaracle-Mega (M) @ Barbaracite
+Ability: Tough Claws
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Night Slash
+- Close Combat
+- Shell Smash
+- Stone Edge
+
+Simisage (M) @ Leftovers
+Ability: Overgrow
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Focus Blast
+- Substitute
+- Nasty Plot
+- Energy Ball
+
+Zoë (Hydrapple) (F) @ Rocky Helmet
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Earth Power
+- Giga Drain
+- Fickle Beam
+- Recover
+end
+team p2
+Gourgeist-Super (F) @ Leftovers
+Ability: Frisk
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Poltergeist
+- Will-O-Wisp
+- Shadow Sneak
+- Power Whip
+
+Aggron (M) @ Aggronite
+Ability: Sturdy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Roar
+- Stealth Rock
+- Body Press
+- Heavy Slam
+
+Toxicroak (F) @ Life Orb
+Ability: Dry Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Close Combat
+- Gunk Shot
+- Knock Off
+
+Ampharos-Mega (F) @ Ampharosite
+Ability: Mold Breaker
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Volt Switch
+- Discharge
+- Dragon Pulse
+- Dragon Tail
+
+Trevenant (M) @ Choice Scarf
+Ability: Natural Cure
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Horn Leech
+- Drain Punch
+- Poltergeist
+
+Steelix (F) @ Steelixite
+Ability: Sturdy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Stealth Rock
+- Dragon Tail
+- Heavy Slam
+- Earthquake
+end
+choice p1 team 3152
+choice p2 team 1, 2, 5, 6
+choice p1 move 3 -2, move 2 1
+choice p2 move 1 -2, move 1 -1 mega
+choice p1 move 1, switch 3
+choice p2 move 2 +2, move 1 1
+choice p1 move 3, move 3 2
+choice p2 move 2 -2, move 2
+choice p1 move 4, move 3 1
+choice p2 switch 4, move 2 2
+choice p1 pass, switch 4
+choice p2 switch 3, move 2 -1
+choice p1 move 2 -2,switch simisage
+choice p2 move 3 2, move 2 1
+choice p1 move 2 -2, switch 3
+choice p2 move 2,switch gourgeist-super
+choice p1 default
+choice p2 move 4 1,switch trevenant
+choice p1 move 2 -2, move 4 -1
+choice p2 move Body Press 1,switch 3
+choice p1 move 1, move 2 1
+choice p2 switch Steelix,skip
+choice p1 pass, switch 3
+choice p2 move 2 -2, move 3 -1
+choice p1 move 1, move 1 1
+choice p2 switch 3, pass
+choice p1 move 2 1, move 3
+choice p2 move 2 1, move 2 2
+choice p1 move 2 1, move 4 1
+choice p2 move 2 1, move 3 -1
+choice p1 move 1, move 4 -1
+choice p2 pass, move 2 1
+choice p1 move 2 -2, move 1 2
+choice p2 pass, move 1 1
+choice p1 move 3, move nastyplot
+choice p2 pass, move 3 2
+choice p1 move 2 2, move 1 2
+choice p2 pass, move 2 1
+choice p1 move 1, move 3
+choice p2 pass, move 1 2
+choice p1 move 3, skip
+choice p2 pass, move 2 1
+choice p1 move 2 2, pass
+choice p2 pass, move 4 1
+choice p1 move 3, pass
+choice p2 pass, move 3 1
+choice p1 move 1, pass
+choice p2 skip, move 2 +1
+choice p1 move hypervoice,pass
+choice p2 pass, move 2 1
+choice p1 move 2 2, pass
+choice p2 pass, move 2 1
+choice p1 move 2 2, pass
+choice p2 default
+choice p1 default
+choice p2 pass, move 3 1
+choice p1 move 4, pass
+choice p2 pass, move 1 1
+choice p1 move 2 2, pass
+choice p2 pass, move 1 1
+choice p1 move 1, pass
+choice p2 skip, move Power Whip 1
+choice p1 move 2 2, pass
+choice p2 skip ,  move 1 1
+choice p1 move 3, pass
+choice p2 pass, move 4 1
+choice p1 move 4, pass
+choice p2 pass, move 4 1
+choice p1 move Hyper Voice ,  pass
+choice p2 pass, move Shadow Sneak +1
+choice p1 move 3, pass
+choice p2 skip, move poltergeist +1
+choice p1 move 3, pass
+choice p2 pass, move 3 1
+choice p1 move 3, pass
+choice p2 pass, move 3 1
+choice p1 move 4, pass
+choice p2 pass, move 4 1
+choice p1 move 4, pass
+choice p2 pass, move 4 1
+choice p1 move 1, pass
+choice p2 pass, move 2 1
+choice p1 move 4, pass
+choice p2 pass, move 2 1
+choice p1 move 1, pass
+choice p2 pass, move 2 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Arboliva, L50, M|
+expect |poke|p1|Hawlucha, L50, F, shiny|
+expect |poke|p1|Lycanroc-Midnight, L50, F|
+expect |poke|p1|Barbaracle, L50, M|
+expect |poke|p1|Simisage, L50, M|
+expect |poke|p1|Hydrapple, L50, F|
+expect |poke|p2|Gourgeist-Super, L50, F|
+expect |poke|p2|Aggron, L50, M|
+expect |poke|p2|Toxicroak, L50, F|
+expect |poke|p2|Ampharos, L50, F|
+expect |poke|p2|Trevenant, L50, M, shiny|
+expect |poke|p2|Steelix, L50, F|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|162/162
+expect |switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Arboliva|Arboliva, L50, M|185/185
+expect |switch|p1b: Arboliva|Arboliva, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Gourgeist|Gourgeist-Super, L50, F|192/192
+expect |switch|p2a: Gourgeist|Gourgeist-Super, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Aggron|Aggron, L50, M|177/177
+expect |switch|p2b: Aggron|Aggron, L50, M|100/100
+expect |-item|p1a: Lycanroc|Life Orb|[from] ability: Frisk|[of] p2a: Gourgeist
+expect |-item|p1b: Arboliva|Sitrus Berry|[from] ability: Frisk|[of] p2a: Gourgeist
+expect |turn|1
+expect |
+expect |t:|
+expect |detailschange|p2b: Aggron|Aggron-Mega, L50, M
+expect |-mega|p2b: Aggron|Aggron|Aggronite
+expect |move|p1a: Lycanroc|Stone Edge|p1b: Arboliva
+expect |rng|8|3
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Arboliva|80/185
+expect |-damage|p1b: Arboliva|43/100
+expect |-enditem|p1b: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1b: Arboliva|126/185|[from] item: Sitrus Berry
+expect |-heal|p1b: Arboliva|68/100|[from] item: Sitrus Berry
+expect |split|p1
+expect |-damage|p1a: Lycanroc|146/162|[from] item: Life Orb
+expect |-damage|p1a: Lycanroc|90/100|[from] item: Life Orb
+expect |move|p2a: Gourgeist|Poltergeist|p2b: Aggron
+expect |rng|100|60
+expect |-activate|p2b: Aggron|move: Poltergeist|Aggronite
+expect |rng|24|12
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2b: Aggron|134/177
+expect |-damage|p2b: Aggron|75/100
+expect |move|p1b: Arboliva|Leech Seed|p2a: Gourgeist
+expect |-immune|p2a: Gourgeist
+expect |move|p2b: Aggron|Roar|p2a: Gourgeist
+expect |rng|2|1
+expect |split|p2
+expect |drag|p2a: Steelix|Steelix, L50, F|182/182
+expect |drag|p2a: Steelix|Steelix, L50, F|100/100
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |turn|2
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Simisage|Simisage, L50, M|182/182
+expect |switch|p1b: Simisage|Simisage, L50, M|100/100
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Lycanroc|Stealth Rock|p2a: Steelix
+expect |-sidestart|p2: p2|move: Stealth Rock
+expect |move|p2b: Aggron|Roar|p1a: Lycanroc
+expect |rng|2|0
+expect |split|p1
+expect |drag|p1a: Arboliva|Arboliva, L50, M|126/185
+expect |drag|p1a: Arboliva|Arboliva, L50, M|68/100
+expect |move|p2a: Steelix|Dragon Tail|p1b: Simisage
+expect |rng|100|11
+expect |rng|24|19
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1b: Simisage|135/182
+expect |-damage|p1b: Simisage|74/100
+expect |rng|2|0
+expect |split|p1
+expect |drag|p1b: Lycanroc|Lycanroc-Midnight, L50, F|146/162
+expect |drag|p1b: Lycanroc|Lycanroc-Midnight, L50, F|90/100
+expect |
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|3
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |rng|2|0
+expect |move|p1b: Lycanroc|Stone Edge|p2b: Aggron
+expect |rng|8|5
+expect |rng|16|12
+expect |-resisted|p2b: Aggron|1
+expect |split|p2
+expect |-damage|p2b: Aggron|108/177
+expect |-damage|p2b: Aggron|61/100
+expect |split|p1
+expect |-damage|p1b: Lycanroc|130/162|[from] item: Life Orb
+expect |-damage|p1b: Lycanroc|80/100|[from] item: Life Orb
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Aggron|Stealth Rock|p1a: Arboliva
+expect |-sidestart|p1: p1|move: Stealth Rock
+expect |move|p2a: Steelix|Dragon Tail|p2b: Aggron
+expect |rng|100|32
+expect |rng|24|20
+expect |rng|16|5
+expect |-resisted|p2b: Aggron|1
+expect |split|p2
+expect |-damage|p2b: Aggron|100/177
+expect |-damage|p2b: Aggron|56/100
+expect |rng|2|0
+expect |split|p2
+expect |drag|p2b: Trevenant|Trevenant, L50, M, shiny|162/162
+expect |drag|p2b: Trevenant|Trevenant, L50, M, shiny|100/100
+expect |split|p2
+expect |-damage|p2b: Trevenant|142/162|[from] Stealth Rock
+expect |-damage|p2b: Trevenant|87/100|[from] Stealth Rock
+expect |
+expect |rng|2|1
+expect |rng|2|0
+expect |upkeep
+expect |turn|4
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gourgeist|Gourgeist-Super, L50, F|192/192
+expect |switch|p2a: Gourgeist|Gourgeist-Super, L50, F|100/100
+expect |split|p2
+expect |-damage|p2a: Gourgeist|168/192|[from] Stealth Rock
+expect |-damage|p2a: Gourgeist|87/100|[from] Stealth Rock
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Frisk|[of] p2a: Gourgeist
+expect |-item|p1b: Lycanroc|Life Orb|[from] ability: Frisk|[of] p2a: Gourgeist
+expect |rng|2|1
+expect |move|p2b: Trevenant|Horn Leech|p1b: Lycanroc
+expect |rng|24|20
+expect |rng|16|14
+expect |-supereffective|p1b: Lycanroc|1
+expect |split|p1
+expect |-damage|p1b: Lycanroc|0 fnt
+expect |-damage|p1b: Lycanroc|0 fnt
+expect |split|p2
+expect |-heal|p2b: Trevenant|162/162|[from] drain|[of] p1b: Lycanroc
+expect |-heal|p2b: Trevenant|100/100|[from] drain|[of] p1b: Lycanroc
+expect |faint|p1b: Lycanroc
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Trevenant|[spread] 
+expect |-immune|p2a: Gourgeist
+expect |-immune|p2b: Trevenant
+expect |
+expect |split|p2
+expect |-heal|p2a: Gourgeist|180/192|[from] item: Leftovers
+expect |-heal|p2a: Gourgeist|93/100|[from] item: Leftovers
+expect |rng|2|1
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Hawlucha|Hawlucha, L50, F, shiny|155/155
+expect |switch|p1b: Hawlucha|Hawlucha, L50, F, shiny|100/100
+expect |split|p1
+expect |-damage|p1b: Hawlucha|136/155|[from] Stealth Rock
+expect |-damage|p1b: Hawlucha|87/100|[from] Stealth Rock
+expect |turn|5
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Simisage|Simisage, L50, M|135/182
+expect |switch|p1b: Simisage|Simisage, L50, M|74/100
+expect |split|p1
+expect |-damage|p1b: Simisage|113/182|[from] Stealth Rock
+expect |-damage|p1b: Simisage|62/100|[from] Stealth Rock
+expect |split|p2
+expect |switch|p2a: Aggron|Aggron-Mega, L50, M|100/177
+expect |switch|p2a: Aggron|Aggron-Mega, L50, M|56/100
+expect |split|p2
+expect |-damage|p2a: Aggron|89/177|[from] Stealth Rock
+expect |-damage|p2a: Aggron|50/100g|[from] Stealth Rock
+expect |move|p2b: Trevenant|Horn Leech|p2a: Aggron
+expect |rng|100|30
+expect |rng|24|6
+expect |rng|16|11
+expect |-resisted|p2a: Aggron|1
+expect |split|p2
+expect |-damage|p2a: Aggron|74/177
+expect |-damage|p2a: Aggron|41/100
+expect |move|p1a: Arboliva|Leech Seed|p1b: Simisage
+expect |-immune|p1b: Simisage
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|124/182|[from] item: Leftovers
+expect |-heal|p1b: Simisage|68/100|[from] item: Leftovers
+expect |rng|2|0
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Hawlucha|Hawlucha, L50, F, shiny|136/155
+expect |switch|p1b: Hawlucha|Hawlucha, L50, F, shiny|87/100
+expect |split|p1
+expect |-damage|p1b: Hawlucha|117/155|[from] Stealth Rock
+expect |-damage|p1b: Hawlucha|75/100|[from] Stealth Rock
+expect |move|p2b: Trevenant|Horn Leech|p1a: Arboliva
+expect |rng|100|98
+expect |rng|24|17
+expect |rng|16|0
+expect |-resisted|p1a: Arboliva|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|96/185
+expect |-damage|p1a: Arboliva|51/100
+expect |move|p2a: Aggron|Body Press|p1b: Hawlucha
+expect |rng|100|77
+expect |rng|24|7
+expect |rng|16|13
+expect |-resisted|p1b: Hawlucha|1
+expect |split|p1
+expect |-damage|p1b: Hawlucha|76/155
+expect |-damage|p1b: Hawlucha|49/100
+expect |move|p1a: Arboliva|Leech Seed|p1b: Hawlucha
+expect |rng|100|66
+expect |-start|p1b: Hawlucha|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1b: Hawlucha|57/155|[from] Leech Seed|[of] p1a: Arboliva
+expect |-damage|p1b: Hawlucha|36/100|[from] Leech Seed|[of] p1a: Arboliva
+expect |split|p1
+expect |-heal|p1a: Arboliva|115/185|[silent]
+expect |-heal|p1a: Arboliva|62/100|[silent]
+expect |rng|2|0
+expect |upkeep
+expect |turn|7
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Gourgeist|Gourgeist-Super, L50, F|180/192
+expect |switch|p2b: Gourgeist|Gourgeist-Super, L50, F|93/100
+expect |split|p2
+expect |-damage|p2b: Gourgeist|156/192|[from] Stealth Rock
+expect |-damage|p2b: Gourgeist|81/100|[from] Stealth Rock
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Frisk|[of] p2b: Gourgeist
+expect |-item|p1b: Hawlucha|White Herb|[from] ability: Frisk|[of] p2b: Gourgeist
+expect |rng|2|0
+expect |move|p1b: Hawlucha|Close Combat|p2a: Aggron
+expect |rng|100|40
+expect |rng|24|14
+expect |rng|16|8
+expect |-supereffective|p2a: Aggron|1
+expect |split|p2
+expect |-damage|p2a: Aggron|2/177
+expect |-damage|p2a: Aggron|1/100
+expect |rng|100|56
+expect |-unboost|p1b: Hawlucha|def|1
+expect |-unboost|p1b: Hawlucha|spd|1
+expect |-enditem|p1b: Hawlucha|White Herb
+expect |-clearnegativeboost|p1b: Hawlucha|[silent]
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Aggron|Stealth Rock||[still]
+expect |-fail|p2a: Aggron
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-start|p1a: Arboliva|Substitute
+expect |split|p1
+expect |-damage|p1a: Arboliva|69/185
+expect |-damage|p1a: Arboliva|37/100
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|115/185|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|62/100|[from] item: Sitrus Berry
+expect |
+expect |split|p2
+expect |-heal|p2b: Gourgeist|168/192|[from] item: Leftovers
+expect |-heal|p2b: Gourgeist|87/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Hawlucha|38/155|[from] Leech Seed|[of] p1a: Arboliva
+expect |-damage|p1b: Hawlucha|24/100|[from] Leech Seed|[of] p1a: Arboliva
+expect |split|p1
+expect |-heal|p1a: Arboliva|134/185|[silent]
+expect |-heal|p1a: Arboliva|72/100|[silent]
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Trevenant|Trevenant, L50, M, shiny|162/162
+expect |switch|p2b: Trevenant|Trevenant, L50, M, shiny|100/100
+expect |split|p2
+expect |-damage|p2b: Trevenant|142/162|[from] Stealth Rock
+expect |-damage|p2b: Trevenant|87/100|[from] Stealth Rock
+expect |move|p1b: Hawlucha|Encore|p1a: Arboliva
+expect |rng|100|17
+expect |-start|p1a: Arboliva|Encore
+expect |move|p2a: Aggron|Heavy Slam|p1a: Arboliva
+expect |rng|100|14
+expect |rng|24|12
+expect |rng|16|11
+expect |-end|p1a: Arboliva|Substitute
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-start|p1a: Arboliva|Substitute
+expect |split|p1
+expect |-damage|p1a: Arboliva|88/185
+expect |-damage|p1a: Arboliva|47/100
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|134/185|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|72/100|[from] item: Sitrus Berry
+expect |
+expect |split|p1
+expect |-damage|p1b: Hawlucha|19/155|[from] Leech Seed|[of] p1a: Arboliva
+expect |-damage|p1b: Hawlucha|12/100|[from] Leech Seed|[of] p1a: Arboliva
+expect |split|p1
+expect |-heal|p1a: Arboliva|153/185|[silent]
+expect |-heal|p1a: Arboliva|82/100|[silent]
+expect |rng|2|1
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Gourgeist|Gourgeist-Super, L50, F|168/192
+expect |switch|p2b: Gourgeist|Gourgeist-Super, L50, F|87/100
+expect |split|p2
+expect |-damage|p2b: Gourgeist|144/192|[from] Stealth Rock
+expect |-damage|p2b: Gourgeist|75/100|[from] Stealth Rock
+expect |move|p1b: Hawlucha|Brave Bird|p2a: Aggron
+expect |rng|100|66
+expect |rng|24|16
+expect |rng|16|15
+expect |-resisted|p2a: Aggron|1
+expect |split|p2
+expect |-damage|p2a: Aggron|0 fnt
+expect |-damage|p2a: Aggron|0 fnt
+expect |faint|p2a: Aggron
+expect |split|p1
+expect |-damage|p1b: Hawlucha|18/155|[from] Recoil
+expect |-damage|p1b: Hawlucha|11/100|[from] Recoil
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute
+expect |
+expect |split|p2
+expect |-heal|p2b: Gourgeist|156/192|[from] item: Leftovers
+expect |-heal|p2b: Gourgeist|81/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Hawlucha|0 fnt|[from] Leech Seed|[of] p1a: Arboliva
+expect |-damage|p1b: Hawlucha|0 fnt|[from] Leech Seed|[of] p1a: Arboliva
+expect |split|p1
+expect |-heal|p1a: Arboliva|171/185|[silent]
+expect |-heal|p1a: Arboliva|92/100|[silent]
+expect |faint|p1b: Hawlucha
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Simisage|Simisage, L50, M|124/182
+expect |switch|p1b: Simisage|Simisage, L50, M|68/100
+expect |split|p2
+expect |switch|p2a: Steelix|Steelix, L50, F|182/182
+expect |switch|p2a: Steelix|Steelix, L50, F|100/100
+expect |split|p1
+expect |-damage|p1b: Simisage|102/182|[from] Stealth Rock
+expect |-damage|p1b: Simisage|56/100|[from] Stealth Rock
+expect |split|p2
+expect |-damage|p2a: Steelix|177/182|[from] Stealth Rock
+expect |-damage|p2a: Steelix|97/100|[from] Stealth Rock
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Shadow Sneak|p2a: Steelix
+expect |rng|100|62
+expect |rng|24|18
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Steelix|158/182
+expect |-damage|p2a: Steelix|86/100
+expect |move|p1b: Simisage|Focus Blast|p2a: Steelix
+expect |rng|100|41
+expect |rng|24|6
+expect |rng|16|8
+expect |-supereffective|p2a: Steelix|1
+expect |split|p2
+expect |-damage|p2a: Steelix|0 fnt
+expect |-damage|p2a: Steelix|0 fnt
+expect |rng|100|50
+expect |faint|p2a: Steelix
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|113/182|[from] item: Leftovers
+expect |-heal|p1b: Simisage|62/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2b: Gourgeist|168/192|[from] item: Leftovers
+expect |-heal|p2b: Gourgeist|87/100|[from] item: Leftovers
+expect |-end|p1a: Arboliva|Encore
+expect |rng|2|0
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Trevenant|Trevenant, L50, M, shiny|142/162
+expect |switch|p2a: Trevenant|Trevenant, L50, M, shiny|87/100
+expect |split|p2
+expect |-damage|p2a: Trevenant|122/162|[from] Stealth Rock
+expect |-damage|p2a: Trevenant|75/100|[from] Stealth Rock
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Trevenant|Horn Leech|p1a: Arboliva
+expect |rng|100|49
+expect |rng|24|18
+expect |rng|16|4
+expect |-resisted|p1a: Arboliva|1
+expect |-activate|p1a: Arboliva|move: Substitute|[damage]
+expect |split|p2
+expect |-heal|p2a: Trevenant|136/162|[from] drain|[of] p1a: Arboliva
+expect |-heal|p2a: Trevenant|83/100|[from] drain|[of] p1a: Arboliva
+expect |move|p1b: Simisage|Nasty Plot|p1b: Simisage
+expect |-boost|p1b: Simisage|spa|2
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1b: Simisage
+expect |rng|100|81
+expect |-status|p1b: Simisage|brn
+expect |move|p1a: Arboliva|Leech Seed|p2a: Trevenant
+expect |-immune|p2a: Trevenant
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|124/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|68/100 brn|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2b: Gourgeist|180/192|[from] item: Leftovers
+expect |-heal|p2b: Gourgeist|93/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|113/182 brn|[from] brn
+expect |-damage|p1b: Simisage|62/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Shadow Sneak|p2a: Trevenant
+expect |rng|100|41
+expect |rng|24|23
+expect |rng|16|10
+expect |-supereffective|p2a: Trevenant|1
+expect |split|p2
+expect |-damage|p2a: Trevenant|52/162
+expect |-damage|p2a: Trevenant|32/100
+expect |move|p2a: Trevenant|Horn Leech|p1a: Arboliva
+expect |rng|100|87
+expect |rng|24|9
+expect |rng|16|13
+expect |-resisted|p1a: Arboliva|1
+expect |-end|p1a: Arboliva|Substitute
+expect |split|p2
+expect |-heal|p2a: Trevenant|61/162|[from] drain|[of] p1a: Arboliva
+expect |-heal|p2a: Trevenant|37/100|[from] drain|[of] p1a: Arboliva
+expect |move|p1b: Simisage|Energy Ball|p2a: Trevenant
+expect |rng|100|38
+expect |rng|24|22
+expect |rng|16|12
+expect |-resisted|p2a: Trevenant|1
+expect |split|p2
+expect |-damage|p2a: Trevenant|0 fnt
+expect |-damage|p2a: Trevenant|0 fnt
+expect |rng|100|86
+expect |faint|p2a: Trevenant
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|124/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|68/100 brn|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2b: Gourgeist|192/192|[from] item: Leftovers
+expect |-heal|p2b: Gourgeist|100/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|113/182 brn|[from] brn
+expect |-damage|p1b: Simisage|62/100 brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p1b: Simisage|Energy Ball|p1a: Arboliva
+expect |rng|100|95
+expect |rng|24|19
+expect |rng|16|12
+expect |-resisted|p1a: Arboliva|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|111/185
+expect |-damage|p1a: Arboliva|60/100
+expect |rng|100|99
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |rng|100|6
+expect |-status|p1a: Arboliva|brn
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-start|p1a: Arboliva|Substitute
+expect |split|p1
+expect |-damage|p1a: Arboliva|65/185 brn
+expect |-damage|p1a: Arboliva|35/100 brn
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|111/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|60/100 brn|[from] item: Sitrus Berry
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|124/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|68/100 brn|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|113/182 brn|[from] brn
+expect |-damage|p1b: Simisage|62/100 brn|[from] brn
+expect |split|p1
+expect |-damage|p1a: Arboliva|100/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|54/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p1b: Simisage|Focus Blast|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |move|p2b: Gourgeist|Poltergeist||[still]
+expect |-fail|p2b: Gourgeist
+expect |move|p1a: Arboliva|Leech Seed|p1b: Simisage
+expect |-immune|p1b: Simisage
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|124/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|68/100 brn|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|113/182 brn|[from] brn
+expect |-damage|p1b: Simisage|62/100 brn|[from] brn
+expect |split|p1
+expect |-damage|p1a: Arboliva|89/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|48/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Shadow Sneak|p1b: Simisage
+expect |rng|100|97
+expect |rng|24|13
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Simisage|61/182 brn
+expect |-damage|p1b: Simisage|33/100 brn
+expect |move|p1b: Simisage|Nasty Plot|p1b: Simisage
+expect |-boost|p1b: Simisage|spa|2
+expect |
+expect |rng|2|1
+expect |split|p1
+expect |-heal|p1b: Simisage|72/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|39/100 brn|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|61/182 brn|[from] brn
+expect |-damage|p1b: Simisage|33/100 brn|[from] brn
+expect |split|p1
+expect |-damage|p1a: Arboliva|78/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|42/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|124/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|67/100 brn|[from] item: Sitrus Berry
+expect |turn|16
+expect |
+expect |t:|
+expect |move|p1b: Simisage|Focus Blast|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |move|p2b: Gourgeist|Will-O-Wisp||[still]
+expect |rng|100|15
+expect |-fail|p2b: Gourgeist
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-heal|p1b: Simisage|72/182 brn|[from] item: Leftovers
+expect |-heal|p1b: Simisage|39/100 brn|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Simisage|61/182 brn|[from] brn
+expect |-damage|p1b: Simisage|33/100 brn|[from] brn
+expect |split|p1
+expect |-damage|p1a: Arboliva|113/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|61/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|17
+expect |
+expect |t:|
+expect |move|p1b: Simisage|Nasty Plot|p1b: Simisage
+expect |-boost|p1b: Simisage|spa|2
+expect |move|p2b: Gourgeist|Poltergeist|p1b: Simisage
+expect |rng|100|48
+expect |-activate|p1b: Simisage|move: Poltergeist|Leftovers
+expect |rng|24|1
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Simisage|0 fnt
+expect |-damage|p1b: Simisage|0 fnt
+expect |faint|p1b: Simisage
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|102/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|55/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|18
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |-activate|p1a: Arboliva|move: Protect
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-damage|p1a: Arboliva|91/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|49/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|137/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|74/100 brn|[from] item: Sitrus Berry
+expect |turn|19
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |rng|100|74
+expect |rng|24|22
+expect |rng|16|1
+expect |-resisted|p1a: Arboliva|1
+expect |-end|p1a: Arboliva|Substitute
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|126/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|68/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|20
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Shadow Sneak|p1a: Arboliva
+expect |-activate|p1a: Arboliva|move: Protect
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-damage|p1a: Arboliva|115/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|62/100 brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |turn|21
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |rng|100|9
+expect |-fail|p1a: Arboliva|brn
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-start|p1a: Arboliva|Substitute
+expect |split|p1
+expect |-damage|p1a: Arboliva|69/185 brn
+expect |-damage|p1a: Arboliva|37/100 brn
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|115/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|62/100 brn|[from] item: Sitrus Berry
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|104/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|56/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|22
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Will-O-Wisp||[still]
+expect |rng|100|81
+expect |-fail|p2b: Gourgeist
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|93/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|50/100g brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |turn|23
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Will-O-Wisp||[still]
+expect |rng|100|39
+expect |-fail|p2b: Gourgeist
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|82/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|44/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|128/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|69/100 brn|[from] item: Sitrus Berry
+expect |turn|24
+expect |rng|1|0
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Poltergeist||[still]
+expect |-fail|p2b: Gourgeist
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|117/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|63/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|25
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Shadow Sneak|p1a: Arboliva
+expect |-immune|p1a: Arboliva
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|106/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|57/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|26
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Poltergeist|p1a: Arboliva
+expect |-immune|p1a: Arboliva
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|95/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|51/100 brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |turn|27
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Poltergeist|p1a: Arboliva
+expect |-immune|p1a: Arboliva
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|84/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|45/100 brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|130/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|70/100 brn|[from] item: Sitrus Berry
+expect |turn|28
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |rng|100|2
+expect |rng|24|3
+expect |rng|16|8
+expect |-resisted|p1a: Arboliva|1
+expect |-activate|p1a: Arboliva|move: Substitute|[damage]
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|119/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|64/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|29
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Poltergeist||[still]
+expect |-fail|p2b: Gourgeist
+expect |move|p1a: Arboliva|Leech Seed|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|108/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|58/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |turn|30
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |-activate|p1a: Arboliva|move: Protect
+expect |
+expect |rng|2|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|97/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|52/100 brn|[from] brn
+expect |rng|2|0
+expect |upkeep
+expect |turn|31
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |rng|100|51
+expect |rng|24|10
+expect |rng|16|15
+expect |-resisted|p1a: Arboliva|1
+expect |-end|p1a: Arboliva|Substitute
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|86/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|46/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|132/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|71/100 brn|[from] item: Sitrus Berry
+expect |turn|32
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Shadow Sneak|p1a: Arboliva
+expect |-immune|p1a: Arboliva
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|121/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|65/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|33
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Poltergeist||[still]
+expect |-fail|p2b: Gourgeist
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-damage|p1a: Arboliva|110/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|59/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|34
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect||[still]
+expect |rng|3|2
+expect |-fail|p1a: Arboliva
+expect |move|p2b: Gourgeist|Shadow Sneak|p1a: Arboliva
+expect |-immune|p1a: Arboliva
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|99/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|53/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|35
+expect |
+expect |t:|
+expect |move|p1a: Arboliva|Protect|p1a: Arboliva
+expect |-singleturn|p1a: Arboliva|Protect
+expect |move|p2b: Gourgeist|Shadow Sneak|p1a: Arboliva
+expect |-activate|p1a: Arboliva|move: Protect
+expect |
+expect |rng|2|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|88/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|47/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|134/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|72/100 brn|[from] item: Sitrus Berry
+expect |turn|36
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |rng|100|76
+expect |rng|24|6
+expect |rng|16|8
+expect |-resisted|p1a: Arboliva|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|90/185 brn
+expect |-damage|p1a: Arboliva|48/100 brn
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|79/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|42/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|37
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Power Whip|p1a: Arboliva
+expect |rng|100|44
+expect |rng|24|5
+expect |rng|16|7
+expect |-resisted|p1a: Arboliva|1
+expect |split|p1
+expect |-damage|p1a: Arboliva|34/185 brn
+expect |-damage|p1a: Arboliva|18/100 brn
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|23/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|12/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|38
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |rng|100|79
+expect |-fail|p1a: Arboliva|brn
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-fail|p1a: Arboliva|move: Substitute|[weak]
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|12/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|6/100 brn|[from] brn
+expect |rng|2|1
+expect |upkeep
+expect |turn|39
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |rng|100|7
+expect |-fail|p1a: Arboliva|brn
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Arboliva|Hyper Voice|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|1/185 brn|[from] brn
+expect |-damage|p1a: Arboliva|1/100 brn|[from] brn
+expect |rng|2|0
+expect |-item|p1a: Arboliva|Sitrus Berry|[from] ability: Harvest
+expect |upkeep
+expect |-enditem|p1a: Arboliva|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Arboliva|47/185 brn|[from] item: Sitrus Berry
+expect |-heal|p1a: Arboliva|25/100 brn|[from] item: Sitrus Berry
+expect |turn|40
+expect |
+expect |t:|
+expect |move|p2b: Gourgeist|Will-O-Wisp|p1a: Arboliva
+expect |rng|100|26
+expect |-fail|p1a: Arboliva|brn
+expect |move|p1a: Arboliva|Substitute|p1a: Arboliva
+expect |-start|p1a: Arboliva|Substitute
+expect |split|p1
+expect |-damage|p1a: Arboliva|1/185 brn
+expect |-damage|p1a: Arboliva|1/100 brn
+expect |
+expect |split|p1
+expect |-damage|p1a: Arboliva|0 fnt|[from] brn
+expect |-damage|p1a: Arboliva|0 fnt|[from] brn
+expect |faint|p1a: Arboliva
+expect |
+expect |win|p2

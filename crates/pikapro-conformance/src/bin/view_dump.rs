@@ -44,7 +44,7 @@ fn main() -> ExitCode {
     let generator = Generator::new(&format, source).unwrap_or_else(|e| panic!("{e}"));
     let prefix = out.unwrap_or_else(|| {
         Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join(format!("../../target/view-conformance/{}-{seed}-{battles}", format.id))
+            .join(format!("../../target/view-conformance/{}-{seed}-{battles}", format.lookup_id()))
     });
     if let Some(dir) = prefix.parent() {
         let _ = std::fs::create_dir_all(dir);

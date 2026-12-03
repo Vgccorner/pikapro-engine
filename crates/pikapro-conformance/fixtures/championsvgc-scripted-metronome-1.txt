@@ -1,0 +1,260 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+team-size 1 6
+seed 7500 0000 7500 0011
+genders drawn
+team p1
+Blissey @ Leftovers
+Ability: Natural Cure
+Level: 50
+Hardy Nature
+- Metronome
+
+Chansey @ Eviolite
+Ability: Natural Cure
+Level: 50
+Hardy Nature
+- Metronome
+end
+team p2
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 50
+Hardy Nature
+- Metronome
+
+Clefable @ Leftovers
+Ability: Magic Guard
+Level: 50
+Hardy Nature
+- Metronome
+end
+choice p1 team 12
+choice p2 team 12
+choice p1 move 1, move 1
+choice p2 move 1, move 1
+choice p1 move 1, move 1
+choice p2 move 1, move 1
+choice p1 move 1, move 1
+choice p2 move 1, move 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Blissey, L50, F|
+expect |poke|p1|Chansey, L50, F|
+expect |poke|p2|Snorlax, L50, F|
+expect |poke|p2|Clefable, L50, F|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|2
+expect |teamsize|p2|2
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Blissey|Blissey, L50, F|330/330
+expect |switch|p1a: Blissey|Blissey, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Chansey|Chansey, L50, F|325/325
+expect |switch|p1b: Chansey|Chansey, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Snorlax|Snorlax, L50, F|235/235
+expect |switch|p2a: Snorlax|Snorlax, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Clefable|Clefable, L50, F|170/170
+expect |switch|p2b: Clefable|Clefable, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p2b: Clefable|Metronome|p2b: Clefable
+expect |rng|453|152
+expect |rng|2|0
+expect |move|p2b: Clefable|Eruption|p1a: Blissey|[from] move: Metronome|[spread] p1a,p1b
+expect |rng|100|15
+expect |rng|100|35
+expect |rng|24|4
+expect |rng|16|8
+expect |rng|24|20
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1a: Blissey|296/330
+expect |-damage|p1a: Blissey|89/100
+expect |split|p1
+expect |-damage|p1b: Chansey|299/325
+expect |-damage|p1b: Chansey|92/100
+expect |move|p1a: Blissey|Metronome|p1a: Blissey
+expect |rng|453|431
+expect |rng|2|1
+expect |move|p1a: Blissey|Lumina Crash|p2b: Clefable|[from] move: Metronome
+expect |rng|100|84
+expect |rng|24|14
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2b: Clefable|143/170
+expect |-damage|p2b: Clefable|84/100
+expect |rng|100|12
+expect |-unboost|p2b: Clefable|spd|2
+expect |move|p1b: Chansey|Metronome|p1b: Chansey
+expect |rng|453|384
+expect |rng|2|0
+expect |move|p1b: Chansey|Accelerock|p2a: Snorlax|[from] move: Metronome
+expect |rng|100|6
+expect |rng|24|21
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Snorlax|229/235
+expect |-damage|p2a: Snorlax|97/100
+expect |move|p2a: Snorlax|Metronome|p2a: Snorlax
+expect |rng|453|198
+expect |rng|2|0
+expect |move|p2a: Snorlax|Water Pulse|p1a: Blissey|[from] move: Metronome
+expect |rng|100|98
+expect |rng|24|12
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Blissey|281/330
+expect |-damage|p1a: Blissey|85/100
+expect |rng|100|18
+expect |-start|p1a: Blissey|confusion
+expect |rng|4|0
+expect |
+expect |split|p2
+expect |-heal|p2b: Clefable|153/170|[from] item: Leftovers
+expect |-heal|p2b: Clefable|90/100|[from] item: Leftovers
+expect |split|p1
+expect |-heal|p1a: Blissey|301/330|[from] item: Leftovers
+expect |-heal|p1a: Blissey|91/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2a: Snorlax|235/235|[from] item: Leftovers
+expect |-heal|p2a: Snorlax|100/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p2b: Clefable|Metronome|p2b: Clefable
+expect |rng|453|257
+expect |move|p2b: Clefable|Trick Room|p2b: Clefable|[from] move: Metronome
+expect |-fieldstart|move: Trick Room|[of] p2b: Clefable
+expect |move|p2a: Snorlax|Metronome|p2a: Snorlax
+expect |rng|453|377
+expect |rng|2|1
+expect |move|p2a: Snorlax|Smart Strike|p1b: Chansey|[from] move: Metronome
+expect |rng|24|7
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Chansey|189/325
+expect |-damage|p1b: Chansey|58/100
+expect |move|p1b: Chansey|Metronome|p1b: Chansey
+expect |rng|453|305
+expect |rng|2|1
+expect |move|p1b: Chansey|Hex|p2b: Clefable|[from] move: Metronome
+expect |rng|100|35
+expect |rng|24|6
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Clefable|125/170
+expect |-damage|p2b: Clefable|73/100
+expect |-activate|p1a: Blissey|confusion
+expect |rng|100|17
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Blissey|282/330|[from] confusion
+expect |-damage|p1a: Blissey|85/100|[from] confusion
+expect |
+expect |split|p1
+expect |-heal|p1a: Blissey|302/330|[from] item: Leftovers
+expect |-heal|p1a: Blissey|91/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2b: Clefable|135/170|[from] item: Leftovers
+expect |-heal|p2b: Clefable|79/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2a: Snorlax|Metronome|p2a: Snorlax
+expect |rng|453|391
+expect |move|p2a: Snorlax|No Retreat|p2a: Snorlax|[from] move: Metronome
+expect |-boost|p2a: Snorlax|atk|1
+expect |-boost|p2a: Snorlax|def|1
+expect |-boost|p2a: Snorlax|spa|1
+expect |-boost|p2a: Snorlax|spd|1
+expect |-boost|p2a: Snorlax|spe|1
+expect |-activate|p2a: Snorlax|trapped
+expect |-start|p2a: Snorlax|move: No Retreat
+expect |move|p1b: Chansey|Metronome|p1b: Chansey
+expect |rng|453|226
+expect |rng|2|0
+expect |move|p1b: Chansey|Poison Jab|p2a: Snorlax|[from] move: Metronome
+expect |rng|100|22
+expect |rng|24|8
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Snorlax|228/235
+expect |-damage|p2a: Snorlax|97/100
+expect |rng|100|40
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |-end|p1a: Blissey|confusion
+expect |move|p1a: Blissey|Metronome|p1a: Blissey
+expect |rng|453|1
+expect |rng|2|1
+expect |move|p1a: Blissey|Fire Punch|p2b: Clefable|[from] move: Metronome
+expect |rng|100|88
+expect |rng|24|0
+expect |rng|16|10
+expect |-crit|p2b: Clefable
+expect |split|p2
+expect |-damage|p2b: Clefable|119/170
+expect |-damage|p2b: Clefable|70/100
+expect |rng|100|82
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Clefable|Metronome|p2b: Clefable
+expect |rng|453|306
+expect |move|p2b: Clefable|Shift Gear|p2b: Clefable|[from] move: Metronome
+expect |-boost|p2b: Clefable|spe|2
+expect |-boost|p2b: Clefable|atk|1
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-heal|p1a: Blissey|322/330|[from] item: Leftovers
+expect |-heal|p1a: Blissey|97/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2a: Snorlax|235/235|[from] item: Leftovers
+expect |-heal|p2a: Snorlax|100/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2b: Clefable|129/170|[from] item: Leftovers
+expect |-heal|p2b: Clefable|75/100|[from] item: Leftovers
+expect |upkeep
+expect |rng|2|0
+expect |turn|4

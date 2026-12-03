@@ -778,12 +778,12 @@ def test_errors_say_what_to_do():
     async def preset_name():
         async with Fake() as fake:
             async def formats(fake, ws, name):
-                await ws.send("|formats|,LL|,1|pikapro|[Gen 9 Champions] VGC 2026 Reg M-C,5e")
+                await ws.send("|formats|,LL|,1|pikapro|[Gen 9 Champions] VGC 2026 Reg M-D,5e")
 
             fake.on_login = formats
             async with ShowdownClient("bot", server=fake.url) as c:
                 await until(lambda: bool(c.formats))
-                with pytest.raises(ShowdownError, match="'gen9championsvgc2026regmc'"):
+                with pytest.raises(ShowdownError, match="'gen9championsvgc2026regmd'"):
                     await c.ladder(1, "championsvgc")
 
     run(preset_name())

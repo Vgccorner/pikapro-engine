@@ -59,6 +59,7 @@ use super::handlers::{Handler, HandlerFn, Holder, sub_order, vol};
 use super::queue::speed_sort;
 use super::{abilities, conditions, field, items, manipulation, multiturn, order, status};
 use crate::battle::Battle;
+use crate::format::Mechanics;
 use crate::state::{
     PokemonState, Position, PseudoWeather, SideCondition, SideId, SlotCondition, Status, Terrain, Volatiles, Weather,
 };
@@ -419,6 +420,10 @@ pub(crate) struct MoveState {
     /// `move.infiltrates` (Infiltrator): screens, Substitute, Mist and
     /// Safeguard are bypassed.
     pub infiltrates: bool,
+    /// `move.flags.bypasssub` set on the active move (the Champions mod's
+    /// Stalwart): it goes through a substitute, as if its data had the
+    /// flag ([`MoveState::bypasses_sub`]).
+    pub bypass_sub: bool,
     /// Showdown's `battle.activeTarget`: the target being processed
     /// (`getSpreadDamage`, `hitStepAccuracy`), which Unaware reads.
     pub active_target: Option<Position>,
@@ -533,6 +538,13 @@ pub(crate) struct MoveHitData {
 }
 
 impl MoveState {
+    /// `move.flags['bypasssub']` of the active move: its data's flag, or
+    /// one set while it is used ([`MoveState::bypass_sub`]).
+    #[inline]
+    pub(crate) fn bypasses_sub(&self, data: &pikapro_data::MoveData) -> bool {
+        self.bypass_sub || data.flags.contains(pikapro_data::MoveFlags::BYPASS_SUB)
+    }
+
     /// `target.getMoveHitData(move)`.
     #[inline]
     pub(crate) fn hit_data(&self, target: Position) -> MoveHitData {
@@ -699,7 +711,7 @@ pub(crate) fn pokemon_handlers(
     }
     if mon.volatiles.bits() != 0 {
         for flag in mon.volatiles.in_order() {
-            if let Some(spec) = volatile_spec(mon, flag, event, prefix) {
+            if let Some(spec) = volatile_spec(mon, flag, event, prefix, battle.format.mechanics) {
                 let h = spec_handler(spec, holder, speed, sub_order::CONDITION, Effect::volatile(flag));
                 sink.add(Handler { volatile_bit: vol(flag), index, ..h });
             }
@@ -1687,10 +1699,11 @@ pub(crate) fn disable_move(battle: &mut Battle, pos: Position, move_id: MoveId) 
 
 /// Showdown's `pokemon.tryTrap()` (from a `TrapPokemon` handler: Shadow
 /// Tag, Arena Trap, Magnet Pull): Ghost types can't be trapped
-/// (`runStatusImmunity('trapped')`). Returns whether it is trapped.
+/// (`runTrappingImmunity`, which runs no event). Returns whether it is
+/// trapped.
 pub(crate) fn try_trap(battle: &mut Battle, pos: Position) -> bool {
     let Some(mon) = battle.state.at(pos) else { return false };
-    if manipulation::has_type(mon, Type::Ghost) || immunity_event(battle, pos, "trapped") != Some(true) {
+    if super::conditions::trapping_immune(mon) {
         return false;
     }
     if let Some(mon) = battle.state.at_mut(pos) {
@@ -3337,7 +3350,8 @@ fn module_volatile_events_prefixed(mon: &PokemonState, flag: u128) -> u128 {
     while bits != 0 {
         let event = Event::ALL[bits.trailing_zeros() as usize];
         let prefixes = [EventPrefix::Source, EventPrefix::Ally, EventPrefix::Foe, EventPrefix::Any];
-        if prefixes.into_iter().any(|p| volatile_spec(mon, flag, event, p).is_some()) {
+        // Which handlers exist doesn't depend on the mechanics.
+        if prefixes.into_iter().any(|p| volatile_spec(mon, flag, event, p, Mechanics::ScarletViolet).is_some()) {
             m |= event.bit();
         }
         bits &= bits - 1;
@@ -3535,13 +3549,19 @@ pub(crate) fn status_spec(s: Status, event: Event, prefix: EventPrefix) -> Optio
 
 /// A volatile's handler for `event` with `prefix`. The volatiles of bits 64
 /// and up are looked up in the ability and item modules.
-pub(crate) fn volatile_spec(mon: &PokemonState, flag: u128, event: Event, prefix: EventPrefix) -> Option<Spec> {
+pub(crate) fn volatile_spec(
+    mon: &PokemonState,
+    flag: u128,
+    event: Event,
+    prefix: EventPrefix,
+    mechanics: Mechanics,
+) -> Option<Spec> {
     match volatile_owner(flag) {
         VolatileOwner::Here => {}
         VolatileOwner::Held => return items::held::volatile_spec(flag, event, prefix),
         VolatileOwner::Consumed => return items::consumed::volatile_spec(flag, event, prefix),
         VolatileOwner::Switchin => return abilities::switchin::volatile_spec(flag, event, prefix),
-        VolatileOwner::Reactive => return abilities::reactive::volatile_spec(flag, event, prefix),
+        VolatileOwner::Reactive => return abilities::reactive::volatile_spec(flag, event, prefix, mechanics),
         VolatileOwner::Elsewhere => return None,
     }
     use EventPrefix::{Any, Foe, On, Source};
@@ -3694,7 +3714,7 @@ mod tests {
                 for bit in 0..128 {
                     let flag = 1u128 << bit;
                     for mon in &mons {
-                        if volatile_spec(mon, flag, event, prefix).is_some() {
+                        if volatile_spec(mon, flag, event, prefix, Mechanics::ScarletViolet).is_some() {
                             assert!(volatile_events(flag) & event.bit() != 0, "volatile bit {bit} {event:?}");
                             if prefix != EventPrefix::On {
                                 let prefixed = if bit >= 64 {

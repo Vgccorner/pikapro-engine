@@ -53,6 +53,8 @@ SEED = 5200000
 
 # pikapro-showdown-server's formats, and the pikapro preset each plays.
 OUR_FORMATS = {
+    "gen9championsvgc2026regmd": "championsvgc",
+    "gen9championsbssregmd": "championsbss",
     "gen9championsvgc2026regmc": "championsvgc",
     "gen9championsbssregmc": "championsbss",
     "gen9vgc2025regi": "gen9vgc",

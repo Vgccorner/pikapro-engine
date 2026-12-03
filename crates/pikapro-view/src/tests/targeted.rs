@@ -878,3 +878,60 @@ fn an_instructed_protect_keeps_the_chain() {
     );
     assert!(kept);
 }
+
+/// Slow Start counts down at the residuals of each turn its holder was in
+/// for at the `|turn|` (`onResidual`: `pokemon.activeTurns`), not of the
+/// turn it came in. The counts are Showdown's (`fa76963`, this battle as a
+/// custom game): p1's lead ends at turn 5's residuals, p2's Regigigas,
+/// switched in on turn 1, at turn 6's.
+#[test]
+fn slow_start_counts_from_the_first_turn_its_holder_starts_in() {
+    let format = Format::gen9_singles();
+    let gigas = || set(s::REGIGIGAS, a::SLOW_START, None, &[m::SPLASH]);
+    let lax = || set(s::SNORLAX, a::THICK_FAT, None, &[m::SPLASH]);
+    let p1 = Team::new(vec![gigas(), lax()]);
+    let p2 = Team::new(vec![lax(), gigas()]);
+    // Before each turn: p1's and p2's Slow Start count, `None` while off
+    // (not in, or ended).
+    let expected: [(u16, Option<u8>, Option<u8>); 8] = [
+        (1, Some(0), None),
+        (2, Some(1), Some(0)),
+        (3, Some(2), Some(1)),
+        (4, Some(3), Some(2)),
+        (5, Some(4), Some(3)),
+        (6, None, Some(4)),
+        (7, None, None),
+        (8, None, None),
+    ];
+    let mut checked = 0;
+    scripted(
+        &format,
+        [p1, p2],
+        4_260_020,
+        |b, side| {
+            Some(match side {
+                SideId::P2 if b.turn() == 1 => Choice::single(SlotAction::Switch(1)),
+                _ => use_move(0),
+            })
+        },
+        |b, t| {
+            let Some(&(_, one, two)) = expected.iter().find(|(turn, ..)| *turn == b.turn()) else { return };
+            if b.is_over() {
+                return;
+            }
+            let count = |side: SideId| {
+                let av = &t.side(side).slots[0];
+                av.volatiles.has(PublicVolatiles::SLOW_START).then_some(av.counters.slow_start_turns)
+            };
+            assert_eq!((count(SideId::P1), count(SideId::P2)), (one, two), "turn {}", b.turn());
+            // The engine's counter (Showdown's `effectState.counter`) agrees.
+            for (side, want) in [(SideId::P1, one), (SideId::P2, two)] {
+                let m = b.state().side(side).active(0).unwrap();
+                let left = (m.ability == a::SLOW_START).then_some(m.volatile_counters.ability_state.slow_start);
+                assert_eq!(want.map(|n| 5 - n), left.filter(|&n| n > 0), "turn {} {side:?}", b.turn());
+            }
+            checked += 1;
+        },
+    );
+    assert!(checked >= 8, "{checked}");
+}

@@ -1,4 +1,4 @@
-# gen9randombattle-gen5-generated-63000210-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master 5b88c47
+# gen9randombattle-gen5-generated-63000210-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
 @option replay spectator
 @write
 >start {"formatid":"[Gen 9] Random Battle","seed":"gen5,40a44a4e31867770"}
@@ -226,7 +226,7 @@
 |
 |t:|
 |switch|p2a: Breloom|Breloom, L83, M|100/100
-|switch|p1a: Vivillon|Vivillon, L83, F|100/100
+|switch|p1a: Lucario|Lucario, L84, F|100/100
 |
 |upkeep
 |turn|2
@@ -239,505 +239,272 @@
 |-unboost|p1a: Raikou|spe|1
 |-damage|p2a: Breloom|91/100|[from] item: Life Orb
 |
+|-heal|p1a: Raikou|63/100|[from] item: Leftovers
 |upkeep
 |turn|3
+@message
 |
 |t:|
-|switch|p1a: Houndstone|Houndstone, L86, F|100/100
-|move|p2a: Breloom|Spore|p1a: Houndstone
-|-status|p1a: Houndstone|slp|[from] move: Spore
+|move|p2a: Breloom|Bullet Seed|p1a: Raikou
+|-damage|p1a: Raikou|36/100
+|-damage|p1a: Raikou|8/100
+|-hitcount|p1a: Raikou|2
+|-damage|p2a: Breloom|81/100|[from] item: Life Orb
+|move|p1a: Raikou|Scald|p2a: Breloom
+|-resisted|p2a: Breloom
+|-damage|p2a: Breloom|64/100
 |
+|-heal|p1a: Raikou|14/100|[from] item: Leftovers
 |upkeep
 |turn|4
 @message
 |
 |t:|
-|switch|p1a: Meloetta|Meloetta, L82|100/100
-|move|p2a: Breloom|Mach Punch|p1a: Meloetta
-|-damage|p1a: Meloetta|61/100
-|-damage|p2a: Breloom|81/100|[from] item: Life Orb
+|-terastallize|p2a: Breloom|Rock
+|move|p2a: Breloom|Mach Punch|p1a: Raikou
+|-damage|p1a: Raikou|0 fnt
+|faint|p1a: Raikou
+|-damage|p2a: Breloom|55/100|[from] item: Life Orb
 |
-|-heal|p1a: Meloetta|67/100|[from] item: Leftovers
 |upkeep
-|turn|5
 |
 |t:|
-|switch|p2a: Infernape|Infernape, L82, F|100/100
-|-terastallize|p1a: Meloetta|Fighting
-|move|p1a: Meloetta|Hyper Voice|p2a: Infernape
-|-damage|p2a: Infernape|53/100
+|switch|p1a: Blaziken|Blaziken, L76, M|100/100
+|turn|5
+@message
 |
-|-heal|p1a: Meloetta|73/100|[from] item: Leftovers
+|t:|
+|switch|p1a: Cinccino|Cinccino, L83, F|100/100
+|move|p2a: Breloom|Spore|p1a: Cinccino
+|-status|p1a: Cinccino|slp|[from] move: Spore
+|
 |upkeep
 |turn|6
 |
 |t:|
-|switch|p2a: Girafarig|Girafarig, L89, M|100/100
-|move|p1a: Meloetta|Psyshock|p2a: Girafarig
-|-resisted|p2a: Girafarig
-|-damage|p2a: Girafarig|86/100
+|cant|p1a: Cinccino|slp
+|move|p2a: Breloom|Rock Tomb|p1a: Cinccino
+|-damage|p1a: Cinccino|15/100 slp
+|-unboost|p1a: Cinccino|spe|1
+|-damage|p2a: Breloom|45/100|[from] item: Life Orb
 |
-|-heal|p1a: Meloetta|79/100|[from] item: Leftovers
 |upkeep
 |turn|7
-@message
+|player|p1|Renamed6|lucas|
 |
 |t:|
-|move|p2a: Girafarig|Thunderbolt|p1a: Meloetta
-|-damage|p1a: Meloetta|61/100
-|move|p1a: Meloetta|Calm Mind|p1a: Meloetta
-|-boost|p1a: Meloetta|spa|1
-|-boost|p1a: Meloetta|spd|1
+|move|p2a: Breloom|Bullet Seed|p1a: Cinccino
+|-damage|p1a: Cinccino|0 fnt
+|faint|p1a: Cinccino
+|-hitcount|p1: Cinccino|1
+|-damage|p2a: Breloom|35/100|[from] item: Life Orb
 |
-|-heal|p1a: Meloetta|67/100|[from] item: Leftovers
 |upkeep
-|turn|8
+@message
+requesteddata
+Cinccino||LoadedDice|Technician|bulletseed,tailslap,tripleaxel,uturn||85,85,85,85,85,85|F|||83|,,,,,Grass]Iron Thorns||BoosterEnergy|QuarkDrive|dragondance,icepunch,stoneedge,wildcharge||85,85,85,85,85,85|N|||80|,,,,,Flying]Infernape||LifeOrb|IronFist|overheat,closecombat,machpunch,knockoff||85,85,85,85,85,85|F|||82|,,,,,Fighting]Girafarig||Eviolite|SapSipper|psyshock,hypervoice,thunderbolt,nastyplot||85,,85,85,85,85|M|,0,,,,||89|,,,,,Electric]Cryogonal||HeavyDutyBoots|Levitate|rapidspin,terablast,recover,icebeam||85,85,85,85,85,85|N|||89|,,,,,Electric]Breloom||LifeOrb|Technician|spore,rocktomb,bulletseed,machpunch||85,85,85,85,85,85|M|||83|,,,,,Rock
 @message
 |
 |t:|
-|switch|p2a: Breloom|Breloom, L83, M|81/100
-|switch|p1a: Scrafty|Scrafty, L83, F|100/100
-|-ability|p1a: Scrafty|Intimidate|boost
+|switch|p1a: Salamence|Salamence, L77, M|100/100
+|-ability|p1a: Salamence|Intimidate|boost
 |-unboost|p2a: Breloom|atk|1
+|turn|8
+|
+|t:|
+|move|p1a: Salamence|Dragon Dance|p1a: Salamence
+|-boost|p1a: Salamence|atk|1
+|-boost|p1a: Salamence|spe|1
+|move|p2a: Breloom|Spore|p1a: Salamence
+|-status|p1a: Salamence|slp|[from] move: Spore
 |
 |upkeep
 |turn|9
+@message
 |
 |t:|
-|-terastallize|p2a: Breloom|Rock
-|move|p2a: Breloom|Mach Punch|p1a: Scrafty
-|-supereffective|p1a: Scrafty
-|-damage|p1a: Scrafty|49/100
-|-damage|p2a: Breloom|71/100|[from] item: Life Orb
-|move|p1a: Scrafty|Drain Punch|p2a: Breloom
-|-supereffective|p2a: Breloom
-|-damage|p2a: Breloom|1/100
-|-heal|p1a: Scrafty|83/100|[from] drain|[of] p2a: Breloom
+|switch|p2a: Cryogonal|Cryogonal, L89|100/100
+|cant|p1a: Salamence|slp
 |
-|-heal|p1a: Scrafty|89/100|[from] item: Leftovers
 |upkeep
 |turn|10
+|message|The battle's RNG was reset.
+@message
 |
 |t:|
-|switch|p1a: Houndstone|Houndstone, L86, F|100/100 slp
-|move|p2a: Breloom|Rock Tomb|p1a: Houndstone
-|-damage|p1a: Houndstone|68/100 slp
-|-unboost|p1a: Houndstone|spe|1
-|-damage|p2a: Breloom|0 fnt|[from] item: Life Orb
-|faint|p2a: Breloom
+|switch|p1a: Iron Bundle|Iron Bundle, L78|100/100
+|switch|p2a: Girafarig|Girafarig, L89, M|100/100
 |
-|-heal|p1a: Houndstone|74/100 slp|[from] item: Leftovers
 |upkeep
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|100/100
 |turn|11
 @message
 |
 |t:|
-|switch|p2a: Iron Thorns|Iron Thorns, L81|100/100
-|-enditem|p2a: Iron Thorns|Booster Energy
-|-activate|p2a: Iron Thorns|ability: Quark Drive|[fromitem]
-|-start|p2a: Iron Thorns|quarkdriveatk
-|cant|p1a: Houndstone|slp
+|-end|p1a: Iron Bundle|Quark Drive|[silent]
+|switch|p1a: Salamence|Salamence, L77, M|100/100 slp
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Girafarig|atk|1
+|move|p2a: Girafarig|Thunderbolt|p1a: Salamence
+|-damage|p1a: Salamence|71/100 slp
 |
-|-heal|p1a: Houndstone|80/100 slp|[from] item: Leftovers
 |upkeep
 |turn|12
+|
+|t:|
+|move|p2a: Girafarig|Psyshock|p1a: Salamence
+|-damage|p1a: Salamence|31/100 slp
+|-curestatus|p1a: Salamence|slp|[msg]
+|move|p1a: Salamence|Roost|p1a: Salamence
+|-heal|p1a: Salamence|81/100
+|-singleturn|p1a: Salamence|move: Roost
+|
+|upkeep
+|turn|13
 @message
 |
 |t:|
-|switch|p1a: Meloetta|Meloetta, L82, tera:Fighting|67/100
-|move|p2a: Iron Thorns|Dragon Dance|p2a: Iron Thorns
-|-boost|p2a: Iron Thorns|atk|1
-|-boost|p2a: Iron Thorns|spe|1
+|switch|p2a: Cryogonal|Cryogonal, L89|100/100
+|move|p1a: Salamence|Roost|p1a: Salamence
+|-heal|p1a: Salamence|100/100
+|-singleturn|p1a: Salamence|move: Roost
 |
-|-heal|p1a: Meloetta|73/100|[from] item: Leftovers
-|upkeep
-|turn|13
-|
-|t:|
-|move|p2a: Iron Thorns|Ice Punch|p1a: Meloetta
-|-damage|p1a: Meloetta|23/100
-|move|p1a: Meloetta|Calm Mind|p1a: Meloetta
-|-boost|p1a: Meloetta|spa|1
-|-boost|p1a: Meloetta|spd|1
-|
-|-heal|p1a: Meloetta|29/100|[from] item: Leftovers
 |upkeep
 |turn|14
-|player|p1|Renamed6|lucas|
 |
 |t:|
-|switch|p1a: Vivillon|Vivillon, L83, F|100/100
-|move|p2a: Iron Thorns|Stone Edge|p1a: Vivillon|[miss]
-|-miss|p2a: Iron Thorns|p1a: Vivillon
+|switch|p2a: Cinccino|Cinccino, L83, F|100/100
+|switch|p1a: Lucario|Lucario, L84, F|100/100
 |
 |upkeep
 |turn|15
-@message
 |
 |t:|
-|move|p2a: Iron Thorns|Wild Charge|p1a: Vivillon
-|-supereffective|p1a: Vivillon
-|-damage|p1a: Vivillon|0 fnt
-|faint|p1a: Vivillon
-|-damage|p2a: Iron Thorns|78/100|[from] Recoil
+|switch|p2a: Infernape|Infernape, L82, F|100/100
+|move|p1a: Lucario|Swords Dance|p1a: Lucario
+|-boost|p1a: Lucario|atk|2
 |
 |upkeep
-@message
-|
-|t:|
-|switch|p1a: Scrafty|Scrafty, L83, F|89/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Iron Thorns|atk|1
 |turn|16
 @message
-requesteddata
-Cinccino||LoadedDice|Technician|bulletseed,tailslap,tripleaxel,uturn||85,85,85,85,85,85|F|||83|,,,,,Grass]Iron Thorns||BoosterEnergy|QuarkDrive|dragondance,icepunch,stoneedge,wildcharge||85,85,85,85,85,85|N|||81|,,,,,Flying]Infernape||LifeOrb|IronFist|overheat,closecombat,machpunch,knockoff||85,85,85,85,85,85|F|||82|,,,,,Fighting]Girafarig||Eviolite|SapSipper|psyshock,hypervoice,thunderbolt,nastyplot||85,,85,85,85,85|M|,0,,,,||89|,,,,,Electric]Cryogonal||HeavyDutyBoots|Levitate|rapidspin,terablast,recover,icebeam||85,85,85,85,85,85|N|||89|,,,,,Electric]Breloom||LifeOrb|Technician|spore,rocktomb,bulletseed,machpunch||85,85,85,85,85,85|M|||83|,,,,,Rock
-@message
 |
 |t:|
-|-end|p2a: Iron Thorns|Quark Drive|[silent]
-|switch|p2a: Cinccino|Cinccino, L83, F|100/100
-|move|p1a: Scrafty|Drain Punch|p2a: Cinccino
-|-supereffective|p2a: Cinccino
-|-damage|p2a: Cinccino|21/100
-|-heal|p1a: Scrafty|100/100|[from] drain|[of] p2a: Cinccino
+|switch|p1a: Salamence|Salamence, L77, M|100/100
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Infernape|atk|1
+|move|p2a: Infernape|Mach Punch|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|91/100
+|-damage|p2a: Infernape|91/100|[from] item: Life Orb
 |
 |upkeep
 |turn|17
 |
 |t:|
-|switch|p1a: Raikou|Raikou, L82|57/100
-|-ability|p1a: Raikou|Pressure
-|move|p2a: Cinccino|U-turn|p1a: Raikou
-|-damage|p1a: Raikou|38/100
-|
-|t:|
-|switch|p2a: Infernape|Infernape, L82, F|53/100|[from] U-turn
+|switch|p1a: Blaziken|Blaziken, L76, M|100/100
+|move|p2a: Infernape|Knock Off|p1a: Blaziken
+|-resisted|p1a: Blaziken
+|-crit|p1a: Blaziken
+|-damage|p1a: Blaziken|66/100
+|-enditem|p1a: Blaziken|Life Orb|[from] move: Knock Off|[of] p2a: Infernape
+|-damage|p2a: Infernape|81/100|[from] item: Life Orb
 |
 |upkeep
 |turn|18
 @message
 |
 |t:|
-|move|p1a: Raikou|Volt Switch|p2a: Infernape
-|-damage|p2a: Infernape|0 fnt
-|faint|p2a: Infernape
+|move|p2a: Infernape|Mach Punch|p1a: Blaziken
+|-damage|p1a: Blaziken|44/100
+|-damage|p2a: Infernape|72/100|[from] item: Life Orb
+|move|p1a: Blaziken|Knock Off|p2a: Infernape
+|-resisted|p2a: Infernape
+|-damage|p2a: Infernape|56/100
+|-enditem|p2a: Infernape|Life Orb|[from] move: Knock Off|[of] p1a: Blaziken
 |
-|t:|
-|switch|p1a: Salamence|Salamence, L77, M|100/100|[from] Volt Switch
-|
+|-ability|p1a: Blaziken|Speed Boost|boost
+|-boost|p1a: Blaziken|spe|1
 |upkeep
-@message
-|
-|t:|
-|switch|p2a: Iron Thorns|Iron Thorns, L81|78/100
 |turn|19
 @message
 |
 |t:|
-|switch|p1a: Houndstone|Houndstone, L86, F|80/100 slp
-|move|p2a: Iron Thorns|Wild Charge|p1a: Houndstone
-|-damage|p1a: Houndstone|60/100 slp
-|-damage|p2a: Iron Thorns|73/100|[from] Recoil
+|move|p1a: Blaziken|Flare Blitz|p2a: Infernape
+|-resisted|p2a: Infernape
+|-damage|p2a: Infernape|28/100
+|-damage|p1a: Blaziken|34/100|[from] Recoil
+|move|p2a: Infernape|Knock Off|p1a: Blaziken
+|-resisted|p1a: Blaziken
+|-damage|p1a: Blaziken|26/100
 |
-|-heal|p1a: Houndstone|66/100 slp|[from] item: Leftovers
+|-ability|p1a: Blaziken|Speed Boost|boost
+|-boost|p1a: Blaziken|spe|1
 |upkeep
 |turn|20
 @message
 |
 |t:|
-|-end|p2a: Iron Thorns|Quark Drive|[silent]
-|switch|p2a: Cryogonal|Cryogonal, L89|100/100
-|-curestatus|p1a: Houndstone|slp|[msg]
-|move|p1a: Houndstone|Shadow Sneak|p2a: Cryogonal
-|-damage|p2a: Cryogonal|78/100
+|move|p1a: Blaziken|Close Combat|p2a: Infernape
+|-crit|p2a: Infernape
+|-damage|p2a: Infernape|0 fnt
+|-unboost|p1a: Blaziken|def|1
+|-unboost|p1a: Blaziken|spd|1
+|faint|p2a: Infernape
 |
-|-heal|p1a: Houndstone|72/100|[from] item: Leftovers
+|-ability|p1a: Blaziken|Speed Boost|boost
+|-boost|p1a: Blaziken|spe|1
 |upkeep
-|turn|21
-|message|The battle's RNG was reset.
 @message
 |
 |t:|
-|switch|p1a: Raikou|Raikou, L82|38/100
-|-ability|p1a: Raikou|Pressure
-|move|p2a: Cryogonal|Rapid Spin|p1a: Raikou
-|-damage|p1a: Raikou|27/100
-|-boost|p2a: Cryogonal|spe|1
-|
-|upkeep
-|turn|22
+|switch|p2a: Girafarig|Girafarig, L89, M|100/100
+|turn|21
 |
 |t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|switch|p1a: Scrafty|Scrafty, L83, F|100/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Cinccino|atk|1
+|move|p1a: Blaziken|Knock Off|p2a: Girafarig
+|-supereffective|p2a: Girafarig
+|-damage|p2a: Girafarig|60/100
+|-enditem|p2a: Girafarig|Eviolite|[from] move: Knock Off|[of] p1a: Blaziken
+|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
+|-boost|p2a: Girafarig|spa|2
+|
+|-ability|p1a: Blaziken|Speed Boost|boost
+|-boost|p1a: Blaziken|spe|1
+|upkeep
+|turn|22
+@message
+|
+|t:|
+|switch|p1a: Salamence|Salamence, L77, M|91/100
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Girafarig|atk|1
+|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
+|-boost|p2a: Girafarig|spa|2
 |
 |upkeep
 |turn|23
 @message
 |
 |t:|
-|switch|p2a: Iron Thorns|Iron Thorns, L81|73/100
-|switch|p1a: Houndstone|Houndstone, L86, F|72/100
-|
-|-heal|p1a: Houndstone|79/100|[from] item: Leftovers
-|upkeep
-|turn|24
-@message
-|
-|t:|
-|move|p1a: Houndstone|Will-O-Wisp|p2a: Iron Thorns|[miss]
-|-miss|p1a: Houndstone|p2a: Iron Thorns
-|move|p2a: Iron Thorns|Ice Punch|p1a: Houndstone
-|-damage|p1a: Houndstone|68/100
-|
-|-heal|p1a: Houndstone|74/100|[from] item: Leftovers
-|upkeep
-|turn|25
-|
-|t:|
-|switch|p1a: Raikou|Raikou, L82|27/100
-|-ability|p1a: Raikou|Pressure
-|move|p2a: Iron Thorns|Stone Edge|p1a: Raikou|[miss]
-|-miss|p2a: Iron Thorns|p1a: Raikou
-|
-|upkeep
-|turn|26
-|
-|t:|
-|move|p1a: Raikou|Scald|p2a: Iron Thorns
-|-supereffective|p2a: Iron Thorns
-|-crit|p2a: Iron Thorns
-|-damage|p2a: Iron Thorns|0 fnt
-|faint|p2a: Iron Thorns
-|-end|p2a: Iron Thorns|Quark Drive|[silent]
-|
-|upkeep
-@message
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|turn|27
-|
-|t:|
-|switch|p2a: Girafarig|Girafarig, L89, M|86/100
-|switch|p1a: Scrafty|Scrafty, L83, F|100/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Girafarig|atk|1
-|
-|upkeep
-|turn|28
-@message
-|
-|t:|
-|switch|p2a: Cryogonal|Cryogonal, L89|78/100
-|move|p1a: Scrafty|Drain Punch|p2a: Cryogonal
-|-supereffective|p2a: Cryogonal
-|-damage|p2a: Cryogonal|8/100
-|
-|upkeep
-|turn|29
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|switch|p1a: Meloetta|Meloetta, L82, tera:Fighting|29/100
-|
-|-heal|p1a: Meloetta|35/100|[from] item: Leftovers
-|upkeep
-|turn|30
-|
-|t:|
-|switch|p2a: Cryogonal|Cryogonal, L89|8/100
-|move|p1a: Meloetta|Psyshock|p2a: Cryogonal
-|-damage|p2a: Cryogonal|0 fnt
-|faint|p2a: Cryogonal
-|
-|-heal|p1a: Meloetta|41/100|[from] item: Leftovers
-|upkeep
-@message
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|turn|31
-@message
-|
-|t:|
-|switch|p1a: Scrafty|Scrafty, L83, F|100/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Cinccino|atk|1
-|move|p2a: Cinccino|Triple Axel|p1a: Scrafty
-|-damage|p1a: Scrafty|96/100
-|-damage|p1a: Scrafty|86/100
-|-damage|p1a: Scrafty|73/100
-|-hitcount|p1a: Scrafty|3
-|
-|-heal|p1a: Scrafty|79/100|[from] item: Leftovers
-|upkeep
-|turn|32
-|
-|t:|
-|switch|p1a: Salamence|Salamence, L77, M|100/100
-|-ability|p1a: Salamence|Intimidate|boost
-|-unboost|p2a: Cinccino|atk|1
-|move|p2a: Cinccino|U-turn|p1a: Salamence
-|-resisted|p1a: Salamence
-|-damage|p1a: Salamence|96/100
-|
-|t:|
-|switch|p2a: Girafarig|Girafarig, L89, M|86/100|[from] U-turn
-|
-|upkeep
-|turn|33
-@message
-|
-|t:|
-|move|p2a: Girafarig|Thunderbolt|p1a: Salamence
-|-damage|p1a: Salamence|66/100
-|move|p1a: Salamence|Dragon Dance|p1a: Salamence
-|-boost|p1a: Salamence|atk|1
-|-boost|p1a: Salamence|spe|1
-|
-|upkeep
-|turn|34
-|
-|t:|
+|switch|p2a: Cinccino|Cinccino, L83, F|100/100
 |move|p1a: Salamence|Roost|p1a: Salamence
 |-heal|p1a: Salamence|100/100
 |-singleturn|p1a: Salamence|move: Roost
-|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
-|-boost|p2a: Girafarig|spa|2
 |
 |upkeep
-|turn|35
-@message
+|turn|24
 |
 |t:|
-|move|p1a: Salamence|Dual Wingbeat|p2a: Girafarig
-|-damage|p2a: Girafarig|65/100
-|-damage|p2a: Girafarig|45/100
-|-hitcount|p2a: Girafarig|2
-|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
-|-boost|p2a: Girafarig|spa|2
-|
-|upkeep
-|turn|36
-@message
-|
-|t:|
-|move|p1a: Salamence|Roost||[still]
-|-fail|p1a: Salamence|heal
-|move|p2a: Girafarig|Psyshock|p1a: Salamence
+|move|p2a: Cinccino|Triple Axel|p1a: Salamence
+|-supereffective|p1a: Salamence
+|-crit|p1a: Salamence
+|-damage|p1a: Salamence|46/100
+|-supereffective|p1a: Salamence
 |-damage|p1a: Salamence|0 fnt
 |faint|p1a: Salamence
+|-hitcount|p1: Salamence|2
 |
 |upkeep
 |
 |t:|
-|switch|p1a: Raikou|Raikou, L82|27/100
-|-ability|p1a: Raikou|Pressure
-|turn|37
-@message
-|
-|t:|
-|switch|p1a: Houndstone|Houndstone, L86, F|74/100
-|move|p2a: Girafarig|Thunderbolt|p1a: Houndstone
-|-damage|p1a: Houndstone|7/100
-|
-|-heal|p1a: Houndstone|13/100|[from] item: Leftovers
-|upkeep
-|turn|38
-|
-|t:|
-|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
-|-boost|p2a: Girafarig|spa|2
-|move|p1a: Houndstone|Body Press|p2a: Girafarig
-|-damage|p2a: Girafarig|28/100
-|
-|-heal|p1a: Houndstone|19/100|[from] item: Leftovers
-|upkeep
-|turn|39
-@message
-|
-|t:|
-|switch|p1a: Raikou|Raikou, L82|27/100
-|-ability|p1a: Raikou|Pressure
-|move|p2a: Girafarig|Psyshock|p1a: Raikou
-|-damage|p1a: Raikou|0 fnt
-|faint|p1a: Raikou
-|
-|upkeep
-|
-|t:|
-|switch|p1a: Scrafty|Scrafty, L83, F|79/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Girafarig|atk|1
-|turn|40
-@message
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|switch|p1a: Houndstone|Houndstone, L86, F|19/100
-|
-|-heal|p1a: Houndstone|25/100|[from] item: Leftovers
-|upkeep
-|turn|41
-|
-|t:|
-|move|p2a: Cinccino|U-turn|p1a: Houndstone
-|-resisted|p1a: Houndstone
-|-crit|p1a: Houndstone
-|-damage|p1a: Houndstone|19/100
-|
-|t:|
-|switch|p2a: Girafarig|Girafarig, L89, M|28/100|[from] U-turn
-|move|p1a: Houndstone|Body Press|p2a: Girafarig
-|-damage|p2a: Girafarig|10/100
-|
-|-heal|p1a: Houndstone|25/100|[from] item: Leftovers
-|upkeep
-|turn|42
-@message
-|
-|t:|
-|move|p2a: Girafarig|Nasty Plot|p2a: Girafarig
-|-boost|p2a: Girafarig|spa|2
-|move|p1a: Houndstone|Will-O-Wisp|p2a: Girafarig
-|-status|p2a: Girafarig|brn
-|
-|-heal|p1a: Houndstone|31/100|[from] item: Leftovers
-|-damage|p2a: Girafarig|4/100 brn|[from] brn
-|upkeep
-|turn|43
-@message
-|
-|t:|
-|switch|p2a: Cinccino|Cinccino, L83, F|21/100
-|move|p1a: Houndstone|Body Press|p2a: Cinccino
-|-supereffective|p2a: Cinccino
-|-damage|p2a: Cinccino|0 fnt
-|faint|p2a: Cinccino
-|
-|-heal|p1a: Houndstone|37/100|[from] item: Leftovers
-|upkeep
-|
-|t:|
-|switch|p2a: Girafarig|Girafarig, L89, M|4/100 brn
-|turn|44
-|
-|t:|
-|switch|p1a: Scrafty|Scrafty, L83, F|79/100
-|-ability|p1a: Scrafty|Intimidate|boost
-|-unboost|p2a: Girafarig|atk|1
-|move|p2a: Girafarig|Thunderbolt|p1a: Scrafty
-|-damage|p1a: Scrafty|57/100
-|
-|-heal|p1a: Scrafty|63/100|[from] item: Leftovers
-|-damage|p2a: Girafarig|0 fnt|[from] brn
-|faint|p2a: Girafarig
-|
-|win|Renamed6
+|switch|p1a: Iron Bundle|Iron Bundle, L78|100/100
+|turn|25

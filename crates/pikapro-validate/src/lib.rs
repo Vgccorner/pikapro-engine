@@ -7,8 +7,9 @@
 //!
 //! | pikapro preset | validates as |
 //! |---|---|
-//! | `championsvgc` | `gen9championsvgc2026regmc` ([Gen 9 Champions] VGC 2026 Reg M-C) |
-//! | `championsbss` | `gen9championsbssregmc` ([Gen 9 Champions] BSS Reg M-C) |
+//! | `championsvgc` | the current regulation's VGC format (`pikapro::Regulation::CURRENT`) |
+//! | `championsbss` | the current regulation's BSS format |
+//! | a Champions regulation's format (`Format::for_regulation`) | that regulation's (`ValidationFormat::for_regulation`: Reg M-C bans twelve items; a best-of-3 validates as its VGC format) |
 //! | `gen9vgc` | `gen9vgc2025regi` ([Gen 9] VGC 2025 Reg I) |
 //! | `gen9singles`, `gen9doubles` | `gen9anythinggoes@@@Species Clause` ([Gen 9] Anything Goes with Species Clause: Smogon's legality floor, no tier bans) |
 //!
@@ -205,6 +206,12 @@ impl Validator {
     fn team_problems(&self, team: &Team, info: &[SetInfo]) -> (Vec<Problem>, Vec<set::SetResult>) {
         let f = &self.format;
         let mut problems = Vec::new();
+        // A ban this validator can't check: no team is known legal.
+        for rule in f.rules {
+            if let rules::Target::Unported(ban) = rule.target {
+                problems.push(Problem { set: None, kind: ProblemKind::UnportedBan(ban) });
+            }
+        }
         let len = team.sets.len();
         if len < f.min_team_size as usize {
             problems.push(Problem { set: None, kind: ProblemKind::TeamTooSmall { min: f.min_team_size, len } });
@@ -398,7 +405,7 @@ pub fn validate_preset(format: &Format, team: &Team, info: &[SetInfo]) -> Result
     if let Some(e) = unknown_id_error(format, team) {
         return Err(Invalid::Structure(e));
     }
-    let played = match ValidationFormat::for_preset(format.id) {
+    let played = match ValidationFormat::for_format(format) {
         Some(v) => {
             let checked = Validator::new(v).check(team, info);
             if !checked.problems.is_empty() {
@@ -431,7 +438,7 @@ pub struct PresetCheck {
 /// [`validate_preset`] with the problems as Showdown's messages, and the
 /// names to play the sets by.
 pub fn check_preset(format: &Format, team: &Team, info: &[SetInfo]) -> PresetCheck {
-    let (mut messages, names, played) = match ValidationFormat::for_preset(format.id) {
+    let (mut messages, names, played) = match ValidationFormat::for_format(format) {
         // An ID outside the preset's dex: only the engine's error (below),
         // and the sets' nicknames as names.
         _ if unknown_id_error(format, team).is_some() => {

@@ -1,0 +1,349 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsbss
+seed f34e 8376 b4ad a7cf
+genders drawn
+validate gen9championsbssregmd
+team p1
+Big Tony's Pal (Aegislash-Blade) (F) @ Leftovers
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Swords Dance
+- Poltergeist
+- King's Shield
+
+Sparky (Musharna) (F) @ Rocky Helmet
+Ability: Synchronize
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Moonblast
+- Psychic
+- Moonlight
+- Thunder Wave
+
+Scrafty (F) @ Scraftinite
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Knock Off
+- Iron Head
+- Drain Punch
+- Dragon Dance
+
+Lycanroc-Dusk (F) @ Life Orb
+Ability: Tough Claws
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Accelerock
+- Swords Dance
+- Stone Edge
+
+Sir Hops-a-Lot (Azumarill) (F) @ Sitrus Berry
+Ability: Huge Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Liquidation
+- Aqua Jet
+- Belly Drum
+- Play Rough
+
+Farfetch’d (M) @ Leek
+Ability: Defiant
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Knock Off
+- Close Combat
+- Brave Bird
+end
+team p2
+Zoë (Ariados) (F) @ Leftovers
+Ability: Swarm
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- First Impression
+- Poison Jab
+- Knock Off
+- Sticky Web
+
+Nibbles (Reuniclus) (M) @ Life Orb
+Ability: Magic Guard
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Focus Blast
+- Psychic
+- Recover
+- Calm Mind
+
+X (Armarouge) (M) @ Choice Scarf
+Ability: Flash Fire
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Armor Cannon
+- Energy Ball
+- Focus Blast
+- Psyshock
+
+Chesnaught-Mega (M) @ Chesnaughtite
+Ability: Bulletproof
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Wood Hammer
+- Synthesis
+- Iron Defense
+- Body Press
+
+Sir Hops-a-Lot (Clefable-Mega) (F) @ Clefablite
+Ability: Magic Guard
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Fire Blast
+- Stealth Rock
+- Moonlight
+- Moonblast
+
+Altaria-Mega (M) @ Altarianite
+Ability: Pixilate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Earthquake
+- Dragon Dance
+- Double-Edge
+- Roost
+end
+choice p1 team 154
+choice p2 team 562
+choice p1 switch 2
+choice p2 switch 3
+choice p1 default
+choice p2 move 1
+choice p1 move 4
+choice p2 move 4
+choice p2 switch Sir Hops-a-Lot
+choice p1 move 3
+choice p2 move 2
+choice p1 move 4
+choice p2 move 3
+choice p2 switch 2
+choice p1 switch 2
+choice p2 move 3 mega
+choice p1 switch 2
+choice p2 move 4
+choice p1 move aquajet
+choice p2 move 4
+choice p1 move 4
+choice p2 move 2
+expect |t:|
+expect |gametype|singles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Aegislash, L50, F|
+expect |poke|p1|Musharna, L50, F|
+expect |poke|p1|Scrafty, L50, F|
+expect |poke|p1|Lycanroc-Dusk, L50, F|
+expect |poke|p1|Azumarill, L50, F|
+expect |poke|p1|Farfetch’d, L50, M|
+expect |poke|p2|Ariados, L50, F|
+expect |poke|p2|Reuniclus, L50, M|
+expect |poke|p2|Armarouge, L50, M, shiny|
+expect |poke|p2|Chesnaught, L50, M|
+expect |poke|p2|Clefable, L50, F|
+expect |poke|p2|Altaria, L50, M|
+expect |teampreview|3
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|137/137
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|202/202
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Sir Hops-a-Lot|Azumarill, L50, F|177/177
+expect |switch|p1a: Sir Hops-a-Lot|Azumarill, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Nibbles|Reuniclus, L50, M|217/217
+expect |switch|p2a: Nibbles|Reuniclus, L50, M|100/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1a: Sir Hops-a-Lot|Liquidation|p2a: Nibbles
+expect |rng|100|13
+expect |rng|24|19
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Nibbles|88/217
+expect |-damage|p2a: Nibbles|40/100
+expect |rng|100|23
+expect |move|p2a: Nibbles|Focus Blast|p1a: Sir Hops-a-Lot
+expect |rng|100|18
+expect |rng|24|12
+expect |rng|16|11
+expect |-resisted|p1a: Sir Hops-a-Lot|1
+expect |split|p1
+expect |-damage|p1a: Sir Hops-a-Lot|117/177
+expect |-damage|p1a: Sir Hops-a-Lot|66/100
+expect |rng|100|88
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1a: Sir Hops-a-Lot|Play Rough|p2a: Nibbles
+expect |rng|100|47
+expect |rng|24|3
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Nibbles|0 fnt
+expect |-damage|p2a: Nibbles|0 fnt
+expect |rng|100|48
+expect |faint|p2a: Nibbles
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|202/202
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|100/100
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Sir Hops-a-Lot|Belly Drum|p1a: Sir Hops-a-Lot
+expect |split|p1
+expect |-damage|p1a: Sir Hops-a-Lot|29/177
+expect |-damage|p1a: Sir Hops-a-Lot|16/100
+expect |-setboost|p1a: Sir Hops-a-Lot|atk|6|[from] move: Belly Drum
+expect |-enditem|p1a: Sir Hops-a-Lot|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Sir Hops-a-Lot|73/177|[from] item: Sitrus Berry
+expect |-heal|p1a: Sir Hops-a-Lot|41/100|[from] item: Sitrus Berry
+expect |move|p2a: Sir Hops-a-Lot|Stealth Rock|p1a: Sir Hops-a-Lot
+expect |-sidestart|p1: p1|move: Stealth Rock
+expect |
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Sir Hops-a-Lot|Play Rough|p2a: Sir Hops-a-Lot
+expect |rng|100|81
+expect |rng|24|22
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|0 fnt
+expect |-damage|p2a: Sir Hops-a-Lot|0 fnt
+expect |rng|100|40
+expect |faint|p2a: Sir Hops-a-Lot
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Altaria|Altaria, L50, M|152/152
+expect |switch|p2a: Altaria|Altaria, L50, M|100/100
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|137/137
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|100/100
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|129/137|[from] Stealth Rock
+expect |-damage|p1a: Big Tony's Pal|94/100|[from] Stealth Rock
+expect |detailschange|p2a: Altaria|Altaria-Mega, L50, M
+expect |-mega|p2a: Altaria|Altaria|Altarianite
+expect |move|p2a: Altaria|Double-Edge|p1a: Big Tony's Pal
+expect |rng|100|72
+expect |rng|24|17
+expect |rng|16|9
+expect |-resisted|p1a: Big Tony's Pal|1
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|81/137
+expect |-damage|p1a: Big Tony's Pal|59/100
+expect |split|p2
+expect |-damage|p2a: Altaria|136/152|[from] Recoil
+expect |-damage|p2a: Altaria|89/100|[from] Recoil
+expect |
+expect |split|p1
+expect |-heal|p1a: Big Tony's Pal|89/137|[from] item: Leftovers
+expect |-heal|p1a: Big Tony's Pal|64/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Sir Hops-a-Lot|Azumarill, L50, F|73/177
+expect |switch|p1a: Sir Hops-a-Lot|Azumarill, L50, F|41/100
+expect |split|p1
+expect |-damage|p1a: Sir Hops-a-Lot|51/177|[from] Stealth Rock
+expect |-damage|p1a: Sir Hops-a-Lot|28/100|[from] Stealth Rock
+expect |move|p2a: Altaria|Roost|p2a: Altaria
+expect |split|p2
+expect |-heal|p2a: Altaria|152/152
+expect |-heal|p2a: Altaria|100/100
+expect |-singleturn|p2a: Altaria|move: Roost
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p1a: Sir Hops-a-Lot|Aqua Jet|p2a: Altaria
+expect |rng|100|29
+expect |rng|24|10
+expect |rng|16|11
+expect |-resisted|p2a: Altaria|1
+expect |split|p2
+expect |-damage|p2a: Altaria|131/152
+expect |-damage|p2a: Altaria|86/100
+expect |move|p2a: Altaria|Roost|p2a: Altaria
+expect |split|p2
+expect |-heal|p2a: Altaria|152/152
+expect |-heal|p2a: Altaria|100/100
+expect |-singleturn|p2a: Altaria|move: Roost
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p2a: Altaria|Dragon Dance|p2a: Altaria
+expect |-boost|p2a: Altaria|atk|1
+expect |-boost|p2a: Altaria|spe|1
+expect |move|p1a: Sir Hops-a-Lot|Play Rough|p2a: Altaria
+expect |rng|100|39
+expect |rng|24|7
+expect |rng|16|14
+expect |-supereffective|p2a: Altaria|1
+expect |split|p2
+expect |-damage|p2a: Altaria|0 fnt
+expect |-damage|p2a: Altaria|0 fnt
+expect |rng|100|30
+expect |faint|p2a: Altaria
+expect |
+expect |win|p1

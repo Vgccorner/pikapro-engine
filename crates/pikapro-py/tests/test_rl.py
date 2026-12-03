@@ -469,6 +469,31 @@ def test_config_round_trips_into_the_constructor():
     assert env.config["opponent"] == "external"
 
 
+def test_a_regulation_round_trips_through_config_and_replay():
+    """An environment in a Champions regulation other than the current one
+    keeps it: `format` and `config["format"]` are its Showdown id, so
+    `VecEnv(**env.config)` is in it, `replay(env.format, record)` plays
+    under its header and `BattleView.from_env` reads its views."""
+    mc = "gen9championsvgc2026regmc"
+    for fmt, expected, tier in (
+        (mc, mc, "[Gen 9 Champions] VGC 2026 Reg M-C"),
+        ("gen9championsvgc2026regmd", "championsvgc", "[Gen 9 Champions] VGC 2026 Reg M-D"),
+        ("gen9championsbssregmc", "gen9championsbssregmc", "[Gen 9 Champions] BSS Reg M-C"),
+    ):
+        env = rl.VecEnv(fmt, n=2, seed=SEED, threads=1, record=True)
+        assert env.format == env.config["format"] == expected
+        again = rl.VecEnv(**env.config)
+        assert again.format == expected and again.config == env.config
+        out = env.reset(seed=SEED)
+        rng = np.random.default_rng(1)
+        for _ in range(3):
+            out = env.step(env.sample_actions(rng))
+        assert rl.BattleView.from_env(env, 0).format == expected
+        b = rl.replay(env.format, env.record(0))
+        assert b.format == expected
+        assert f"|tier|{tier}" in b.log(), fmt
+
+
 def test_one_sided_open_sheets():
     """`ots_view="player0"`: player 1 sees the game with closed sheets,
     player 0 with open ones (the Rust test `one_sided_open_sheets` steps

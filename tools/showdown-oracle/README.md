@@ -47,8 +47,8 @@ stderr starts with `oracle: Showdown threw:` and the exit status is 4.
 
 The Showdown version is pinned exactly in `package.json` because conformance
 fixtures depend on it: a GitHub master commit
-(`5b88c476113d51a939bddbcd00b5cd182a5d8058`, 2026-11-18), since Champions
-Reg M-C isn't in an npm release. A git dependency ships TypeScript only, so
+(`fa76963dc18f29769c412915476caec2864aff5a`, 2026-12-02), since Champions
+Reg M-D isn't in an npm release. A git dependency ships TypeScript only, so
 `postinstall` runs Showdown's `build` to produce `dist/`; Showdown master
 needs Node 22.18 or newer. Upgrading is a deliberate change: bump the commit
 (the lockfile's `resolved` must stay `git+https`),

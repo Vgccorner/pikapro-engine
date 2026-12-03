@@ -6,8 +6,8 @@ through both simulators and the output has to match, down to each random
 draw.
 
 Showdown is pinned to master commit
-`5b88c476113d51a939bddbcd00b5cd182a5d8058` (2026-11-18), since Champions
-Reg M-C exists only on master. [SHOWDOWN_REPIN.md](SHOWDOWN_REPIN.md) says
+`fa76963dc18f29769c412915476caec2864aff5a` (2026-12-02), since Champions
+Reg M-D exists only on master. [SHOWDOWN_REPIN.md](SHOWDOWN_REPIN.md) says
 how the pin is moved.
 
 ## How it works
@@ -28,10 +28,11 @@ how the pin is moved.
 No divergence from Showdown is known in the eight formats. In one case
 Showdown itself throws or corrupts a team ([below](#where-showdown-throws)).
 
-- At the current pin, 53,560 battles across the eight formats (seeds
-  73,700,000 to 73,999,999): 4,000 per format with the fuzzer's teams,
-  12,360 with targeted mechanics, 6,000 mirrors and 3,200 with legal
-  teams, all matching Showdown draw for draw.
+- At the current pin, 35,760 battles across the eight formats and Reg
+  M-C's own formats (seeds 75,000,000 to 75,830,149): 3,000 per format
+  with the fuzzer's teams, 1,260 in Reg M-C (460 of them with legal
+  teams), 5,900 with targeted mechanics, 2,400 mirrors, 1,600 with legal
+  teams and 600 with choice probes, all matching Showdown draw for draw.
 - Broad differential coverage comprises about 128,000 battles with mirror
   teams, forced mechanics and debug assertions.
 - `gen9ou` coverage comprises about 70,000 battles: 51,500 between teams
@@ -49,8 +50,8 @@ Showdown itself throws or corrupts a team ([below](#where-showdown-throws)).
   battle-stream scripts whose players bring seeds instead of teams
   ([below](#random-battle-teams)). The generator itself matches
   Showdown's on 470,000 seeds per format, Gen 5 and sodium.
-- The fuzzer covers 685 moves in the Gen 9 formats and 515 in Champions,
-  316 abilities and 334 items, with Tera and Mega Evolution.
+- The fuzzer covers 685 moves in the Gen 9 formats and 525 in Champions,
+  317 abilities and 338 items, with Tera and Mega Evolution.
 - `cargo test` replays over 1,300 battle fixtures, over 140 view fixtures,
   47 channel fixtures and over 90 battle-stream transcripts, without
   needing Node.

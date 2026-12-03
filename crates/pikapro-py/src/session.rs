@@ -61,8 +61,13 @@ impl PyChannelSession {
             );
         let mut s = ChannelSession::new(format_id, options).map_err(err)?;
         if let Some(series) = series {
-            if series.format != s.format().id {
-                return Err(err(format!("a {} series, not {}", series.format, s.format().id)));
+            // The same format and Champions regulation.
+            if !series.format.same_rules(s.format()) {
+                return Err(err(format!(
+                    "a {} series, not {}",
+                    crate::game::describe(&series.format),
+                    crate::game::describe(s.format())
+                )));
             }
             s.set_series(series.s.clone()).map_err(err)?;
         }
@@ -123,7 +128,12 @@ impl PyChannelSession {
 
     #[getter]
     fn format(&self) -> &'static str {
-        self.s.format().id
+        self.s.format().lookup_id()
+    }
+
+    #[getter]
+    fn regulation(&self) -> Option<&'static str> {
+        self.s.format().regulation.map(|r| r.name())
     }
 
     #[getter]
@@ -205,7 +215,7 @@ impl PyChannelSession {
     fn __repr__(&self) -> String {
         format!(
             "ChannelSession({:?}, side={:?}, turn={}, request={:?}, needs_action={})",
-            self.s.format().id,
+            self.s.format().lookup_id(),
             self.s.side().map(pikapro_protocol::side_id),
             self.s.tracker().turn,
             self.s.request_kind().name(),
@@ -219,8 +229,9 @@ impl PyChannelSession {
 #[pyclass(module = "pikapro._pikapro", name = "_ChannelSeries", skip_from_py_object)]
 pub(crate) struct PyChannelSeries {
     s: Series,
-    /// The pikapro format its games are read as.
-    format: &'static str,
+    /// The pikapro format its games are read as (its Champions regulation
+    /// included).
+    format: pikapro::Format,
 }
 
 /// A series' end as the server gave it: `winner` (`"p1"`, `"p2"`) or a tie.
@@ -252,7 +263,7 @@ impl PyChannelSeries {
         let f = showdown_format(format_id).ok_or_else(|| unsupported(format_id))?;
         let best_of = best_of.unwrap_or(f.best_of.unwrap_or(3));
         check_best_of(best_of).map_err(err)?;
-        Ok(PyChannelSeries { s: Series::new(best_of), format: f.format.id })
+        Ok(PyChannelSeries { s: Series::new(best_of), format: f.format })
     }
 
     #[getter]
@@ -292,7 +303,12 @@ impl PyChannelSeries {
 
     #[getter]
     fn format(&self) -> &'static str {
-        self.format
+        self.format.lookup_id()
+    }
+
+    #[getter]
+    fn regulation(&self) -> Option<&'static str> {
+        self.format.regulation.map(|r| r.name())
     }
 
     /// Records a game's session: its winner (or `winner`/`tie` when the
@@ -361,18 +377,35 @@ impl PyChannelSeries {
 /// `ChannelSession` can't read it.
 #[pyfunction]
 fn _showdown_preset(format_id: &str) -> Option<&'static str> {
-    showdown_format(format_id).map(|f| f.format.id)
+    showdown_format(format_id).map(|f| f.format.lookup_id())
 }
 
 /// The error for a Showdown format `ChannelSession` can't read, naming
 /// the ones it can (`pikapro_protocol::channel::showdown_format`).
 fn unsupported(format_id: &str) -> PyErr {
+    use pikapro::{Regulation, RegulationFormatKind};
+    if let Some(message) = pikapro_protocol::channel::unsupported_format(format_id) {
+        return err(message);
+    }
+    // Every Champions regulation's ids (pikapro.regulations()).
+    let regulations: Vec<String> = Regulation::ALL
+        .iter()
+        .map(|r| {
+            format!(
+                "{}, {} (bo3), {}",
+                r.showdown_id(RegulationFormatKind::Vgc),
+                r.showdown_id(RegulationFormatKind::VgcBestOf3),
+                r.showdown_id(RegulationFormatKind::Bss)
+            )
+        })
+        .collect();
     err(format!(
-        "unsupported Showdown format {format_id:?}: ChannelSession reads gen9championsvgc2026regmc and regmb \
-         (and their bo3 series), championsvgc, gen9championsbssregmc and regmb, championsbss, \
+        "unsupported Showdown format {format_id:?}: ChannelSession reads the Champions regulations' formats \
+         ({}), championsvgc, championsbss, \
          gen9vgc20* (and bo3), gen9ou, gen9singles, gen9doubles, gen9vgc, \
          gen9randombattle (and unrated, blitz), gen9randomdoublesbattle (as the random-battle presets), and the gen9 custom games \
-         with !Team Preview (or Picked Team Size = 4 in doubles)"
+         with !Team Preview (or Picked Team Size = 4 in doubles)",
+        regulations.join("; ")
     ))
 }
 

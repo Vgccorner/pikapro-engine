@@ -4,7 +4,7 @@
 //! mechanics family and every rule toggle. Mechanics code branches on these
 //! fields, never on a format *name*. New formats are new values, not new code.
 
-use pikapro_data::Dex;
+use pikapro_data::{Dex, Regulation, RegulationFormatKind};
 
 /// Number of active Pokémon per side.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -259,6 +259,14 @@ pub struct Format {
     /// ([`gen9_random_battle`](Format::gen9_random_battle)); the battle
     /// itself is unaffected.
     pub random_teams: bool,
+    /// The Pokémon Champions regulation whose teams the format allows
+    /// (`None` outside Champions). Regulations share the Champions dex and
+    /// mechanics, so a Champions format's [`id`](Format::id) is its
+    /// family's (`championsvgc`, `championsbss`) whatever the regulation;
+    /// the regulation gives the Showdown format (the battle header, the
+    /// team validator). [`Format::champions_vgc`] and
+    /// [`Format::champions_bss`] have the current one.
+    pub regulation: Option<Regulation>,
 }
 
 impl Format {
@@ -284,6 +292,7 @@ impl Format {
             sleep_clause_mod: false,
             illusion_level_mod: false,
             random_teams: false,
+            regulation: None,
         }
     }
 
@@ -363,9 +372,11 @@ impl Format {
         Format { id: "gen9randomdoublesbattle", game_type: GameType::Doubles, ..Format::gen9_random_battle() }
     }
 
-    /// Pokémon Champions ranked doubles (Regulation M-*, Champions Flat
-    /// Rules): doubles, bring exactly 6 pick 4, every Pokémon at level 50,
-    /// Stat Points, species and item clause, Mega Evolution.
+    /// Pokémon Champions ranked doubles in the current regulation
+    /// ([`Regulation::CURRENT`]: Showdown's `[Gen 9 Champions] VGC 2026
+    /// Reg …`, the Champions mod's Flat Rules): doubles, bring exactly 6 pick 4, every
+    /// Pokémon at level 50, Stat Points, species and item clause, Mega
+    /// Evolution.
     pub const fn champions_vgc() -> Format {
         Format {
             id: "championsvgc",
@@ -377,12 +388,14 @@ impl Format {
             gimmicks: Gimmicks::NONE.with(Gimmick::MegaEvolve),
             obtainable_abilities: true,
             cartridge_overflow: true,
+            regulation: Some(Regulation::CURRENT),
             ..Format::gen9_vgc()
         }
     }
 
-    /// Pokémon Champions Battle Spot Singles (Showdown's `[Gen 9 Champions]
-    /// BSS Reg M-C`: the Champions mod's Flat Rules and VGC Timer):
+    /// Pokémon Champions Battle Stadium Singles in the current regulation
+    /// ([`Regulation::CURRENT`]: Showdown's `[Gen 9 Champions] BSS Reg …`,
+    /// the Champions mod's Flat Rules and VGC Timer):
     /// singles, bring exactly 6 pick 3 (`Picked Team Size = Auto`, 3 in
     /// singles), every Pokémon at level 50, Stat Points, species and item
     /// clause, Mega Evolution. Unlike `championsvgc`, no Open Team Sheets.
@@ -392,6 +405,64 @@ impl Format {
             game_type: GameType::Singles,
             team_preview: TeamPreview::Pick(3),
             ..Format::champions_vgc()
+        }
+    }
+
+    /// Pokémon Champions doubles in `regulation`: [`Format::champions_vgc`]
+    /// (id `championsvgc`) whose teams are that regulation's. Regulations
+    /// differ only in the teams they allow (validation, `pikapro-validate`);
+    /// the battle is the Champions dex's.
+    pub const fn champions_vgc_reg(regulation: Regulation) -> Format {
+        Format { regulation: Some(regulation), ..Format::champions_vgc() }
+    }
+
+    /// Pokémon Champions Battle Stadium Singles in `regulation`
+    /// ([`Format::champions_bss`], id `championsbss`, with that
+    /// regulation's teams).
+    pub const fn champions_bss_reg(regulation: Regulation) -> Format {
+        Format { regulation: Some(regulation), ..Format::champions_bss() }
+    }
+
+    /// A Champions regulation's format: [`Format::champions_vgc_reg`] for
+    /// its VGC format, [`Format::champions_bss_reg`] for its BSS one.
+    /// `None` for its best-of-3 format: the engine plays one game, and a
+    /// best-of-3's games are its VGC format's (`pikapro-protocol`'s
+    /// channel reader reads the series).
+    pub const fn for_regulation(regulation: Regulation, kind: RegulationFormatKind) -> Option<Format> {
+        match kind {
+            RegulationFormatKind::Vgc => Some(Format::champions_vgc_reg(regulation)),
+            RegulationFormatKind::Bss => Some(Format::champions_bss_reg(regulation)),
+            // VgcBestOf3.
+            _ => None,
+        }
+    }
+
+    /// The Champions regulation and Showdown format a Champions format
+    /// plays ([`Format::for_regulation`] inverted): its regulation's VGC
+    /// format in doubles, BSS format in singles; `None` outside Champions.
+    /// The Showdown id is `regulation.showdown_id(kind)`
+    /// (`gen9championsvgc2026regmd`).
+    pub const fn regulation_format(&self) -> Option<(Regulation, RegulationFormatKind)> {
+        let Some(r) = self.regulation else { return None };
+        Some((
+            r,
+            match self.game_type {
+                GameType::Doubles => RegulationFormatKind::Vgc,
+                GameType::Singles => RegulationFormatKind::Bss,
+            },
+        ))
+    }
+
+    /// An id [`Format::by_id`] reads back as the same format and
+    /// regulation: `championsvgc` in the current regulation,
+    /// `gen9championsvgc2026regmc` in Reg M-C (a regulation's Showdown id
+    /// when it isn't [`Regulation::CURRENT`]), otherwise
+    /// [`id`](Format::id). Use it for file names and saved configurations:
+    /// `id` doesn't carry the regulation.
+    pub fn lookup_id(&self) -> &'static str {
+        match self.regulation_format() {
+            Some((r, kind)) if r != Regulation::CURRENT => r.showdown_id(kind),
+            _ => self.id,
         }
     }
 
@@ -413,10 +484,19 @@ impl Format {
 
     /// The preset with this id (`gen9singles`, `gen9doubles`, `gen9vgc`,
     /// `gen9ou`, `gen9randombattle`, `gen9randomdoublesbattle`, `championsvgc`,
-    /// `championsbss`), compared as Showdown compares ids
-    /// (case and punctuation ignored).
+    /// `championsbss`), or a Champions regulation's VGC or BSS format by its
+    /// Showdown id (`gen9championsvgc2026regmc`, `gen9championsbssregmd`,
+    /// ...: [`Format::for_regulation`], whose id is `championsvgc` or
+    /// `championsbss`), compared as Showdown compares ids (case and
+    /// punctuation ignored). A best-of-3 id is `None`: it names a series,
+    /// not a battle format. Reg M-B, which Showdown plays on its frozen
+    /// `championsregmb` mod, isn't a regulation here.
     pub fn by_id(id: &str) -> Option<Format> {
-        Format::presets().iter().find(|f| pikapro_data::id_eq(f.id, id)).cloned()
+        if let Some(f) = Format::presets().iter().find(|f| pikapro_data::id_eq(f.id, id)) {
+            return Some(f.clone());
+        }
+        let (regulation, kind) = Regulation::from_showdown_id(id)?;
+        Format::for_regulation(regulation, kind)
     }
 
     /// Whether `other` has the same rules: every field equal (the `dex`
@@ -445,6 +525,7 @@ impl Format {
             sleep_clause_mod,
             illusion_level_mod,
             random_teams,
+            regulation,
         } = self;
         *id == other.id
             && core::ptr::eq(*dex, other.dex)
@@ -464,6 +545,7 @@ impl Format {
             && *sleep_clause_mod == other.sleep_clause_mod
             && *illusion_level_mod == other.illusion_level_mod
             && *random_teams == other.random_teams
+            && *regulation == other.regulation
     }
 
     /// Active Pokémon per side: 1 or 2.
@@ -516,5 +598,23 @@ mod tests {
         );
         let doubles = Format::by_id("[Gen 9] Random Doubles Battle").expect("gen9randomdoublesbattle");
         assert_eq!(doubles.game_type, GameType::Doubles);
+    }
+
+    #[test]
+    fn lookup_ids_read_back_as_the_same_regulation() {
+        for f in Format::presets() {
+            assert_eq!(f.lookup_id(), f.id);
+        }
+        for &r in Regulation::ALL {
+            for f in [Format::champions_vgc_reg(r), Format::champions_bss_reg(r)] {
+                let back = Format::by_id(f.lookup_id()).unwrap_or_else(|| panic!("{}", f.lookup_id()));
+                assert!(back.same_rules(&f), "{}", f.lookup_id());
+                let (fr, kind) = f.regulation_format().unwrap();
+                assert_eq!(Format::for_regulation(fr, kind).map(|g| g.same_rules(&f)), Some(true));
+                let expected = if r == Regulation::CURRENT { f.id } else { r.showdown_id(kind) };
+                assert_eq!(f.lookup_id(), expected);
+            }
+        }
+        assert_eq!(Format::champions_vgc_reg(Regulation::MC).lookup_id(), "gen9championsvgc2026regmc");
     }
 }

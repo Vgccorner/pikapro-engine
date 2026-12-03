@@ -1,0 +1,876 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed c12c 5b84 874a 6277
+genders drawn
+team p1
+Sparky (Malamar) (M) @ Silk Scarf
+Ability: Suction Cups
+Level: 50
+Tera Type: Dragon
+EVs: 25 HP / 22 Atk / 1 Def / 9 SpA / 1 SpD / 3 Spe
+Bashful Nature
+- Fell Stinger
+- Leech Life
+- Pluck
+- Population Bomb
+
+Mr. Bubbles (Alcremie-Ruby-Swirl)
+Ability: Sweet Veil
+Level: 50
+Tera Type: Steel
+EVs: 1 HP / 26 Atk / 15 Def / 1 SpA / 20 SpD / 2 Spe
+Serious Nature
+- Fire Punch
+- Water Spout
+- Trailblaze
+
+Zoë (Beedrill) @ Beedrillite
+Ability: Swarm
+Level: 50
+Tera Type: Ground
+EVs: 2 HP / 24 Def / 19 SpA / 21 SpD
+Hasty Nature
+- Rage Powder
+- Flatter
+- Ice Punch
+- Quash
+
+Farigiraf
+Ability: Armor Tail
+Level: 50
+Tera Type: Rock
+EVs: 14 HP / 15 Atk / 17 Def / 13 SpA / 6 Spe
+Gentle Nature
+- Aqua Cutter
+
+Porygon-Z @ Leppa Berry
+Ability: Analytic
+Level: 50
+Tera Type: Steel
+EVs: 12 HP / 4 Atk / 24 Def / 11 SpA / 2 SpD / 6 Spe
+Naive Nature
+- Electric Terrain
+- Ice Spinner
+- Imprison
+
+Nibbles (Inteleon) @ Pecha Berry
+Ability: Torrent
+Level: 50
+Tera Type: Electric
+EVs: 23 HP / 11 SpA / 21 SpD / 11 Spe
+Jolly Nature
+- Flamethrower
+end
+team p2
+Flygon
+Ability: Levitate
+Level: 50
+Tera Type: Fighting
+EVs: 7 HP / 15 Atk / 13 SpA / 10 SpD / 19 Spe
+Bold Nature
+- Soft-Boiled
+
+Vivillon-Garden (M) @ Wise Glasses
+Ability: Compound Eyes
+Level: 50
+Tera Type: Psychic
+EVs: 3 HP / 2 Atk / 30 Def / 9 SpA / 16 SpD / 6 Spe
+Naive Nature
+- Wide Guard
+- Thunder Punch
+- Power Trip
+
+Houndstone (F)
+Ability: Sand Rush
+Level: 50
+Tera Type: Fighting
+EVs: 11 HP / 9 Atk / 2 Def / 24 SpA / 10 SpD / 10 Spe
+Quiet Nature
+- Wrap
+
+Falinks @ Falinksite
+Ability: Defiant
+Level: 50
+Tera Type: Poison
+EVs: 24 Atk / 1 Def / 29 SpA / 2 SpD / 10 Spe
+Brave Nature
+- Lava Plume
+- Dragon Claw
+- Quash
+
+Altaria @ Charti Berry
+Ability: Cloud Nine
+Level: 50
+Shiny: Yes
+Tera Type: Fire
+EVs: 6 HP / 15 Def / 19 SpA / 25 SpD / 1 Spe
+Rash Nature
+- Wrap
+
+Klefki @ Twisted Spoon
+Ability: Prankster
+Level: 50
+Tera Type: Bug
+EVs: 11 HP / 9 Atk / 27 SpA / 19 SpD
+Timid Nature
+- Defog
+- Self-Destruct
+- Copycat
+end
+choice p1 team 3154
+choice p2 team 1523
+choice p1 move Flatter mega +2, move 4 1
+choice p2 switch 4, move 1 1
+choice p1 move 3 1, move 3 2
+choice p2 move 1 2, switch 4
+choice p1 move 1, move 1 2
+choice p2 move 1 2, move 1
+choice p1 move 2 1, move 3 -1
+choice p2 switch 3, move 1
+choice p1 move 4 2, switch 4
+choice p2 move thunderpunch 2, switch Houndstone
+choice p1 move 2 -2, switch 3
+choice p2 move 3 1, move 1 1
+choice p1 switch 4, pass
+choice p2 move Thunder Punch +2 ,  move Wrap -1
+choice p1 switch Farigiraf, move 1
+choice p2 move 2 1, move 1 2
+choice p1 move aquacutter 1 ,  switch malamar
+choice p2 move Thunder Punch +2,move wrap -1
+choice p1 switch porygon-z ,  move Population Bomb +2
+choice p2 move 3 1, move 1 2
+choice p1 move imprison, move Population Bomb -1
+choice p2 move 2 1, move 1 1
+choice p1 move 2 2, move 1 -1
+choice p1 switch 3, pass
+choice p2 move 3 1, move 1 1
+choice p1 move 1 1, pass
+choice p2 switch 4, pass
+choice p1 move 1 1, pass
+choice p2 move 1 1, move 1 1
+choice p1 move Aqua Cutter 2 ,  skip
+choice p2 move 1 -2, move 1 1
+choice p1 move 1 1, pass
+choice p2 move 1 -2, switch 3
+choice p1 move 1 1, pass
+choice p2 switch 3, move 1
+choice p1 move 1 2, pass
+choice p2 move 1 -2,switch 3
+choice p1 move 1 2
+choice p2 switch flygon, move Wrap -1
+choice p1 move 1 2, pass
+choice p2 move 1, switch houndstone
+choice p1 move aquacutter 1,skip
+choice p2 move 1,move 1 1
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Malamar, L50, M|
+expect |poke|p1|Alcremie-Ruby-Swirl, L50, F|
+expect |poke|p1|Beedrill, L50, M|
+expect |poke|p1|Farigiraf, L50, M|
+expect |poke|p1|Porygon-Z, L50|
+expect |poke|p1|Inteleon, L50, F|
+expect |poke|p2|Flygon, L50, M|
+expect |poke|p2|Vivillon-Garden, L50, M|
+expect |poke|p2|Houndstone, L50, F|
+expect |poke|p2|Falinks, L50|
+expect |poke|p2|Altaria, L50, F, shiny|
+expect |poke|p2|Klefki, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Zoë|Beedrill, L50, M|142/142
+expect |switch|p1a: Zoë|Beedrill, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Sparky|Malamar, L50, M|186/186
+expect |switch|p1b: Sparky|Malamar, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Flygon|Flygon, L50, M|162/162
+expect |switch|p2a: Flygon|Flygon, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Altaria|Altaria, L50, F, shiny|156/156
+expect |switch|p2b: Altaria|Altaria, L50, F, shiny|100/100
+expect |-ability|p2b: Altaria|Cloud Nine
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Houndstone|Houndstone, L50, F|158/158
+expect |switch|p2a: Houndstone|Houndstone, L50, F|100/100
+expect |detailschange|p1a: Zoë|Beedrill-Mega, L50, M
+expect |-mega|p1a: Zoë|Beedrill|Beedrillite
+expect |move|p1a: Zoë|Flatter|p2b: Altaria
+expect |rng|100|61
+expect |-boost|p2b: Altaria|spa|1
+expect |-start|p2b: Altaria|confusion
+expect |rng|4|1
+expect |-activate|p2b: Altaria|confusion
+expect |rng|100|6
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2b: Altaria|142/156|[from] confusion
+expect |-damage|p2b: Altaria|91/100|[from] confusion
+expect |move|p1b: Sparky|Population Bomb|p2a: Houndstone
+expect |-immune|p2a: Houndstone
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Flygon|Flygon, L50, M|162/162
+expect |switch|p2b: Flygon|Flygon, L50, M|100/100
+expect |move|p1a: Zoë|Ice Punch|p2a: Houndstone
+expect |rng|100|94
+expect |rng|24|19
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Houndstone|115/158
+expect |-damage|p2a: Houndstone|72/100
+expect |rng|100|27
+expect |move|p1b: Sparky|Pluck|p2b: Flygon
+expect |rng|100|70
+expect |rng|24|2
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2b: Flygon|129/162
+expect |-damage|p2b: Flygon|79/100
+expect |move|p2a: Houndstone|Wrap|p1b: Sparky
+expect |rng|100|79
+expect |rng|24|14
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Sparky|178/186
+expect |-damage|p1b: Sparky|95/100
+expect |rng|2|1
+expect |-activate|p1b: Sparky|move: Wrap|[of] p2a: Houndstone
+expect |
+expect |split|p1
+expect |-damage|p1b: Sparky|155/186|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|83/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1a: Zoë|Rage Powder|p1a: Zoë
+expect |-singleturn|p1a: Zoë|move: Rage Powder
+expect |move|p2b: Flygon|Soft-Boiled|p2b: Flygon
+expect |split|p2
+expect |-heal|p2b: Flygon|162/162
+expect |-heal|p2b: Flygon|100/100
+expect |move|p1b: Sparky|Fell Stinger|p2b: Flygon
+expect |rng|100|18
+expect |rng|24|0
+expect |rng|16|8
+expect |-crit|p2b: Flygon
+expect |split|p2
+expect |-damage|p2b: Flygon|124/162
+expect |-damage|p2b: Flygon|76/100
+expect |move|p2a: Houndstone|Wrap|p1a: Zoë
+expect |rng|100|80
+expect |rng|24|19
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Zoë|130/142
+expect |-damage|p1a: Zoë|91/100
+expect |rng|2|0
+expect |-activate|p1a: Zoë|move: Wrap|[of] p2a: Houndstone
+expect |
+expect |split|p1
+expect |-damage|p1a: Zoë|113/142|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1a: Zoë|79/100|[from] move: Wrap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Sparky|132/186|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|70/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Vivillon|Vivillon-Garden, L50, M|158/158
+expect |switch|p2a: Vivillon|Vivillon-Garden, L50, M|100/100
+expect |move|p1a: Zoë|Flatter|p2a: Vivillon
+expect |rng|100|5
+expect |-boost|p2a: Vivillon|spa|1
+expect |-start|p2a: Vivillon|confusion
+expect |rng|4|1
+expect |move|p2b: Flygon|Soft-Boiled|p2b: Flygon
+expect |split|p2
+expect |-heal|p2b: Flygon|162/162
+expect |-heal|p2b: Flygon|100/100
+expect |move|p1b: Sparky|Pluck|p1a: Zoë
+expect |rng|100|54
+expect |rng|24|12
+expect |rng|16|8
+expect |-supereffective|p1a: Zoë|1
+expect |split|p1
+expect |-damage|p1a: Zoë|23/142
+expect |-damage|p1a: Zoë|16/100
+expect |
+expect |-end|p1a: Zoë|Wrap|[partiallytrapped]|[silent]
+expect |-end|p1b: Sparky|Wrap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Houndstone|Houndstone, L50, F|115/158
+expect |switch|p2b: Houndstone|Houndstone, L50, F|72/100
+expect |split|p1
+expect |switch|p1b: Farigiraf|Farigiraf, L50, M|209/209
+expect |switch|p1b: Farigiraf|Farigiraf, L50, M|100/100
+expect |move|p1a: Zoë|Quash||[still]
+expect |rng|100|21
+expect |-fail|p1a: Zoë
+expect |-activate|p2a: Vivillon|confusion
+expect |rng|100|56
+expect |move|p2a: Vivillon|Thunder Punch|p1b: Farigiraf
+expect |rng|100|89
+expect |rng|24|15
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Farigiraf|183/209
+expect |-damage|p1b: Farigiraf|87/100
+expect |rng|100|24
+expect |
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Porygon-Z|Porygon-Z, L50|172/172
+expect |switch|p1b: Porygon-Z|Porygon-Z, L50|100/100
+expect |move|p1a: Zoë|Flatter|p1b: Porygon-Z
+expect |rng|100|97
+expect |-boost|p1b: Porygon-Z|spa|1
+expect |-start|p1b: Porygon-Z|confusion
+expect |rng|4|2
+expect |-activate|p2a: Vivillon|confusion
+expect |rng|100|74
+expect |move|p2a: Vivillon|Power Trip|p1a: Zoë
+expect |rng|100|97
+expect |rng|24|16
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1a: Zoë|6/142
+expect |-damage|p1a: Zoë|4/100
+expect |move|p2b: Houndstone|Wrap|p1a: Zoë
+expect |rng|100|27
+expect |rng|24|20
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Zoë|0 fnt
+expect |-damage|p1a: Zoë|0 fnt
+expect |faint|p1a: Zoë
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Sparky|Malamar, L50, M|132/186
+expect |switch|p1a: Sparky|Malamar, L50, M|70/100
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Farigiraf|Farigiraf, L50, M|183/209
+expect |switch|p1a: Farigiraf|Farigiraf, L50, M|87/100
+expect |-activate|p1b: Porygon-Z|confusion
+expect |rng|100|81
+expect |move|p1b: Porygon-Z|Electric Terrain|p1b: Porygon-Z
+expect |-fieldstart|move: Electric Terrain
+expect |-end|p2a: Vivillon|confusion
+expect |move|p2a: Vivillon|Thunder Punch|p1b: Porygon-Z
+expect |rng|100|18
+expect |rng|24|23
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: Porygon-Z|152/172
+expect |-damage|p1b: Porygon-Z|88/100
+expect |rng|100|3
+expect |-status|p1b: Porygon-Z|par
+expect |move|p2b: Houndstone|Wrap|p2a: Vivillon
+expect |rng|100|25
+expect |rng|24|20
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Vivillon|149/158
+expect |-damage|p2a: Vivillon|94/100
+expect |rng|2|1
+expect |-activate|p2a: Vivillon|move: Wrap|[of] p2b: Houndstone
+expect |
+expect |split|p2
+expect |-damage|p2a: Vivillon|130/158|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Vivillon|82/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Sparky|Malamar, L50, M|132/186
+expect |switch|p1b: Sparky|Malamar, L50, M|70/100
+expect |move|p2a: Vivillon|Thunder Punch|p1a: Farigiraf
+expect |rng|100|70
+expect |rng|24|1
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Farigiraf|156/209
+expect |-damage|p1a: Farigiraf|74/100
+expect |rng|100|26
+expect |move|p2b: Houndstone|Wrap|p1b: Sparky
+expect |rng|100|22
+expect |rng|24|13
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1b: Sparky|124/186
+expect |-damage|p1b: Sparky|66/100
+expect |rng|2|0
+expect |-activate|p1b: Sparky|move: Wrap|[of] p2b: Houndstone
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Vivillon
+expect |rng|100|74
+expect |rng|8|3
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Vivillon|95/158
+expect |-damage|p2a: Vivillon|60/100
+expect |
+expect |split|p2
+expect |-damage|p2a: Vivillon|76/158|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Vivillon|48/100|[from] move: Wrap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Sparky|101/186|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|54/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Porygon-Z|Porygon-Z, L50|152/172 par
+expect |switch|p1a: Porygon-Z|Porygon-Z, L50|88/100 par
+expect |move|p2a: Vivillon|Thunder Punch|p1b: Sparky
+expect |rng|100|8
+expect |rng|24|12
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1b: Sparky|79/186
+expect |-damage|p1b: Sparky|42/100
+expect |rng|100|50
+expect |move|p1b: Sparky|Population Bomb|p2b: Houndstone
+expect |-immune|p2b: Houndstone
+expect |move|p2b: Houndstone|Wrap|p2a: Vivillon
+expect |rng|100|1
+expect |rng|24|1
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Vivillon|67/158
+expect |-damage|p2a: Vivillon|42/100
+expect |
+expect |split|p2
+expect |-damage|p2a: Vivillon|48/158|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Vivillon|30/100|[from] move: Wrap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Sparky|56/186|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|30/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p2a: Vivillon|Power Trip|p1a: Porygon-Z
+expect |rng|100|63
+expect |rng|24|23
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|141/172 par
+expect |-damage|p1a: Porygon-Z|81/100 par
+expect |move|p1b: Sparky|Population Bomb|p1a: Porygon-Z
+expect |rng|100|21
+expect |rng|24|21
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|129/172 par
+expect |-damage|p1a: Porygon-Z|75/100 par
+expect |rng|100|19
+expect |rng|24|1
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|116/172 par
+expect |-damage|p1a: Porygon-Z|67/100 par
+expect |rng|100|73
+expect |rng|24|9
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|103/172 par
+expect |-damage|p1a: Porygon-Z|59/100 par
+expect |rng|100|68
+expect |rng|24|7
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|91/172 par
+expect |-damage|p1a: Porygon-Z|52/100 par
+expect |rng|100|33
+expect |rng|24|23
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|79/172 par
+expect |-damage|p1a: Porygon-Z|45/100 par
+expect |rng|100|27
+expect |rng|24|15
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|66/172 par
+expect |-damage|p1a: Porygon-Z|38/100 par
+expect |rng|100|1
+expect |rng|24|1
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|53/172 par
+expect |-damage|p1a: Porygon-Z|30/100 par
+expect |rng|100|19
+expect |rng|24|15
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|41/172 par
+expect |-damage|p1a: Porygon-Z|23/100 par
+expect |rng|100|87
+expect |rng|24|21
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|29/172 par
+expect |-damage|p1a: Porygon-Z|16/100 par
+expect |rng|100|29
+expect |rng|24|15
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|17/172 par
+expect |-damage|p1a: Porygon-Z|9/100 par
+expect |-hitcount|p1a: Porygon-Z|10
+expect |move|p2b: Houndstone|Wrap|p1b: Sparky
+expect |rng|100|25
+expect |rng|24|9
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Sparky|48/186
+expect |-damage|p1b: Sparky|25/100
+expect |rng|8|4
+expect |move|p1a: Porygon-Z|Imprison|p1a: Porygon-Z
+expect |-start|p1a: Porygon-Z|move: Imprison
+expect |
+expect |split|p2
+expect |-damage|p2a: Vivillon|29/158|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Vivillon|18/100|[from] move: Wrap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Sparky|25/186|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|13/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Vivillon|Thunder Punch|p1a: Porygon-Z
+expect |rng|100|19
+expect |rng|24|10
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1a: Porygon-Z|0 fnt
+expect |-damage|p1a: Porygon-Z|0 fnt
+expect |rng|100|26
+expect |faint|p1a: Porygon-Z
+expect |rng|1|0
+expect |move|p1b: Sparky|Fell Stinger|p1: Porygon-Z|[notarget]
+expect |-fail|p1b: Sparky
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2b: Houndstone|Wrap|p1b: Sparky
+expect |rng|100|16
+expect |rng|24|19
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1b: Sparky|17/186
+expect |-damage|p1b: Sparky|9/100
+expect |
+expect |split|p2
+expect |-damage|p2a: Vivillon|10/158|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Vivillon|6/100|[from] move: Wrap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Sparky|0 fnt|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1b: Sparky|0 fnt|[from] move: Wrap|[partiallytrapped]
+expect |faint|p1b: Sparky
+expect |-fieldend|move: Electric Terrain
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Farigiraf|Farigiraf, L50, M|156/209
+expect |switch|p1a: Farigiraf|Farigiraf, L50, M|74/100
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2a: Vivillon|Power Trip|p1a: Farigiraf
+expect |rng|100|30
+expect |rng|24|11
+expect |rng|16|9
+expect |-supereffective|p1a: Farigiraf|1
+expect |split|p1
+expect |-damage|p1a: Farigiraf|130/209
+expect |-damage|p1a: Farigiraf|62/100
+expect |move|p2b: Houndstone|Wrap|p1a: Farigiraf
+expect |rng|100|0
+expect |rng|24|9
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1a: Farigiraf|122/209
+expect |-damage|p1a: Farigiraf|58/100
+expect |rng|2|1
+expect |-activate|p1a: Farigiraf|move: Wrap|[of] p2b: Houndstone
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Vivillon
+expect |rng|100|14
+expect |rng|8|3
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2a: Vivillon|0 fnt
+expect |-damage|p2a: Vivillon|0 fnt
+expect |faint|p2a: Vivillon
+expect |
+expect |split|p1
+expect |-damage|p1a: Farigiraf|96/209|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1a: Farigiraf|45/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Altaria|Altaria, L50, F, shiny|142/156
+expect |switch|p2a: Altaria|Altaria, L50, F, shiny|91/100
+expect |-ability|p2a: Altaria|Cloud Nine
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p2a: Altaria|Wrap|p1a: Farigiraf
+expect |rng|100|43
+expect |rng|24|16
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Farigiraf|89/209
+expect |-damage|p1a: Farigiraf|42/100
+expect |move|p2b: Houndstone|Wrap|p1a: Farigiraf
+expect |rng|100|55
+expect |rng|24|14
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Farigiraf|80/209
+expect |-damage|p1a: Farigiraf|38/100
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Altaria
+expect |rng|100|60
+expect |rng|8|4
+expect |rng|16|15
+expect |-resisted|p2a: Altaria|1
+expect |split|p2
+expect |-damage|p2a: Altaria|129/156
+expect |-damage|p2a: Altaria|82/100
+expect |
+expect |split|p1
+expect |-damage|p1a: Farigiraf|54/209|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1a: Farigiraf|25/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p2a: Altaria|Wrap|p2b: Houndstone
+expect |-immune|p2b: Houndstone
+expect |move|p2b: Houndstone|Wrap|p1a: Farigiraf|[miss]
+expect |rng|100|96
+expect |-miss|p2b: Houndstone|p1a: Farigiraf
+expect |move|p1a: Farigiraf|Aqua Cutter|p2b: Houndstone
+expect |rng|100|22
+expect |rng|8|4
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Houndstone|85/158
+expect |-damage|p2b: Houndstone|53/100
+expect |
+expect |split|p1
+expect |-damage|p1a: Farigiraf|28/209|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1a: Farigiraf|13/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Flygon|Flygon, L50, M|162/162
+expect |switch|p2b: Flygon|Flygon, L50, M|100/100
+expect |move|p2a: Altaria|Wrap|p2b: Flygon
+expect |rng|100|62
+expect |rng|24|4
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2b: Flygon|156/162
+expect |-damage|p2b: Flygon|96/100
+expect |rng|2|0
+expect |-activate|p2b: Flygon|move: Wrap|[of] p2a: Altaria
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Altaria
+expect |rng|100|35
+expect |rng|8|3
+expect |rng|16|12
+expect |-resisted|p2a: Altaria|1
+expect |split|p2
+expect |-damage|p2a: Altaria|115/156
+expect |-damage|p2a: Altaria|73/100
+expect |
+expect |split|p2
+expect |-damage|p2b: Flygon|136/162|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2b: Flygon|83/100|[from] move: Wrap|[partiallytrapped]
+expect |-end|p1a: Farigiraf|Wrap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|16
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Houndstone|Houndstone, L50, F|85/158
+expect |switch|p2a: Houndstone|Houndstone, L50, F|53/100
+expect |move|p2b: Flygon|Soft-Boiled|p2b: Flygon
+expect |split|p2
+expect |-heal|p2b: Flygon|162/162
+expect |-heal|p2b: Flygon|100/100
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Houndstone
+expect |rng|100|25
+expect |rng|8|6
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Houndstone|55/158
+expect |-damage|p2a: Houndstone|34/100
+expect |
+expect |-end|p2b: Flygon|Wrap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|17
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Altaria|Altaria, L50, F, shiny|115/156
+expect |switch|p2b: Altaria|Altaria, L50, F, shiny|73/100
+expect |-ability|p2b: Altaria|Cloud Nine
+expect |move|p2a: Houndstone|Wrap|p2b: Altaria
+expect |rng|100|21
+expect |rng|24|12
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2b: Altaria|109/156
+expect |-damage|p2b: Altaria|69/100
+expect |rng|2|0
+expect |-activate|p2b: Altaria|move: Wrap|[of] p2a: Houndstone
+expect |move|p1a: Farigiraf|Aqua Cutter|p2b: Altaria
+expect |rng|100|86
+expect |rng|8|5
+expect |rng|16|13
+expect |-resisted|p2b: Altaria|1
+expect |split|p2
+expect |-damage|p2b: Altaria|96/156
+expect |-damage|p2b: Altaria|61/100
+expect |
+expect |split|p2
+expect |-damage|p2b: Altaria|77/156|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2b: Altaria|49/100|[from] move: Wrap|[partiallytrapped]
+expect |upkeep
+expect |turn|18
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Flygon|Flygon, L50, M|162/162
+expect |switch|p2a: Flygon|Flygon, L50, M|100/100
+expect |move|p2b: Altaria|Wrap|p2a: Flygon
+expect |rng|100|18
+expect |rng|24|22
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Flygon|156/162
+expect |-damage|p2a: Flygon|96/100
+expect |rng|2|1
+expect |-activate|p2a: Flygon|move: Wrap|[of] p2b: Altaria
+expect |move|p1a: Farigiraf|Aqua Cutter|p2b: Altaria
+expect |rng|100|92
+expect |rng|8|5
+expect |rng|16|3
+expect |-resisted|p2b: Altaria|1
+expect |split|p2
+expect |-damage|p2b: Altaria|62/156
+expect |-damage|p2b: Altaria|39/100
+expect |
+expect |split|p2
+expect |-damage|p2a: Flygon|136/162|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p2a: Flygon|83/100|[from] move: Wrap|[partiallytrapped]
+expect |-end|p2b: Altaria|Wrap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|19
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Houndstone|Houndstone, L50, F|55/158
+expect |switch|p2b: Houndstone|Houndstone, L50, F|34/100
+expect |move|p2a: Flygon|Soft-Boiled|p2a: Flygon
+expect |split|p2
+expect |-heal|p2a: Flygon|162/162
+expect |-heal|p2a: Flygon|100/100
+expect |move|p1a: Farigiraf|Aqua Cutter|p2b: Houndstone
+expect |rng|100|38
+expect |rng|8|2
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2b: Houndstone|24/158
+expect |-damage|p2b: Houndstone|15/100
+expect |
+expect |-end|p2a: Flygon|Wrap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|20
+expect |
+expect |t:|
+expect |move|p2a: Flygon|Soft-Boiled||[still]
+expect |-fail|p2a: Flygon|heal
+expect |move|p2b: Houndstone|Wrap|p1a: Farigiraf
+expect |rng|100|5
+expect |rng|24|20
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Farigiraf|20/209
+expect |-damage|p1a: Farigiraf|9/100
+expect |rng|2|1
+expect |-activate|p1a: Farigiraf|move: Wrap|[of] p2b: Houndstone
+expect |move|p1a: Farigiraf|Aqua Cutter|p2a: Flygon
+expect |rng|100|56
+expect |rng|8|6
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Flygon|126/162
+expect |-damage|p2a: Flygon|77/100
+expect |
+expect |split|p1
+expect |-damage|p1a: Farigiraf|0 fnt|[from] move: Wrap|[partiallytrapped]
+expect |-damage|p1a: Farigiraf|0 fnt|[from] move: Wrap|[partiallytrapped]
+expect |faint|p1a: Farigiraf
+expect |
+expect |win|p2

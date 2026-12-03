@@ -608,8 +608,12 @@ impl Game {
             None => String::new(),
             Some(v) => v.to_js_string(),
         };
-        let format =
-            format::resolve(&name).ok_or_else(|| StreamError::new(format!("Unrecognized format \"{name}\"")))?;
+        let format = format::resolve(&name).ok_or_else(|| {
+            StreamError::new(
+                pikapro_protocol::channel::unsupported_format(&name)
+                    .unwrap_or_else(|| format!("Unrecognized format \"{name}\"")),
+            )
+        })?;
         let seed = ShowdownSeed::from_option(options.get("seed")).map_err(StreamError::new)?;
         let rated = options.get("rated").filter(|r| r.truthy()).cloned();
         let renderer = Renderer::new(&format.format, Perspective::Omniscient).with_info(format.info.clone());

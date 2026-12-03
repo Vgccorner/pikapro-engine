@@ -1093,10 +1093,20 @@ impl PyBattle {
         self.game.players = players;
     }
 
-    /// The format id.
+    /// The format id, which `pikapro.Battle` reads back as the same format
+    /// and Champions regulation: `championsvgc` and `championsbss` in the
+    /// current regulation, a regulation's Showdown id in another
+    /// (`gen9championsvgc2026regmc`), a preset's id elsewhere.
     #[getter]
     fn format(&self) -> &'static str {
-        self.game.battle.format().id
+        self.game.battle.format().lookup_id()
+    }
+
+    /// The Champions regulation whose teams the battle's format allows
+    /// (`"M-D"`), or `None` outside Champions.
+    #[getter]
+    fn regulation(&self) -> Option<&'static str> {
+        self.game.battle.format().regulation.map(|r| r.name())
     }
 
     /// The format's `ActionSpace`.
@@ -1371,7 +1381,7 @@ impl PyBattle {
             Some(r) => format!("over, winner={:?}", r.winner.map(SideId::index)),
             None => format!("turn {}", b.turn()),
         };
-        format!("Battle({:?}, {state})", b.format().id)
+        format!("Battle({:?}, {state})", b.format().lookup_id())
     }
 }
 
@@ -1525,8 +1535,12 @@ impl PyBattlePool {
             Teams::Generator(named_teams(py, &format, name.to_str()?)?)
         } else if let Ok(random) = teams.cast::<PyRandomTeams>() {
             let generator = random.get().generator.clone();
-            if generator.format().id != format.id {
-                return Err(err(format!("RandomTeams for {} in a {} pool", generator.format().id, format.id)));
+            if !generator.format().same_rules(&format) {
+                return Err(err(format!(
+                    "RandomTeams for {} in a {} pool",
+                    crate::game::describe(generator.format()),
+                    crate::game::describe(&format)
+                )));
             }
             Teams::Generator(generator)
         } else if teams.extract::<[String; 2]>().is_ok() {
@@ -1607,10 +1621,11 @@ impl PyBattlePool {
         self.pool.threads()
     }
 
-    /// The format id.
+    /// The format id, which `BattlePool` reads back as the same format and
+    /// Champions regulation (`Battle.format`).
     #[getter]
     fn format(&self) -> &'static str {
-        self.pool.config().format.id
+        self.pool.config().format.lookup_id()
     }
 
     /// The format's `ActionSpace`.
@@ -2002,10 +2017,18 @@ impl PyRandomTeams {
         Ok(PyRandomTeams { generator })
     }
 
-    /// The format id.
+    /// The format id, which `RandomTeams` reads back as the same format and
+    /// Champions regulation (`Battle.format`).
     #[getter]
     fn format(&self) -> &'static str {
-        self.generator.format().id
+        self.generator.format().lookup_id()
+    }
+
+    /// The Champions regulation whose teams it draws (`"M-D"`), or `None`
+    /// outside Champions.
+    #[getter]
+    fn regulation(&self) -> Option<&'static str> {
+        self.generator.format().regulation.map(|r| r.name())
     }
 
     /// `"uniform"` or `"sets"`.
@@ -2046,14 +2069,20 @@ impl PyRandomTeams {
 // Functions.
 
 /// A team's problems in `format`, in Showdown's words: Showdown's team
-/// validator (for gen9vgc and championsvgc their Regulations, for
-/// championsbss Champions BSS Reg M-C, for gen9ou [Gen 9] OU, for the
-/// custom games and the random battles Anything Goes with Species Clause), then the engine's own
-/// rules. Empty if the team is
-/// valid. Raises `ValueError` if the text doesn't parse.
+/// validator (gen9vgc as VGC 2025 Reg I; championsvgc and championsbss as
+/// the current Champions regulation (`current` in `regulations()`), a
+/// regulation's Showdown id as that regulation, a best-of-3 id as its VGC
+/// format; gen9ou as [Gen 9] OU; the custom games and random battles as
+/// Anything Goes with Species Clause), then the engine's own rules. Empty
+/// if the team is valid. Raises `ValueError` if the text doesn't parse.
 #[pyfunction]
 fn validate(team: &str, format: &str) -> PyResult<Vec<String>> {
-    let format = format_arg(format)?;
+    let format = match pikapro::Regulation::from_showdown_id(format) {
+        // A best-of-3's games are its VGC format's, which it validates as
+        // (`ValidationFormat::for_regulation`).
+        Some((r, kind)) => Format::for_regulation(r, kind).unwrap_or(Format::champions_vgc_reg(r)),
+        None => format_arg(format)?,
+    };
     let sheet = pikapro_protocol::import_sheet(team, &format).map_err(|e| err(format!("team: {e}")))?;
     Ok(crate::teams::problems(&sheet, &format))
 }
@@ -2062,6 +2091,49 @@ fn validate(team: &str, format: &str) -> PyResult<Vec<String>> {
 #[pyfunction]
 fn formats() -> Vec<&'static str> {
     Format::presets().iter().map(|f| f.id).collect()
+}
+
+/// Pokémon Champions' regulations, oldest first: each a dict with its
+/// `name` (`"M-D"`), whether it is `current` (the one `championsvgc` and
+/// `championsbss` follow), its Showdown format ids (`vgc`, `vgc_bo3`,
+/// `bss`) and its `banned` items, moves, abilities and Pokémon by name.
+/// `vgc` and `bss` are also format ids every function taking a `format`
+/// accepts: that regulation's Champions doubles and singles. `vgc_bo3`
+/// names a series: `validate` checks a team as its VGC format, and the
+/// sessions read it; a `Battle` is one game, in `vgc`.
+#[pyfunction]
+fn regulations(py: Python<'_>) -> PyResult<Vec<Bound<'_, PyDict>>> {
+    use pikapro::{Regulation, RegulationFormatKind};
+    let dex = &pikapro_data::champions::DEX;
+    Regulation::ALL
+        .iter()
+        .map(|&r| {
+            let d = PyDict::new(py);
+            d.set_item("name", r.name())?;
+            d.set_item("current", r == Regulation::CURRENT)?;
+            d.set_item("vgc", r.showdown_id(RegulationFormatKind::Vgc))?;
+            d.set_item("vgc_bo3", r.showdown_id(RegulationFormatKind::VgcBestOf3))?;
+            d.set_item("bss", r.showdown_id(RegulationFormatKind::Bss))?;
+            let banned: Vec<String> = r
+                .info()
+                .bans
+                .iter()
+                .map(|b| match *b {
+                    pikapro_data::Ban::Item(i) => dex.item(i).name.to_string(),
+                    pikapro_data::Ban::Move(m) => dex.move_(m).name.to_string(),
+                    pikapro_data::Ban::Ability(a) => dex.ability(a).name.to_string(),
+                    pikapro_data::Ban::Pokemon(s) | pikapro_data::Ban::BasePokemon(s) => {
+                        dex.species(s).name.to_string()
+                    }
+                    // A kind of ban newer than this build (`Ban` is
+                    // non-exhaustive): as the data names it.
+                    other => format!("{other:?}"),
+                })
+                .collect();
+            d.set_item("banned", banned)?;
+            Ok(d)
+        })
+        .collect()
 }
 
 /// The built-in sample team for `format`, in Showdown's export format.
@@ -2168,6 +2240,7 @@ fn _pikapro(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(validate, m)?)?;
     m.add_function(wrap_pyfunction!(_named_teams, m)?)?;
     m.add_function(wrap_pyfunction!(formats, m)?)?;
+    m.add_function(wrap_pyfunction!(regulations, m)?)?;
     m.add_function(wrap_pyfunction!(sample_team, m)?)?;
     m.add_function(wrap_pyfunction!(pack, m)?)?;
     m.add_function(wrap_pyfunction!(export, m)?)?;

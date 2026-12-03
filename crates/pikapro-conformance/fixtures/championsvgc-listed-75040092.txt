@@ -1,0 +1,477 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 3e1b 258f 8421 d98a
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Toxapex (F) @ Rocky Helmet
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Recover
+- Toxic
+- Liquidation
+- Haze
+
+X (Aromatisse) (M) @ Leftovers
+Ability: Aroma Veil
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Wish
+- Protect
+- Moonblast
+- Nasty Plot
+
+Indeedee (M) @ Life Orb
+Ability: Psychic Surge
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Mystical Fire
+- Calm Mind
+- Hyper Voice
+- Expanding Force
+
+Big Tony's Pal (Sharpedo-Mega) (M) @ Sharpedonite
+Ability: Speed Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Ice Fang
+- Crunch
+- Protect
+- Waterfall
+
+Baxcalibur-Mega (M) @ Baxcalibrite
+Ability: Thermal Exchange
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Earthquake
+- Dragon Dance
+- Glaive Rush
+- Icicle Crash
+
+Audino-Mega (F) @ Audinite
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Fire Blast
+- Dazzling Gleam
+- Wish
+- Protect
+end
+team p2
+Dragapult (M) @ Life Orb
+Ability: Infiltrator
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Lonely Nature
+- Shadow Ball
+- Dragon Darts
+- U-turn
+- Fire Blast
+
+Toucannon (F) @ Leftovers
+Ability: Skill Link
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Lonely Nature
+- Roost
+- Boomburst
+- Bullet Seed
+- Beak Blast
+
+Sparky (Skarmory) (M) @ Skarmorite
+Ability: Weak Armor
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Drill Run
+- Brave Bird
+- Iron Head
+
+Kleavor (F) @ Choice Scarf
+Ability: Sharpness
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Stone Axe
+- U-turn
+- X-Scissor
+- Close Combat
+
+Mr. Bubbles (Lopunny-Mega) (M) @ Lopunnite
+Ability: Limber
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Mega Kick
+- Close Combat
+- Mach Punch
+
+Chomp (Gengar-Mega) (M) @ Gengarite
+Ability: Shadow Tag
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Sludge Wave
+- Shadow Ball
+- Focus Blast
+- Nasty Plot
+end
+choice p1 team 2315
+choice p2 team 6,1,5,3
+choice p1 move 1, move 3
+choice p2 move focusblast mega +1,move 1 1
+choice p1 move 4,move hypervoice
+choice p2 move 3 1, move 2 1
+choice p1 pass, switch 3
+choice p2 move 3 -2, move 2 2
+choice p1 move 4, move 2 2
+choice p2 move sludgewave,move 3 1
+choice p1 move 2, move toxic -1
+choice p2 default
+choice p1 move 3 1, move 2 2
+choice p2 pass ,  switch 4
+choice p1 pass,switch baxcalibur
+choice p2 move 3 2, move 3 2
+choice p1 move 2, move 3 2 mega
+choice p2 move 2 1, switch 3
+choice p1 move 2, pass
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Toxapex, L50, F|
+expect |poke|p1|Aromatisse, L50, M|
+expect |poke|p1|Indeedee, L50, M|
+expect |poke|p1|Sharpedo, L50, M|
+expect |poke|p1|Baxcalibur, L50, M|
+expect |poke|p1|Audino, L50, F|
+expect |poke|p2|Dragapult, L50, M|
+expect |poke|p2|Toucannon, L50, F|
+expect |poke|p2|Skarmory, L50, M|
+expect |poke|p2|Kleavor, L50, F|
+expect |poke|p2|Lopunny, L50, M|
+expect |poke|p2|Gengar, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: X|Aromatisse, L50, M|208/208
+expect |switch|p1a: X|Aromatisse, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Indeedee|Indeedee, L50, M|137/137
+expect |switch|p1b: Indeedee|Indeedee, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Gengar, L50, M|137/137
+expect |switch|p2a: Chomp|Gengar, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Dragapult|Dragapult, L50, M|165/165
+expect |switch|p2b: Dragapult|Dragapult, L50, M|100/100
+expect |-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+expect |turn|1
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |detailschange|p2a: Chomp|Gengar-Mega, L50, M
+expect |-mega|p2a: Chomp|Gengar|Gengarite
+expect |rng|2|1
+expect |move|p2b: Dragapult|Shadow Ball|p1a: X
+expect |rng|100|70
+expect |rng|24|20
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: X|134/208
+expect |-damage|p1a: X|64/100
+expect |rng|100|64
+expect |split|p2
+expect |-damage|p2b: Dragapult|149/165|[from] item: Life Orb
+expect |-damage|p2b: Dragapult|90/100|[from] item: Life Orb
+expect |rng|2|0
+expect |move|p2a: Chomp|Focus Blast|p1a: X|[miss]
+expect |rng|100|77
+expect |-miss|p2a: Chomp|p1a: X
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1b: Indeedee|Hyper Voice|p2b: Dragapult|[spread] 
+expect |-immune|p2a: Chomp
+expect |-immune|p2b: Dragapult
+expect |move|p1a: X|Wish|p1a: X
+expect |
+expect |split|p1
+expect |-heal|p1a: X|147/208|[from] item: Leftovers
+expect |-heal|p1a: X|70/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|2
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2b: Dragapult|Dragon Darts|p1b: Indeedee
+expect |rng|100|43
+expect |rng|24|2
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1b: Indeedee|32/137
+expect |-damage|p1b: Indeedee|23/100
+expect |-anim|p2b: Dragapult|Dragon Darts|p1b: Indeedee
+expect |rng|24|9
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1b: Indeedee|0 fnt
+expect |-damage|p1b: Indeedee|0 fnt
+expect |faint|p1b: Indeedee
+expect |split|p2
+expect |-damage|p2b: Dragapult|133/165|[from] item: Life Orb
+expect |-damage|p2b: Dragapult|80/100|[from] item: Life Orb
+expect |rng|2|1
+expect |move|p2a: Chomp|Focus Blast|p1a: X
+expect |rng|100|58
+expect |rng|24|16
+expect |rng|16|2
+expect |-resisted|p1a: X|1
+expect |split|p1
+expect |-damage|p1a: X|89/208
+expect |-damage|p1a: X|42/100
+expect |rng|100|38
+expect |rng|2|1
+expect |move|p1a: X|Nasty Plot|p1a: X
+expect |-boost|p1a: X|spa|2
+expect |
+expect |split|p1
+expect |-heal|p1a: X|193/208|[from] move: Wish|[wisher] X
+expect |-heal|p1a: X|92/100|[from] move: Wish|[wisher] X
+expect |split|p1
+expect |-heal|p1a: X|206/208|[from] item: Leftovers
+expect |-heal|p1a: X|99/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Toxapex|Toxapex, L50, F|157/157
+expect |switch|p1b: Toxapex|Toxapex, L50, F|100/100
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2b: Dragapult|Dragon Darts|p1b: Toxapex
+expect |rng|100|21
+expect |rng|24|22
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1b: Toxapex|118/157
+expect |-damage|p1b: Toxapex|75/100
+expect |-anim|p2b: Dragapult|Dragon Darts|p1b: Toxapex
+expect |rng|24|9
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1b: Toxapex|79/157
+expect |-damage|p1b: Toxapex|50/100g
+expect |split|p2
+expect |-damage|p2b: Dragapult|117/165|[from] item: Life Orb
+expect |-damage|p2b: Dragapult|70/100|[from] item: Life Orb
+expect |move|p2a: Chomp|Focus Blast|p2b: Dragapult
+expect |-immune|p2b: Dragapult
+expect |move|p1b: Toxapex|Toxic|p2b: Dragapult
+expect |-status|p2b: Dragapult|tox
+expect |move|p1a: X|Nasty Plot|p1a: X
+expect |-boost|p1a: X|spa|2
+expect |
+expect |split|p1
+expect |-heal|p1a: X|208/208|[from] item: Leftovers
+expect |-heal|p1a: X|100/100|[from] item: Leftovers
+expect |split|p2
+expect |-damage|p2b: Dragapult|107/165 tox|[from] psn
+expect |-damage|p2b: Dragapult|64/100 tox|[from] psn
+expect |upkeep
+expect |turn|4
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p1a: X|Protect|p1a: X
+expect |-singleturn|p1a: X|Protect
+expect |rng|2|1
+expect |move|p2b: Dragapult|U-turn|p1a: X
+expect |-activate|p1a: X|move: Protect
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Chomp|Sludge Wave|p1a: X|[spread] p2b,p1b
+expect |-activate|p1a: X|move: Protect
+expect |rng|100|60
+expect |rng|100|25
+expect |rng|24|2
+expect |rng|16|6
+expect |-resisted|p2b: Dragapult|1
+expect |rng|24|4
+expect |rng|16|13
+expect |-resisted|p1b: Toxapex|1
+expect |split|p2
+expect |-damage|p2b: Dragapult|50/165 tox
+expect |-damage|p2b: Dragapult|30/100 tox
+expect |split|p1
+expect |-damage|p1b: Toxapex|52/157
+expect |-damage|p1b: Toxapex|33/100
+expect |rng|100|13
+expect |rng|100|60
+expect |move|p1b: Toxapex|Toxic|p1a: X
+expect |-activate|p1a: X|move: Protect
+expect |
+expect |rng|2|0
+expect |split|p2
+expect |-damage|p2b: Dragapult|30/165 tox|[from] psn
+expect |-damage|p2b: Dragapult|18/100 tox|[from] psn
+expect |upkeep
+expect |turn|5
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2b: Dragapult|Shadow Ball|p1b: Toxapex
+expect |rng|100|80
+expect |rng|24|20
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1b: Toxapex|8/157
+expect |-damage|p1b: Toxapex|5/100
+expect |rng|100|66
+expect |split|p2
+expect |-damage|p2b: Dragapult|14/165 tox|[from] item: Life Orb
+expect |-damage|p2b: Dragapult|8/100 tox|[from] item: Life Orb
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Chomp|Sludge Wave|p1b: Toxapex|[spread] p2b,p1a,p1b
+expect |rng|100|93
+expect |rng|100|76
+expect |rng|100|55
+expect |rng|24|21
+expect |rng|16|5
+expect |-resisted|p2b: Dragapult|1
+expect |rng|24|11
+expect |rng|16|5
+expect |-supereffective|p1a: X|1
+expect |rng|24|22
+expect |rng|16|6
+expect |-resisted|p1b: Toxapex|1
+expect |split|p2
+expect |-damage|p2b: Dragapult|0 fnt
+expect |-damage|p2b: Dragapult|0 fnt
+expect |split|p1
+expect |-damage|p1a: X|8/208
+expect |-damage|p1a: X|3/100
+expect |split|p1
+expect |-damage|p1b: Toxapex|0 fnt
+expect |-damage|p1b: Toxapex|0 fnt
+expect |rng|100|25
+expect |rng|100|98
+expect |rng|100|83
+expect |faint|p2b: Dragapult
+expect |faint|p1b: Toxapex
+expect |rng|1|0
+expect |move|p1a: X|Moonblast|p2a: Chomp
+expect |rng|100|94
+expect |rng|24|3
+expect |rng|16|14
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|20/137
+expect |-damage|p2a: Chomp|14/100
+expect |rng|100|62
+expect |
+expect |split|p1
+expect |-heal|p1a: X|21/208|[from] item: Leftovers
+expect |-heal|p1a: X|10/100|[from] item: Leftovers
+expect |-fieldend|move: Psychic Terrain
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Sparky|Skarmory, L50, M|142/142
+expect |switch|p2b: Sparky|Skarmory, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Baxcalibur|Baxcalibur, L50, M|222/222
+expect |switch|p1b: Baxcalibur|Baxcalibur, L50, M|100/100
+expect |turn|6
+expect |
+expect |t:|
+expect |detailschange|p1b: Baxcalibur|Baxcalibur-Mega, L50, M
+expect |-mega|p1b: Baxcalibur|Baxcalibur|Baxcalibrite
+expect |move|p1a: X|Protect|p1a: X
+expect |-singleturn|p1a: X|Protect
+expect |move|p2a: Chomp|Focus Blast|p1b: Baxcalibur
+expect |rng|100|31
+expect |rng|24|18
+expect |rng|16|15
+expect |-supereffective|p1b: Baxcalibur|1
+expect |split|p1
+expect |-damage|p1b: Baxcalibur|40/222
+expect |-damage|p1b: Baxcalibur|18/100
+expect |rng|100|51
+expect |move|p2b: Sparky|Brave Bird|p1b: Baxcalibur
+expect |rng|100|40
+expect |rng|24|13
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1b: Baxcalibur|0 fnt
+expect |-damage|p1b: Baxcalibur|0 fnt
+expect |faint|p1b: Baxcalibur
+expect |split|p2
+expect |-damage|p2b: Sparky|129/142|[from] Recoil
+expect |-damage|p2b: Sparky|90/100|[from] Recoil
+expect |
+expect |rng|2|1
+expect |split|p1
+expect |-heal|p1a: X|34/208|[from] item: Leftovers
+expect |-heal|p1a: X|16/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Mr. Bubbles|Lopunny, L50, M|142/142
+expect |switch|p2b: Mr. Bubbles|Lopunny, L50, M|100/100
+expect |move|p1a: X|Protect||[still]
+expect |rng|3|2
+expect |-fail|p1a: X
+expect |move|p2a: Chomp|Shadow Ball|p1a: X
+expect |rng|100|44
+expect |rng|24|18
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: X|0 fnt
+expect |-damage|p1a: X|0 fnt
+expect |rng|100|99
+expect |faint|p1a: X
+expect |
+expect |win|p2

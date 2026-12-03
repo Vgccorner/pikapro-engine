@@ -164,7 +164,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -316,8 +316,8 @@ expect |t:|
 expect |split|p1
 expect |switch|p1b: Glalie|Glalie, L50, M|183/183
 expect |switch|p1b: Glalie|Glalie, L50, M|100/100
-expect |move|p1a: Drampa|Mean Look||[still]
-expect |-fail|p1a: Drampa
+expect |move|p1a: Drampa|Mean Look|p2a: Decidueye
+expect |-immune|p2a: Decidueye
 expect |move|p2a: Decidueye|Power Split|p2b: Vivillon|[miss]
 expect |-miss|p2a: Decidueye|p2b: Vivillon
 expect |move|p2b: Vivillon|Dive|p1b: Glalie|[from] lockedmove

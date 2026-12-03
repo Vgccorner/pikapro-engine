@@ -1,0 +1,216 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+team-size 1 6
+seed 7500 0000 7500 0003
+genders drawn
+team p1
+Archaludon
+Ability: Stalwart
+Level: 50
+Hardy Nature
+- Flash Cannon
+- Splash
+
+Duraludon
+Ability: Stalwart
+Level: 50
+Hardy Nature
+- Thunder Wave
+- Splash
+end
+team p2
+Ninetales-Alola
+Ability: Snow Warning
+Level: 50
+Hardy Nature
+- Aurora Veil
+- Splash
+
+Snorlax
+Ability: Immunity
+Level: 50
+Hardy Nature
+- Substitute
+- Splash
+end
+choice p1 team 12
+choice p2 team 12
+choice p1 move 2, move 2
+choice p2 move 1, move 1
+choice p1 move 1 2, move 1 2
+choice p2 move 2, move 2
+choice p1 move 1 1, move 2
+choice p2 move 2, move 2
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|1
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Archaludon, L50, F|
+expect |poke|p1|Duraludon, L50, F|
+expect |poke|p2|Ninetales-Alola, L50, F|
+expect |poke|p2|Snorlax, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|2
+expect |teamsize|p2|2
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Archaludon|Archaludon, L50, F|165/165
+expect |switch|p1a: Archaludon|Archaludon, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Duraludon|Duraludon, L50, F|145/145
+expect |switch|p1b: Duraludon|Duraludon, L50, F|100/100
+expect |rng|2|1
+expect |split|p2
+expect |switch|p2a: Ninetales|Ninetales-Alola, L50, F|148/148
+expect |switch|p2a: Ninetales|Ninetales-Alola, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Snorlax|Snorlax, L50, M|235/235
+expect |switch|p2b: Snorlax|Snorlax, L50, M|100/100
+expect |rng|2|0
+expect |-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Ninetales
+expect |rng|2|0
+expect |rng|2|1
+expect |turn|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Ninetales|Aurora Veil|p2a: Ninetales
+expect |-sidestart|p2: p2|move: Aurora Veil
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1b: Duraludon|Splash|p1b: Duraludon
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Archaludon|Splash|p1a: Archaludon
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Snorlax|Substitute|p2b: Snorlax
+expect |-start|p2b: Snorlax|Substitute
+expect |split|p2
+expect |-damage|p2b: Snorlax|177/235
+expect |-damage|p2b: Snorlax|75/100
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |-weather|Snowscape|[upkeep]
+expect |rng|2|0
+expect |rng|2|0
+expect |upkeep
+expect |rng|2|1
+expect |turn|2
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Ninetales|Splash|p2a: Ninetales
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Duraludon|Thunder Wave|p2b: Snorlax
+expect |rng|100|76
+expect |-status|p2b: Snorlax|par
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Archaludon|Flash Cannon|p2b: Snorlax
+expect |rng|100|31
+expect |rng|24|11
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Snorlax|140/235 par
+expect |-damage|p2b: Snorlax|59/100 par
+expect |rng|100|27
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|8|3
+expect |move|p2b: Snorlax|Splash|p2b: Snorlax
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |-weather|Snowscape|[upkeep]
+expect |rng|2|0
+expect |rng|2|0
+expect |upkeep
+expect |rng|2|0
+expect |turn|3
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Ninetales|Splash|p2a: Ninetales
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1b: Duraludon|Splash|p1b: Duraludon
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Archaludon|Flash Cannon|p2a: Ninetales
+expect |rng|100|24
+expect |rng|24|13
+expect |rng|16|12
+expect |-supereffective|p2a: Ninetales|2
+expect |split|p2
+expect |-damage|p2a: Ninetales|0 fnt
+expect |-damage|p2a: Ninetales|0 fnt
+expect |rng|100|58
+expect |rng|2|0
+expect |faint|p2a: Ninetales
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|8|2
+expect |move|p2b: Snorlax|Splash|p2b: Snorlax
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |-weather|Snowscape|[upkeep]
+expect |rng|2|0
+expect |rng|2|0
+expect |upkeep
+expect |rng|2|0
+expect |turn|4

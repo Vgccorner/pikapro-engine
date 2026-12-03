@@ -3,7 +3,7 @@
 A deterministic Pokémon battle simulator in Rust, faithful to
 [Pokémon Showdown](https://github.com/smogon/pokemon-showdown): Gen 9
 singles and doubles, VGC (Regulation I), and Pokémon Champions VGC and
-Battle Spot Singles (Regulation M-C).
+Battle Stadium Singles (Regulation M-D).
 
 This crate is the simulator: battle state, choices, legal actions, turn
 resolution, the RNG and the format presets. It has no dependencies

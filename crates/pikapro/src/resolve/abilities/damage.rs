@@ -33,6 +33,7 @@ use pikapro_data::{AbilityId, BoostId, Event, EventPrefix, MoveCategory, MoveDat
 
 use crate::battle::Battle;
 use crate::event::{BattleEvent, Cause, LineArg};
+use crate::format::Mechanics;
 use crate::resolve::events::{self, Effect, EventCtx, Relay};
 use crate::resolve::status::poisoned;
 use crate::resolve::{actor, boosts, damage_by, manipulation, queue, status};
@@ -128,10 +129,14 @@ pub(super) fn run(battle: &mut Battle, ev: &mut EventCtx<'_>, holder: Position, 
             let special = ev.move_data()?.category == MoveCategory::Special;
             if special && mon(battle, holder)?.status == Status::Burn { ev.chain_modify(3, 2) } else { None }
         }
-        // Toxic Boost (19): physical moves while poisoned, 1.5x.
+        // Toxic Boost (19): physical moves while poisoned, 1.5x; 2x in the
+        // Champions mod (`data/mods/champions/abilities.ts` `toxicboost`).
         (a::TOXIC_BOOST, Event::BasePower, On) => {
             let physical = ev.move_data()?.category == MoveCategory::Physical;
-            if physical && poisoned(mon(battle, holder)?) { ev.chain_modify(3, 2) } else { None }
+            if !physical || !poisoned(mon(battle, holder)?) {
+                return None;
+            }
+            if battle.format.mechanics == Mechanics::Champions { ev.chain_modify(2, 1) } else { ev.chain_modify(3, 2) }
         }
         // Punk Rock (7): sound moves, 5325/4096.
         (a::PUNK_ROCK, Event::BasePower, On) => flag_boost(ev, MoveFlags::SOUND, 5325),

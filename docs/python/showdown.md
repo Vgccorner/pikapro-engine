@@ -24,7 +24,7 @@ from pikapro.showdown import ShowdownClient, SessionHandler
 async def main():
     handler = SessionHandler("simple_heuristics")          # or your policy: (obs, mask) -> action
     async with ShowdownClient("my-bot", server="local", handler=handler, max_concurrent=4) as client:
-        results = await client.ladder(20, "gen9championsvgc2026regmc", team=open("team.txt").read())
+        results = await client.ladder(20, "gen9championsvgc2026regmd", team=open("team.txt").read())
     print(sum(r.won is True for r in results), "wins of", len(results))
 
 asyncio.run(main())
@@ -40,7 +40,7 @@ start --no-security`), write a team and start a random opponent:
 
 ```sh
 python -c "import pikapro; print(pikapro.sample_team('championsvgc'))" > team.txt
-python -m pikapro.showdown ladder --format gen9championsvgc2026regmc --team team.txt \
+python -m pikapro.showdown ladder --format gen9championsvgc2026regmd --team team.txt \
     --handler random --games 20 --concurrent 4
 ```
 
@@ -176,7 +176,7 @@ room and act when it asks:
 ```python
 import pikapro.rl as rl
 
-session = rl.ChannelSession("gen9championsvgc2026regmc", username="Alice")
+session = rl.ChannelSession("gen9championsvgc2026regmd", username="Alice")
 for line in room_lines:
     session.feed(line)
     if session.needs_action:

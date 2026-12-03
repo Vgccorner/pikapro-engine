@@ -13,6 +13,7 @@ use pikapro_data::{MoveData, MoveFlags, MoveTarget};
 
 use crate::battle::Battle;
 use crate::choice::Target;
+use crate::format::Mechanics;
 use crate::state::{Position, Volatiles};
 use crate::util::StackVec;
 
@@ -55,6 +56,15 @@ pub(crate) fn is_fainted(battle: &Battle, pos: Position) -> bool {
 
 fn alive(battle: &Battle, pos: Position) -> bool {
     held(battle, pos) && !is_fainted(battle, pos)
+}
+
+/// The Champions mod's `getTarget` and `getRandomTarget`
+/// (`data/mods/champions/scripts.ts`) pass over a Tatsugiri inside its
+/// Dondozo (`volatiles['commanding']`) as if it had fainted: a move aimed at
+/// it is redirected.
+pub(crate) fn commanding_skipped(battle: &Battle, pos: Position) -> bool {
+    battle.format.mechanics == Mechanics::Champions
+        && battle.state.at(pos).is_some_and(|m| m.volatiles.has(Volatiles::COMMANDING))
 }
 
 /// Showdown's `getAtLoc`: the Pokémon at a location, fainted or not.
@@ -137,6 +147,8 @@ pub(crate) fn get_random_target(battle: &mut Battle, user: Position, target_type
         return held(battle, first_foe).then_some(first_foe);
     }
     // `randomFoe() || foe.active[0]`: sampling draws even from one foe.
+    // The Champions mod's samples the live foes that aren't commanding
+    // (`sample(foes.filter(foe => !foe.volatiles['commanding']))`).
     if let Some(foe) = sample_live(battle, user.side.foe()) {
         return Some(foe);
     }
@@ -145,12 +157,15 @@ pub(crate) fn get_random_target(battle: &mut Battle, user: Position, target_type
 
 /// `sample(live_on(side))` (`randomFoe()`) without building the list: the
 /// same draw (`random(n)`, even for one), and none without a live Pokémon.
+/// A commanding Tatsugiri isn't sampled in Champions
+/// ([`commanding_skipped`]); its Dondozo is always live beside it, so the
+/// list it leaves is never empty.
 fn sample_live(battle: &mut Battle, side: crate::state::SideId) -> Option<Position> {
     let mut live = [Position::new(side, 0); crate::state::MAX_ACTIVE];
     let mut n = 0;
     for slot in 0..battle.format.active_per_side().min(crate::state::MAX_ACTIVE) as u8 {
         let pos = Position::new(side, slot);
-        if alive(battle, pos) {
+        if alive(battle, pos) && !commanding_skipped(battle, pos) {
             live[n] = pos;
             n += 1;
         }
@@ -178,7 +193,8 @@ pub(crate) fn get_target(battle: &mut Battle, user: Position, target_type: MoveT
         && valid_target_loc(battle, loc, user, target_type)
         && let Some(target) = at_loc(battle, user, loc)
     {
-        if !is_fainted(battle, target) {
+        // A commanding Tatsugiri counts as fainted (Champions).
+        if !is_fainted(battle, target) && !commanding_skipped(battle, target) {
             return Some(target);
         }
         if target.side == user.side {

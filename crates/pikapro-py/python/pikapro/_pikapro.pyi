@@ -4,7 +4,7 @@ The extension's classes can't be subclassed (``@final``). Everything
 public is re-exported by ``pikapro`` and ``pikapro.rl``: import it from there.
 """
 
-from typing import Any, Literal, NoReturn, Optional, Sequence, Union, final
+from typing import Any, Literal, NoReturn, Optional, Sequence, TypedDict, Union, final
 
 import numpy as np
 import numpy.typing as npt
@@ -16,6 +16,11 @@ Perspective = Union[int, Literal["omniscient", "p1", "p2", "spectator"]]
 Seed = Union[int, tuple[int, int, int, int], bytes]
 TeamText = str
 ChoiceLike = Union[int, Sequence[int], str, "Choice"]
+# A regulation as `regulations()` gives it (a plain dict at run time).
+_Regulation = TypedDict(
+    "_Regulation",
+    {"name": str, "current": bool, "vgc": str, "vgc_bo3": str, "bss": str, "banned": list[str]},
+)
 
 #: The columns of the Pokémon rows of the raw state arrays
 #: (:meth:`Battle.arrays`, :meth:`BattlePool.state`).
@@ -134,6 +139,7 @@ class Battle:
         players: Optional[Sequence[str]] = None,
     ) -> None: ...
     format: str
+    regulation: Optional[str]
     players: list[str]
     space: ActionSpace
     seed: Seed
@@ -199,6 +205,7 @@ class RandomTeams:
         items: Optional[Sequence[str]] = None,
     ) -> None: ...
     format: str
+    regulation: Optional[str]
     mode: str
     def team(self, seed: int, packed: bool = False) -> str: ...
     def pair(self, seed: int, packed: bool = False) -> list[str]: ...
@@ -244,6 +251,7 @@ class BattlePool:
     def finished(self) -> dict[str, int]: ...
 
 def formats() -> list[str]: ...
+def regulations() -> list[_Regulation]: ...
 def sample_team(format: str) -> str: ...
 def pack(team: str, format: str) -> str: ...
 def export(team: str, format: str) -> str: ...
@@ -261,6 +269,7 @@ class TeamPool:
 
     def __init__(self, texts: Sequence[str], format: str, labels: Optional[Sequence[str]] = None) -> None: ...
     format: str
+    regulation: Optional[str]
     labels: list[str]
     rejected: list[tuple[int, str, list[str]]]
     def __len__(self) -> int: ...
@@ -292,6 +301,7 @@ class _ChannelSession:
     winner_side: Optional[str]
     side: Optional[str]
     format: str
+    regulation: Optional[str]
     turn: int
     unknown_lines: list[str]
     unknown_count: int
@@ -322,6 +332,7 @@ class _ChannelSeries:
     over: bool
     recorded: int
     format: str
+    regulation: Optional[str]
     def record(self, session: _ChannelSession, winner: Optional[str] = None, tie: bool = False) -> None: ...
     def settle(self, winner: Optional[str] = None, tie: bool = False) -> None: ...
 

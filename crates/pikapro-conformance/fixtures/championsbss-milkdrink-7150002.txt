@@ -174,7 +174,7 @@ expect |rng|2|0
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -303,7 +303,6 @@ expect |turn|8
 expect |
 expect |t:|
 expect |move|p1a: Squawkabilly|Heat Crash|p2a: Typhlosion
-expect |-start|p2a: Typhlosion|ability: Flash Fire
 expect |move|p2a: Typhlosion|Milk Drink|p2a: Typhlosion
 expect |split|p2
 expect |-heal|p2a: Typhlosion|185/185
@@ -333,7 +332,6 @@ expect |t:|
 expect |split|p1
 expect |switch|p1a: Sir Hops-a-Lot|Vivillon-Archipelago, L50, F|165/165
 expect |switch|p1a: Sir Hops-a-Lot|Vivillon-Archipelago, L50, F|100/100
-expect |-end|p2a: Typhlosion|ability: Flash Fire|[silent]
 expect |split|p2
 expect |switch|p2a: Tyrantrum|Tyrantrum, L50, M|157/157
 expect |switch|p2a: Tyrantrum|Tyrantrum, L50, M|100/100

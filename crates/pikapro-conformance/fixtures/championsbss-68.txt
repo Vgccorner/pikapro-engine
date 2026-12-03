@@ -190,7 +190,7 @@ expect |rng|2|0
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -354,9 +354,9 @@ expect |upkeep
 expect |turn|9
 expect |
 expect |t:|
-expect |move|p2a: Chimecho|Metal Sound|p1a: Chomp|[miss]
+expect |move|p2a: Chimecho|Metal Sound|p1a: Chomp
 expect |rng|100|85
-expect |-miss|p2a: Chimecho|p1a: Chomp
+expect |-unboost|p1a: Chomp|spd|2
 expect |move|p1a: Chomp|Hydro Cannon|p2a: Chimecho
 expect |rng|100|2
 expect |rng|24|10

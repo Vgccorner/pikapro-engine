@@ -174,11 +174,10 @@ pub(crate) fn add_volatile_from(
         return conditions::restart(battle, target, flag);
     }
     let lock = (mon.last_move, mon.moves);
-    // `runStatusImmunity(id)`: the type (Ghosts can't be trapped), then
-    // the `Immunity` event (Own Tempo, Oblivious, ...).
-    if conditions::status_immune(battle, target, flag)
-        || super::events::immunity_event(battle, target, id) != Some(true)
-    {
+    // `runStatusImmunity(id)`: the `Immunity` event (Own Tempo, Oblivious,
+    // ...). No volatile has a type immunity: Ghost types' `trapped` one is
+    // `runTrappingImmunity`, which the moves that trap check themselves.
+    if super::events::immunity_event(battle, target, id) != Some(true) {
         return Some(false);
     }
     // `TryAddVolatile`: Pokémon, side and terrain handlers share a sort.
@@ -384,7 +383,7 @@ pub(crate) fn try_hit(battle: &mut Battle, target: Position, user: Position, mov
 pub(crate) fn override_action(battle: &Battle, user: Position, move_id: MoveId) -> Option<(u8, MoveId)> {
     // Champions' Encore has no `onOverrideAction` (its `onStart` changed
     // the queued action instead).
-    if battle.format.mechanics == crate::format::Mechanics::Champions {
+    if battle.format.mechanics == Mechanics::Champions {
         return None;
     }
     let mon = battle.state.at(user)?;
@@ -651,7 +650,7 @@ fn flinch_before_move(battle: &mut Battle, handler: &Handler) -> bool {
 fn disable_before_move(battle: &mut Battle, handler: &Handler) -> bool {
     let pos = holder(handler);
     let move_id = active_move_id(battle);
-    let exempt = battle.format.mechanics == crate::format::Mechanics::Champions
+    let exempt = battle.format.mechanics == Mechanics::Champions
         && battle.format.dex.moves.get(move_id.0 as usize).is_some_and(|m| m.flags.contains(MoveFlags::CANT_USE_TWICE));
     let disabled = !exempt && battle.state.at(pos).is_some_and(|m| m.volatile_counters.disable_move == move_id);
     if disabled {

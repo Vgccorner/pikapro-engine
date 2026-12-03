@@ -1,0 +1,690 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsbss
+seed 4e29 a384 2c19 3ba3
+genders drawn
+validate gen9championsbssregmd
+team p1
+X (Skeledirge) (M) @ Leftovers
+Ability: Unaware
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Will-O-Wisp
+- Torch Song
+- Hex
+- Slack Off
+
+Gengar (F) @ Life Orb
+Ability: Cursed Body
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shadow Ball
+- Will-O-Wisp
+- Sludge Wave
+- Focus Blast
+
+Corviknight (M) @ Rocky Helmet
+Ability: Pressure
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Brave Bird
+- Body Press
+- Roost
+- Defog
+
+Metagross-Mega @ Metagrossite
+Ability: Tough Claws
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Psychic Fangs
+- Meteor Mash
+- Body Press
+- Bullet Punch
+
+Mr. Bubbles (Azumarill) (F) @ Sitrus Berry
+Ability: Huge Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Liquidation
+- Aqua Jet
+- Belly Drum
+- Play Rough
+
+Cofagrigus (F) @ Chesto Berry
+Ability: Mummy
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Shadow Ball
+- Rest
+- Iron Defense
+- Body Press
+end
+team p2
+Flapple (F) @ Lum Berry
+Ability: Hustle
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Outrage
+- Grav Apple
+- Sucker Punch
+- Dragon Dance
+
+Hydreigon (F) @ Choice Scarf
+Ability: Levitate
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Draco Meteor
+- Fire Blast
+- Dark Pulse
+- Flash Cannon
+
+Audino (F) @ Rocky Helmet
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Protect
+- Double-Edge
+- Thunder Wave
+- Wish
+
+Pelipper (F) @ Leftovers
+Ability: Drizzle
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Knock Off
+- Hydro Pump
+- Roost
+- Hurricane
+
+Rampardos (M) @ Life Orb
+Ability: Sheer Force
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Fire Punch
+- Rock Slide
+- Earthquake
+- Zen Headbutt
+
+Chomp (Scolipede) (M) @ Scolipite
+Ability: Speed Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Gunk Shot
+- Earthquake
+- Toxic Spikes
+- Spikes
+end
+choice p1 team 4,5,6
+choice p2 team 613
+choice p1 switch 3
+choice p2 move 1 mega
+choice p1 switch 3
+choice p2 switch 3
+choice p1 move 4
+choice p2 move 4
+choice p1 move 3 mega
+choice p2 move protect
+choice p1 move 4
+choice p2 move 4
+choice p1 move bulletpunch
+choice p2 move double-edge
+choice p1 move 2
+choice p2 switch 2
+choice p1 switch cofagrigus
+choice p2 move 4
+choice p1 move 2
+choice p2 move dragondance
+choice p1 switch 3
+choice p2 move 3
+choice p1 switch 2
+choice p2 switch 3
+choice p1 move 3
+choice p2 move 1
+choice p1 switch Metagross
+choice p2 move Gunk Shot
+choice p1 move Bullet Punch
+choice p2 switch 3
+choice p1 move 1
+choice p2 switch 2
+choice p1 move 4
+choice p2 move 3
+choice p1 move bodypress
+choice p2 move 4
+choice p1 switch cofagrigus
+choice p2 move 4
+choice p1 move rest
+choice p2 move 4
+choice p1 move 2
+choice p2 move 2
+choice p1 move 4
+choice p2 switch 3
+choice p1 move 4
+choice p2 move 2
+choice p1 move 1
+choice p2 move 2
+choice p1 move 2
+choice p2 move 4
+choice p1 move 1
+choice p2 move 1
+choice p1 move 1
+choice p2 switch 3
+choice p1 move 1
+choice p2 switch Chomp
+choice p1 move 1
+choice p2 switch audino
+choice p1 move 4
+choice p2 move 3
+choice p1 move 4
+choice p2 move 4
+expect |t:|
+expect |gametype|singles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Skeledirge, L50, M|
+expect |poke|p1|Gengar, L50, F|
+expect |poke|p1|Corviknight, L50, M|
+expect |poke|p1|Metagross, L50|
+expect |poke|p1|Azumarill, L50, F|
+expect |poke|p1|Cofagrigus, L50, F|
+expect |poke|p2|Flapple, L50, F, shiny|
+expect |poke|p2|Hydreigon, L50, F|
+expect |poke|p2|Audino, L50, F|
+expect |poke|p2|Pelipper, L50, F|
+expect |poke|p2|Rampardos, L50, M|
+expect |poke|p2|Scolipede, L50, M|
+expect |teampreview|3
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Metagross|Metagross, L50|157/157
+expect |switch|p1a: Metagross|Metagross, L50|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Scolipede, L50, M|137/137
+expect |switch|p2a: Chomp|Scolipede, L50, M|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|165/165
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|100/100
+expect |detailschange|p2a: Chomp|Scolipede-Mega, L50, M
+expect |-mega|p2a: Chomp|Scolipede|Scolipite
+expect |move|p2a: Chomp|Gunk Shot|p1a: Cofagrigus
+expect |rng|100|16
+expect |rng|24|0
+expect |rng|16|9
+expect |-resisted|p1a: Cofagrigus|1
+expect |-crit|p1a: Cofagrigus
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|102/165
+expect |-damage|p1a: Cofagrigus|61/100
+expect |rng|100|91
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Audino|Audino, L50, F|210/210
+expect |switch|p2a: Audino|Audino, L50, F|100/100
+expect |split|p1
+expect |switch|p1a: Metagross|Metagross, L50|157/157
+expect |switch|p1a: Metagross|Metagross, L50|100/100
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1a: Metagross|Bullet Punch|p2a: Audino
+expect |rng|100|88
+expect |rng|24|9
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2a: Audino|165/210
+expect |-damage|p2a: Audino|78/100
+expect |split|p1
+expect |-damage|p1a: Metagross|131/157|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Metagross|83/100|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |move|p2a: Audino|Wish|p2a: Audino
+expect |
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |detailschange|p1a: Metagross|Metagross-Mega, L50
+expect |-mega|p1a: Metagross|Metagross|Metagrossite
+expect |move|p2a: Audino|Protect|p2a: Audino
+expect |-singleturn|p2a: Audino|Protect
+expect |move|p1a: Metagross|Body Press|p2a: Audino
+expect |-activate|p2a: Audino|move: Protect
+expect |
+expect |rng|2|1
+expect |split|p2
+expect |-heal|p2a: Audino|210/210|[from] move: Wish|[wisher] Audino
+expect |-heal|p2a: Audino|100/100|[from] move: Wish|[wisher] Audino
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Metagross|Bullet Punch|p2a: Audino
+expect |rng|100|79
+expect |rng|24|13
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Audino|155/210
+expect |-damage|p2a: Audino|73/100
+expect |split|p1
+expect |-damage|p1a: Metagross|105/157|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Metagross|66/100|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |move|p2a: Audino|Wish|p2a: Audino
+expect |
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p1a: Metagross|Bullet Punch|p2a: Audino
+expect |rng|100|60
+expect |rng|24|23
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Audino|100/210
+expect |-damage|p2a: Audino|47/100
+expect |split|p1
+expect |-damage|p1a: Metagross|79/157|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Metagross|50/100g|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |move|p2a: Audino|Double-Edge|p1a: Metagross
+expect |rng|100|17
+expect |rng|24|13
+expect |rng|16|7
+expect |-resisted|p1a: Metagross|1
+expect |split|p1
+expect |-damage|p1a: Metagross|52/157
+expect |-damage|p1a: Metagross|33/100
+expect |split|p2
+expect |-damage|p2a: Audino|91/210|[from] Recoil
+expect |-damage|p2a: Audino|43/100|[from] Recoil
+expect |
+expect |split|p2
+expect |-heal|p2a: Audino|196/210|[from] move: Wish|[wisher] Audino
+expect |-heal|p2a: Audino|93/100|[from] move: Wish|[wisher] Audino
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p2
+expect |-heal|p2a: Audino|210/210|[from] ability: Regenerator|[silent]
+expect |-heal|p2a: Audino|100/100|[from] ability: Regenerator|[silent]
+expect |split|p2
+expect |switch|p2a: Flapple|Flapple, L50, F, shiny|147/147
+expect |switch|p2a: Flapple|Flapple, L50, F, shiny|100/100
+expect |move|p1a: Metagross|Meteor Mash|p2a: Flapple
+expect |rng|100|73
+expect |rng|24|19
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2a: Flapple|2/147
+expect |-damage|p2a: Flapple|1/100
+expect |rng|100|68
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|102/165
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|61/100
+expect |move|p2a: Flapple|Dragon Dance|p2a: Flapple
+expect |-boost|p2a: Flapple|atk|1
+expect |-boost|p2a: Flapple|spe|1
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p2a: Flapple|Dragon Dance|p2a: Flapple
+expect |-boost|p2a: Flapple|atk|1
+expect |-boost|p2a: Flapple|spe|1
+expect |move|p1a: Cofagrigus|Rest|p1a: Cofagrigus
+expect |-status|p1a: Cofagrigus|slp|[from] move: Rest
+expect |rng|3|0
+expect |split|p1
+expect |-heal|p1a: Cofagrigus|165/165 slp|[silent]
+expect |-heal|p1a: Cofagrigus|100/100 slp|[silent]
+expect |-enditem|p1a: Cofagrigus|Chesto Berry|[eat]
+expect |-curestatus|p1a: Cofagrigus|slp|[msg]
+expect |
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Metagross|Metagross-Mega, L50|52/157
+expect |switch|p1a: Metagross|Metagross-Mega, L50|33/100
+expect |move|p2a: Flapple|Sucker Punch||[still]
+expect |-fail|p2a: Flapple
+expect |
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|137/137
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|100/100
+expect |split|p1
+expect |switch|p1a: Mr. Bubbles|Azumarill, L50, F|177/177
+expect |switch|p1a: Mr. Bubbles|Azumarill, L50, F|100/100
+expect |
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Gunk Shot|p1a: Mr. Bubbles
+expect |rng|100|78
+expect |rng|24|19
+expect |rng|16|10
+expect |-supereffective|p1a: Mr. Bubbles|1
+expect |split|p1
+expect |-damage|p1a: Mr. Bubbles|0 fnt
+expect |-damage|p1a: Mr. Bubbles|0 fnt
+expect |rng|100|37
+expect |faint|p1a: Mr. Bubbles
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Metagross|Metagross-Mega, L50|52/157
+expect |switch|p1a: Metagross|Metagross-Mega, L50|33/100
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p1a: Metagross|Bullet Punch|p2a: Chomp
+expect |rng|100|75
+expect |rng|24|23
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Chomp|100/137
+expect |-damage|p2a: Chomp|72/100
+expect |move|p2a: Chomp|Gunk Shot|p1a: Metagross
+expect |-immune|p1a: Metagross
+expect |
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Flapple|Flapple, L50, F, shiny|2/147
+expect |switch|p2a: Flapple|Flapple, L50, F, shiny|1/100
+expect |move|p1a: Metagross|Psychic Fangs|p2a: Flapple
+expect |rng|100|88
+expect |rng|24|18
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Flapple|0 fnt
+expect |-damage|p2a: Flapple|0 fnt
+expect |faint|p2a: Flapple
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Audino|Audino, L50, F|210/210
+expect |switch|p2a: Audino|Audino, L50, F|100/100
+expect |turn|15
+expect |
+expect |t:|
+expect |move|p1a: Metagross|Bullet Punch|p2a: Audino
+expect |rng|100|99
+expect |rng|24|18
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Audino|153/210
+expect |-damage|p2a: Audino|72/100
+expect |split|p1
+expect |-damage|p1a: Metagross|26/157|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Metagross|16/100|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |move|p2a: Audino|Thunder Wave|p1a: Metagross
+expect |rng|100|50
+expect |-status|p1a: Metagross|par
+expect |
+expect |upkeep
+expect |turn|16
+expect |
+expect |t:|
+expect |rng|8|4
+expect |move|p1a: Metagross|Body Press|p2a: Audino
+expect |rng|100|22
+expect |rng|24|9
+expect |rng|16|0
+expect |-supereffective|p2a: Audino|1
+expect |split|p2
+expect |-damage|p2a: Audino|5/210
+expect |-damage|p2a: Audino|2/100
+expect |split|p1
+expect |-damage|p1a: Metagross|0 fnt|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Metagross|0 fnt|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |faint|p1a: Metagross
+expect |move|p2a: Audino|Wish|p2a: Audino
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|165/165
+expect |switch|p1a: Cofagrigus|Cofagrigus, L50, F|100/100
+expect |turn|17
+expect |
+expect |t:|
+expect |move|p2a: Audino|Wish||[still]
+expect |-fail|p2a: Audino
+expect |move|p1a: Cofagrigus|Rest|p1a: Cofagrigus
+expect |-fail|p1a: Cofagrigus|heal
+expect |
+expect |split|p2
+expect |-heal|p2a: Audino|110/210|[from] move: Wish|[wisher] Audino
+expect |-heal|p2a: Audino|52/100|[from] move: Wish|[wisher] Audino
+expect |upkeep
+expect |turn|18
+expect |
+expect |t:|
+expect |move|p2a: Audino|Wish|p2a: Audino
+expect |move|p1a: Cofagrigus|Rest|p1a: Cofagrigus
+expect |-fail|p1a: Cofagrigus|heal
+expect |
+expect |upkeep
+expect |turn|19
+expect |
+expect |t:|
+expect |move|p2a: Audino|Double-Edge|p1a: Cofagrigus
+expect |-immune|p1a: Cofagrigus
+expect |move|p1a: Cofagrigus|Body Press|p2a: Audino
+expect |rng|100|25
+expect |rng|24|18
+expect |rng|16|5
+expect |-supereffective|p2a: Audino|1
+expect |split|p2
+expect |-damage|p2a: Audino|4/210
+expect |-damage|p2a: Audino|1/100
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|138/165|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Cofagrigus|83/100|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |
+expect |split|p2
+expect |-heal|p2a: Audino|109/210|[from] move: Wish|[wisher] Audino
+expect |-heal|p2a: Audino|51/100|[from] move: Wish|[wisher] Audino
+expect |upkeep
+expect |turn|20
+expect |
+expect |t:|
+expect |split|p2
+expect |-heal|p2a: Audino|179/210|[from] ability: Regenerator|[silent]
+expect |-heal|p2a: Audino|85/100|[from] ability: Regenerator|[silent]
+expect |split|p2
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|100/137
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|72/100
+expect |move|p1a: Cofagrigus|Body Press|p2a: Chomp
+expect |rng|100|10
+expect |rng|24|4
+expect |rng|16|3
+expect |-resisted|p2a: Chomp|2
+expect |split|p2
+expect |-damage|p2a: Chomp|92/137
+expect |-damage|p2a: Chomp|67/100
+expect |
+expect |upkeep
+expect |turn|21
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Earthquake|p1a: Cofagrigus
+expect |rng|100|37
+expect |rng|24|9
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|88/165
+expect |-damage|p1a: Cofagrigus|53/100
+expect |move|p1a: Cofagrigus|Shadow Ball|p2a: Chomp
+expect |rng|100|77
+expect |rng|24|22
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Chomp|28/137
+expect |-damage|p2a: Chomp|20/100y
+expect |rng|100|38
+expect |
+expect |upkeep
+expect |turn|22
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Earthquake|p1a: Cofagrigus
+expect |rng|100|68
+expect |rng|24|1
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|36/165
+expect |-damage|p1a: Cofagrigus|21/100
+expect |move|p1a: Cofagrigus|Rest|p1a: Cofagrigus
+expect |-status|p1a: Cofagrigus|slp|[from] move: Rest
+expect |rng|3|1
+expect |split|p1
+expect |-heal|p1a: Cofagrigus|165/165 slp|[silent]
+expect |-heal|p1a: Cofagrigus|100/100 slp|[silent]
+expect |
+expect |upkeep
+expect |turn|23
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Spikes|p1a: Cofagrigus
+expect |-sidestart|p1: p1|Spikes
+expect |cant|p1a: Cofagrigus|slp
+expect |
+expect |upkeep
+expect |turn|24
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Gunk Shot|p1a: Cofagrigus
+expect |rng|100|29
+expect |rng|24|19
+expect |rng|16|13
+expect |-resisted|p1a: Cofagrigus|1
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|126/165 slp
+expect |-damage|p1a: Cofagrigus|76/100 slp
+expect |rng|100|19
+expect |cant|p1a: Cofagrigus|slp
+expect |
+expect |upkeep
+expect |turn|25
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Audino|Audino, L50, F|179/210
+expect |switch|p2a: Audino|Audino, L50, F|85/100
+expect |-curestatus|p1a: Cofagrigus|slp|[msg]
+expect |move|p1a: Cofagrigus|Shadow Ball|p2a: Audino
+expect |-immune|p2a: Audino
+expect |
+expect |upkeep
+expect |turn|26
+expect |
+expect |t:|
+expect |split|p2
+expect |-heal|p2a: Audino|210/210|[from] ability: Regenerator|[silent]
+expect |-heal|p2a: Audino|100/100|[from] ability: Regenerator|[silent]
+expect |split|p2
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|28/137
+expect |switch|p2a: Chomp|Scolipede-Mega, L50, M|20/100y
+expect |move|p1a: Cofagrigus|Shadow Ball|p2a: Chomp
+expect |rng|100|12
+expect |rng|24|23
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |rng|100|60
+expect |faint|p2a: Chomp
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Audino|Audino, L50, F|210/210
+expect |switch|p2a: Audino|Audino, L50, F|100/100
+expect |turn|27
+expect |
+expect |t:|
+expect |move|p2a: Audino|Thunder Wave|p1a: Cofagrigus
+expect |rng|100|53
+expect |-status|p1a: Cofagrigus|par
+expect |rng|8|7
+expect |move|p1a: Cofagrigus|Body Press|p2a: Audino
+expect |rng|100|3
+expect |rng|24|15
+expect |rng|16|6
+expect |-supereffective|p2a: Audino|1
+expect |split|p2
+expect |-damage|p2a: Audino|106/210
+expect |-damage|p2a: Audino|50/100g
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|99/165 par|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Cofagrigus|60/100 par|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |
+expect |upkeep
+expect |turn|28
+expect |
+expect |t:|
+expect |move|p2a: Audino|Wish|p2a: Audino
+expect |rng|8|4
+expect |move|p1a: Cofagrigus|Body Press|p2a: Audino
+expect |rng|100|94
+expect |rng|24|11
+expect |rng|16|3
+expect |-supereffective|p2a: Audino|1
+expect |split|p2
+expect |-damage|p2a: Audino|0 fnt
+expect |-damage|p2a: Audino|0 fnt
+expect |split|p1
+expect |-damage|p1a: Cofagrigus|72/165 par|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |-damage|p1a: Cofagrigus|43/100 par|[from] item: Rocky Helmet|[of] p2a: Audino
+expect |faint|p2a: Audino
+expect |
+expect |win|p1

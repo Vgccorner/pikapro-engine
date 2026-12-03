@@ -30,7 +30,7 @@ from poke_env.player import RandomPlayer
 from poke_env import LocalhostServerConfiguration
 
 team = open("team.txt").read()          # Showdown export format, or packed
-kwargs = dict(battle_format="gen9championsvgc2026regmc", team=team,
+kwargs = dict(battle_format="gen9championsvgc2026regmd", team=team,
               server_configuration=LocalhostServerConfiguration)
 p1, p2 = RandomPlayer(**kwargs), RandomPlayer(**kwargs)
 asyncio.run(p1.battle_against(p2, n_battles=100))
@@ -43,8 +43,10 @@ Laddering, challenges and `SinglesEnv` / `DoublesEnv` work too.
 
 | `battle_format` | pikapro preset | teams validated as | notes |
 |---|---|---|---|
-| `gen9championsvgc2026regmc` | `championsvgc` | `[Gen 9 Champions] VGC 2026 Reg M-C` | Open Team Sheets, VGC timer |
-| `gen9championsbssregmc` | `championsbss` | `[Gen 9 Champions] BSS Reg M-C` | singles, VGC timer |
+| `gen9championsvgc2026regmd` | `championsvgc` (the current regulation) | `[Gen 9 Champions] VGC 2026 Reg M-D` | Open Team Sheets, VGC timer |
+| `gen9championsbssregmd` | `championsbss` (the current regulation) | `[Gen 9 Champions] BSS Reg M-D` | singles, VGC timer |
+| `gen9championsvgc2026regmc` | `championsvgc` in Reg M-C (`Format::champions_vgc_reg`) | `[Gen 9 Champions] VGC 2026 Reg M-C` (Flat Rules, twelve items banned) | Open Team Sheets, VGC timer |
+| `gen9championsbssregmc` | `championsbss` in Reg M-C (`Format::champions_bss_reg`) | `[Gen 9 Champions] BSS Reg M-C` (the same) | singles, VGC timer |
 | `gen9vgc2025regi` | `gen9vgc`, every Pokémon at level 50 | `[Gen 9] VGC 2025 Reg I` | Open Team Sheets, VGC timer |
 | `gen9ou` | `gen9ou` | `[Gen 9] OU` | singles, the whole team brought at team preview |
 | `gen9randombattle` | `gen9randombattle` | generated (not validated) | Showdown's random-battle generator, ported exactly, draws the teams; a player's own team is ignored |
@@ -55,8 +57,8 @@ Laddering, challenges and `SinglesEnv` / `DoublesEnv` work too.
 The preset ids are accepted too. Teams are required (generated in the
 random battles), and `--no-validate` accepts any team the
 engine can build. `--seed N` gives each battle a
-seed derived from `N`, and each random-battle player a team seed. `tests/python/teams/` has a legal team for each
-VGC format.
+seed derived from `N`, and each random-battle player a team seed. `tests/python/teams/` has a legal team for Reg I
+and one for Reg M-C, which is legal in Reg M-D too.
 
 ## Protocol
 

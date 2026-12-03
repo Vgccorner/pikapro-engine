@@ -214,7 +214,8 @@ decode them by name: `pikapro.volatiles(row[v0:v0 + 4])`, or
 
 Except for the random battles' `sets` teams, Showdown's validator accepts
 every team `pikapro-teams` draws: gen9vgc as
-Regulation I, championsvgc as Regulation M-C, gen9ou as OU, and the custom
+Regulation I, championsvgc and championsbss as the current Champions
+regulation (M-D), gen9ou as OU, and the custom
 games as Anything Goes with Species Clause. The random battles' `sets`
 teams are Showdown's random-battle generator's, ported exactly: the team
 for a seed is Showdown's for the seed `gen5,<seed in 16 hex digits>`.

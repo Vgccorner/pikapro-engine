@@ -9,7 +9,7 @@
 //! `Pokemon#runEffectiveness`.
 
 use pikapro_data::gen9::{abilities as a, moves as m, species as s};
-use pikapro_data::{AbilityId, Event, EventPrefix, MoveCategory, MoveData, MoveFlags, MoveId, SpeciesId, StatBoosts};
+use pikapro_data::{AbilityId, Event, EventPrefix, MoveCategory, MoveData, MoveId, SpeciesId, StatBoosts};
 use pikapro_data::{StatusId, Type, TypeSet};
 
 use super::{ability_state, ability_state_mut, mon, mon_mut};
@@ -367,7 +367,7 @@ fn immune(battle: &mut Battle, pos: Position, ability: AbilityId) {
 /// substitute (not `bypasssub`, not `infiltrates`).
 fn hits_substitute(battle: &Battle, pos: Position, data: &MoveData) -> bool {
     mon(battle, pos).volatiles.has(Volatiles::SUBSTITUTE)
-        && !data.flags.contains(MoveFlags::BYPASS_SUB)
+        && !battle.move_state.bypasses_sub(data)
         && !battle.move_state.infiltrates
 }
 

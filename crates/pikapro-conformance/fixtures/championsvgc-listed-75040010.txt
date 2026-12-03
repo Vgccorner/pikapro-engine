@@ -1,0 +1,458 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed f34e 8376 b4ad a7cf
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Big Tony's Pal (Aegislash-Blade) (F) @ Leftovers
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Swords Dance
+- Poltergeist
+- King's Shield
+
+Sparky (Musharna) (F) @ Rocky Helmet
+Ability: Synchronize
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Moonblast
+- Psychic
+- Moonlight
+- Thunder Wave
+
+Scrafty (F) @ Scraftinite
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Knock Off
+- Iron Head
+- Drain Punch
+- Dragon Dance
+
+Lycanroc-Dusk (F) @ Life Orb
+Ability: Tough Claws
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Accelerock
+- Swords Dance
+- Stone Edge
+
+Sir Hops-a-Lot (Azumarill) (F) @ Sitrus Berry
+Ability: Huge Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Liquidation
+- Aqua Jet
+- Belly Drum
+- Play Rough
+
+Farfetch’d (M) @ Leek
+Ability: Defiant
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Knock Off
+- Close Combat
+- Brave Bird
+end
+team p2
+Zoë (Ariados) (F) @ Leftovers
+Ability: Swarm
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- First Impression
+- Poison Jab
+- Knock Off
+- Sticky Web
+
+Nibbles (Reuniclus) (M) @ Life Orb
+Ability: Magic Guard
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Focus Blast
+- Psychic
+- Recover
+- Calm Mind
+
+X (Armarouge) (M) @ Choice Scarf
+Ability: Flash Fire
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Armor Cannon
+- Energy Ball
+- Focus Blast
+- Psyshock
+
+Chesnaught-Mega (M) @ Chesnaughtite
+Ability: Bulletproof
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Wood Hammer
+- Synthesis
+- Iron Defense
+- Body Press
+
+Sir Hops-a-Lot (Clefable-Mega) (F) @ Clefablite
+Ability: Magic Guard
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Fire Blast
+- Stealth Rock
+- Moonlight
+- Moonblast
+
+Altaria-Mega (M) @ Altarianite
+Ability: Pixilate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Earthquake
+- Dragon Dance
+- Double-Edge
+- Roost
+end
+choice p1 team 1546
+choice p2 team 5624
+choice p1 move 3 -2, switch 3
+choice p2 default
+choice p1 switch 4, switch 3
+choice p2 move 4 -2, move 3 2
+choice p1 move 2 1, move 2 1
+choice p2 move 2 mega, move 3 2
+choice p1 move 3 1, move 2 -1
+choice p2 skip, switch 3
+choice p1 move 3 -2, move 4 2
+choice p2 move 4 -2, move 4
+choice p2 pass, switch 4
+choice p1 move 2 2, move 1 2
+choice p2 move 3, move 3
+choice p1 move 3 1, move 3
+choice p2 move 4 1, move 1 2
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Aegislash, L50, F|
+expect |poke|p1|Musharna, L50, F|
+expect |poke|p1|Scrafty, L50, F|
+expect |poke|p1|Lycanroc-Dusk, L50, F|
+expect |poke|p1|Azumarill, L50, F|
+expect |poke|p1|Farfetch’d, L50, M|
+expect |poke|p2|Ariados, L50, F|
+expect |poke|p2|Reuniclus, L50, M|
+expect |poke|p2|Armarouge, L50, M, shiny|
+expect |poke|p2|Chesnaught, L50, M|
+expect |poke|p2|Clefable, L50, F|
+expect |poke|p2|Altaria, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|137/137
+expect |switch|p1a: Big Tony's Pal|Aegislash, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Sir Hops-a-Lot|Azumarill, L50, F|177/177
+expect |switch|p1b: Sir Hops-a-Lot|Azumarill, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|202/202
+expect |switch|p2a: Sir Hops-a-Lot|Clefable, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Altaria|Altaria, L50, M|152/152
+expect |switch|p2b: Altaria|Altaria, L50, M|100/100
+expect |turn|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Lycanroc|Lycanroc-Dusk, L50, F|152/152
+expect |switch|p1b: Lycanroc|Lycanroc-Dusk, L50, F|100/100
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Altaria|Earthquake|p1a: Big Tony's Pal|[spread] p2a,p1a,p1b
+expect |rng|100|50
+expect |rng|100|72
+expect |rng|100|88
+expect |rng|24|11
+expect |rng|16|2
+expect |rng|24|3
+expect |rng|16|7
+expect |-supereffective|p1a: Big Tony's Pal|1
+expect |rng|24|19
+expect |rng|16|15
+expect |-supereffective|p1b: Lycanroc|1
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|166/202
+expect |-damage|p2a: Sir Hops-a-Lot|82/100
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|85/137
+expect |-damage|p1a: Big Tony's Pal|62/100
+expect |split|p1
+expect |-damage|p1b: Lycanroc|62/152
+expect |-damage|p1b: Lycanroc|40/100
+expect |-formechange|p1a: Big Tony's Pal|Aegislash-Blade|
+expect |move|p1a: Big Tony's Pal|Poltergeist|p1b: Lycanroc
+expect |rng|100|28
+expect |-activate|p1b: Lycanroc|move: Poltergeist|Life Orb
+expect |rng|24|9
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1b: Lycanroc|0 fnt
+expect |-damage|p1b: Lycanroc|0 fnt
+expect |faint|p1b: Lycanroc
+expect |move|p2a: Sir Hops-a-Lot|Fire Blast|p1a: Big Tony's Pal
+expect |rng|100|73
+expect |rng|24|14
+expect |rng|16|4
+expect |-supereffective|p1a: Big Tony's Pal|1
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|0 fnt
+expect |-damage|p1a: Big Tony's Pal|0 fnt
+expect |rng|100|45
+expect |faint|p1a: Big Tony's Pal
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Sir Hops-a-Lot|Azumarill, L50, F|177/177
+expect |switch|p1b: Sir Hops-a-Lot|Azumarill, L50, F|100/100
+expect |split|p1
+expect |switch|p1a: Farfetch’d|Farfetch’d, L50, M|129/129
+expect |switch|p1a: Farfetch’d|Farfetch’d, L50, M|100/100
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1b: Sir Hops-a-Lot|Aqua Jet|p2a: Sir Hops-a-Lot
+expect |rng|100|72
+expect |rng|24|9
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|118/202
+expect |-damage|p2a: Sir Hops-a-Lot|58/100
+expect |move|p2b: Altaria|Double-Edge|p1b: Sir Hops-a-Lot
+expect |rng|100|89
+expect |rng|24|7
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|111/177
+expect |-damage|p1b: Sir Hops-a-Lot|62/100
+expect |split|p2
+expect |-damage|p2b: Altaria|130/152|[from] Recoil
+expect |-damage|p2b: Altaria|85/100|[from] Recoil
+expect |move|p1a: Farfetch’d|Knock Off|p2a: Sir Hops-a-Lot
+expect |rng|100|28
+expect |rng|2|0
+expect |rng|16|5
+expect |-resisted|p2a: Sir Hops-a-Lot|1
+expect |-crit|p2a: Sir Hops-a-Lot
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|91/202
+expect |-damage|p2a: Sir Hops-a-Lot|45/100
+expect |move|p2a: Sir Hops-a-Lot|Moonblast|p2b: Altaria
+expect |rng|100|23
+expect |rng|24|17
+expect |rng|16|4
+expect |-supereffective|p2b: Altaria|1
+expect |split|p2
+expect |-damage|p2b: Altaria|16/152
+expect |-damage|p2b: Altaria|10/100
+expect |rng|100|86
+expect |
+expect |upkeep
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |detailschange|p2a: Sir Hops-a-Lot|Clefable-Mega, L50, F
+expect |-mega|p2a: Sir Hops-a-Lot|Clefable|Clefablite
+expect |rng|2|0
+expect |move|p1b: Sir Hops-a-Lot|Aqua Jet|p1a: Farfetch’d
+expect |rng|100|98
+expect |rng|24|14
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1a: Farfetch’d|50/129
+expect |-damage|p1a: Farfetch’d|38/100
+expect |rng|2|1
+expect |move|p2b: Altaria|Double-Edge|p1b: Sir Hops-a-Lot
+expect |rng|100|88
+expect |rng|24|2
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|42/177
+expect |-damage|p1b: Sir Hops-a-Lot|23/100
+expect |-enditem|p1b: Sir Hops-a-Lot|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1b: Sir Hops-a-Lot|86/177|[from] item: Sitrus Berry
+expect |-heal|p1b: Sir Hops-a-Lot|48/100|[from] item: Sitrus Berry
+expect |split|p2
+expect |-damage|p2b: Altaria|0 fnt|[from] Recoil
+expect |-damage|p2b: Altaria|0 fnt|[from] Recoil
+expect |faint|p2b: Altaria
+expect |rng|2|0
+expect |move|p1a: Farfetch’d|Close Combat|p2a: Sir Hops-a-Lot
+expect |rng|100|62
+expect |rng|2|0
+expect |rng|16|14
+expect |-resisted|p2a: Sir Hops-a-Lot|2
+expect |-crit|p2a: Sir Hops-a-Lot
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|73/202
+expect |-damage|p2a: Sir Hops-a-Lot|36/100
+expect |rng|100|33
+expect |-unboost|p1a: Farfetch’d|def|1
+expect |-unboost|p1a: Farfetch’d|spd|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Sir Hops-a-Lot|Stealth Rock|p1b: Sir Hops-a-Lot
+expect |-sidestart|p1: p1|move: Stealth Rock
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Nibbles|Reuniclus, L50, M|217/217
+expect |switch|p2b: Nibbles|Reuniclus, L50, M|100/100
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Farfetch’d|Close Combat|p1b: Sir Hops-a-Lot
+expect |rng|100|48
+expect |rng|2|1
+expect |rng|16|15
+expect |-resisted|p1b: Sir Hops-a-Lot|1
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|51/177
+expect |-damage|p1b: Sir Hops-a-Lot|28/100
+expect |rng|100|97
+expect |-unboost|p1a: Farfetch’d|def|1
+expect |-unboost|p1a: Farfetch’d|spd|1
+expect |move|p1b: Sir Hops-a-Lot|Play Rough|p2b: Nibbles
+expect |rng|100|24
+expect |rng|24|20
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Nibbles|91/217
+expect |-damage|p2b: Nibbles|41/100
+expect |rng|100|70
+expect |move|p2a: Sir Hops-a-Lot|Moonblast|p2b: Nibbles
+expect |rng|100|19
+expect |rng|24|4
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2b: Nibbles|0 fnt
+expect |-damage|p2b: Nibbles|0 fnt
+expect |rng|100|77
+expect |faint|p2b: Nibbles
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Chesnaught|Chesnaught, L50, M|195/195
+expect |switch|p2b: Chesnaught|Chesnaught, L50, M|100/100
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Farfetch’d|Knock Off|p2b: Chesnaught
+expect |rng|100|66
+expect |rng|2|1
+expect |rng|16|4
+expect |-resisted|p2b: Chesnaught|1
+expect |split|p2
+expect |-damage|p2b: Chesnaught|180/195
+expect |-damage|p2b: Chesnaught|92/100
+expect |move|p1b: Sir Hops-a-Lot|Liquidation|p2b: Chesnaught
+expect |rng|100|83
+expect |rng|24|15
+expect |rng|16|1
+expect |-resisted|p2b: Chesnaught|1
+expect |split|p2
+expect |-damage|p2b: Chesnaught|136/195
+expect |-damage|p2b: Chesnaught|69/100
+expect |rng|100|60
+expect |move|p2a: Sir Hops-a-Lot|Moonlight|p2a: Sir Hops-a-Lot
+expect |split|p2
+expect |-heal|p2a: Sir Hops-a-Lot|174/202
+expect |-heal|p2a: Sir Hops-a-Lot|86/100
+expect |move|p2b: Chesnaught|Iron Defense|p2b: Chesnaught
+expect |-boost|p2b: Chesnaught|def|2
+expect |
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p1a: Farfetch’d|Close Combat|p2a: Sir Hops-a-Lot
+expect |rng|100|49
+expect |rng|2|1
+expect |rng|16|9
+expect |-resisted|p2a: Sir Hops-a-Lot|2
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|161/202
+expect |-damage|p2a: Sir Hops-a-Lot|79/100
+expect |rng|100|48
+expect |-unboost|p1a: Farfetch’d|def|1
+expect |-unboost|p1a: Farfetch’d|spd|1
+expect |move|p1b: Sir Hops-a-Lot|Belly Drum||[still]
+expect |-fail|p1b: Sir Hops-a-Lot
+expect |move|p2a: Sir Hops-a-Lot|Moonblast|p1a: Farfetch’d
+expect |rng|100|98
+expect |rng|24|3
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Farfetch’d|0 fnt
+expect |-damage|p1a: Farfetch’d|0 fnt
+expect |rng|100|9
+expect |faint|p1a: Farfetch’d
+expect |move|p2b: Chesnaught|Wood Hammer|p1b: Sir Hops-a-Lot
+expect |rng|100|7
+expect |rng|24|21
+expect |rng|16|5
+expect |-supereffective|p1b: Sir Hops-a-Lot|1
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|0 fnt
+expect |-damage|p1b: Sir Hops-a-Lot|0 fnt
+expect |faint|p1b: Sir Hops-a-Lot
+expect |split|p2
+expect |-damage|p2b: Chesnaught|119/195|[from] Recoil
+expect |-damage|p2b: Chesnaught|61/100|[from] Recoil
+expect |
+expect |win|p2

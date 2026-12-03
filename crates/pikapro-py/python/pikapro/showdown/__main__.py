@@ -2,9 +2,9 @@
 
 ::
 
-    python -m pikapro.showdown ladder --format gen9championsvgc2026regmc --team team.txt \\
+    python -m pikapro.showdown ladder --format gen9championsvgc2026regmd --team team.txt \\
         --policy simple_heuristics --games 3 [--server pikapro] [--save-logs logs/]
-    python -m pikapro.showdown challenge SOMEONE --format gen9championsvgc2026regmc --team team.txt
+    python -m pikapro.showdown challenge SOMEONE --format gen9championsvgc2026regmd --team team.txt
     python -m pikapro.showdown accept [--from SOMEONE] --team team.txt --games 5
     python -m pikapro.showdown formats [--ladder]          # the server's formats, as a guest
 
@@ -12,7 +12,7 @@ On VGC Arena the bot's name and token come from ``--username`` /
 ``ARENA_BOT_NAME`` and ``ARENA_BOT_TOKEN`` (``--token`` works but shows in
 the process list).
 Each battle prints one JSON line, then a summary line. In a best-of format
-(``gen9championsvgc2026regmcbo3``) ``--games`` counts series, and each
+(``gen9championsvgc2026regmdbo3``) ``--games`` counts series, and each
 series prints one line with its games in it.
 """
 

@@ -1,0 +1,443 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 26ec 3b05 9ec1 12d1
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Golisopod (M) @ Sitrus Berry
+Ability: Emergency Exit
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Spikes
+- U-turn
+- Liquidation
+- First Impression
+
+Ditto @ Choice Scarf
+Ability: Imposter
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Transform
+
+Chimecho (F) @ Leftovers
+Ability: Levitate
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Psyshock
+- Recover
+- Dazzling Gleam
+- Calm Mind
+
+Gliscor (M) @ Life Orb
+Ability: Poison Heal
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Knock Off
+- Dual Wingbeat
+- Earthquake
+
+Zoë (Furfrou) (F) @ Chesto Berry
+Ability: Fur Coat
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Crunch
+- Double-Edge
+- Cotton Guard
+- Rest
+
+Sir Hops-a-Lot (Persian) (F) @ Silk Scarf
+Ability: Technician
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- U-turn
+- Fake Out
+- Knock Off
+- Double-Edge
+end
+team p2
+Sableye (F) @ Leftovers
+Ability: Prankster
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Encore
+- Knock Off
+- Will-O-Wisp
+- Recover
+
+Mr. Bubbles (Pidgeot) (M) @ Pidgeotite
+Ability: Big Pecks
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- U-turn
+- Heat Wave
+- Roost
+- Hurricane
+
+Zoë (Medicham-Mega) (F) @ Medichamite
+Ability: Pure Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Trailblaze
+- Zen Headbutt
+- Bulk Up
+- Drain Punch
+
+Diggersby (M) @ Life Orb
+Ability: Huge Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Agility
+- Foul Play
+- Earthquake
+- Body Slam
+
+Sirfetch’d (M) @ Leek
+Ability: Scrappy
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Close Combat
+- Defog
+- Knock Off
+- Brave Bird
+
+Chomp (Camerupt) (M) @ Cameruptite
+Ability: Solid Rock
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Earth Power
+- Stealth Rock
+- Will-O-Wisp
+- Fire Blast
+end
+choice p1 team 5132
+choice p2 team 4326
+choice p1 move 1 1, move 4 -1
+choice p2 move 4 1, move 3
+choice p1 move Cotton Guard ,  move U-turn -1
+choice p2 switch 3, move 1 1
+choice p1 switch ditto
+choice p2 move 2 mega, move 1 1
+choice p1 move 2 1, switch 3
+choice p2 switch Chomp, move 2 1
+choice p1 move zenheadbutt +1,move 4
+choice p2 switch 4
+choice p1 default
+choice p2 move 4 1, move 4 2
+choice p1 move 2 1, move 1 1
+choice p2 default
+choice p1 pass ,  move dazzlinggleam
+choice p2 default
+choice p1 pass, move 3
+choice p2 move 3, move 1 2
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Golisopod, L50, M|
+expect |poke|p1|Ditto, L50|
+expect |poke|p1|Chimecho, L50, F|
+expect |poke|p1|Gliscor, L50, M|
+expect |poke|p1|Furfrou, L50, F|
+expect |poke|p1|Persian, L50, F|
+expect |poke|p2|Sableye, L50, F|
+expect |poke|p2|Pidgeot, L50, M|
+expect |poke|p2|Medicham, L50, F|
+expect |poke|p2|Diggersby, L50, M|
+expect |poke|p2|Sirfetch’d, L50, M|
+expect |poke|p2|Camerupt, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Zoë|Furfrou, L50, F|182/182
+expect |switch|p1a: Zoë|Furfrou, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Golisopod|Golisopod, L50, M|182/182
+expect |switch|p1b: Golisopod|Golisopod, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Diggersby|Diggersby, L50, M|162/162
+expect |switch|p2a: Diggersby|Diggersby, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Zoë|Medicham, L50, F|137/137
+expect |switch|p2b: Zoë|Medicham, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p1b: Golisopod|First Impression|p1a: Zoë
+expect |rng|100|62
+expect |rng|24|23
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1a: Zoë|110/182
+expect |-damage|p1a: Zoë|60/100
+expect |move|p2a: Diggersby|Body Slam|p1a: Zoë
+expect |rng|100|90
+expect |rng|24|6
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Zoë|19/182
+expect |-damage|p1a: Zoë|10/100
+expect |rng|100|85
+expect |split|p2
+expect |-damage|p2a: Diggersby|146/162|[from] item: Life Orb
+expect |-damage|p2a: Diggersby|90/100|[from] item: Life Orb
+expect |move|p2b: Zoë|Bulk Up|p2b: Zoë
+expect |-boost|p2b: Zoë|atk|1
+expect |-boost|p2b: Zoë|def|1
+expect |move|p1a: Zoë|Crunch|p2a: Diggersby
+expect |rng|100|66
+expect |rng|24|0
+expect |rng|16|5
+expect |-crit|p2a: Diggersby
+expect |split|p2
+expect |-damage|p2a: Diggersby|70/162
+expect |-damage|p2a: Diggersby|43/100
+expect |rng|100|34
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Pidgeot, L50, M|190/190
+expect |switch|p2a: Mr. Bubbles|Pidgeot, L50, M|100/100
+expect |move|p2b: Zoë|Trailblaze|p1a: Zoë
+expect |rng|100|63
+expect |rng|24|21
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Zoë|0 fnt
+expect |-damage|p1a: Zoë|0 fnt
+expect |rng|100|95
+expect |-boost|p2b: Zoë|spe|1
+expect |faint|p1a: Zoë
+expect |move|p1b: Golisopod|U-turn|p1: Zoë|[notarget]
+expect |-fail|p1b: Golisopod
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Ditto|Ditto, L50|155/155
+expect |switch|p1a: Ditto|Ditto, L50|100/100
+expect |-transform|p1a: Ditto|p2b: Zoë|[from] ability: Imposter
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Chimecho|Chimecho, L50, F|182/182
+expect |switch|p1b: Chimecho|Chimecho, L50, F|100/100
+expect |detailschange|p2a: Mr. Bubbles|Pidgeot-Mega, L50, M
+expect |-mega|p2a: Mr. Bubbles|Pidgeot|Pidgeotite
+expect |rng|2|1
+expect |move|p1a: Ditto|Zen Headbutt|p2a: Mr. Bubbles
+expect |rng|24|13
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|7/190
+expect |-damage|p2a: Mr. Bubbles|3/100
+expect |rng|100|40
+expect |rng|2|1
+expect |move|p2b: Zoë|Trailblaze|p1a: Ditto
+expect |rng|100|4
+expect |rng|24|9
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Ditto|99/155
+expect |-damage|p1a: Ditto|63/100
+expect |rng|100|63
+expect |-boost|p2b: Zoë|spe|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Mr. Bubbles|Heat Wave|p1a: Ditto|[spread] p1a,p1b
+expect |rng|24|16
+expect |rng|16|4
+expect |rng|24|14
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1a: Ditto|33/155
+expect |-damage|p1a: Ditto|21/100
+expect |split|p1
+expect |-damage|p1b: Chimecho|126/182
+expect |-damage|p1b: Chimecho|69/100
+expect |rng|100|62
+expect |rng|100|99
+expect |
+expect |split|p1
+expect |-heal|p1b: Chimecho|137/182|[from] item: Leftovers
+expect |-heal|p1b: Chimecho|75/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Camerupt, L50, M|177/177
+expect |switch|p2a: Chomp|Camerupt, L50, M|100/100
+expect |move|p1a: Ditto|Zen Headbutt|p2a: Chomp
+expect |rng|100|30
+expect |rng|24|6
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |rng|100|9
+expect |faint|p2a: Chomp
+expect |move|p2b: Zoë|Zen Headbutt|p1a: Ditto
+expect |rng|100|37
+expect |rng|24|5
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1a: Ditto|0 fnt
+expect |-damage|p1a: Ditto|0 fnt
+expect |rng|100|6
+expect |faint|p1a: Ditto
+expect |move|p1b: Chimecho|Calm Mind|p1b: Chimecho
+expect |-boost|p1b: Chimecho|spa|1
+expect |-boost|p1b: Chimecho|spd|1
+expect |
+expect |split|p1
+expect |-heal|p1b: Chimecho|148/182|[from] item: Leftovers
+expect |-heal|p1b: Chimecho|81/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Golisopod|Golisopod, L50, M|182/182
+expect |switch|p1a: Golisopod|Golisopod, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Pidgeot-Mega, L50, M|7/190
+expect |switch|p2a: Mr. Bubbles|Pidgeot-Mega, L50, M|3/100
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2b: Zoë|Drain Punch|p1b: Chimecho
+expect |rng|100|95
+expect |rng|24|2
+expect |rng|16|11
+expect |-resisted|p1b: Chimecho|1
+expect |split|p1
+expect |-damage|p1b: Chimecho|68/182
+expect |-damage|p1b: Chimecho|37/100
+expect |move|p2a: Mr. Bubbles|Hurricane|p1a: Golisopod
+expect |rng|24|21
+expect |rng|16|8
+expect |-supereffective|p1a: Golisopod|1
+expect |split|p1
+expect |-damage|p1a: Golisopod|0 fnt
+expect |-damage|p1a: Golisopod|0 fnt
+expect |rng|100|13
+expect |faint|p1a: Golisopod
+expect |move|p1b: Chimecho|Psyshock|p2a: Mr. Bubbles
+expect |rng|24|4
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|0 fnt
+expect |-damage|p2a: Mr. Bubbles|0 fnt
+expect |faint|p2a: Mr. Bubbles
+expect |rng|1|0
+expect |
+expect |split|p1
+expect |-heal|p1b: Chimecho|79/182|[from] item: Leftovers
+expect |-heal|p1b: Chimecho|43/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Diggersby|Diggersby, L50, M|70/162
+expect |switch|p2a: Diggersby|Diggersby, L50, M|43/100
+expect |turn|6
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2b: Zoë|Trailblaze|p1b: Chimecho
+expect |rng|100|51
+expect |rng|24|5
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Chimecho|10/182
+expect |-damage|p1b: Chimecho|5/100
+expect |rng|100|48
+expect |-boost|p2b: Zoë|spe|1
+expect |rng|2|0
+expect |move|p2a: Diggersby|Agility|p2a: Diggersby
+expect |-boost|p2a: Diggersby|spe|2
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Chimecho|Dazzling Gleam|p2a: Diggersby|[spread] p2a,p2b
+expect |rng|100|74
+expect |rng|100|48
+expect |rng|24|7
+expect |rng|16|12
+expect |rng|24|18
+expect |rng|16|4
+expect |-supereffective|p2b: Zoë|1
+expect |split|p2
+expect |-damage|p2a: Diggersby|12/162
+expect |-damage|p2a: Diggersby|7/100
+expect |split|p2
+expect |-damage|p2b: Zoë|7/137
+expect |-damage|p2b: Zoë|5/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Chimecho|21/182|[from] item: Leftovers
+expect |-heal|p1b: Chimecho|11/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|7
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|2|0
+expect |move|p2b: Zoë|Trailblaze|p1b: Chimecho
+expect |rng|100|72
+expect |rng|24|3
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1b: Chimecho|0 fnt
+expect |-damage|p1b: Chimecho|0 fnt
+expect |rng|100|83
+expect |-boost|p2b: Zoë|spe|1
+expect |faint|p1b: Chimecho
+expect |
+expect |win|p2

@@ -113,6 +113,7 @@ pub use choice::{Choice, ChoiceError, SlotAction, Target, TeamOrder};
 pub use event::{BattleEvent, EventLog};
 pub use format::{Clauses, Format, GameType, Gimmick, Gimmicks, LevelRule, Mechanics, StatSystem, TeamPreview};
 pub use legal::LegalActions;
+pub use pikapro_data::{Regulation, RegulationFormatKind};
 pub use request::Request;
 pub use result::{BattleResult, EndReason};
 pub use rng::{BattleRng, Seed};

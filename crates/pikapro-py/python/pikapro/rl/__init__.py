@@ -427,7 +427,11 @@ class VecEnv:
             shards_per_thread=shards_per_thread,
             spin_us=spin_us,
         )
-        self.format = format
+        #: The format id, which ``VecEnv``, :class:`pikapro.Battle` and
+        #: :func:`replay` read back as the same format and Champions
+        #: regulation (``championsvgc`` in the current regulation,
+        #: ``gen9championsvgc2026regmc`` in Reg M-C).
+        self.format = self._env.format
         self.n = n
         # What `config` gives back that the Rust class doesn't keep.
         self._options = {

@@ -428,7 +428,6 @@ expect |-supereffective|p2a: Brambleghast
 expect |split|p2
 expect |-damage|p2a: Brambleghast|30/303
 expect |-damage|p2a: Brambleghast|10/100
-expect |-activate|p1a: Alcremie|trapped
 expect |
 expect |split|p1
 expect |-damage|p1a: Alcremie|212/282|[from] Curse

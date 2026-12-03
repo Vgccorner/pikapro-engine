@@ -101,7 +101,7 @@ impl Scenario {
     /// ([`Scenario::listed`]): the preset's validation format.
     pub fn validation_format(&self) -> Option<&'static str> {
         self.listed.as_ref()?;
-        pikapro_validate::ValidationFormat::for_preset(self.format.id).map(|v| v.id)
+        pikapro_validate::ValidationFormat::for_format(&self.format).map(|v| v.id)
     }
 
     /// The names each side's Pokémon go by, by `PokemonState::id` (empty:
@@ -113,12 +113,14 @@ impl Scenario {
 
 /// The Showdown format id that mirrors a pikapro format, if there is one.
 pub fn showdown_format(format: &Format) -> Option<&'static str> {
+    // Champions: the format's regulation's.
+    if let Some((r, kind)) = format.regulation_format() {
+        return Some(r.showdown_id(kind));
+    }
     Some(match format.id {
         "gen9singles" => "gen9customgame@@@!Team Preview",
         "gen9doubles" => "gen9doublescustomgame@@@!Team Preview",
         "gen9vgc" => "gen9doublescustomgame@@@Picked Team Size = 4,Adjust Level Down = 50",
-        "championsvgc" => "gen9championsvgc2026regmc",
-        "championsbss" => "gen9championsbssregmc",
         "gen9ou" => "gen9ou",
         "gen9randombattle" => "gen9randombattle",
         "gen9randomdoublesbattle" => "gen9randomdoublesbattle",
@@ -908,6 +910,7 @@ pub const IMPLEMENTED_ABILITIES: &[AbilityId] = &[
     abilities::SHED_SKIN,
     abilities::SNOW_CLOAK,
     abilities::SOUL_HEART,
+    abilities::SPECIAL_ORDER,
     abilities::SPEED_BOOST,
     abilities::STALL,
     abilities::STALWART,
@@ -1281,6 +1284,11 @@ pub const IMPLEMENTED_ITEMS: &[ItemId] = &[
     items::LUCARIONITE_Z,
     items::SALAMENCITE,
     items::LEEK,
+    // Champions Reg M-D: the four new Mega Stones.
+    items::HEATRANITE,
+    items::LATIASITE,
+    items::LATIOSITE,
+    items::TATSUGIRINITE,
 ];
 
 /// The implemented items the format allows (not `Past` in its dex).
@@ -2564,7 +2572,7 @@ mod tests {
         let listed = s.listed.clone().unwrap();
         assert_ne!(listed, s.teams);
         assert_eq!(random_legal_scenario(&g, 2_400_197).teams, s.teams);
-        assert!(scenario_json(&s, "x").contains("\"validate\":\"gen9championsvgc2026regmc\""));
+        assert!(scenario_json(&s, "x").contains("\"validate\":\"gen9championsvgc2026regmd\""));
         let text = fixture::write(&s, &["|start".into()]);
         assert!(text.contains("-Mega @ "), "{text}");
         let (parsed, _) = fixture::parse(&text).unwrap();

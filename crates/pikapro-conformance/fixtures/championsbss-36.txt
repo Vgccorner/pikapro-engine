@@ -177,7 +177,7 @@ expect |rng|2|1
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -224,7 +224,6 @@ expect |rng|16|0
 expect |split|p1
 expect |-damage|p1a: Bellibolt|150/184
 expect |-damage|p1a: Bellibolt|81/100
-expect |-activate|p1a: Bellibolt|trapped
 expect |-start|p1a: Bellibolt|Charge|Jaw Lock|[from] ability: Electromorphosis
 expect |
 expect |upkeep
@@ -484,7 +483,6 @@ expect |-resisted|p1a: Falinks|1
 expect |split|p1
 expect |-damage|p1a: Falinks|6/143
 expect |-damage|p1a: Falinks|4/100
-expect |-activate|p1a: Falinks|trapped
 expect |
 expect |-weather|none
 expect |upkeep
@@ -527,7 +525,6 @@ expect |rng|16|6
 expect |split|p1
 expect |-damage|p1a: Beartic|130/176
 expect |-damage|p1a: Beartic|73/100
-expect |-activate|p1a: Beartic|trapped
 expect |
 expect |upkeep
 expect |turn|20

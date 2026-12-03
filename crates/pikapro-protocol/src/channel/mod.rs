@@ -3069,15 +3069,33 @@ pub enum OpenSheets {
     Forced,
 }
 
+/// Why a Showdown format id that names a Champions regulation pikapro
+/// doesn't play is refused, for an error message; `None` for any other id.
+/// Reg M-B: `gen9championsvgc2026regmb`, its best-of-3 and the ids a server
+/// makes by adding to them (a ladder's `…regmbots`), with or without custom
+/// rules (`@@@…`).
+pub fn unsupported_reason(id: &str) -> Option<&'static str> {
+    let (base, _) = id.split_once("@@@").unwrap_or((id, ""));
+    pikapro_data::to_id(base).starts_with("gen9championsvgc2026regmb").then_some(
+        "Reg M-B runs on Showdown's frozen `championsregmb` mod (older move and ability data), which pikapro doesn't model",
+    )
+}
+
+/// The error message for a format id [`unsupported_reason`] refuses
+/// (`unsupported format "<id>": <reason>`); `None` for any other id.
+pub fn unsupported_format(id: &str) -> Option<String> {
+    unsupported_reason(id).map(|why| format!("unsupported format {id:?}: {why}"))
+}
+
 /// The pikapro format a Showdown format id plays as, for reading its
 /// channel (not for simulating it: the view needs the dex, mechanics, game
 /// type, gimmicks and team preview, and those match exactly):
 ///
 /// | Showdown id | format | HP shown | series, open sheets | teams validated |
 /// |---|---|---|---|---|
-/// | `gen9championsvgc2026regmc`, `…regmb` | `championsvgc` | percent | offered | yes |
-/// | `gen9championsvgc2026regmcbo3`, `…regmbbo3` | `championsvgc` | percent | best of 3, forced | yes |
-/// | `gen9championsbssregmc`, `…regmb` | `championsbss` | percent | | yes |
+/// | a regulation's VGC format (`gen9championsvgc2026regmd`, `…regmc`) | `championsvgc` in that regulation (`Format::for_regulation`) | percent | offered | yes |
+/// | its best-of-3 format (`gen9championsvgc2026regmdbo3`, …) | the same | percent | best of 3, forced | yes |
+/// | its BSS format (`gen9championsbssregmd`, `…regmc`) | `championsbss` in that regulation | percent | | yes |
 /// | `gen9vgc2025regi` and every `gen9vgc20…` regulation | `gen9vgc` | percent | offered | yes |
 /// | a `gen9vgc20…bo3` id | `gen9vgc` | percent | best of 3, offered | yes |
 /// | `gen9ou` | `gen9ou` | percent | | yes |
@@ -3091,11 +3109,13 @@ pub enum OpenSheets {
 /// A `Best of = N` custom rule (a challenge's `…@@@Best of = 3`) makes any
 /// of them a series of `N` games.
 ///
-/// Reg M-B is still challengeable on Showdown master: its `championsregmb`
-/// mod inherits the `champions` scripts (Reg M-C's mechanics) and changes
-/// only legality and two moves' PP (Wish and Strength Sap have 10, not
-/// M-C's 5). Its channel reads as `championsvgc` (`championsbss` for BSS
-/// Reg M-B); only what comes from the dex's PP of those two moves differs.
+/// `championsvgc` and `championsbss` are the current Champions regulation
+/// ([`pikapro::Regulation::CURRENT`]). Every regulation (`pikapro::Regulation`)
+/// plays the same battle on the one Champions dex; they differ in the teams
+/// they allow, which the validator reads. Reg M-B isn't read
+/// ([`unsupported_reason`] says why): Showdown plays it on its frozen
+/// `championsregmb` mod, whose move and ability data pikapro doesn't
+/// model.
 ///
 /// A custom game's rules follow `@@@` as Showdown's challenge command
 /// takes them. Plain `gen9customgame` and `gen9doublescustomgame` have
@@ -3135,15 +3155,22 @@ pub fn showdown_format(id: &str) -> Option<ShowdownFormat> {
         let n: u8 = value.trim().parse().ok()?;
         (pikapro_data::id_eq(name, "bestof") && n % 2 == 1 && (3..=9).contains(&n)).then_some(n)
     });
-    let found = match base.as_str() {
-        "gen9championsvgc2026regmc" | "gen9championsvgc2026regmb" => vgc(Format::champions_vgc(), false, false),
-        "gen9championsvgc2026regmcbo3" | "gen9championsvgc2026regmbbo3" => vgc(Format::champions_vgc(), true, true),
-        "championsvgc" => validated(percent(Format::champions_vgc())),
-        // Battle Spot Singles: Flat Rules and VGC Timer, no Open Team Sheets
-        // and no series format of its own.
-        "gen9championsbssregmc" | "gen9championsbssregmb" | "championsbss" => {
-            validated(percent(Format::champions_bss()))
+    // A Champions regulation's formats (`Format::for_regulation`); a
+    // best-of-3's games are its VGC format's, with sheets forced. Battle
+    // Stadium Singles: Flat Rules and VGC Timer, no Open Team Sheets and
+    // no series format of its own.
+    let regulation = pikapro::Regulation::from_showdown_id(&base).map(|(r, kind)| {
+        use pikapro::RegulationFormatKind::{Vgc, VgcBestOf3};
+        match kind {
+            VgcBestOf3 => vgc(Format::for_regulation(r, Vgc)?, true, true),
+            Vgc => vgc(Format::for_regulation(r, Vgc)?, false, false),
+            _ => validated(percent(Format::for_regulation(r, kind)?)),
         }
+    });
+    let found = match base.as_str() {
+        _ if regulation.is_some() => regulation.flatten(),
+        "championsvgc" => validated(percent(Format::champions_vgc())),
+        "championsbss" => validated(percent(Format::champions_bss())),
         // Smogon's OverUsed: the preset's id is Showdown's.
         "gen9ou" => validated(percent(Format::gen9_ou())),
         "gen9customgame" if has_rule("!Team Preview") => exact(Format::gen9_singles()),

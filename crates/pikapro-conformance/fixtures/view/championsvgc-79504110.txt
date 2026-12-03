@@ -1,0 +1,832 @@
+# Recorded by view_conformance. Do not edit by hand.
+format championsvgc
+seed 79504110
+source uniform
+checks soundness leak meta=3
+team p1
+Swalot (M) @ Leppa Berry
+Ability: Gluttony
+Level: 50
+EVs: 1 HP / 13 Atk / 28 SpA / 24 Spe
+Serious Nature
+- Toxic
+- Sunny Day
+- Fling
+- Pain Split
+
+Regieleki @ Chilan Berry
+Ability: Transistor
+Level: 50
+EVs: 11 HP / 19 Atk / 18 Def / 18 SpA
+Lax Nature
+- Wild Charge
+- Lock-On
+- Thunder
+- Round
+
+Eelektross (M) @ Pecha Berry
+Ability: Levitate
+Level: 50
+EVs: 15 HP / 2 Atk / 14 Def / 20 SpD / 13 Spe
+Docile Nature
+- Thunder Punch
+- Thrash
+- Round
+- Muddy Water
+
+Dondozo (F) @ Mirror Herb
+Ability: Unaware
+Level: 50
+EVs: 10 HP / 13 Atk / 32 Def / 7 SpA
+Careful Nature
+- Protect
+- Liquidation
+- Chilling Water
+- Body Slam
+
+Falinks @ Oran Berry
+Ability: Defiant
+Level: 50
+EVs: 18 HP / 3 Atk / 32 Def / 6 SpA / 4 SpD / 3 Spe
+Careful Nature
+- Rock Tomb
+- Sleep Talk
+- Sunny Day
+- Smart Strike
+
+Azumarill (F) @ Quick Claw
+Ability: Thick Fat
+Level: 50
+EVs: 12 HP / 9 Atk / 9 Def / 3 SpA / 31 SpD
+Adamant Nature
+- Bulldoze
+- Future Sight
+- Sing
+- Snore
+end
+team p2
+Dedenne (F) @ Eject Button
+Ability: Plus
+Level: 50
+EVs: 6 HP / 23 Atk / 10 Def / 14 SpA / 13 SpD
+Naive Nature
+- Nuzzle
+- Volt Switch
+- Trailblaze
+- Misty Terrain
+
+Drampa (F) @ White Herb
+Ability: Berserk
+Level: 50
+EVs: 15 HP / 13 Atk / 7 Def / 15 SpA / 10 SpD / 5 Spe
+Brave Nature
+- Thunder Wave
+- Blizzard
+- Earth Power
+- Surf
+
+Morpeko (F) @ Leppa Berry
+Ability: Hunger Switch
+Level: 50
+EVs: 2 HP / 16 Atk / 8 Def / 3 SpA / 25 SpD
+Bold Nature
+- Charge
+- Substitute
+- Dark Pulse
+- Sleep Talk
+
+Farigiraf (M) @ Focus Band
+Ability: Cud Chew
+Level: 50
+EVs: 2 HP / 3 Atk / 13 Def / 27 SpA / 5 SpD / 14 Spe
+Adamant Nature
+- Rest
+- Expanding Force
+- Psyshock
+- Giga Impact
+
+Appletun (F) @ Spell Tag
+Ability: Thick Fat
+Level: 50
+EVs: 7 HP / 3 Atk / 7 Def / 10 SpA / 19 SpD / 3 Spe
+Timid Nature
+- Endure
+- Sunny Day
+- Earthquake
+- Dragon Pulse
+
+Decidueye (M) @ Adrenaline Orb
+Ability: Long Reach
+Level: 50
+EVs: 15 Atk / 30 Def / 21 SpD
+Brave Nature
+- Knock Off
+- Grass Knot
+- Solar Blade
+- Dual Wingbeat
+end
+choice p1 team 5134
+choice p2 team 6124
+choice p1 move 2, move 4 1
+choice p2 switch 4, move 1 -1
+choice p1 move 1 1, move 3 1
+choice p2 move 4 2, move 3 2
+choice p1 move 4 -2, move 1 2
+choice p2 move 1, switch 4
+choice p1 switch 3, switch 4
+choice p2 switch 3, move 1 1
+choice p1 move 1 1, move 3 2
+choice p2 move 3 2, move 1 2
+choice p1 move 2, switch 4
+choice p2 switch 3, move 4 2
+choice p1 pass, switch 4
+choice p2 move 2 2, move 2 1
+choice p1 move 3 1, move 2 -1
+choice p2 move 3 -2, move 1 2
+choice p1 switch 3, move 3 1
+choice p2 pass, switch 3
+choice p1 move 4 2, move 3 1
+choice p2 move 3 2, move 2
+choice p1 pass, switch 3
+choice p2 switch 4, move 4
+choice p1 move 3, move 4
+choice p2 switch 4, pass
+choice p1 move 1 1, pass
+choice p2 move 1, move 2
+choice p1 move 4 1, pass
+choice p2 switch 4, move 4
+choice p1 move 2, pass
+choice p2 move 3 1, move 3 1
+choice p1 move 1 2, pass
+choice p2 move 1 -2, move 3 -1
+choice p2 switch 4, pass
+choice p1 move 1 2, pass
+choice p2 move 4 1, move 3 -1
+choice p1 move 1 1, pass
+choice p2 move 3 1, move 4
+records 21
+view p1 0 finished=false
+view p1 0 force_switch.0=false
+view p1 0 force_switch.1=false
+view p1 0 opponent_preview.0="dedenne"
+view p1 0 opponent_preview.1="drampa"
+view p1 0 opponent_preview.2="morpeko"
+view p1 0 opponent_preview.3="farigiraf"
+view p1 0 opponent_preview.4="appletun"
+view p1 0 opponent_preview.5="decidueye"
+view p1 0 opponent_used_mega=false
+view p1 0 opponent_used_tera=false
+view p1 0 role="p1"
+view p1 0 team.p1: Azumarill.ability="thickfat"
+view p1 0 team.p1: Azumarill.active=false
+view p1 0 team.p1: Azumarill.fainted=false
+view p1 0 team.p1: Azumarill.forme="azumarill"
+view p1 0 team.p1: Azumarill.gender="F"
+view p1 0 team.p1: Azumarill.hp=187
+view p1 0 team.p1: Azumarill.item="quickclaw"
+view p1 0 team.p1: Azumarill.level=50
+view p1 0 team.p1: Azumarill.max_hp=187
+view p1 0 team.p1: Azumarill.mega=false
+view p1 0 team.p1: Azumarill.moves.0="bulldoze"
+view p1 0 team.p1: Azumarill.moves.1="futuresight"
+view p1 0 team.p1: Azumarill.moves.2="sing"
+view p1 0 team.p1: Azumarill.moves.3="snore"
+view p1 0 team.p1: Azumarill.revealed=false
+view p1 0 team.p1: Azumarill.species="azumarill"
+view p1 0 team.p1: Azumarill.tera_type="water"
+view p1 0 team.p1: Azumarill.terastallized=false
+view p1 0 team.p1: Dondozo.ability="unaware"
+view p1 0 team.p1: Dondozo.active=false
+view p1 0 team.p1: Dondozo.fainted=false
+view p1 0 team.p1: Dondozo.forme="dondozo"
+view p1 0 team.p1: Dondozo.gender="F"
+view p1 0 team.p1: Dondozo.hp=235
+view p1 0 team.p1: Dondozo.item="mirrorherb"
+view p1 0 team.p1: Dondozo.level=50
+view p1 0 team.p1: Dondozo.max_hp=235
+view p1 0 team.p1: Dondozo.mega=false
+view p1 0 team.p1: Dondozo.moves.0="protect"
+view p1 0 team.p1: Dondozo.moves.1="liquidation"
+view p1 0 team.p1: Dondozo.moves.2="chillingwater"
+view p1 0 team.p1: Dondozo.moves.3="bodyslam"
+view p1 0 team.p1: Dondozo.revealed=false
+view p1 0 team.p1: Dondozo.species="dondozo"
+view p1 0 team.p1: Dondozo.tera_type="water"
+view p1 0 team.p1: Dondozo.terastallized=false
+view p1 0 team.p1: Eelektross.ability="levitate"
+view p1 0 team.p1: Eelektross.active=false
+view p1 0 team.p1: Eelektross.fainted=false
+view p1 0 team.p1: Eelektross.forme="eelektross"
+view p1 0 team.p1: Eelektross.gender="M"
+view p1 0 team.p1: Eelektross.hp=175
+view p1 0 team.p1: Eelektross.item="pechaberry"
+view p1 0 team.p1: Eelektross.level=50
+view p1 0 team.p1: Eelektross.max_hp=175
+view p1 0 team.p1: Eelektross.mega=false
+view p1 0 team.p1: Eelektross.moves.0="thunderpunch"
+view p1 0 team.p1: Eelektross.moves.1="thrash"
+view p1 0 team.p1: Eelektross.moves.2="round"
+view p1 0 team.p1: Eelektross.moves.3="muddywater"
+view p1 0 team.p1: Eelektross.revealed=false
+view p1 0 team.p1: Eelektross.species="eelektross"
+view p1 0 team.p1: Eelektross.tera_type="electric"
+view p1 0 team.p1: Eelektross.terastallized=false
+view p1 0 team.p1: Falinks.ability="defiant"
+view p1 0 team.p1: Falinks.active=false
+view p1 0 team.p1: Falinks.fainted=false
+view p1 0 team.p1: Falinks.forme="falinks"
+view p1 0 team.p1: Falinks.gender="N"
+view p1 0 team.p1: Falinks.hp=158
+view p1 0 team.p1: Falinks.item="oranberry"
+view p1 0 team.p1: Falinks.level=50
+view p1 0 team.p1: Falinks.max_hp=158
+view p1 0 team.p1: Falinks.mega=false
+view p1 0 team.p1: Falinks.moves.0="rocktomb"
+view p1 0 team.p1: Falinks.moves.1="sleeptalk"
+view p1 0 team.p1: Falinks.moves.2="sunnyday"
+view p1 0 team.p1: Falinks.moves.3="smartstrike"
+view p1 0 team.p1: Falinks.revealed=false
+view p1 0 team.p1: Falinks.species="falinks"
+view p1 0 team.p1: Falinks.tera_type="fighting"
+view p1 0 team.p1: Falinks.terastallized=false
+view p1 0 team.p1: Regieleki.ability="transistor"
+view p1 0 team.p1: Regieleki.active=true
+view p1 0 team.p1: Regieleki.fainted=false
+view p1 0 team.p1: Regieleki.forme="regieleki"
+view p1 0 team.p1: Regieleki.gender="N"
+view p1 0 team.p1: Regieleki.hp=166
+view p1 0 team.p1: Regieleki.item="chilanberry"
+view p1 0 team.p1: Regieleki.level=50
+view p1 0 team.p1: Regieleki.max_hp=166
+view p1 0 team.p1: Regieleki.mega=false
+view p1 0 team.p1: Regieleki.moves.0="wildcharge"
+view p1 0 team.p1: Regieleki.moves.1="lockon"
+view p1 0 team.p1: Regieleki.moves.2="thunder"
+view p1 0 team.p1: Regieleki.moves.3="round"
+view p1 0 team.p1: Regieleki.revealed=false
+view p1 0 team.p1: Regieleki.species="regieleki"
+view p1 0 team.p1: Regieleki.tera_type="electric"
+view p1 0 team.p1: Regieleki.terastallized=false
+view p1 0 team.p1: Swalot.ability="gluttony"
+view p1 0 team.p1: Swalot.active=true
+view p1 0 team.p1: Swalot.fainted=false
+view p1 0 team.p1: Swalot.forme="swalot"
+view p1 0 team.p1: Swalot.gender="M"
+view p1 0 team.p1: Swalot.hp=176
+view p1 0 team.p1: Swalot.item="leppaberry"
+view p1 0 team.p1: Swalot.level=50
+view p1 0 team.p1: Swalot.max_hp=176
+view p1 0 team.p1: Swalot.mega=false
+view p1 0 team.p1: Swalot.moves.0="toxic"
+view p1 0 team.p1: Swalot.moves.1="sunnyday"
+view p1 0 team.p1: Swalot.moves.2="fling"
+view p1 0 team.p1: Swalot.moves.3="painsplit"
+view p1 0 team.p1: Swalot.revealed=false
+view p1 0 team.p1: Swalot.species="swalot"
+view p1 0 team.p1: Swalot.tera_type="poison"
+view p1 0 team.p1: Swalot.terastallized=false
+view p1 0 teampreview=true
+view p1 0 turn=0
+view p1 0 used_mega=false
+view p1 0 used_tera=false
+view p1 0 wait=false
+view p1 1 active.0="p1: Falinks"
+view p1 1 active.1="p1: Swalot"
+view p1 1 opponent_active.0="p2: Decidueye"
+view p1 1 opponent_active.1="p2: Dedenne"
+view p1 1 opponent_team.p2: Decidueye.active=true
+view p1 1 opponent_team.p2: Decidueye.fainted=false
+view p1 1 opponent_team.p2: Decidueye.forme="decidueye"
+view p1 1 opponent_team.p2: Decidueye.gender="M"
+view p1 1 opponent_team.p2: Decidueye.hp=100
+view p1 1 opponent_team.p2: Decidueye.level=50
+view p1 1 opponent_team.p2: Decidueye.max_hp=100
+view p1 1 opponent_team.p2: Decidueye.mega=false
+view p1 1 opponent_team.p2: Decidueye.revealed=true
+view p1 1 opponent_team.p2: Decidueye.species="decidueye"
+view p1 1 opponent_team.p2: Decidueye.terastallized=false
+view p1 1 opponent_team.p2: Dedenne.active=true
+view p1 1 opponent_team.p2: Dedenne.fainted=false
+view p1 1 opponent_team.p2: Dedenne.forme="dedenne"
+view p1 1 opponent_team.p2: Dedenne.gender="F"
+view p1 1 opponent_team.p2: Dedenne.hp=100
+view p1 1 opponent_team.p2: Dedenne.level=50
+view p1 1 opponent_team.p2: Dedenne.max_hp=100
+view p1 1 opponent_team.p2: Dedenne.mega=false
+view p1 1 opponent_team.p2: Dedenne.revealed=true
+view p1 1 opponent_team.p2: Dedenne.species="dedenne"
+view p1 1 opponent_team.p2: Dedenne.terastallized=false
+view p1 1 team.p1: Falinks.active=true
+view p1 1 team.p1: Falinks.revealed=true
+view p1 1 team.p1: Swalot.revealed=true
+view p1 1 teampreview=false
+view p1 1 turn=1
+view p1 2 opponent_active.0="p2: Farigiraf"
+view p1 2 opponent_team.p2: Decidueye.active=false
+view p1 2 opponent_team.p2: Dedenne.moves.0="nuzzle"
+view p1 2 opponent_team.p2: Farigiraf.active=true
+view p1 2 opponent_team.p2: Farigiraf.fainted=false
+view p1 2 opponent_team.p2: Farigiraf.forme="farigiraf"
+view p1 2 opponent_team.p2: Farigiraf.gender="M"
+view p1 2 opponent_team.p2: Farigiraf.hp=91
+view p1 2 opponent_team.p2: Farigiraf.level=50
+view p1 2 opponent_team.p2: Farigiraf.max_hp=100
+view p1 2 opponent_team.p2: Farigiraf.mega=false
+view p1 2 opponent_team.p2: Farigiraf.revealed=true
+view p1 2 opponent_team.p2: Farigiraf.species="farigiraf"
+view p1 2 opponent_team.p2: Farigiraf.status="par"
+view p1 2 opponent_team.p2: Farigiraf.terastallized=false
+view p1 2 turn=2
+view p1 3 opponent_team.p2: Dedenne.boosts.spe=1
+view p1 3 opponent_team.p2: Dedenne.moves.1="trailblaze"
+view p1 3 opponent_team.p2: Farigiraf.boosts.spe=-1
+view p1 3 opponent_team.p2: Farigiraf.hp=70
+view p1 3 opponent_team.p2: Farigiraf.moves.0="gigaimpact"
+view p1 3 team.p1: Swalot.hp=56
+view p1 3 turn=3
+drop p1 3 team.p1: Swalot.item
+view p1 4 opponent_active.1="p2: Decidueye"
+view p1 4 opponent_team.p2: Decidueye.active=true
+view p1 4 opponent_team.p2: Decidueye.hp=94
+view p1 4 opponent_team.p2: Decidueye.status="tox"
+view p1 4 opponent_team.p2: Dedenne.active=false
+view p1 4 opponent_team.p2: Farigiraf.ability="cudchew"
+view p1 4 team.p1: Swalot.hp=19
+view p1 4 turn=4
+drop p1 4 opponent_team.p2: Dedenne.boosts.spe
+view p1 5 active.0="p1: Eelektross"
+view p1 5 active.1="p1: Dondozo"
+view p1 5 opponent_active.0="p2: Drampa"
+view p1 5 opponent_team.p2: Decidueye.hp=82
+view p1 5 opponent_team.p2: Decidueye.moves.0="knockoff"
+view p1 5 opponent_team.p2: Drampa.active=true
+view p1 5 opponent_team.p2: Drampa.fainted=false
+view p1 5 opponent_team.p2: Drampa.forme="drampa"
+view p1 5 opponent_team.p2: Drampa.gender="F"
+view p1 5 opponent_team.p2: Drampa.hp=100
+view p1 5 opponent_team.p2: Drampa.level=50
+view p1 5 opponent_team.p2: Drampa.max_hp=100
+view p1 5 opponent_team.p2: Drampa.mega=false
+view p1 5 opponent_team.p2: Drampa.revealed=true
+view p1 5 opponent_team.p2: Drampa.species="drampa"
+view p1 5 opponent_team.p2: Drampa.terastallized=false
+view p1 5 opponent_team.p2: Farigiraf.active=false
+view p1 5 team.p1: Dondozo.active=true
+view p1 5 team.p1: Dondozo.revealed=true
+view p1 5 team.p1: Eelektross.active=true
+view p1 5 team.p1: Eelektross.hp=120
+view p1 5 team.p1: Eelektross.revealed=true
+view p1 5 team.p1: Falinks.active=false
+view p1 5 team.p1: Swalot.active=false
+view p1 5 turn=5
+drop p1 5 opponent_team.p2: Farigiraf.boosts.spe
+drop p1 5 team.p1: Eelektross.item
+view p1 6 opponent_team.p2: Decidueye.boosts.atk=-1
+view p1 6 opponent_team.p2: Decidueye.hp=58
+view p1 6 opponent_team.p2: Drampa.hp=82
+view p1 6 opponent_team.p2: Drampa.moves.0="earthpower"
+view p1 6 team.p1: Dondozo.hp=132
+view p1 6 turn=6
+drop p1 6 team.p1: Dondozo.item
+view p1 7 force_switch.1=true
+view p1 7 opponent_active.0="p2: Farigiraf"
+view p1 7 opponent_team.p2: Decidueye.hp=35
+view p1 7 opponent_team.p2: Decidueye.moves.1="dualwingbeat"
+view p1 7 opponent_team.p2: Drampa.active=false
+view p1 7 opponent_team.p2: Farigiraf.active=true
+view p1 7 team.p1: Dondozo.active=false
+view p1 7 team.p1: Swalot.active=true
+view p1 7 team.p1: Swalot.fainted=true
+view p1 7 team.p1: Swalot.hp=0
+view p1 7 team.p1: Swalot.status="fnt"
+drop p1 7 active.1
+view p1 8 active.1="p1: Dondozo"
+view p1 8 force_switch.1=false
+view p1 8 team.p1: Dondozo.active=true
+view p1 8 team.p1: Swalot.active=false
+view p1 8 turn=7
+view p1 9 opponent_team.p2: Decidueye.hp=5
+view p1 9 opponent_team.p2: Decidueye.moves.2="grassknot"
+view p1 9 opponent_team.p2: Farigiraf.hp=54
+view p1 9 opponent_team.p2: Farigiraf.moves.1="expandingforce"
+view p1 9 team.p1: Dondozo.hp=62
+view p1 9 team.p1: Eelektross.hp=12
+view p1 9 turn=8
+view p1 10 active.0="p1: Falinks"
+view p1 10 opponent_active.1="p2: Drampa"
+view p1 10 opponent_team.p2: Decidueye.active=false
+view p1 10 opponent_team.p2: Decidueye.fainted=true
+view p1 10 opponent_team.p2: Decidueye.hp=0
+view p1 10 opponent_team.p2: Decidueye.status="fnt"
+view p1 10 opponent_team.p2: Drampa.active=true
+view p1 10 opponent_team.p2: Farigiraf.boosts.atk=-1
+view p1 10 opponent_team.p2: Farigiraf.hp=41
+view p1 10 opponent_team.p2: Farigiraf.moves.2="psyshock"
+view p1 10 team.p1: Dondozo.hp=36
+view p1 10 team.p1: Eelektross.active=false
+view p1 10 team.p1: Falinks.active=true
+view p1 10 turn=9
+drop p1 10 opponent_team.p2: Decidueye.boosts.atk
+view p1 11 force_switch.1=true
+view p1 11 opponent_team.p2: Drampa.hp=64
+view p1 11 opponent_team.p2: Drampa.moves.1="blizzard"
+view p1 11 opponent_team.p2: Farigiraf.boosts.atk=-2
+view p1 11 opponent_team.p2: Farigiraf.hp=28
+view p1 11 team.p1: Dondozo.fainted=true
+view p1 11 team.p1: Dondozo.hp=0
+view p1 11 team.p1: Dondozo.status="fnt"
+drop p1 11 active.1
+view p1 12 active.1="p1: Eelektross"
+view p1 12 force_switch.1=false
+view p1 12 team.p1: Dondozo.active=false
+view p1 12 team.p1: Eelektross.active=true
+view p1 12 turn=10
+view p1 13 opponent_team.p2: Dedenne.hp=87
+view p1 13 opponent_team.p2: Drampa.moves.2="surf"
+view p1 13 opponent_team.p2: Farigiraf.hp=15
+view p1 13 team.p1: Eelektross.fainted=true
+view p1 13 team.p1: Eelektross.hp=0
+view p1 13 team.p1: Eelektross.status="fnt"
+view p1 13 team.p1: Falinks.hp=132
+view p1 13 turn=11
+view p1 13 weather.name="sunnyday"
+drop p1 13 active.1
+drop p1 13 opponent_team.p2: Farigiraf.boosts.atk
+view p1 14 opponent_team.p2: Farigiraf.boosts.spe=-1
+view p1 14 opponent_team.p2: Farigiraf.hp=100
+view p1 14 opponent_team.p2: Farigiraf.moves.3="rest"
+view p1 14 opponent_team.p2: Farigiraf.status="slp"
+view p1 14 turn=12
+view p1 15 opponent_active.0="p2: Dedenne"
+view p1 15 opponent_team.p2: Dedenne.active=true
+view p1 15 opponent_team.p2: Dedenne.hp=43
+view p1 15 opponent_team.p2: Farigiraf.active=false
+view p1 15 team.p1: Falinks.hp=108
+view p1 15 turn=13
+drop p1 15 opponent_team.p2: Farigiraf.boosts.spe
+view p1 16 opponent_team.p2: Dedenne.boosts.spe=1
+view p1 16 team.p1: Falinks.hp=33
+view p1 16 turn=14
+drop p1 16 team.p1: Falinks.item
+view p1 17 opponent_team.p2: Dedenne.fainted=true
+view p1 17 opponent_team.p2: Dedenne.hp=0
+view p1 17 opponent_team.p2: Dedenne.status="fnt"
+view p1 17 opponent_team.p2: Drampa.ability="berserk"
+view p1 17 opponent_team.p2: Drampa.boosts.spa=1
+view p1 17 opponent_team.p2: Drampa.hp=44
+view p1 17 opponent_team.p2: Drampa.status="par"
+view p1 17 wait=true
+drop p1 17 opponent_active.0
+drop p1 17 opponent_team.p2: Dedenne.boosts.spe
+drop p1 17 weather.name
+view p1 18 opponent_active.0="p2: Farigiraf"
+view p1 18 opponent_team.p2: Dedenne.active=false
+view p1 18 opponent_team.p2: Farigiraf.active=true
+view p1 18 turn=15
+view p1 18 wait=false
+view p1 19 opponent_team.p2: Drampa.boosts.spe=-1
+view p1 19 opponent_team.p2: Drampa.hp=29
+view p1 19 opponent_team.p2: Farigiraf.hp=51
+view p1 19 turn=16
+view p1 20 finished=true
+view p1 20 opponent_team.p2: Farigiraf.fainted=true
+view p1 20 opponent_team.p2: Farigiraf.hp=0
+view p1 20 opponent_team.p2: Farigiraf.status="fnt"
+view p1 20 team.p1: Falinks.fainted=true
+view p1 20 team.p1: Falinks.hp=0
+view p1 20 team.p1: Falinks.status="fnt"
+view p1 20 won=false
+drop p1 20 active.0
+drop p1 20 opponent_active.0
+view p2 0 finished=false
+view p2 0 force_switch.0=false
+view p2 0 force_switch.1=false
+view p2 0 opponent_preview.0="swalot"
+view p2 0 opponent_preview.1="regieleki"
+view p2 0 opponent_preview.2="eelektross"
+view p2 0 opponent_preview.3="dondozo"
+view p2 0 opponent_preview.4="falinks"
+view p2 0 opponent_preview.5="azumarill"
+view p2 0 opponent_used_mega=false
+view p2 0 opponent_used_tera=false
+view p2 0 role="p2"
+view p2 0 team.p2: Appletun.ability="thickfat"
+view p2 0 team.p2: Appletun.active=false
+view p2 0 team.p2: Appletun.fainted=false
+view p2 0 team.p2: Appletun.forme="appletun"
+view p2 0 team.p2: Appletun.gender="F"
+view p2 0 team.p2: Appletun.hp=192
+view p2 0 team.p2: Appletun.item="spelltag"
+view p2 0 team.p2: Appletun.level=50
+view p2 0 team.p2: Appletun.max_hp=192
+view p2 0 team.p2: Appletun.mega=false
+view p2 0 team.p2: Appletun.moves.0="endure"
+view p2 0 team.p2: Appletun.moves.1="sunnyday"
+view p2 0 team.p2: Appletun.moves.2="earthquake"
+view p2 0 team.p2: Appletun.moves.3="dragonpulse"
+view p2 0 team.p2: Appletun.revealed=false
+view p2 0 team.p2: Appletun.species="appletun"
+view p2 0 team.p2: Appletun.tera_type="grass"
+view p2 0 team.p2: Appletun.terastallized=false
+view p2 0 team.p2: Decidueye.ability="longreach"
+view p2 0 team.p2: Decidueye.active=false
+view p2 0 team.p2: Decidueye.fainted=false
+view p2 0 team.p2: Decidueye.forme="decidueye"
+view p2 0 team.p2: Decidueye.gender="M"
+view p2 0 team.p2: Decidueye.hp=153
+view p2 0 team.p2: Decidueye.item="adrenalineorb"
+view p2 0 team.p2: Decidueye.level=50
+view p2 0 team.p2: Decidueye.max_hp=153
+view p2 0 team.p2: Decidueye.mega=false
+view p2 0 team.p2: Decidueye.moves.0="knockoff"
+view p2 0 team.p2: Decidueye.moves.1="grassknot"
+view p2 0 team.p2: Decidueye.moves.2="solarblade"
+view p2 0 team.p2: Decidueye.moves.3="dualwingbeat"
+view p2 0 team.p2: Decidueye.revealed=false
+view p2 0 team.p2: Decidueye.species="decidueye"
+view p2 0 team.p2: Decidueye.tera_type="grass"
+view p2 0 team.p2: Decidueye.terastallized=false
+view p2 0 team.p2: Dedenne.ability="plus"
+view p2 0 team.p2: Dedenne.active=true
+view p2 0 team.p2: Dedenne.fainted=false
+view p2 0 team.p2: Dedenne.forme="dedenne"
+view p2 0 team.p2: Dedenne.gender="F"
+view p2 0 team.p2: Dedenne.hp=148
+view p2 0 team.p2: Dedenne.item="ejectbutton"
+view p2 0 team.p2: Dedenne.level=50
+view p2 0 team.p2: Dedenne.max_hp=148
+view p2 0 team.p2: Dedenne.mega=false
+view p2 0 team.p2: Dedenne.moves.0="nuzzle"
+view p2 0 team.p2: Dedenne.moves.1="voltswitch"
+view p2 0 team.p2: Dedenne.moves.2="trailblaze"
+view p2 0 team.p2: Dedenne.moves.3="mistyterrain"
+view p2 0 team.p2: Dedenne.revealed=false
+view p2 0 team.p2: Dedenne.species="dedenne"
+view p2 0 team.p2: Dedenne.tera_type="electric"
+view p2 0 team.p2: Dedenne.terastallized=false
+view p2 0 team.p2: Drampa.ability="berserk"
+view p2 0 team.p2: Drampa.active=true
+view p2 0 team.p2: Drampa.fainted=false
+view p2 0 team.p2: Drampa.forme="drampa"
+view p2 0 team.p2: Drampa.gender="F"
+view p2 0 team.p2: Drampa.hp=168
+view p2 0 team.p2: Drampa.item="whiteherb"
+view p2 0 team.p2: Drampa.level=50
+view p2 0 team.p2: Drampa.max_hp=168
+view p2 0 team.p2: Drampa.mega=false
+view p2 0 team.p2: Drampa.moves.0="thunderwave"
+view p2 0 team.p2: Drampa.moves.1="blizzard"
+view p2 0 team.p2: Drampa.moves.2="earthpower"
+view p2 0 team.p2: Drampa.moves.3="surf"
+view p2 0 team.p2: Drampa.revealed=false
+view p2 0 team.p2: Drampa.species="drampa"
+view p2 0 team.p2: Drampa.tera_type="normal"
+view p2 0 team.p2: Drampa.terastallized=false
+view p2 0 team.p2: Farigiraf.ability="cudchew"
+view p2 0 team.p2: Farigiraf.active=false
+view p2 0 team.p2: Farigiraf.fainted=false
+view p2 0 team.p2: Farigiraf.forme="farigiraf"
+view p2 0 team.p2: Farigiraf.gender="M"
+view p2 0 team.p2: Farigiraf.hp=197
+view p2 0 team.p2: Farigiraf.item="focusband"
+view p2 0 team.p2: Farigiraf.level=50
+view p2 0 team.p2: Farigiraf.max_hp=197
+view p2 0 team.p2: Farigiraf.mega=false
+view p2 0 team.p2: Farigiraf.moves.0="rest"
+view p2 0 team.p2: Farigiraf.moves.1="expandingforce"
+view p2 0 team.p2: Farigiraf.moves.2="psyshock"
+view p2 0 team.p2: Farigiraf.moves.3="gigaimpact"
+view p2 0 team.p2: Farigiraf.revealed=false
+view p2 0 team.p2: Farigiraf.species="farigiraf"
+view p2 0 team.p2: Farigiraf.tera_type="normal"
+view p2 0 team.p2: Farigiraf.terastallized=false
+view p2 0 team.p2: Morpeko.ability="hungerswitch"
+view p2 0 team.p2: Morpeko.active=false
+view p2 0 team.p2: Morpeko.fainted=false
+view p2 0 team.p2: Morpeko.forme="morpeko"
+view p2 0 team.p2: Morpeko.gender="F"
+view p2 0 team.p2: Morpeko.hp=135
+view p2 0 team.p2: Morpeko.item="leppaberry"
+view p2 0 team.p2: Morpeko.level=50
+view p2 0 team.p2: Morpeko.max_hp=135
+view p2 0 team.p2: Morpeko.mega=false
+view p2 0 team.p2: Morpeko.moves.0="charge"
+view p2 0 team.p2: Morpeko.moves.1="substitute"
+view p2 0 team.p2: Morpeko.moves.2="darkpulse"
+view p2 0 team.p2: Morpeko.moves.3="sleeptalk"
+view p2 0 team.p2: Morpeko.revealed=false
+view p2 0 team.p2: Morpeko.species="morpeko"
+view p2 0 team.p2: Morpeko.tera_type="electric"
+view p2 0 team.p2: Morpeko.terastallized=false
+view p2 0 teampreview=true
+view p2 0 turn=0
+view p2 0 used_mega=false
+view p2 0 used_tera=false
+view p2 0 wait=false
+view p2 1 active.0="p2: Decidueye"
+view p2 1 active.1="p2: Dedenne"
+view p2 1 opponent_active.0="p1: Falinks"
+view p2 1 opponent_active.1="p1: Swalot"
+view p2 1 opponent_team.p1: Falinks.active=true
+view p2 1 opponent_team.p1: Falinks.fainted=false
+view p2 1 opponent_team.p1: Falinks.forme="falinks"
+view p2 1 opponent_team.p1: Falinks.gender="N"
+view p2 1 opponent_team.p1: Falinks.hp=100
+view p2 1 opponent_team.p1: Falinks.level=50
+view p2 1 opponent_team.p1: Falinks.max_hp=100
+view p2 1 opponent_team.p1: Falinks.mega=false
+view p2 1 opponent_team.p1: Falinks.revealed=true
+view p2 1 opponent_team.p1: Falinks.species="falinks"
+view p2 1 opponent_team.p1: Falinks.terastallized=false
+view p2 1 opponent_team.p1: Swalot.active=true
+view p2 1 opponent_team.p1: Swalot.fainted=false
+view p2 1 opponent_team.p1: Swalot.forme="swalot"
+view p2 1 opponent_team.p1: Swalot.gender="M"
+view p2 1 opponent_team.p1: Swalot.hp=100
+view p2 1 opponent_team.p1: Swalot.level=50
+view p2 1 opponent_team.p1: Swalot.max_hp=100
+view p2 1 opponent_team.p1: Swalot.mega=false
+view p2 1 opponent_team.p1: Swalot.revealed=true
+view p2 1 opponent_team.p1: Swalot.species="swalot"
+view p2 1 opponent_team.p1: Swalot.terastallized=false
+view p2 1 team.p2: Decidueye.active=true
+view p2 1 team.p2: Decidueye.revealed=true
+view p2 1 team.p2: Dedenne.revealed=true
+view p2 1 team.p2: Drampa.active=false
+view p2 1 teampreview=false
+view p2 1 turn=1
+view p2 2 active.0="p2: Farigiraf"
+view p2 2 opponent_team.p1: Falinks.moves.0="sleeptalk"
+view p2 2 opponent_team.p1: Swalot.moves.0="painsplit"
+view p2 2 team.p2: Decidueye.active=false
+view p2 2 team.p2: Farigiraf.active=true
+view p2 2 team.p2: Farigiraf.hp=180
+view p2 2 team.p2: Farigiraf.revealed=true
+view p2 2 team.p2: Farigiraf.status="par"
+view p2 2 turn=2
+view p2 3 opponent_team.p1: Falinks.moves.1="rocktomb"
+view p2 3 opponent_team.p1: Swalot.hp=31
+view p2 3 opponent_team.p1: Swalot.moves.1="fling"
+view p2 3 team.p2: Dedenne.boosts.spe=1
+view p2 3 team.p2: Farigiraf.boosts.spe=-1
+view p2 3 team.p2: Farigiraf.hp=139
+view p2 3 turn=3
+view p2 4 active.1="p2: Decidueye"
+view p2 4 opponent_team.p1: Falinks.moves.2="smartstrike"
+view p2 4 opponent_team.p1: Swalot.hp=10
+view p2 4 opponent_team.p1: Swalot.moves.2="toxic"
+view p2 4 team.p2: Decidueye.active=true
+view p2 4 team.p2: Decidueye.hp=144
+view p2 4 team.p2: Decidueye.status="tox"
+view p2 4 team.p2: Dedenne.active=false
+view p2 4 turn=4
+drop p2 4 team.p2: Dedenne.boosts.spe
+view p2 5 active.0="p2: Drampa"
+view p2 5 opponent_active.0="p1: Eelektross"
+view p2 5 opponent_active.1="p1: Dondozo"
+view p2 5 opponent_team.p1: Dondozo.active=true
+view p2 5 opponent_team.p1: Dondozo.fainted=false
+view p2 5 opponent_team.p1: Dondozo.forme="dondozo"
+view p2 5 opponent_team.p1: Dondozo.gender="F"
+view p2 5 opponent_team.p1: Dondozo.hp=100
+view p2 5 opponent_team.p1: Dondozo.level=50
+view p2 5 opponent_team.p1: Dondozo.max_hp=100
+view p2 5 opponent_team.p1: Dondozo.mega=false
+view p2 5 opponent_team.p1: Dondozo.revealed=true
+view p2 5 opponent_team.p1: Dondozo.species="dondozo"
+view p2 5 opponent_team.p1: Dondozo.terastallized=false
+view p2 5 opponent_team.p1: Eelektross.ability="levitate"
+view p2 5 opponent_team.p1: Eelektross.active=true
+view p2 5 opponent_team.p1: Eelektross.fainted=false
+view p2 5 opponent_team.p1: Eelektross.forme="eelektross"
+view p2 5 opponent_team.p1: Eelektross.gender="M"
+view p2 5 opponent_team.p1: Eelektross.hp=68
+view p2 5 opponent_team.p1: Eelektross.level=50
+view p2 5 opponent_team.p1: Eelektross.max_hp=100
+view p2 5 opponent_team.p1: Eelektross.mega=false
+view p2 5 opponent_team.p1: Eelektross.revealed=true
+view p2 5 opponent_team.p1: Eelektross.species="eelektross"
+view p2 5 opponent_team.p1: Eelektross.terastallized=false
+view p2 5 opponent_team.p1: Falinks.active=false
+view p2 5 opponent_team.p1: Swalot.active=false
+view p2 5 team.p2: Decidueye.hp=126
+view p2 5 team.p2: Drampa.active=true
+view p2 5 team.p2: Drampa.revealed=true
+view p2 5 team.p2: Farigiraf.active=false
+view p2 5 turn=5
+drop p2 5 team.p2: Farigiraf.boosts.spe
+view p2 6 opponent_team.p1: Dondozo.hp=56
+view p2 6 opponent_team.p1: Dondozo.moves.0="chillingwater"
+view p2 6 opponent_team.p1: Eelektross.moves.0="thunderpunch"
+view p2 6 team.p2: Decidueye.boosts.atk=-1
+view p2 6 team.p2: Decidueye.hp=90
+view p2 6 team.p2: Drampa.hp=139
+view p2 6 turn=6
+view p2 7 active.0="p2: Farigiraf"
+view p2 7 opponent_team.p1: Dondozo.active=false
+view p2 7 opponent_team.p1: Eelektross.moves.1="thrash"
+view p2 7 opponent_team.p1: Swalot.active=true
+view p2 7 opponent_team.p1: Swalot.fainted=true
+view p2 7 opponent_team.p1: Swalot.hp=0
+view p2 7 opponent_team.p1: Swalot.status="fnt"
+view p2 7 team.p2: Decidueye.hp=54
+view p2 7 team.p2: Drampa.active=false
+view p2 7 team.p2: Farigiraf.active=true
+view p2 7 wait=true
+drop p2 7 opponent_active.1
+view p2 8 opponent_active.1="p1: Dondozo"
+view p2 8 opponent_team.p1: Dondozo.active=true
+view p2 8 opponent_team.p1: Swalot.active=false
+view p2 8 turn=7
+view p2 8 wait=false
+view p2 9 opponent_team.p1: Dondozo.hp=26
+view p2 9 opponent_team.p1: Dondozo.moves.1="liquidation"
+view p2 9 opponent_team.p1: Eelektross.hp=6
+view p2 9 opponent_team.p1: Eelektross.moves.2="round"
+view p2 9 team.p2: Decidueye.hp=9
+view p2 9 team.p2: Farigiraf.hp=107
+view p2 9 turn=8
+view p2 10 active.1="p2: Drampa"
+view p2 10 opponent_active.0="p1: Falinks"
+view p2 10 opponent_team.p1: Dondozo.hp=15
+view p2 10 opponent_team.p1: Eelektross.active=false
+view p2 10 opponent_team.p1: Falinks.active=true
+view p2 10 team.p2: Decidueye.active=false
+view p2 10 team.p2: Decidueye.fainted=true
+view p2 10 team.p2: Decidueye.hp=0
+view p2 10 team.p2: Decidueye.status="fnt"
+view p2 10 team.p2: Drampa.active=true
+view p2 10 team.p2: Farigiraf.boosts.atk=-1
+view p2 10 team.p2: Farigiraf.hp=82
+view p2 10 turn=9
+drop p2 10 team.p2: Decidueye.boosts.atk
+view p2 11 opponent_team.p1: Dondozo.fainted=true
+view p2 11 opponent_team.p1: Dondozo.hp=0
+view p2 11 opponent_team.p1: Dondozo.status="fnt"
+view p2 11 team.p2: Drampa.hp=108
+view p2 11 team.p2: Farigiraf.boosts.atk=-2
+view p2 11 team.p2: Farigiraf.hp=57
+view p2 11 wait=true
+drop p2 11 opponent_active.1
+view p2 12 opponent_active.1="p1: Eelektross"
+view p2 12 opponent_team.p1: Dondozo.active=false
+view p2 12 opponent_team.p1: Eelektross.active=true
+view p2 12 turn=10
+view p2 12 wait=false
+view p2 13 opponent_team.p1: Eelektross.fainted=true
+view p2 13 opponent_team.p1: Eelektross.hp=0
+view p2 13 opponent_team.p1: Eelektross.moves.3="muddywater"
+view p2 13 opponent_team.p1: Eelektross.status="fnt"
+view p2 13 opponent_team.p1: Falinks.hp=83
+view p2 13 opponent_team.p1: Falinks.moves.3="sunnyday"
+view p2 13 team.p2: Dedenne.hp=129
+view p2 13 team.p2: Farigiraf.hp=31
+view p2 13 turn=11
+view p2 13 weather.name="sunnyday"
+drop p2 13 opponent_active.1
+drop p2 13 team.p2: Dedenne.item
+drop p2 13 team.p2: Farigiraf.boosts.atk
+view p2 14 team.p2: Farigiraf.boosts.spe=-1
+view p2 14 team.p2: Farigiraf.hp=197
+view p2 14 team.p2: Farigiraf.status="slp"
+view p2 14 turn=12
+view p2 15 active.0="p2: Dedenne"
+view p2 15 opponent_team.p1: Falinks.hp=68
+view p2 15 team.p2: Dedenne.active=true
+view p2 15 team.p2: Dedenne.hp=64
+view p2 15 team.p2: Farigiraf.active=false
+view p2 15 turn=13
+drop p2 15 team.p2: Farigiraf.boosts.spe
+view p2 16 opponent_team.p1: Falinks.hp=20
+view p2 16 team.p2: Dedenne.boosts.spe=1
+view p2 16 turn=14
+view p2 17 force_switch.0=true
+view p2 17 team.p2: Dedenne.fainted=true
+view p2 17 team.p2: Dedenne.hp=0
+view p2 17 team.p2: Dedenne.status="fnt"
+view p2 17 team.p2: Drampa.boosts.spa=1
+view p2 17 team.p2: Drampa.hp=75
+view p2 17 team.p2: Drampa.status="par"
+drop p2 17 active.0
+drop p2 17 team.p2: Dedenne.boosts.spe
+drop p2 17 team.p2: Drampa.item
+drop p2 17 weather.name
+view p2 18 active.0="p2: Farigiraf"
+view p2 18 force_switch.0=false
+view p2 18 team.p2: Dedenne.active=false
+view p2 18 team.p2: Farigiraf.active=true
+view p2 18 turn=15
+view p2 19 team.p2: Drampa.boosts.spe=-1
+view p2 19 team.p2: Drampa.hp=49
+view p2 19 team.p2: Farigiraf.hp=101
+view p2 19 turn=16
+view p2 20 finished=true
+view p2 20 opponent_team.p1: Falinks.fainted=true
+view p2 20 opponent_team.p1: Falinks.hp=0
+view p2 20 opponent_team.p1: Falinks.status="fnt"
+view p2 20 team.p2: Farigiraf.fainted=true
+view p2 20 team.p2: Farigiraf.hp=0
+view p2 20 team.p2: Farigiraf.status="fnt"
+view p2 20 won=true
+drop p2 20 active.0
+drop p2 20 opponent_active.0

@@ -193,6 +193,14 @@ pub(super) fn run(battle: &mut Battle, ev: &mut EventCtx<'_>, holder: Position, 
             }
             None
         }
+        // Special Order (Tatsugiri's Megas): `onStart` boosts Special
+        // Attack by 1, with no once-per-battle guard (unlike Intrepid Sword
+        // above), so on every switch-in.
+        (a::SPECIAL_ORDER, Event::Start, On) => {
+            let spa = StatBoosts::new([0, 0, 1, 0, 0, 0, 0]);
+            boosts::boost_from(battle, holder, spa, None, Effect::Ability(ability), false, false);
+            None
+        }
         (a::DAUNTLESS_SHIELD, Event::Start, On) => {
             let mon = mon_mut(battle, holder);
             if !mon.shield_boost {

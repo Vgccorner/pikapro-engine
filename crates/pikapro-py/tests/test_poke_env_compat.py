@@ -67,8 +67,11 @@ def hp_of(condition):
 
 
 def test_formats():
-    assert pe.showdown_format("championsvgc") == "gen9championsvgc2026regmc"
-    assert pe.showdown_format("championsbss") == "gen9championsbssregmc"
+    assert pe.showdown_format("championsvgc") == "gen9championsvgc2026regmd"
+    assert pe.showdown_format("championsbss") == "gen9championsbssregmd"
+    # Another regulation is played by its Showdown id.
+    assert pe.showdown_format("gen9championsvgc2026regmc") == "gen9championsvgc2026regmc"
+    assert pe.pikapro_format("gen9championsbssregmc") == "gen9championsbssregmc"
     assert pe.showdown_format("gen9vgc") == "gen9vgc2025regi"
     assert pe.showdown_format("gen9singles") == "gen9customgame"
     assert pe.showdown_format("gen9doubles") == "gen9doublescustomgame"
@@ -202,12 +205,12 @@ def test_quirk_stale_move_target():
 
 def test_quirk_stale_move_target_in_a_battle():
     """A seeded championsvgc battle in which poke-env's RandomPlayer picks
-    Milk Drink (a long-run battle, seed 4110117): no invalid choice."""
+    Milk Drink (seed 79006098): no invalid choice."""
     fmt = "championsvgc"
-    pair = pikapro.RandomTeams(fmt, "sets").pair(4110117)
+    pair = pikapro.RandomTeams(fmt, "sets").pair(79006098)
     assert "Milk Drink" in pair[0]
     a, b = pe.make_player(RandomPlayer, fmt), pe.make_player(MaxBasePowerPlayer, fmt)
-    result = pe.play(a, b, fmt, 1, teams=pair, seed=4110117, python_seed=33)
+    result = pe.play(a, b, fmt, 1, teams=pair, seed=79006098, python_seed=33)
     check_clean(result, 1)
     assert result.quirks.get("stale-move-target", 0) >= 1, result.quirks
 

@@ -8,7 +8,7 @@
 //! is then `holder` here.
 
 use pikapro_data::gen9::{abilities, items as i};
-use pikapro_data::{BoostId, Event, EventPrefix, ItemId, MoveCategory, MoveFlags, Stat, Type};
+use pikapro_data::{BoostId, Event, EventPrefix, ItemId, MoveCategory, Stat, Type};
 
 use crate::battle::Battle;
 use crate::event::{BattleEvent, EffectName, ItemEndNote, LineArg};
@@ -299,7 +299,7 @@ pub(super) fn run(battle: &mut Battle, ev: &mut EventCtx<'_>, holder: Position, 
                 return None;
             }
             let hit_sub = mon.volatiles.has(Volatiles::SUBSTITUTE)
-                && !data.flags.contains(MoveFlags::BYPASS_SUB)
+                && !battle.move_state.bypasses_sub(data)
                 && !battle.move_state.infiltrates;
             if hit_sub {
                 return None;

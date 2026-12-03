@@ -1,0 +1,509 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format gen9championsbssregmc
+seed bea1 10ba edc2 9b4b
+genders drawn
+team p1
+Pikachu (Dondozo) (M)
+Ability: Unaware
+Level: 50
+Tera Type: Fire
+EVs: 5 HP / 22 Def / 6 SpA / 23 SpD / 2 Spe
+Hasty Nature
+- Body Press
+
+Roserade
+Ability: Poison Point
+Level: 50
+Tera Type: Bug
+EVs: 18 HP / 20 Atk / 3 Def / 13 SpA / 5 SpD / 3 Spe
+Hasty Nature
+- Leaf Blade
+- No Retreat
+
+Squawkabilly-Yellow (M)
+Ability: Sheer Force
+Level: 50
+Tera Type: Dragon
+EVs: 13 HP / 1 Def / 31 SpD / 21 Spe
+Adamant Nature
+- Dragon Claw
+
+Gengar (M) @ Gengarite
+Ability: Cursed Body
+Level: 50
+Tera Type: Ghost
+EVs: 21 Def / 17 SpA / 28 SpD
+Rash Nature
+- Lumina Crash
+- Tidy Up
+
+Golurk
+Ability: Klutz
+Level: 50
+Tera Type: Ground
+EVs: 1 Atk / 28 Def / 2 SpA / 18 SpD / 17 Spe
+Gentle Nature
+- Swagger
+
+Scrafty (F) @ Scraftinite
+Ability: Shed Skin
+Level: 50
+Shiny: Yes
+Tera Type: Ground
+EVs: 3 HP / 14 Def / 23 SpA / 15 SpD / 3 Spe
+Lax Nature
+- Confuse Ray
+- Bite
+- Rage Powder
+- Ally Switch
+end
+team p2
+Big Tony's Pal (Gogoat) (M)
+Ability: Sap Sipper
+Level: 50
+Tera Type: Psychic
+EVs: 10 HP / 3 Atk / 20 SpA / 4 SpD / 29 Spe
+Quiet Nature
+- Wonder Room
+- Seed Bomb
+- Double Team
+- Switcheroo
+
+Sir Hops-a-Lot (Starmie) @ Miracle Seed
+Ability: Illuminate
+Level: 50
+Tera Type: Fire
+EVs: 32 HP / 30 Atk / 2 SpA / 2 Spe
+Impish Nature
+- Air Cutter
+- Flower Trick
+- Night Slash
+
+Venusaur @ Venusaurite
+Ability: Chlorophyll
+Level: 50
+Tera Type: Fire
+EVs: 20 HP / 3 Atk / 8 Def / 6 SpA / 14 SpD / 15 Spe
+Calm Nature
+- Nuzzle
+- Simple Beam
+- Leaf Blade
+- Dazzling Gleam
+
+Nibbles (Pawmot) (F) @ Roseli Berry
+Ability: Iron Fist
+Level: 50
+Tera Type: Ghost
+EVs: 7 HP / 4 Atk / 3 Def / 12 SpA / 9 SpD / 22 Spe
+Sassy Nature
+- Uproar
+- Fake Out
+- Heavy Slam
+- Fell Stinger
+
+Zoë (Farigiraf) @ Black Belt
+Ability: Sap Sipper
+Level: 50
+Tera Type: Rock
+EVs: 16 HP / 3 Atk / 6 Def / 13 SpA / 18 SpD / 1 Spe
+Lonely Nature
+- Drum Beating
+- Aura Wheel
+- Wide Guard
+- Sparkling Aria
+
+Aromatisse @ Passho Berry
+Ability: Healer
+Level: 50
+Tera Type: Rock
+EVs: 18 HP / 10 Atk / 29 Def / 1 SpD / 7 Spe
+Hasty Nature
+- Dragon Rush
+end
+choice p1 team 236
+choice p2 team 645
+choice p1 move 2
+choice p2 switch Zoë
+choice p1 move 2
+choice p2 default
+choice p1 move 1
+choice p2 move 2
+choice p1 move Leaf Blade
+choice p2 move Sparkling Aria
+choice p1 move noretreat
+choice p2 switch pawmot
+choice p1 move No Retreat
+choice p2 default
+choice p1 default
+choice p2 move 1
+choice p1 move 1
+choice p2 move 1
+choice p2 switch 3
+choice p1 move 2
+choice p2 move 1
+choice p1 move 2
+choice p2 move 1
+choice p1 move 1
+choice p2 move 1
+choice p1 move 2
+choice p2 move 1
+choice p1 default
+choice p2 switch 2
+choice p1 switch 3
+choice p2 move drumbeating
+choice p1 move 2 mega
+choice p2 switch 2
+choice p1 move 1
+choice p2 switch 2
+choice p1 move 2
+choice p2 switch 2
+choice p1 move 4
+choice p2 move 1
+expect |t:|
+expect |gametype|singles
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Dondozo, L50, M|
+expect |poke|p1|Roserade, L50, F|
+expect |poke|p1|Squawkabilly-Yellow, L50, M|
+expect |poke|p1|Gengar, L50, M|
+expect |poke|p1|Golurk, L50|
+expect |poke|p1|Scrafty, L50, F, shiny|
+expect |poke|p2|Gogoat, L50, M|
+expect |poke|p2|Starmie, L50|
+expect |poke|p2|Venusaur, L50, M|
+expect |poke|p2|Pawmot, L50, F|
+expect |poke|p2|Farigiraf, L50, F|
+expect |poke|p2|Aromatisse, L50, F|
+expect |teampreview|3
+expect |rng|2|1
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Roserade|Roserade, L50, F|153/153
+expect |switch|p1a: Roserade|Roserade, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|194/194
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Zoë|Farigiraf, L50, F|211/211
+expect |switch|p2a: Zoë|Farigiraf, L50, F|100/100
+expect |move|p1a: Roserade|No Retreat|p1a: Roserade
+expect |-boost|p1a: Roserade|atk|1
+expect |-boost|p1a: Roserade|def|1
+expect |-boost|p1a: Roserade|spa|1
+expect |-boost|p1a: Roserade|spd|1
+expect |-boost|p1a: Roserade|spe|1
+expect |-activate|p1a: Roserade|trapped
+expect |-start|p1a: Roserade|move: No Retreat
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |move|p2a: Zoë|Drum Beating|p1a: Roserade
+expect |rng|100|1
+expect |rng|24|23
+expect |rng|16|3
+expect |-resisted|p1a: Roserade|2
+expect |split|p1
+expect |-damage|p1a: Roserade|144/153
+expect |-damage|p1a: Roserade|94/100
+expect |rng|100|78
+expect |-unboost|p1a: Roserade|spe|1
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1a: Roserade|Leaf Blade|p2a: Zoë
+expect |-ability|p2a: Zoë|Sap Sipper|boost
+expect |-boost|p2a: Zoë|atk|1
+expect |move|p2a: Zoë|Aura Wheel||[still]
+expect |-fail|p2a: Zoë|move: Aura Wheel
+expect |-hint|Only a Pokemon whose form is Morpeko or Morpeko-Hangry can use this move.
+expect |
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Roserade|Leaf Blade|p2a: Zoë
+expect |-ability|p2a: Zoë|Sap Sipper|boost
+expect |-boost|p2a: Zoë|atk|1
+expect |move|p2a: Zoë|Sparkling Aria|p1a: Roserade
+expect |rng|100|41
+expect |rng|24|15
+expect |rng|16|12
+expect |-resisted|p1a: Roserade|1
+expect |split|p1
+expect |-damage|p1a: Roserade|131/153
+expect |-damage|p1a: Roserade|85/100
+expect |rng|100|66
+expect |
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Nibbles|Pawmot, L50, F|152/152
+expect |switch|p2a: Nibbles|Pawmot, L50, F|100/100
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: Nibbles|Uproar|p1a: Roserade
+expect |rng|100|45
+expect |rng|24|4
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Roserade|109/153
+expect |-damage|p1a: Roserade|71/100
+expect |-start|p2a: Nibbles|Uproar
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |
+expect |-start|p2a: Nibbles|Uproar|[upkeep]
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p2a: Nibbles|Uproar|p1a: Roserade|[from] lockedmove
+expect |rng|100|74
+expect |rng|24|7
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Roserade|89/153
+expect |-damage|p1a: Roserade|58/100
+expect |move|p1a: Roserade|Leaf Blade|p2a: Nibbles
+expect |rng|100|62
+expect |rng|8|3
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Nibbles|59/152
+expect |-damage|p2a: Nibbles|38/100
+expect |
+expect |-start|p2a: Nibbles|Uproar|[upkeep]
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2a: Nibbles|Uproar|p1a: Roserade|[from] lockedmove
+expect |rng|100|88
+expect |rng|24|22
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Roserade|70/153
+expect |-damage|p1a: Roserade|45/100
+expect |move|p1a: Roserade|Leaf Blade|p2a: Nibbles
+expect |rng|100|14
+expect |rng|8|6
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Nibbles|0 fnt
+expect |-damage|p2a: Nibbles|0 fnt
+expect |faint|p2a: Nibbles
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|194/194
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|100/100
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |move|p2a: Aromatisse|Dragon Rush|p1a: Roserade|[miss]
+expect |rng|100|88
+expect |-miss|p2a: Aromatisse|p1a: Roserade
+expect |
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |move|p2a: Aromatisse|Dragon Rush|p1a: Roserade
+expect |rng|100|32
+expect |rng|24|12
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1a: Roserade|31/153
+expect |-damage|p1a: Roserade|20/100y
+expect |rng|100|79
+expect |rng|10|0
+expect |-status|p2a: Aromatisse|psn|[from] ability: Poison Point|[of] p1a: Roserade
+expect |
+expect |split|p2
+expect |-damage|p2a: Aromatisse|170/194 psn|[from] psn
+expect |-damage|p2a: Aromatisse|87/100 psn|[from] psn
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p1a: Roserade|Leaf Blade|p2a: Aromatisse
+expect |rng|100|17
+expect |rng|8|7
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Aromatisse|86/194 psn
+expect |-damage|p2a: Aromatisse|44/100 psn
+expect |move|p2a: Aromatisse|Dragon Rush|p1a: Roserade|[miss]
+expect |rng|100|99
+expect |-miss|p2a: Aromatisse|p1a: Roserade
+expect |
+expect |split|p2
+expect |-damage|p2a: Aromatisse|62/194 psn|[from] psn
+expect |-damage|p2a: Aromatisse|31/100 psn|[from] psn
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p1a: Roserade|No Retreat||[still]
+expect |-fail|p1a: Roserade
+expect |move|p2a: Aromatisse|Dragon Rush|p1a: Roserade
+expect |rng|100|73
+expect |rng|24|5
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1a: Roserade|0 fnt
+expect |-damage|p1a: Roserade|0 fnt
+expect |rng|100|91
+expect |rng|10|2
+expect |faint|p1a: Roserade
+expect |
+expect |split|p2
+expect |-damage|p2a: Aromatisse|38/194 psn|[from] psn
+expect |-damage|p2a: Aromatisse|19/100 psn|[from] psn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Squawkabilly|Squawkabilly-Yellow, L50, M|170/170
+expect |switch|p1a: Squawkabilly|Squawkabilly-Yellow, L50, M|100/100
+expect |turn|13
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Scrafty|Scrafty, L50, F, shiny|143/143
+expect |switch|p1a: Scrafty|Scrafty, L50, F, shiny|100/100
+expect |split|p2
+expect |switch|p2a: Zoë|Farigiraf, L50, F|211/211
+expect |switch|p2a: Zoë|Farigiraf, L50, F|100/100
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|14
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |detailschange|p1a: Scrafty|Scrafty-Mega, L50, F, shiny
+expect |-mega|p1a: Scrafty|Scrafty|Scraftinite
+expect |-ability|p1a: Scrafty|Intimidate|boost
+expect |-unboost|p2a: Zoë|atk|1
+expect |move|p1a: Scrafty|Bite|p2a: Zoë
+expect |rng|100|98
+expect |rng|24|0
+expect |rng|16|3
+expect |-supereffective|p2a: Zoë|1
+expect |-crit|p2a: Zoë
+expect |split|p2
+expect |-damage|p2a: Zoë|5/211
+expect |-damage|p2a: Zoë|2/100
+expect |rng|100|94
+expect |move|p2a: Zoë|Drum Beating|p1a: Scrafty
+expect |rng|100|91
+expect |rng|24|18
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1a: Scrafty|128/143
+expect |-damage|p1a: Scrafty|89/100
+expect |rng|100|73
+expect |-unboost|p1a: Scrafty|spe|1
+expect |
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|38/194 psn
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|19/100 psn
+expect |move|p1a: Scrafty|Confuse Ray|p2a: Aromatisse
+expect |rng|100|96
+expect |-start|p2a: Aromatisse|confusion
+expect |rng|4|0
+expect |
+expect |split|p2
+expect |-damage|p2a: Aromatisse|14/194 psn|[from] psn
+expect |-damage|p2a: Aromatisse|7/100 psn|[from] psn
+expect |upkeep
+expect |turn|16
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Zoë|Farigiraf, L50, F|5/211
+expect |switch|p2a: Zoë|Farigiraf, L50, F|2/100
+expect |move|p1a: Scrafty|Bite|p2a: Zoë
+expect |rng|100|58
+expect |rng|24|6
+expect |rng|16|4
+expect |-supereffective|p2a: Zoë|1
+expect |split|p2
+expect |-damage|p2a: Zoë|0 fnt
+expect |-damage|p2a: Zoë|0 fnt
+expect |rng|100|33
+expect |faint|p2a: Zoë
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|14/194 psn
+expect |switch|p2a: Aromatisse|Aromatisse, L50, F|7/100 psn
+expect |turn|17
+expect |
+expect |t:|
+expect |move|p1a: Scrafty|Ally Switch||[still]
+expect |-fail|p1a: Scrafty|move: Ally Switch
+expect |move|p2a: Aromatisse|Dragon Rush|p1a: Scrafty
+expect |rng|100|14
+expect |rng|24|4
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1a: Scrafty|106/143
+expect |-damage|p1a: Scrafty|74/100
+expect |rng|100|3
+expect |
+expect |rng|2|0
+expect |split|p2
+expect |-damage|p2a: Aromatisse|0 fnt|[from] psn
+expect |-damage|p2a: Aromatisse|0 fnt|[from] psn
+expect |faint|p2a: Aromatisse
+expect |
+expect |win|p1

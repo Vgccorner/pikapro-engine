@@ -1,0 +1,713 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed f297 5898 07a1 0eab
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Ditto @ Choice Scarf
+Ability: Imposter
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Transform
+
+Houndstone (F) @ Leftovers
+Ability: Fluffy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Will-O-Wisp
+- Shadow Sneak
+- Body Press
+- Poltergeist
+
+Ceruledge (F) @ Life Orb
+Ability: Weak Armor
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Shadow Sneak
+- Swords Dance
+- Bitter Blade
+- Poltergeist
+
+Scolipede (M) @ Scolipite
+Ability: Speed Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Gunk Shot
+- Spikes
+- Protect
+
+Big Tony's Pal (Slurpuff) (F) @ Sitrus Berry
+Ability: Unburden
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Sticky Web
+- Play Rough
+- Yawn
+- Flamethrower
+
+Eelektross-Mega (F) @ Eelektrossite
+Ability: Levitate
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Supercell Slam
+- Drain Punch
+- Knock Off
+- Coil
+end
+team p2
+X (Corviknight) (M) @ Rocky Helmet
+Ability: Pressure
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Brave Bird
+- Body Press
+- Roost
+- Defog
+
+Sir Hops-a-Lot (Lucario) (M) @ Lucarionite Z
+Ability: Inner Focus
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Dark Pulse
+- Nasty Plot
+- Aura Sphere
+- Flash Cannon
+
+Sableye (M) @ Leftovers
+Ability: Prankster
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Encore
+- Knock Off
+- Will-O-Wisp
+- Recover
+
+Clawitzer (F) @ Choice Scarf
+Ability: Mega Launcher
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Water Pulse
+- Aura Sphere
+- Ice Beam
+- U-turn
+
+Lopunny (F) @ Lopunnite
+Ability: Limber
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Encore
+- Mega Kick
+- Close Combat
+- Swords Dance
+
+Chandelure (F) @ Life Orb
+Ability: Flame Body
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shadow Ball
+- Calm Mind
+- Will-O-Wisp
+- Fire Blast
+end
+choice p1 team 5314
+choice p2 team 3, 4, 2, 1
+choice p1 move flamethrower +2,move bitterblade +2
+choice p2 move 2 +1, move aurasphere 2
+choice p1 switch 3, move 1 -1
+choice p2 move 2 2, move 2 -1
+choice p1 pass, switch 3
+choice p2 move 3 2, move 2 1
+choice p1 move 4 2, move 1
+choice p1 switch 4, pass
+choice p2 switch 3, move 2 -1
+choice p1 move 2 -2, move 1
+choice p2 switch 3, pass
+choice p1 move 3, move 2 2
+choice p2 move 1 1, switch 4
+choice p1 move 2 +1 mega,move Yawn -1
+choice p2 switch 4, move 2 2
+choice p2 switch 4, pass
+choice p1 move 2 1, move 2 -1
+choice p2 move Encore +2,move 4 2
+choice p1 default
+choice p2 move 3 2, move 4 -1
+choice p1 move 3, move 3 2
+choice p2 move 1 2, move 1 1
+choice p1 move 3, move 4 1
+choice p2 move 3 2,move Brave Bird +1
+choice p1 move 2 2, move 4 1
+choice p2 move 1 -2,move Body Press +2
+choice p1 switch 4, pass
+choice p2 move 3 -2, move 1 1
+choice p1 move 4 2, move 4 2
+choice p2 move 1 -2, move 1 2
+choice p1 pass, move 4 2
+choice p2 move 4, pass
+choice p1 pass ,  move yawn +1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Ditto, L50|
+expect |poke|p1|Houndstone, L50, F|
+expect |poke|p1|Ceruledge, L50, F|
+expect |poke|p1|Scolipede, L50, M|
+expect |poke|p1|Slurpuff, L50, F|
+expect |poke|p1|Eelektross, L50, F|
+expect |poke|p2|Corviknight, L50, M|
+expect |poke|p2|Lucario, L50, M|
+expect |poke|p2|Sableye, L50, M|
+expect |poke|p2|Clawitzer, L50, F|
+expect |poke|p2|Lopunny, L50, F, shiny|
+expect |poke|p2|Chandelure, L50, F|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Slurpuff, L50, F|189/189
+expect |switch|p1a: Big Tony's Pal|Slurpuff, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Ceruledge|Ceruledge, L50, F|152/152
+expect |switch|p1b: Ceruledge|Ceruledge, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Sableye|Sableye, L50, M|157/157
+expect |switch|p2a: Sableye|Sableye, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Clawitzer|Clawitzer, L50, F|148/148
+expect |switch|p2b: Clawitzer|Clawitzer, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p2b: Clawitzer|Aura Sphere|p1b: Ceruledge
+expect |-immune|p1b: Ceruledge
+expect |move|p1b: Ceruledge|Bitter Blade|p2b: Clawitzer
+expect |rng|100|88
+expect |rng|24|2
+expect |rng|16|0
+expect |-resisted|p2b: Clawitzer|1
+expect |split|p2
+expect |-damage|p2b: Clawitzer|70/148
+expect |-damage|p2b: Clawitzer|47/100
+expect |split|p1
+expect |-damage|p1b: Ceruledge|137/152|[from] item: Life Orb
+expect |-damage|p1b: Ceruledge|90/100|[from] item: Life Orb
+expect |move|p1a: Big Tony's Pal|Flamethrower|p2b: Clawitzer
+expect |rng|100|84
+expect |rng|24|23
+expect |rng|16|5
+expect |-resisted|p2b: Clawitzer|1
+expect |split|p2
+expect |-damage|p2b: Clawitzer|51/148
+expect |-damage|p2b: Clawitzer|34/100
+expect |rng|100|51
+expect |move|p2a: Sableye|Knock Off|p1a: Big Tony's Pal
+expect |rng|100|23
+expect |rng|24|10
+expect |rng|16|8
+expect |-resisted|p1a: Big Tony's Pal|1
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|163/189
+expect |-damage|p1a: Big Tony's Pal|86/100
+expect |-enditem|p1a: Big Tony's Pal|Sitrus Berry|[from] move: Knock Off|[of] p2a: Sableye
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Ditto|Ditto, L50|155/155
+expect |switch|p1a: Ditto|Ditto, L50|100/100
+expect |-transform|p1a: Ditto|p2b: Clawitzer|[from] ability: Imposter
+expect |move|p1b: Ceruledge|Shadow Sneak|p1a: Ditto
+expect |rng|100|22
+expect |rng|24|2
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1a: Ditto|85/155
+expect |-damage|p1a: Ditto|54/100
+expect |rng|2|1
+expect |rng|2|0
+expect |split|p1
+expect |-damage|p1b: Ceruledge|122/152|[from] item: Life Orb
+expect |-damage|p1b: Ceruledge|80/100|[from] item: Life Orb
+expect |rng|2|1
+expect |move|p2b: Clawitzer|Aura Sphere|p2a: Sableye
+expect |-immune|p2a: Sableye
+expect |rng|2|0
+expect |move|p2a: Sableye|Knock Off|p1b: Ceruledge
+expect |rng|100|40
+expect |rng|24|3
+expect |rng|16|0
+expect |-supereffective|p1b: Ceruledge|1
+expect |split|p1
+expect |-damage|p1b: Ceruledge|0 fnt
+expect |-damage|p1b: Ceruledge|0 fnt
+expect |-enditem|p1b: Ceruledge|Life Orb|[from] move: Knock Off|[of] p2a: Sableye
+expect |rng|2|1
+expect |faint|p1b: Ceruledge
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Big Tony's Pal|Slurpuff, L50, F|163/189
+expect |switch|p1b: Big Tony's Pal|Slurpuff, L50, F|86/100
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Sableye|Will-O-Wisp|p1b: Big Tony's Pal|[miss]
+expect |rng|100|87
+expect |-miss|p2a: Sableye|p1b: Big Tony's Pal
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2b: Clawitzer|Aura Sphere|p1a: Ditto
+expect |rng|24|7
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1a: Ditto|4/155
+expect |-damage|p1a: Ditto|2/100
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Ditto|U-turn|p2b: Clawitzer
+expect |rng|100|44
+expect |rng|24|16
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2b: Clawitzer|21/148
+expect |-damage|p2b: Clawitzer|14/100
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Scolipede|Scolipede, L50, M|137/137|[from] U-turn
+expect |switch|p1a: Scolipede|Scolipede, L50, M|100/100|[from] U-turn
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1b: Big Tony's Pal|Sticky Web|p2b: Clawitzer
+expect |-sidestart|p2: p2|move: Sticky Web
+expect |
+expect |upkeep
+expect |turn|4
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sir Hops-a-Lot|Lucario, L50, M|147/147
+expect |switch|p2a: Sir Hops-a-Lot|Lucario, L50, M|100/100
+expect |-activate|p2a: Sir Hops-a-Lot|move: Sticky Web
+expect |-unboost|p2a: Sir Hops-a-Lot|spe|1
+expect |rng|2|1
+expect |move|p2b: Clawitzer|Aura Sphere|p2a: Sir Hops-a-Lot
+expect |rng|24|16
+expect |rng|16|5
+expect |-supereffective|p2a: Sir Hops-a-Lot|1
+expect |split|p2
+expect |-damage|p2a: Sir Hops-a-Lot|0 fnt
+expect |-damage|p2a: Sir Hops-a-Lot|0 fnt
+expect |faint|p2a: Sir Hops-a-Lot
+expect |rng|1|0
+expect |move|p1a: Scolipede|Gunk Shot|p1b: Big Tony's Pal|[miss]
+expect |rng|100|96
+expect |-miss|p1a: Scolipede|p1b: Big Tony's Pal
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Big Tony's Pal|Sticky Web||[still]
+expect |-fail|p1b: Big Tony's Pal
+expect |
+expect |-ability|p1a: Scolipede|Speed Boost|boost
+expect |-boost|p1a: Scolipede|spe|1
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sableye|Sableye, L50, M|157/157
+expect |switch|p2a: Sableye|Sableye, L50, M|100/100
+expect |-activate|p2a: Sableye|move: Sticky Web
+expect |-unboost|p2a: Sableye|spe|1
+expect |turn|5
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: X|Corviknight, L50, M|205/205
+expect |switch|p2b: X|Corviknight, L50, M|100/100
+expect |-ability|p2b: X|Pressure
+expect |rng|2|1
+expect |move|p2a: Sableye|Encore|p1a: Scolipede
+expect |rng|100|73
+expect |-start|p1a: Scolipede|Encore
+expect |rng|2|0
+expect |move|p1a: Scolipede|Gunk Shot|p2a: Sableye|[miss]
+expect |rng|100|81
+expect |-miss|p1a: Scolipede|p2a: Sableye
+expect |move|p1b: Big Tony's Pal|Play Rough|p2b: X
+expect |rng|100|35
+expect |rng|24|4
+expect |rng|16|3
+expect |-resisted|p2b: X|1
+expect |split|p2
+expect |-damage|p2b: X|188/205
+expect |-damage|p2b: X|91/100
+expect |rng|100|62
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|132/189|[from] item: Rocky Helmet|[of] p2b: X
+expect |-damage|p1b: Big Tony's Pal|69/100|[from] item: Rocky Helmet|[of] p2b: X
+expect |
+expect |-ability|p1a: Scolipede|Speed Boost|boost
+expect |-boost|p1a: Scolipede|spe|1
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Clawitzer|Clawitzer, L50, F|21/148
+expect |switch|p2a: Clawitzer|Clawitzer, L50, F|14/100
+expect |-activate|p2a: Clawitzer|move: Sticky Web
+expect |-unboost|p2a: Clawitzer|spe|1
+expect |detailschange|p1a: Scolipede|Scolipede-Mega, L50, M
+expect |-mega|p1a: Scolipede|Scolipede|Scolipite
+expect |move|p1a: Scolipede|Gunk Shot|p2a: Clawitzer
+expect |rng|100|61
+expect |rng|24|3
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Clawitzer|0 fnt
+expect |-damage|p2a: Clawitzer|0 fnt
+expect |rng|100|91
+expect |faint|p2a: Clawitzer
+expect |move|p1b: Big Tony's Pal|Yawn|p1a: Scolipede
+expect |-start|p1a: Scolipede|move: Yawn|[of] p1b: Big Tony's Pal
+expect |move|p2b: X|Body Press|p1b: Big Tony's Pal
+expect |rng|100|20
+expect |rng|24|14
+expect |rng|16|10
+expect |-resisted|p1b: Big Tony's Pal|1
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|109/189
+expect |-damage|p1b: Big Tony's Pal|57/100
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sableye|Sableye, L50, M|157/157
+expect |switch|p2a: Sableye|Sableye, L50, M|100/100
+expect |-activate|p2a: Sableye|move: Sticky Web
+expect |-unboost|p2a: Sableye|spe|1
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p2a: Sableye|Encore|p1b: Big Tony's Pal
+expect |rng|100|85
+expect |-start|p1b: Big Tony's Pal|Encore
+expect |rng|2|1
+expect |move|p1a: Scolipede|Gunk Shot|p2a: Sableye
+expect |rng|100|50
+expect |rng|24|16
+expect |rng|16|5
+expect |-resisted|p2a: Sableye|1
+expect |split|p2
+expect |-damage|p2a: Sableye|98/157
+expect |-damage|p2a: Sableye|62/100
+expect |rng|100|98
+expect |move|p1b: Big Tony's Pal|Yawn|p2b: X
+expect |-start|p2b: X|move: Yawn|[of] p1b: Big Tony's Pal
+expect |move|p2b: X|Defog|p1b: Big Tony's Pal
+expect |-unboost|p1b: Big Tony's Pal|evasion|1
+expect |-sideend|p2: p2|Sticky Web|[from] move: Defog|[of] p2b: X
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|107/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|68/100|[from] item: Leftovers
+expect |-end|p1a: Scolipede|Encore
+expect |-end|p1a: Scolipede|move: Yawn|[silent]
+expect |-status|p1a: Scolipede|slp
+expect |rng|3|0
+expect |upkeep
+expect |turn|8
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2a: Sableye|Will-O-Wisp|p1b: Big Tony's Pal
+expect |rng|100|32
+expect |-status|p1b: Big Tony's Pal|brn
+expect |rng|2|0
+expect |rng|2|0
+expect |cant|p1a: Scolipede|slp
+expect |move|p1b: Big Tony's Pal|Yawn|p2a: Sableye
+expect |-start|p2a: Sableye|move: Yawn|[of] p1b: Big Tony's Pal
+expect |move|p2b: X|Defog|p2a: Sableye
+expect |-unboost|p2a: Sableye|evasion|1
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|116/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|73/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|98/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|51/100 brn|[from] brn
+expect |-end|p2b: X|move: Yawn|[silent]
+expect |-status|p2b: X|slp
+expect |rng|3|0
+expect |upkeep
+expect |turn|9
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2a: Sableye|Encore||[still]
+expect |rng|100|27
+expect |-fail|p2a: Sableye
+expect |rng|2|0
+expect |rng|2|1
+expect |-curestatus|p1a: Scolipede|slp|[msg]
+expect |move|p1a: Scolipede|Spikes|p2b: X
+expect |-sidestart|p2: p2|Spikes
+expect |move|p1b: Big Tony's Pal|Yawn||[still]
+expect |-fail|p1b: Big Tony's Pal
+expect |cant|p2b: X|slp
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|125/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|79/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|87/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|46/100 brn|[from] brn
+expect |-end|p1b: Big Tony's Pal|Encore
+expect |-end|p2a: Sableye|move: Yawn|[silent]
+expect |-status|p2a: Sableye|slp
+expect |rng|3|0
+expect |upkeep
+expect |turn|10
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |cant|p2a: Sableye|slp
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Scolipede|Spikes|p2a: Sableye
+expect |-sidestart|p2: p2|Spikes
+expect |move|p1b: Big Tony's Pal|Flamethrower|p2a: Sableye
+expect |rng|100|71
+expect |rng|24|23
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Sableye|83/157 slp
+expect |-damage|p2a: Sableye|52/100 slp
+expect |rng|100|95
+expect |-curestatus|p2b: X|slp|[msg]
+expect |move|p2b: X|Brave Bird|p1a: Scolipede
+expect |rng|100|88
+expect |rng|24|6
+expect |rng|16|1
+expect |-supereffective|p1a: Scolipede|1
+expect |split|p1
+expect |-damage|p1a: Scolipede|35/137
+expect |-damage|p1a: Scolipede|25/100
+expect |split|p2
+expect |-damage|p2b: X|154/205|[from] Recoil
+expect |-damage|p2b: X|75/100|[from] Recoil
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|92/157 slp|[from] item: Leftovers
+expect |-heal|p2a: Sableye|58/100 slp|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|76/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|40/100 brn|[from] brn
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |-curestatus|p2a: Sableye|slp|[msg]
+expect |move|p2a: Sableye|Encore|p2b: X
+expect |rng|100|31
+expect |-start|p2b: X|Encore
+expect |rng|2|0
+expect |move|p1a: Scolipede|Gunk Shot|p2b: X
+expect |-immune|p2b: X
+expect |move|p1b: Big Tony's Pal|Flamethrower|p2a: Sableye
+expect |rng|100|30
+expect |rng|24|19
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2a: Sableye|53/157
+expect |-damage|p2a: Sableye|33/100
+expect |rng|100|36
+expect |move|p2b: X|Brave Bird|p1a: Scolipede
+expect |rng|100|53
+expect |rng|24|8
+expect |rng|16|1
+expect |-supereffective|p1a: Scolipede|1
+expect |split|p1
+expect |-damage|p1a: Scolipede|0 fnt
+expect |-damage|p1a: Scolipede|0 fnt
+expect |faint|p1a: Scolipede
+expect |split|p2
+expect |-damage|p2b: X|142/205|[from] Recoil
+expect |-damage|p2b: X|69/100|[from] Recoil
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|62/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|39/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|65/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|34/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Ditto|Ditto, L50|4/155
+expect |switch|p1a: Ditto|Ditto, L50|2/100
+expect |-transform|p1a: Ditto|p2b: X|[from] ability: Imposter
+expect |-ability|p1a: Ditto|Pressure
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2a: Sableye|Will-O-Wisp|p2b: X
+expect |rng|100|46
+expect |-status|p2b: X|brn
+expect |move|p1b: Big Tony's Pal|Flamethrower|p2b: X
+expect |rng|100|87
+expect |rng|24|17
+expect |rng|16|15
+expect |-supereffective|p2b: X|1
+expect |split|p2
+expect |-damage|p2b: X|82/205 brn
+expect |-damage|p2b: X|40/100 brn
+expect |rng|100|21
+expect |move|p1a: Ditto|Defog|p2b: X
+expect |-unboost|p2b: X|evasion|1
+expect |-sideend|p2: p2|Spikes|[from] move: Defog|[of] p1a: Ditto
+expect |move|p2b: X|Brave Bird|p1a: Ditto
+expect |rng|100|50
+expect |rng|24|2
+expect |rng|16|14
+expect |-resisted|p1a: Ditto|1
+expect |split|p1
+expect |-damage|p1a: Ditto|0 fnt
+expect |-damage|p1a: Ditto|0 fnt
+expect |faint|p1a: Ditto
+expect |split|p2
+expect |-damage|p2b: X|81/205 brn|[from] Recoil
+expect |-damage|p2b: X|39/100 brn|[from] Recoil
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|71/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|45/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|54/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|28/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2b: X|69/205 brn|[from] brn
+expect |-damage|p2b: X|33/100 brn|[from] brn
+expect |upkeep
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p2a: Sableye|Encore||[still]
+expect |rng|100|7
+expect |-fail|p2a: Sableye
+expect |move|p1b: Big Tony's Pal|Flamethrower|p2b: X
+expect |rng|100|20
+expect |rng|24|16
+expect |rng|16|10
+expect |-supereffective|p2b: X|1
+expect |split|p2
+expect |-damage|p2b: X|5/205 brn
+expect |-damage|p2b: X|2/100 brn
+expect |rng|100|80
+expect |move|p2b: X|Brave Bird|p1b: Big Tony's Pal
+expect |rng|100|8
+expect |rng|24|1
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|20/189 brn
+expect |-damage|p1b: Big Tony's Pal|10/100 brn
+expect |split|p2
+expect |-damage|p2b: X|0 fnt|[from] Recoil
+expect |-damage|p2b: X|0 fnt|[from] Recoil
+expect |faint|p2b: X
+expect |
+expect |split|p2
+expect |-heal|p2a: Sableye|80/157|[from] item: Leftovers
+expect |-heal|p2a: Sableye|50/100g|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|9/189 brn|[from] brn
+expect |-damage|p1b: Big Tony's Pal|4/100 brn|[from] brn
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p2a: Sableye|Recover|p2a: Sableye
+expect |split|p2
+expect |-heal|p2a: Sableye|157/157
+expect |-heal|p2a: Sableye|100/100
+expect |move|p1b: Big Tony's Pal|Yawn|p2a: Sableye
+expect |-start|p2a: Sableye|move: Yawn|[of] p1b: Big Tony's Pal
+expect |
+expect |split|p1
+expect |-damage|p1b: Big Tony's Pal|0 fnt|[from] brn
+expect |-damage|p1b: Big Tony's Pal|0 fnt|[from] brn
+expect |faint|p1b: Big Tony's Pal
+expect |
+expect |win|p2

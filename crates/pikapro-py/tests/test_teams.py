@@ -4,6 +4,7 @@ import numpy as np
 import pytest
 
 import pikapro
+import pikapro.rl as rl
 from conftest import FORMATS, play_random
 
 MODES = ["uniform", "sets"]
@@ -131,3 +132,93 @@ def test_uniform_sets_go_without_items_when_none_is_free():
         assert pikapro.validate(t, "gen9vgc") == [] and t.count("@ Leftovers") == 1
     t = pikapro.random_team("gen9vgc", "uniform", 1, items=[])
     assert pikapro.validate(t, "gen9vgc") == [] and "@" not in t
+
+
+def test_regulations_validate_as_themselves():
+    regs = {r["name"]: r for r in pikapro.regulations()}
+    assert list(regs) == ["M-C", "M-D"]
+    assert [r["name"] for r in regs.values() if r["current"]] == ["M-D"]
+    assert regs["M-D"]["vgc"] == "gen9championsvgc2026regmd" and regs["M-D"]["banned"] == []
+    assert len(regs["M-C"]["banned"]) == 12 and "Choice Band" in regs["M-C"]["banned"]
+    # A regulation's Showdown ids are format ids everywhere; a best-of-3 id
+    # validates as its VGC format.
+    team = _mc_banned_team()
+    for kind in ("vgc", "vgc_bo3", "bss"):
+        assert any("Choice Band is banned" in p for p in pikapro.validate(team, regs["M-C"][kind]))
+        assert pikapro.validate(team, regs["M-D"][kind]) == []
+    assert pikapro.validate(team, "championsvgc") == []
+    battle = pikapro.Battle(regs["M-C"]["vgc"], [pikapro.sample_team("championsvgc")] * 2, seed=1)
+    assert battle.space.size == pikapro.ActionSpace("championsvgc").size
+
+
+def _mc_banned_team():
+    """The sample team with a Choice Band: legal in Reg M-D, banned in Reg M-C."""
+    team = pikapro.sample_team("championsvgc").strip().split("\n\n")
+    head = team[0].split("\n")
+    head[0] = head[0].split(" @ ")[0] + " @ Choice Band"
+    return "\n\n".join(["\n".join(head)] + [s for s in team[1:] if "Choice Band" not in s])
+
+
+def test_objects_carry_their_regulation():
+    """`format` is an id that reads back as the same regulation, and
+    `regulation` names it, on a battle, a pool and a team generator."""
+    mc = "gen9championsvgc2026regmc"
+    team = pikapro.sample_team("championsvgc")
+    for fmt, expected, reg in (
+        ("championsvgc", "championsvgc", "M-D"),
+        ("gen9championsvgc2026regmd", "championsvgc", "M-D"),
+        (mc, mc, "M-C"),
+        ("gen9championsbssregmc", "gen9championsbssregmc", "M-C"),
+        ("gen9vgc", "gen9vgc", None),
+    ):
+        same = team if reg else pikapro.sample_team(fmt)
+        b = pikapro.Battle(fmt, [same, same], seed=1)
+        assert (b.format, b.regulation) == (expected, reg), fmt
+        assert pikapro.Battle(b.format, [same, same], seed=1).regulation == reg
+        assert repr(b).startswith(f'Battle("{expected}"')
+        pool = rl.TeamPool([same], fmt)
+        assert (pool.format, pool.regulation, len(pool)) == (expected, reg, 1), fmt
+        rt = pikapro.RandomTeams(fmt, "sets")
+        assert (rt.format, rt.regulation) == (expected, reg), fmt
+        assert pikapro.RandomTeams(rt.format, "sets").regulation == reg
+    # A pool validates as its regulation.
+    assert len(rl.TeamPool([_mc_banned_team()], mc)) == 0
+    assert len(rl.TeamPool([_mc_banned_team()], "championsvgc")) == 1
+
+
+def test_a_regulations_teams_are_refused_in_another_regulation():
+    """A pool or generator of one regulation isn't played in another's
+    environment (a pool of Reg M-D may hold what Reg M-C bans), and the
+    message names both regulations."""
+    mc = "gen9championsvgc2026regmc"
+    md_pool = rl.TeamPool([_mc_banned_team()], "championsvgc")
+    assert len(md_pool) == 1
+    with pytest.raises(ValueError, match=r"championsvgc \(Reg M-D\) team pool in a championsvgc \(Reg M-C\)"):
+        rl.VecEnv(mc, n=1, threads=1, teams=md_pool)
+    with pytest.raises(ValueError, match=r"Reg M-D"):
+        rl.VecEnv(mc, n=1, threads=1, teams=[md_pool, md_pool])
+    with pytest.raises(ValueError, match=r"Reg M-C\) team pool in a championsvgc \(Reg M-D\)"):
+        rl.VecEnv("championsvgc", n=1, threads=1, teams=rl.TeamPool([pikapro.sample_team("championsvgc")], mc))
+    with pytest.raises(ValueError, match=r"RandomTeams for championsvgc \(Reg M-D\) in a championsvgc \(Reg M-C\)"):
+        rl.VecEnv(mc, n=1, threads=1, teams=pikapro.RandomTeams("championsvgc", "sets"))
+    with pytest.raises(ValueError, match=r"RandomTeams for championsvgc \(Reg M-C\) in a championsvgc \(Reg M-D\) pool"):
+        pikapro.BattlePool("championsvgc", pikapro.RandomTeams(mc, "sets"), 1)
+    # The same regulation, by either of its ids, is accepted.
+    rl.VecEnv("gen9championsvgc2026regmd", n=1, threads=1, teams=md_pool)
+    rl.VecEnv(mc, n=1, threads=1, teams=pikapro.RandomTeams(mc, "sets"))
+
+
+def test_reg_mb_is_refused_with_the_reason_everywhere():
+    team = pikapro.sample_team("championsvgc")
+    for make in (
+        lambda f: pikapro.Battle(f, [team, team], seed=1),
+        lambda f: pikapro.validate(team, f),
+        lambda f: rl.TeamPool([team], f),
+        lambda f: pikapro.RandomTeams(f, "sets"),
+        lambda f: rl.VecEnv(f, n=1, threads=1),
+    ):
+        for fmt in ("gen9championsvgc2026regmb", "gen9championsvgc2026regmbbo3"):
+            why = "Reg M-B runs on Showdown's frozen `championsregmb` mod"
+            with pytest.raises(ValueError, match=f'unsupported format "{fmt}": {why}'):
+                make(fmt)
+

@@ -387,9 +387,10 @@ impl Pools {
     }
 
     /// The level of a set that should be legal: 50, or 100 in a tier
-    /// format (where Showdown asks whether a level 50 set is a mistake).
+    /// format (where Showdown asks whether a level 50 set is a mistake;
+    /// Reg M-C's banlist doesn't make it one: it adjusts levels to 50).
     fn level(&self) -> u8 {
-        if self.has_bans() { 100 } else { 50 }
+        if self.has_bans() && self.validator.format().adjust_level.is_none() { 100 } else { 50 }
     }
 }
 
@@ -1156,7 +1157,7 @@ mod tests {
 
     #[test]
     fn cases_are_deterministic() {
-        let pools = Pools::new(ValidationFormat::champions_vgc_2026_reg_mc());
+        let pools = Pools::new(ValidationFormat::for_preset("championsvgc").unwrap());
         let a = random_case(&pools, 1_800_000);
         let b = random_case(&pools, 1_800_000);
         assert_eq!(a.team, b.team);
@@ -1172,6 +1173,9 @@ mod tests {
             let pools = Pools::new(f.clone());
             assert_eq!(pools.mutations().len() > MUTATIONS.len(), f.id == "gen9ou", "{}", f.id);
         }
+        // Reg M-C's banlist gives its formats the ban mutations too.
+        let mc = Pools::new(ValidationFormat::champions_vgc_2026_reg_mc());
+        assert!(mc.mutations().len() > MUTATIONS.len() && mc.banned_items.contains(&items::CHOICE_BAND));
         let pools = Pools::new(ValidationFormat::gen9_ou());
         assert!(pools.tier_banned.contains(&species::KORAIDON) && !pools.legal_species.contains(&species::KORAIDON));
         assert!(pools.legal_species.contains(&species::GARCHOMP));

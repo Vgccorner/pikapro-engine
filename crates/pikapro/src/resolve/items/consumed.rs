@@ -23,6 +23,7 @@ use pikapro_data::{AbilityId, BoostId, Event, EventPrefix, ItemId, MoveCategory,
 use super::holder_of;
 use crate::battle::Battle;
 use crate::event::{BattleEvent, Cause, EffectName, ItemEndNote, LineArg};
+use crate::format::Mechanics;
 use crate::resolve::abilities;
 use crate::resolve::events::{self, Boosts, Effect, EventCtx, Relay, Spec, Target};
 use crate::resolve::handlers::Handler;
@@ -174,7 +175,7 @@ pub(super) fn run(battle: &mut Battle, ev: &mut EventCtx<'_>, holder: Position, 
                 // Champions' override (`data/mods/champions/items.ts`) has
                 // no `source.switchFlag = false`: a U-turn user still
                 // switches out.
-                if battle.format.mechanics != crate::format::Mechanics::Champions {
+                if battle.format.mechanics != Mechanics::Champions {
                     set_switch_flag(battle, source, SwitchFlag::None);
                 }
             } else {

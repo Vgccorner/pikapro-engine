@@ -10,25 +10,22 @@
 //! | `gen9customgame@@@!Team Preview` | `gen9singles` |
 //! | `gen9doublescustomgame@@@!Team Preview` | `gen9doubles` |
 //! | `gen9doublescustomgame@@@Picked Team Size = 4,Adjust Level Down = 50` | `gen9vgc` |
-//! | `gen9championsvgc2026regmc` | `championsvgc` |
-//! | `gen9championsvgc2026regmb` | `championsvgc` |
-//! | `gen9championsbssregmc` | `championsbss` |
-//! | `gen9championsbssregmb` | `championsbss` |
+//! | a Champions regulation's VGC format (`gen9championsvgc2026regmd`, `…regmc`) | `championsvgc` in that regulation (`Format::for_regulation`) |
+//! | a Champions regulation's BSS format (`gen9championsbssregmd`, `…regmc`) | `championsbss` in that regulation |
 //! | `gen9vgc2025regi` | `gen9vgc` |
 //! | `gen9ou` | `gen9ou` |
 //! | `gen9randombattle` | `gen9randombattle` |
 //! | `gen9randomdoublesbattle` | `gen9randomdoublesbattle` |
 //!
-//! `[Gen 9 Champions] VGC 2026 Reg M-B` (and `BSS Reg M-B`, played as
-//! `championsbss` the same way) has a mod of its own. On
-//! Showdown master (the pinned oracle) its `championsregmb` mod inherits
-//! the `champions` scripts, so it plays as `championsvgc` (Reg M-C) with
-//! its own header and the mod's data. Of that data, only `moves.ts` changes
-//! a battle: Wish and Strength Sap have 10 PP, not Reg M-C's 5. The stream
-//! plays it on [`reg_mb_dex`], the Champions dex with that overlay, so
-//! requests show Showdown's `pp` / `maxpp`. The rest of the mod
-//! (`formats-data`, `items`, `learnsets`) is legality, which the stream
-//! doesn't check.
+//! `championsvgc` and `championsbss` are the current Champions regulation
+//! (`pikapro::Regulation::CURRENT`). Every regulation (`pikapro::Regulation`)
+//! plays the same battle, on the one Champions dex: they differ in the
+//! teams they allow, which only the validator reads. The stream plays a
+//! regulation's format with its header.
+//!
+//! `[Gen 9 Champions] VGC 2026 Reg M-B` isn't played: Showdown runs it on
+//! its frozen `championsregmb` mod, whose move and ability data pikapro
+//! doesn't model (`pikapro_protocol::channel::unsupported_reason`).
 //!
 //! `[Gen 9] VGC 2025 Reg I` is the format `pikapro-showdown-server` offers for
 //! the `gen9vgc` preset: the same battle as the doubles custom game above
@@ -51,11 +48,8 @@
 //! allows duplicate species and items. The preset is changed accordingly
 //! ([`LevelRule::AsSet`], no clauses, any team of one to six Pokémon).
 
-use std::sync::OnceLock;
-
 use pikapro::format::{Clauses, LevelRule};
 use pikapro::{Format, GameType};
-use pikapro_data::{Dex, MoveData};
 use pikapro_protocol::BattleInfo;
 
 /// A format the stream plays.
@@ -92,22 +86,18 @@ pub fn resolve(formatid: &str) -> Option<StreamFormat> {
     keys.sort();
     keys.dedup();
     let keys: Vec<&str> = keys.iter().map(String::as_str).collect();
+    // A Champions regulation's VGC or BSS format (`Format::for_regulation`),
+    // whose header is the regulation's.
+    if keys.is_empty()
+        && let Some((r, kind)) = pikapro::Regulation::from_showdown_id(base)
+        && let Some(format) = Format::for_regulation(r, kind)
+    {
+        return Some(adapt(format.clone(), BattleInfo::for_format(&format)));
+    }
     let preset = match (to_id(base).as_str(), keys.as_slice()) {
         ("gen9customgame", ["!teampreview"]) => Format::gen9_singles(),
         ("gen9doublescustomgame", ["!teampreview"]) => Format::gen9_doubles(),
         ("gen9doublescustomgame", ["adjustleveldown=50", "pickedteamsize=4"]) => Format::gen9_vgc(),
-        ("gen9championsvgc2026regmc", []) => Format::champions_vgc(),
-        ("gen9championsvgc2026regmb", []) => {
-            let mut info = BattleInfo::for_format(&Format::champions_vgc());
-            info.tier = "[Gen 9 Champions] VGC 2026 Reg M-B".into();
-            return Some(adapt(Format { dex: reg_mb_dex(), ..Format::champions_vgc() }, info));
-        }
-        ("gen9championsbssregmc", []) => Format::champions_bss(),
-        ("gen9championsbssregmb", []) => {
-            let mut info = BattleInfo::for_format(&Format::champions_bss());
-            info.tier = "[Gen 9 Champions] BSS Reg M-B".into();
-            return Some(adapt(Format { dex: reg_mb_dex(), ..Format::champions_bss() }, info));
-        }
         // Reg I has Obtainable Abilities (`maybeTrapped` by foes' species)
         // and, not being a custom game, the cartridge's overflows.
         ("gen9vgc2025regi", []) => {
@@ -133,25 +123,6 @@ pub fn resolve(formatid: &str) -> Option<StreamFormat> {
         info.custom_rules = custom;
     }
     Some(adapt(preset, info))
-}
-
-/// Reg M-B's dex: Showdown master's `championsregmb` mod over the
-/// Champions dex. Its `moves.ts` gives Wish and Strength Sap `pp: 10`
-/// (`inherit: true`); nothing else in the mod is read during a battle.
-pub fn reg_mb_dex() -> &'static Dex {
-    static MOVES: OnceLock<Vec<MoveData>> = OnceLock::new();
-    static DEX: OnceLock<Dex> = OnceLock::new();
-    DEX.get_or_init(|| {
-        let base = &pikapro_data::champions::DEX;
-        let moves = MOVES.get_or_init(|| {
-            let mut moves = base.moves.to_vec();
-            for id in [pikapro_data::gen9::moves::WISH, pikapro_data::gen9::moves::STRENGTH_SAP] {
-                moves[id.index()].pp = 10;
-            }
-            moves
-        });
-        Dex { name: "championsregmb", moves, ..*base }
-    })
 }
 
 /// `[Gen 9] VGC 2025 Reg I`'s header: the `onBegin` messages of Species
@@ -184,21 +155,34 @@ mod tests {
         assert_eq!(f("gen9customgame@@@!Team Preview"), Some("gen9singles"));
         assert_eq!(f(" gen9doublescustomgame @@@!team preview"), Some("gen9doubles"));
         assert_eq!(f("gen9doublescustomgame@@@Adjust Level Down = 50, Picked Team Size = 4"), Some("gen9vgc"));
+        assert_eq!(f("[Gen 9 Champions] VGC 2026 Reg M-D"), Some("championsvgc"));
+        assert_eq!(resolve("gen9championsvgc2026regmd").unwrap().info.tier, "[Gen 9 Champions] VGC 2026 Reg M-D");
+        assert_eq!(resolve("championsvgc").unwrap().info.tier, "[Gen 9 Champions] VGC 2026 Reg M-D");
         assert_eq!(f("[Gen 9 Champions] VGC 2026 Reg M-C"), Some("championsvgc"));
-        assert_eq!(f("[Gen 9 Champions] VGC 2026 Reg M-B"), Some("championsvgc"));
+        // Each regulation's formats play as its preset, with its header.
+        for &r in pikapro::Regulation::ALL {
+            for kind in [pikapro::RegulationFormatKind::Vgc, pikapro::RegulationFormatKind::Bss] {
+                let format = Format::for_regulation(r, kind).unwrap();
+                let s = resolve(r.showdown_id(kind)).unwrap();
+                assert!(s.format.same_rules(&adapt(format.clone(), BattleInfo::for_format(&format)).format));
+                assert_eq!(s.format.regulation_format(), Some((r, kind)));
+                assert_eq!(s.info.tier, r.format(kind).name);
+            }
+        }
+        // Reg M-B (Showdown's frozen `championsregmb` mod) isn't played,
+        // nor BSS Reg M-B, which Showdown removed.
+        assert_eq!(f("[Gen 9 Champions] VGC 2026 Reg M-B"), None);
+        assert_eq!(f("gen9championsbssregmb"), None);
         assert_eq!(resolve("gen9championsvgc2026regmc").unwrap().info.tier, "[Gen 9 Champions] VGC 2026 Reg M-C");
-        assert_eq!(resolve("gen9championsvgc2026regmb").unwrap().info.tier, "[Gen 9 Champions] VGC 2026 Reg M-B");
         assert_eq!(f("championsvgc"), Some("championsvgc"));
+        assert_eq!(f("[Gen 9 Champions] BSS Reg M-D"), Some("championsbss"));
+        assert_eq!(resolve("gen9championsbssregmd").unwrap().info.tier, "[Gen 9 Champions] BSS Reg M-D");
         assert_eq!(f("[Gen 9 Champions] BSS Reg M-C"), Some("championsbss"));
-        assert_eq!(f("[Gen 9 Champions] BSS Reg M-B"), Some("championsbss"));
         assert_eq!(f("championsbss"), Some("championsbss"));
         let bss = resolve("gen9championsbssregmc").unwrap();
         assert_eq!(bss.info.tier, "[Gen 9 Champions] BSS Reg M-C");
         assert!(!bss.info.open_team_sheets && !bss.debug);
         assert_eq!(bss.format.team_preview, pikapro::TeamPreview::Pick(3));
-        let bss_mb = resolve("gen9championsbssregmb").unwrap();
-        assert_eq!(bss_mb.info.tier, "[Gen 9 Champions] BSS Reg M-B");
-        assert!(core::ptr::eq(bss_mb.format.dex, reg_mb_dex()));
         assert_eq!(f("gen9vgc"), Some("gen9vgc"));
         assert_eq!(f("gen9customgame"), None);
         assert_eq!(f("gen9ubers"), None);
@@ -219,20 +203,5 @@ mod tests {
         assert_eq!(vgc.format.level, LevelRule::AsSet);
         assert!(vgc.debug);
         assert!(!resolve("gen9championsvgc2026regmc").unwrap().debug);
-        assert!(!resolve("gen9championsvgc2026regmb").unwrap().debug);
-    }
-
-    /// `championsregmb`'s `moves.ts`: Wish and Strength Sap have 10 PP in
-    /// Reg M-B, 5 in Reg M-C; everything else is Reg M-C's.
-    #[test]
-    fn reg_mb_overlays_wish_and_strength_sap_pp() {
-        use pikapro_data::gen9::moves::{PROTECT, STRENGTH_SAP, WISH};
-        let (mb, mc) = (resolve("gen9championsvgc2026regmb").unwrap(), resolve("gen9championsvgc2026regmc").unwrap());
-        for id in [WISH, STRENGTH_SAP] {
-            assert_eq!((mb.format.dex.move_(id).pp, mc.format.dex.move_(id).pp), (10, 5));
-        }
-        assert_eq!(mb.format.dex.move_(PROTECT), mc.format.dex.move_(PROTECT));
-        assert_eq!(mb.format.dex.moves.len(), mc.format.dex.moves.len());
-        assert!(core::ptr::eq(mb.format.dex, reg_mb_dex()));
     }
 }

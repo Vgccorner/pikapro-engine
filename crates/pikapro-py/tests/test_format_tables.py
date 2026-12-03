@@ -45,3 +45,25 @@ def test_a_preset_is_known_everywhere(fmt):
         assert env.mask_width == space.active * space.slot_size + space.preview_size
         out = env.step(env.sample_actions(np.random.default_rng(0)))
         assert not (out.status == rl.STATUS["rejected"]).any()
+
+
+def test_every_regulation_id_reads_as_its_family():
+    # Every Champions regulation's Showdown ids read as championsvgc or
+    # championsbss in that regulation: the format id is the family's in
+    # the current regulation, the regulation's VGC or BSS id in another
+    # (what pikapro.Battle reads back as it). Reg M-B is refused.
+    for r in pikapro.regulations():
+        for kind, family, own in (("vgc", "championsvgc", "vgc"), ("vgc_bo3", "championsvgc", "vgc"), ("bss", "championsbss", "bss")):
+            fmt = family if r["current"] else r[own]
+            assert _pikapro._showdown_preset(r[kind]) == fmt
+            session = rl.ChannelSession(r[kind])
+            assert (session.format, session.regulation) == (fmt, r["name"])
+            assert pikapro.Battle(session.format, [pikapro.sample_team(family)] * 2, seed=1).regulation == r["name"]
+        series = rl.ChannelSeries(r["vgc_bo3"])
+        assert (series.regulation, series.best_of) == (r["name"], 3)
+    assert rl.ChannelSession("championsvgc").regulation == "M-D"
+    assert rl.ChannelSession("gen9vgc").regulation is None
+    with pytest.raises(ValueError, match="championsregmb"):
+        rl.ChannelSession("gen9championsvgc2026regmb")
+    with pytest.raises(ValueError, match="Reg M-D"):  # a series' games are in its regulation
+        rl.ChannelSession("gen9championsvgc2026regmd", series=rl.ChannelSeries("gen9championsvgc2026regmcbo3"))

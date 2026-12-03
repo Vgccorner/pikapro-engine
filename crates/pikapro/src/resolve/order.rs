@@ -46,6 +46,7 @@ use super::targeting::{self, Loc, Targets};
 use super::{HealSource, actor, apply_heal, position_of_mon, switching};
 use crate::battle::Battle;
 use crate::event::{Actor, BattleEvent, FailNote, MoveFrom};
+use crate::format::Mechanics;
 use crate::state::{Boosts, MoveSlot, PokemonState, Position, SideId, Status, TransformBase, Volatiles};
 use crate::stats::calc_stat;
 use crate::util::StackVec;
@@ -265,7 +266,10 @@ pub(crate) fn get_target(
     // Stalwart and Propeller Tail track targets too. (The original target
     // first: without one, as in `getActionSpeed`, the checks, which only
     // read, need not run.)
-    if let Some(pos) = original_target.and_then(|t| position_of_mon(battle, t)).filter(|&p| is_active(battle, p))
+    // The Champions mod's doesn't follow it into its Dondozo (`commanding`).
+    if let Some(pos) = original_target
+        .and_then(|t| position_of_mon(battle, t))
+        .filter(|&p| is_active(battle, p) && !targeting::commanding_skipped(battle, p))
         && (tracks_target(battle, move_id) || super::abilities::misc::tracks_target(battle, user))
     {
         return Some(pos);
@@ -280,7 +284,8 @@ pub(crate) fn get_target(
         return Some(user);
     }
     if smart_target_move(move_id) {
-        let current = targeting::at_loc(battle, user, loc).filter(|&p| is_active(battle, p));
+        let current = targeting::at_loc(battle, user, loc)
+            .filter(|&p| is_active(battle, p) && !targeting::commanding_skipped(battle, p));
         return current.or_else(|| targeting::get_random_target(battle, user, target_type));
     }
     targeting::get_target(battle, user, target_type, loc)
@@ -1409,12 +1414,19 @@ pub(crate) struct Passed {
 
 /// The outgoing Pokémon's stat stages and copyable volatiles, if it leaves
 /// through Baton Pass (`from` is the move that switched it out).
-pub(crate) fn passed_volatiles(mon: &PokemonState, from: Option<MoveId>) -> Option<Passed> {
+/// The Champions mod's `flashfire` condition replaces Scarlet/Violet's
+/// whole (`condition: {onModifyAtk, onModifySpA}`), so it isn't `noCopy`:
+/// a Mega keeps it through Baton Pass.
+pub(crate) fn passed_volatiles(mon: &PokemonState, from: Option<MoveId>, mechanics: Mechanics) -> Option<Passed> {
     if from != Some(ids::BATON_PASS) {
         return None;
     }
     let mut volatiles = mon.volatiles;
-    volatiles.clear(NO_COPY);
+    let no_copy = match mechanics {
+        Mechanics::Champions => NO_COPY & !Volatiles::FLASH_FIRE,
+        _ => NO_COPY,
+    };
+    volatiles.clear(no_copy);
     Some(Passed {
         boosts: mon.boosts,
         volatiles,
@@ -1551,9 +1563,9 @@ mod tests {
         assert_eq!(gen9[..3], [m::POUND, m::MEGA_PUNCH, m::PAY_DAY]);
         assert_eq!(gen9[578..], [m::PSYCHIC_NOISE, m::UPPER_HAND, m::MALIGNANT_CHAIN]);
         let champions = METRONOME_CHAMPIONS.as_slice();
-        assert_eq!(champions.len(), 447);
+        assert_eq!(champions.len(), 453);
         assert_eq!(champions[..3], [m::POUND, m::FIRE_PUNCH, m::ICE_PUNCH]);
-        assert_eq!(champions[444..], [m::SUPERCELL_SLAM, m::PSYCHIC_NOISE, m::UPPER_HAND]);
+        assert_eq!(champions[450..], [m::SUPERCELL_SLAM, m::PSYCHIC_NOISE, m::UPPER_HAND]);
         for (table, dex) in [(gen9, &pikapro_data::gen9::DEX), (champions, &pikapro_data::champions::DEX)] {
             assert!(table.windows(2).all(|w| dex.move_(w[0]).num < dex.move_(w[1]).num));
             assert_eq!(MetronomeMoves::build(dex.moves).as_slice(), table);
@@ -1666,7 +1678,8 @@ mod tests {
             let source = Position::new(SideId::P1, 0);
             let recipient = Position::new(SideId::P2, 0);
             b.state.at_mut(source).unwrap().volatiles.add(Volatiles::GASTRO_ACID);
-            let passed = passed_volatiles(b.state.at(source).unwrap(), Some(m::BATON_PASS)).unwrap();
+            let passed =
+                passed_volatiles(b.state.at(source).unwrap(), Some(m::BATON_PASS), b.format.mechanics).unwrap();
             copy_volatiles(b.state.at_mut(recipient).unwrap(), passed, b.format.dex);
             assert_eq!(b.state.at(recipient).unwrap().volatiles.has(Volatiles::GASTRO_ACID), keeps_acid);
 

@@ -182,7 +182,10 @@ pub struct ObservedCounters {
     pub partial_trap_turns: u8,
     /// Turns since Uproar started.
     pub uproar_turns: u8,
-    /// Turns since Slow Start started.
+    /// Turns Slow Start has counted since it started (Showdown's `5 -
+    /// counter`): one per residuals from the first `|turn|` it is in for,
+    /// none at those of the turn it came in (`activeTurns` is 0), none
+    /// while the ability is suppressed. It ends at 5.
     pub slow_start_turns: u8,
     /// Turns since Syrup Bomb started.
     pub syrup_bomb_turns: u8,

@@ -27,8 +27,8 @@
 // one JSON line: format, battles, seconds, battles/s, turns/s, average turns.
 //
 // Formats (pikapro's name, then the Showdown format it runs):
-//   championsvgc  gen9championsvgc2026regmc
-//   championsbss  gen9championsbssregmc
+//   championsvgc  gen9championsvgc2026regmd
+//   championsbss  gen9championsbssregmd
 //   gen9vgc       gen9vgc2025regi
 //   gen9ou        gen9ou
 //   gen9doubles   gen9doublescustomgame
@@ -54,8 +54,8 @@ const { Runner } = require('pokemon-showdown/dist/sim/tools/runner.js');
 const { Teams } = require('pokemon-showdown');
 
 const FORMATS = {
-  championsvgc: 'gen9championsvgc2026regmc',
-  championsbss: 'gen9championsbssregmc',
+  championsvgc: 'gen9championsvgc2026regmd',
+  championsbss: 'gen9championsbssregmd',
   gen9vgc: 'gen9vgc2025regi',
   gen9ou: 'gen9ou',
   gen9doubles: 'gen9doublescustomgame',

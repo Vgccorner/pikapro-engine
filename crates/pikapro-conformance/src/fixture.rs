@@ -50,11 +50,11 @@ use crate::Scenario;
 pub fn write(s: &Scenario, expected: &[String]) -> String {
     let mut out = String::new();
     let _ = writeln!(out, "# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.");
-    let _ = writeln!(out, "format {}", s.format.id);
+    let _ = writeln!(out, "format {}", s.format.lookup_id());
     // Supplied teams go straight to Showdown's simulator, which does not
     // enforce the validator's Min Team Size rule. Explicitly opt in when
     // probing short teams without changing a preset's public constraints.
-    if Format::by_id(s.format.id).is_some_and(|preset| preset.team_size != s.format.team_size) {
+    if Format::by_id(s.format.lookup_id()).is_some_and(|preset| preset.team_size != s.format.team_size) {
         let _ = writeln!(out, "team-size {} {}", s.format.team_size.0, s.format.team_size.1);
     }
     let _ = writeln!(out, "seed {}", s.seed.map(|w| format!("{w:04x}")).join(" "));
@@ -169,8 +169,8 @@ pub fn parse(text: &str) -> Result<(Scenario, Vec<String>), String> {
     // Listed teams: played as pikapro-validate leaves them.
     let (teams, listed) = match validate {
         Some(v) => {
-            if v.id != pikapro_validate::ValidationFormat::for_preset(format.id).map_or("", |p| p.id) {
-                return Err(format!("validate {}: not {}'s validation format", v.id, format.id));
+            if v.id != pikapro_validate::ValidationFormat::for_format(&format).map_or("", |p| p.id) {
+                return Err(format!("validate {}: not {}'s validation format", v.id, format.lookup_id()));
             }
             let validator = pikapro_validate::Validator::new(v);
             ([validator.played(&t1), validator.played(&t2)], Some([t1, t2]))
@@ -332,6 +332,21 @@ pub fn check_manifest(dir: &std::path::Path, ext: &str) -> Result<Vec<std::path:
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// A fixture of a Champions regulation other than the current one
+    /// names it (`championsvgc` is the current one's) and reads back in it.
+    #[test]
+    fn a_regulations_fixture_reads_back_in_that_regulation() {
+        let format = Format::champions_vgc_reg(pikapro::Regulation::MC);
+        let s = crate::random_scenario(&format, 1);
+        let expected = crate::run_ours(&s);
+        let text = write(&s, &expected);
+        assert!(text.contains("\nformat gen9championsvgc2026regmc\n"), "{text}");
+        let (back, lines) = parse(&text).expect("parses");
+        assert!(back.format.same_rules(&format));
+        assert_eq!(lines, expected);
+        assert_eq!(write(&back, &lines), text);
+    }
 
     /// `record` writes a new fixture and lists it, refuses to overwrite
     /// one, and leaves no temporary file; `check_manifest` agrees.

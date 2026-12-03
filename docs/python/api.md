@@ -304,7 +304,10 @@ A copy. Without `seed` it continues with the same random stream
 
 *attribute*
 
-The format id.
+The format id, which `pikapro.Battle` reads back as the same format
+and Champions regulation: `championsvgc` and `championsbss` in the
+current regulation, a regulation's Showdown id in another
+(`gen9championsvgc2026regmc`), a preset's id elsewhere.
 
 #### `Battle.header()`
 
@@ -354,6 +357,13 @@ The players' names, as the log shows them (`|player|`, `|win|`):
 
 Showdown's raw stream from event `start`: every line once, with
 `|split|pN` blocks (the secret line, then the public one).
+
+#### `Battle.regulation`
+
+*attribute*
+
+The Champions regulation whose teams the battle's format allows
+(`"M-D"`), or `None` outside Champions.
 
 #### `Battle.request(side)`
 
@@ -504,7 +514,8 @@ submitted in them).
 
 *attribute*
 
-The format id.
+The format id, which `BattlePool` reads back as the same format and
+Champions regulation (`Battle.format`).
 
 #### `BattlePool.masks(kind='choice')`
 
@@ -731,7 +742,8 @@ Pass it as a `BattlePool`'s `teams` for fresh teams every episode.
 
 *attribute*
 
-The format id.
+The format id, which `RandomTeams` reads back as the same format and
+Champions regulation (`Battle.format`).
 
 #### `RandomTeams.mode`
 
@@ -743,6 +755,13 @@ The format id.
 
 Both teams a `BattlePool` with these teams plays in the episode
 whose battle seed is `seed` (see `BattlePool.seeds()`).
+
+#### `RandomTeams.regulation`
+
+*attribute*
+
+The Champions regulation whose teams it draws (`"M-D"`), or `None`
+outside Champions.
 
 #### `RandomTeams.team(seed, packed=False)`
 
@@ -785,6 +804,17 @@ The Rust type or variant name.
 #### `Record.__contains__(key)`
 
 #### `Record.__getitem__(key)`
+
+### `pikapro.regulations()`
+
+Pokémon Champions' regulations, oldest first: each a dict with its
+`name` (`"M-D"`), whether it is `current` (the one `championsvgc` and
+`championsbss` follow), its Showdown format ids (`vgc`, `vgc_bo3`,
+`bss`) and its `banned` items, moves, abilities and Pokémon by name.
+`vgc` and `bss` are also format ids every function taking a `format`
+accepts: that regulation's Champions doubles and singles. `vgc_bo3`
+names a series: `validate` checks a team as its VGC format, and the
+sessions read it; a `Battle` is one game, in `vgc`.
 
 ### `pikapro.sample_slots(pool, rng)`
 
@@ -858,11 +888,12 @@ Showdown's `toID`: the text lowercased, with everything but `a-z` and
 ### `pikapro.validate(team, format)`
 
 A team's problems in `format`, in Showdown's words: Showdown's team
-validator (for gen9vgc and championsvgc their Regulations, for
-championsbss Champions BSS Reg M-C, for gen9ou [Gen 9] OU, for the
-custom games and the random battles Anything Goes with Species Clause), then the engine's own
-rules. Empty if the team is
-valid. Raises `ValueError` if the text doesn't parse.
+validator (gen9vgc as VGC 2025 Reg I; championsvgc and championsbss as
+the current Champions regulation (`current` in `regulations()`), a
+regulation's Showdown id as that regulation, a best-of-3 id as its VGC
+format; gen9ou as [Gen 9] OU; the custom games and random battles as
+Anything Goes with Species Clause), then the engine's own rules. Empty
+if the team is valid. Raises `ValueError` if the text doesn't parse.
 
 ### `pikapro.volatiles(bits)`
 
@@ -1204,7 +1235,7 @@ game, as `pikapro.rl.VecEnv`'s `series` mode plays it: the
 same two teams on the same sides every game, with open sheets.
 
 `format_id` is the series' Showdown format
-(`"gen9championsvgc2026regmcbo3"`) or its preset; `best_of` the
+(`"gen9championsvgc2026regmdbo3"`) or its preset; `best_of` the
 games (default: the format's, else 3). Each game's session is made with
 `series=` this object, which gives it the score, the game number and
 the earlier games' public records (what the environment's
@@ -1214,9 +1245,9 @@ the game ends, `record` its session: the series moves on to the
 next game, or is settled.
 
 ```python
-series = ChannelSeries("gen9championsvgc2026regmcbo3")
+series = ChannelSeries("gen9championsvgc2026regmdbo3")
 while not series.over:
-    session = ChannelSession("gen9championsvgc2026regmcbo3", username=me, series=series)
+    session = ChannelSession("gen9championsvgc2026regmdbo3", username=me, series=series)
     ...  # feed the game's battle room, choose
     series.record(session)
 series.result  # "p1", "p2" or "tie"
@@ -1260,6 +1291,13 @@ over.
 
 Games recorded so far.
 
+#### `ChannelSeries.regulation`
+
+*property*
+
+The Champions regulation of the series' format (`"M-D"`),
+`None` outside Champions.
+
 #### `ChannelSeries.result`
 
 *property*
@@ -1297,7 +1335,7 @@ class ChannelSession(format_id, *, observation='basic', masks='factored', switch
 
 One battle, as one player sees it, read from Showdown's text.
 
-`format_id` is the Showdown format (`"gen9championsvgc2026regmc"`,
+`format_id` is the Showdown format (`"gen9championsvgc2026regmd"`,
 `"gen9vgc2025regi"`, `"gen9randombattle"`, ...; a custom game's
 rules after `@@@`) or a pikapro preset id (`"championsvgc"`, ...);
 `ValueError` for one it can't read exactly. `observation`,
@@ -1371,7 +1409,11 @@ Feeds lines in order (each may hold several joined by `\n`).
 
 *property*
 
-The pikapro format the battle is read as (`"championsvgc"`, ...).
+The pikapro format the battle is read as, as a format id
+`pikapro.Battle` reads back as it (`"championsvgc"`,
+...): `"championsvgc"` and `"championsbss"` in the current
+Champions regulation, the regulation's Showdown id in another
+(`"gen9championsvgc2026regmc"`). `regulation` names it.
 
 #### `ChannelSession.mask`
 
@@ -1414,6 +1456,13 @@ The observation, as one player's row of `pikapro.rl.VecEnv`'s
 *property*
 
 What `obs` holds, as `pikapro.rl.VecEnv.observation`.
+
+#### `ChannelSession.regulation`
+
+*property*
+
+The Champions regulation the battle's format is in (`"M-D"`),
+`None` outside Champions (see `pikapro.regulations`).
 
 #### `ChannelSession.request_kind`
 
@@ -1938,13 +1987,24 @@ export texts and directories.
 
 *attribute*
 
-The format id the pool was validated for.
+The format the pool was validated for, as a format id that
+`pikapro.Battle` and `VecEnv` read back as it: `championsvgc` and
+`championsbss` in the current Champions regulation, a regulation's
+Showdown id in another (`gen9championsvgc2026regmc`), a preset's id
+elsewhere.
 
 #### `TeamPool.labels`
 
 *attribute*
 
 The label of each team kept, in order.
+
+#### `TeamPool.regulation`
+
+*attribute*
+
+The Champions regulation the pool was validated for (`"M-D"`), or
+`None` outside Champions.
 
 #### `TeamPool.rejected`
 
@@ -2911,7 +2971,8 @@ Raises `ValueError` if Showdown would reject it.
 
 ### `pikapro.compat.poke_env.pikapro_format(format)`
 
-The pikapro format for a pikapro or Showdown format id.
+The pikapro format for a pikapro or Showdown format id (a Champions
+regulation's Showdown id is its own pikapro format).
 
 ### `pikapro.compat.poke_env.play(p1, p2, format, n_battles=1, *, teams=None, seed=0, team_mode='sets', register=True, max_retries=10, raise_errors=False, python_seed=None, on_battle=None)`
 
@@ -3036,8 +3097,8 @@ Imports poke-env, or raises an ImportError that says how to get it.
 ### `pikapro.compat.poke_env.showdown_format(format)`
 
 The Showdown format id poke-env players use for a pikapro format
-(`"championsvgc"` -> `"gen9championsvgc2026regmc"`). A Showdown id
-is returned unchanged.
+(`"championsvgc"` -> the current regulation's,
+`"gen9championsvgc2026regmd"`). A Showdown id is returned unchanged.
 
 ### `pikapro.compat.poke_env.snapshot(battle)`
 
@@ -3061,7 +3122,7 @@ pikapro-showdown-server), a server you run, and VGC Arena
 `ARENA`). It needs the `websockets` package
 (`pip install 'pikapro[showdown]'`).
 
-Best-of series (`gen9championsvgc2026regmcbo3`) play through Showdown's
+Best-of series (`gen9championsvgc2026regmdbo3`) play through Showdown's
 series room: the client follows each game's battle room, answers the
 "ready for the next game" prompt, and returns one `SeriesResult`
 per series; `SessionHandler` plays each game with the series'
@@ -3076,7 +3137,7 @@ from pikapro.showdown import ShowdownClient, SessionHandler
 async def main():
     handler = SessionHandler("simple_heuristics")
     async with ShowdownClient("my-bot", server="local", handler=handler) as client:
-        results = await client.ladder(5, "gen9championsvgc2026regmc", team=open("team.txt").read())
+        results = await client.ladder(5, "gen9championsvgc2026regmd", team=open("team.txt").read())
     print(sum(r.won is True for r in results), "wins")
 
 asyncio.run(main())
@@ -3390,7 +3451,7 @@ Can act on any request but a `wait`.
 
 The games in a best-of series of `format` (Showdown's `Best of =
 N` rule), `None` for single games: a `…bo3` format
-(`gen9championsvgc2026regmcbo3`: Showdown names them "(Bo3)"), or a
+(`gen9championsvgc2026regmdbo3`: Showdown names them "(Bo3)"), or a
 challenge's `Best of = N` custom rule.
 
 ### class `pikapro.showdown.SeriesResult`
@@ -3633,7 +3694,7 @@ challenges), and plays each battle room with a `BattleHandler`.
 
 ```python
 async with ShowdownClient("my-bot", server="local", handler=SessionHandler("simple_heuristics")) as c:
-    results = await c.ladder(10, "gen9championsvgc2026regmc", team=open("team.txt").read())
+    results = await c.ladder(10, "gen9championsvgc2026regmd", team=open("team.txt").read())
 ```
 
 A local server takes a name and no login. Without a `username` the

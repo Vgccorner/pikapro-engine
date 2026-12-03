@@ -194,8 +194,58 @@ fn names_are_cleaned_as_showdown_cleans_them() {
     }
 }
 
+/// Each of Reg M-C's twelve banned items: a team holding it is rejected in
+/// Reg M-C (`... is banned.`), in VGC and BSS, and accepted in Reg M-D, the
+/// current regulation, which bans none.
+#[test]
+fn each_reg_mc_banned_item_is_rejected_in_mc_and_allowed_in_md() {
+    use pikapro::{Regulation, RegulationFormatKind};
+    let base = pikapro::testing::sample_team(&Format::champions_vgc());
+    let banned: Vec<pikapro_data::ItemId> = Regulation::MC
+        .info()
+        .bans
+        .iter()
+        .map(|b| match b {
+            pikapro_data::Ban::Item(i) => *i,
+            other => panic!("{other:?}"),
+        })
+        .collect();
+    assert_eq!(banned.len(), 12);
+    let dex = &pikapro_data::champions::DEX;
+    for item in banned {
+        // The item on a set it suits: a Mega Stone on its species, anything
+        // else on the sample team's first set.
+        let mut team = base.clone();
+        if let Some(&(species, _)) = dex.item(item).mega.first() {
+            team.sets[0] = PokemonSet::new(species)
+                .with_level(50)
+                .with_ability(dex.species(species).abilities.primary)
+                .with_nature(Nature::Hardy)
+                .with_moves(&[moves::PROTECT]);
+        }
+        // No other set holds it (Item Clause) or another Mega Stone.
+        for s in &mut team.sets[1..] {
+            if s.item.is_some_and(|x| x == item || !dex.item(x).mega.is_empty()) {
+                s.item = None;
+            }
+        }
+        team.sets[0].item = Some(item);
+        let name = dex.item(item).name;
+        for kind in [RegulationFormatKind::Vgc, RegulationFormatKind::Bss] {
+            let mc = Validator::new(ValidationFormat::for_regulation(Regulation::MC, kind));
+            let md = Validator::new(ValidationFormat::for_regulation(Regulation::MD, kind));
+            let messages = mc.messages(&mc.validate(&team).unwrap_err());
+            assert!(
+                messages.iter().any(|m| m.ends_with(&format!("'s item {name} is banned."))),
+                "{name}: {messages:?}"
+            );
+            assert_eq!(md.validate(&team).map(|_| ()), Ok(()), "{name} in Reg M-D");
+        }
+    }
+}
+
 /// `pikapro::testing::sample_team` is legal in its own preset's
-/// validation format (Reg M-C, Reg I, Anything Goes with Species Clause),
+/// validation format (Reg M-D, Reg I, Anything Goes with Species Clause),
 /// so a team pool built from sample teams isn't empty.
 #[test]
 fn sample_teams_are_legal_in_their_presets() {
@@ -277,7 +327,7 @@ fn listed_battle_only_formes_are_played_as_validation_leaves_them() {
     let check = check_preset(&format, &listed, &[]);
     assert!(check.messages.is_empty(), "{:?}", check.messages);
     assert_eq!(check.team, sample);
-    let v = Validator::new(ValidationFormat::champions_vgc_2026_reg_mc());
+    let v = Validator::new(ValidationFormat::for_preset("championsvgc").unwrap());
     assert_eq!(v.played(&listed), sample);
     assert_eq!(v.played(&sample), sample, "validation leaves a validated team alone");
     // The Crowned heroes: Behemoth Blade is Iron Head until the battle

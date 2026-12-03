@@ -113,7 +113,7 @@ fn parse() -> Result<Opts, String> {
 
 fn show(g: &TeamGenerator, out: &TeamOutcome) {
     let dex = g.validation_format().dex;
-    println!("--- {} {} seed {}", g.format().id, g.mode().name(), out.seed);
+    println!("--- {} {} seed {}", g.format().lookup_id(), g.mode().name(), out.seed);
     for s in &out.generated.team.sets {
         println!("    set {}", set_line(dex, s, &SetInfo { gender: s.gender, ..SetInfo::default() }));
     }

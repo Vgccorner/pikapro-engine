@@ -13,9 +13,13 @@ made on one branch, and merged only when every check below passes.
    must stay `git+https://` (npm may write `git+ssh://`). If Showdown
    needs a newer Node, update `engines`.
 2. **Regenerate the data**: `node tools/datagen/datagen.mjs`. The
-   generated headers name the new commit. A new entry inside a table
-   renumbers the later IDs of that table; dex IDs aren't stable across
-   versions.
+   generated headers name the new commit. Dex IDs are append-only
+   across versions: the ID ledgers (`crates/pikapro-data/src/ids/`) fix
+   every ID given out, datagen appends a new species, move, ability or
+   item to its ledger, and an entry that leaves Showdown's data keeps its
+   ID, marked Past. A missing ledger stops datagen. List the appended IDs
+   in the commit message; `tests/id_ledger.rs` fails if an existing ID
+   moves.
 3. **Follow format changes.** If a preset's Showdown format changed (a
    new regulation), update every place that names it: grep for the old
    format id (the validation formats, the format mappings in
@@ -24,13 +28,21 @@ made on one branch, and merged only when every check below passes.
    use too (`data/rulesets.ts` and the mod's `rulesets.ts`, followed
    through their sub-rulesets): a changed clause's bans, messages or rule
    lines are ported like a mechanic.
-4. **Re-bless the goldens keyed on dex IDs**, only for an ID change:
+   Champions regulations are generated from `config/formats.ts`
+   (`crates/pikapro-data/src/regulation/data.rs`): datagen stops when Showdown
+   adds or drops one, or a regulation's ruleset isn't the Flat Rules the
+   validator ports. Add the new one to `REGULATIONS` in
+   `tools/datagen/datagen.mjs` and decide whether it becomes
+   `CURRENT_REGULATION`, which `championsvgc` and `championsbss` follow;
+   the older ones stay reachable through their Showdown ids.
+4. **Re-bless the goldens keyed on dex IDs**, only when IDs were
+   appended (a table grew):
    - pikapro-teams' golden teams:
      `cargo run --release -p pikapro-conformance --bin teams_fuzz -- --teams 3 --record crates/pikapro-teams/tests/golden.txt`;
    - the Python API snapshot: `PIKAPRO_UPDATE_API=1 pytest tests/test_api_snapshot.py`
      in `crates/pikapro-py`.
 
-   Review each diff: only ID values should change. A changed layout
+   Review each diff: only appended IDs and table lengths should change. A changed layout
    fingerprint means a layout changed, and its version must be bumped.
 
    Set data changes too (Showdown's random-battle sets, learnsets,

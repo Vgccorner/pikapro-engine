@@ -1,4 +1,4 @@
-# edge-forcewin-before-start: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master 5b88c47
+# edge-forcewin-before-start: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
 @write
 >forcewin p1
 @error

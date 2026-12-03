@@ -5,6 +5,81 @@ break the API, and breaking changes are listed under "Changed (breaking)",
 with what to do. The Rust
 crates have their own [changelog](../../CHANGELOG.md).
 
+## 0.3.0 (2026-12-02)
+
+### Changed (breaking)
+
+- `championsvgc` and `championsbss` are the current Champions
+  regulation, Reg M-D, up from Reg M-C: `validate` checks teams as Reg
+  M-D, and the battle header names it.
+- Reg M-B (`gen9championsvgc2026regmb`, its best-of-3, and VGC Arena's
+  suffixed ladders such as `…regmbots`) is refused: `ChannelSession`,
+  `ChannelSeries`, `Battle`, `validate`, `TeamPool`, `RandomTeams` and
+  `VecEnv` raise `ValueError` saying it runs on Showdown's frozen
+  `championsregmb` mod, which pikapro doesn't model (0.2.0 read it as
+  championsvgc, Reg M-C). BSS Reg M-B, gone from Showdown, isn't read
+  either.
+- A Champions format's `format` (`Battle`, `BattlePool`, `RandomTeams`,
+  `TeamPool`, `VecEnv` and its `config`, `ChannelSession`,
+  `ChannelSeries`, a view's `format`, `BattleView.format`) is an id that
+  reads back as the same regulation: `championsvgc` and `championsbss`
+  in the current regulation, the regulation's Showdown id in another
+  (`gen9championsvgc2026regmc`). So `VecEnv(**env.config)` and
+  `pikapro.rl.replay(env.format, record)` keep a Reg M-C environment's
+  regulation. `VecEnv.format` is this id, not the string given. To tell
+  regulations apart, read `regulation` (on `Battle`, `TeamPool`,
+  `RandomTeams` and the sessions) rather than comparing `format` with
+  `"championsvgc"`.
+- A `TeamPool` or `RandomTeams` of one Champions regulation is refused
+  in an environment or `BattlePool` of another (a pool validated for
+  Reg M-D may hold what Reg M-C bans); the message names both
+  regulations.
+- `pikapro.compat.poke_env`'s Showdown id for `championsvgc` and
+  `championsbss` is `gen9championsvgc2026regmd` / `gen9championsbssregmd`
+  (was `…regmc`). To play Reg M-C through poke-env, pass its Showdown id.
+- `validate` checks `gen9ou` teams with Roaring Moon in the Uber tier
+  again, as Showdown does: a `gen9ou` team with Roaring Moon fails.
+
+### Added
+
+- `pikapro.regulations()`: Pokémon Champions' regulations (M-C and M-D),
+  each with its Showdown format ids, its bans and whether it is the
+  current one. A regulation's VGC and BSS ids are format ids everywhere
+  (`pikapro.validate(team, "gen9championsvgc2026regmc")` checks Reg
+  M-C's banlist); `validate` checks a best-of-3 id's team as its VGC
+  format.
+- `regulation` on `Battle`, `TeamPool`, `RandomTeams`, `ChannelSession`
+  and `ChannelSeries`: the format's Champions regulation (`"M-D"`),
+  `None` outside Champions. A series' sessions must be in its
+  regulation.
+
+### Changed
+
+- Dex IDs are append-only across Showdown versions: an existing ID never
+  changes meaning, and new entries get the next ID of their table
+  (Special Order is ability 318). `names()` tables only grow.
+- Checked against Pokémon Showdown's master at commit `fa76963`
+  (2026-12-02), up from `5b88c47`. Battles follow Showdown's changes:
+  - Ghost types' immunity to trapping is checked by the trapping moves:
+    Block and Mean Look say `-immune`, Jaw Lock traps neither Pokémon if
+    either is a Ghost type or already trapped, and No Retreat gives a
+    Ghost type the `trapped` volatile without keeping it in.
+  - Champions' December 2026 balance changes: Flash Fire also boosts a
+    Mega and survives Mega Evolution, silently; Stalwart goes through a
+    substitute; Toxic Boost doubles physical moves; five moves' accuracy
+    and Rock Slide's flinch chance change.
+  - Champions: moves aimed at a commanding Tatsugiri are redirected;
+    Greninja-Bond Mega Evolves; Tatsugiri's Megas have Special Order.
+- Champions data follows v1.3.0: 32 more legal species (among them
+  Heatran, Latias, Latios and Tatsugiri with their Megas), ten moves and
+  twelve items; the generated teams follow.
+
+### Fixed
+
+- A view's item no longer shows as an eaten Leppa Berry after Cud Chew
+  ate one again that a Fling had fed it: the held item stays what it
+  was.
+
 ## 0.2.0 (2026-11-19)
 
 ### Changed

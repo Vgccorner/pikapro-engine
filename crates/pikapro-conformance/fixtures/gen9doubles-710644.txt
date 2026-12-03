@@ -659,7 +659,6 @@ expect |-resisted|p1a: Chesnaught
 expect |split|p1
 expect |-damage|p1a: Chesnaught|117/184
 expect |-damage|p1a: Chesnaught|117/184
-expect |-activate|p1a: Chesnaught|trapped
 expect |move|p1a: Chesnaught|Shadow Claw|p2a: Impidimp
 expect |rng|100|88
 expect |rng|8|5

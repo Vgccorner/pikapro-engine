@@ -169,7 +169,7 @@ expect |rng|2|0
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -351,8 +351,8 @@ expect |rng|100|60
 expect |-status|p1b: Golurk|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
 expect |-enditem|p1b: Golurk|Rawst Berry|[eat]
 expect |-curestatus|p1b: Golurk|brn|[msg]
-expect |move|p1a: Perrserker|Block||[still]
-expect |-fail|p1a: Perrserker
+expect |move|p1a: Perrserker|Block|p1b: Golurk
+expect |-immune|p1b: Golurk
 expect |move|p2b: Scovillain|Gigaton Hammer|p2a: Beedrill
 expect |rng|100|42
 expect |rng|24|7
@@ -786,8 +786,8 @@ expect |t:|
 expect |cant|p2a: Chandelure|slp
 expect |move|p2b: Gourgeist|Spit Up||[still]
 expect |-fail|p2b: Gourgeist
-expect |move|p1a: Perrserker|Block||[still]
-expect |-fail|p1a: Perrserker
+expect |move|p1a: Perrserker|Block|p2b: Gourgeist
+expect |-immune|p2b: Gourgeist
 expect |
 expect |-weather|Sandstorm|[upkeep]
 expect |split|p2

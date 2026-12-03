@@ -1,0 +1,482 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 785b 8e61 75e7 eaee
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+X (Espeon) (M) @ Life Orb
+Ability: Magic Bounce
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Calm Mind
+- Psyshock
+- Shadow Ball
+- Alluring Voice
+
+Aromatisse (M) @ Leftovers
+Ability: Aroma Veil
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Wish
+- Moonblast
+- Protect
+- Calm Mind
+
+Corviknight (M) @ Rocky Helmet
+Ability: Pressure
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Brave Bird
+- Body Press
+- Roost
+- Defog
+
+Camerupt (F) @ Cameruptite
+Ability: Solid Rock
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Earth Power
+- Stealth Rock
+- Fire Blast
+- Ancient Power
+
+Abomasnow (F) @ Light Clay
+Ability: Snow Warning
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Aurora Veil
+- Wood Hammer
+- Blizzard
+- Earthquake
+
+Orthworm (M) @ Chesto Berry
+Ability: Earth Eater
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Coil
+- Body Press
+- Iron Tail
+- Rest
+end
+team p2
+X (Noivern) (M) @ Leftovers
+Ability: Infiltrator
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Defog
+- Draco Meteor
+- Hurricane
+- Roost
+
+Zoë (Victreebel-Mega) (F) @ Victreebelite
+Ability: Innards Out
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Giga Drain
+- Toxic
+- Strength Sap
+- Sludge Bomb
+
+Kangaskhan (F) @ Silk Scarf
+Ability: Scrappy
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Drain Punch
+- Fake Out
+- Double-Edge
+- Earthquake
+
+Meganium-Mega (M) @ Meganiumite
+Ability: Leaf Guard
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Dazzling Gleam
+- Synthesis
+- Solar Beam
+- Weather Ball
+
+Staraptor-Mega (M) @ Staraptite
+Ability: Contrary
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- U-turn
+- Roost
+- Brave Bird
+- Close Combat
+
+Toxicroak (M) @ Life Orb
+Ability: Dry Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Close Combat
+- Gunk Shot
+- Knock Off
+end
+choice p1 team 2, 3, 4, 6
+choice p2 team 6, 2, 4, 3
+choice p1 move 3, move 1 1
+choice p2 move 3 1, move 4 mega +2
+choice p2 switch 3, pass
+choice p1 move 2 1, move 1 -1
+choice p2 move 3 -2, move 2 1
+choice p1 switch 3, move 2 -1
+choice p2 move 1 ,  move Toxic +2
+choice p1 move 3 1 ,  switch Orthworm
+choice p2 move 1,move sludgebomb +2
+choice p2 switch 4 ,  skip
+choice p1 move 4 -2 mega, switch 3
+choice p2 move Fake Out -2, move sludgebomb 2
+choice p1 move 3 2, switch 4
+choice p2 move 4, move 1 2
+choice p1 switch 4, pass
+choice p2 move Double-Edge +1, skip
+choice p1 move protect, move bodypress +1
+choice p2 move 3 2, pass
+choice p1 move 2 -2, move 1 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Espeon, L50, M|
+expect |poke|p1|Aromatisse, L50, M|
+expect |poke|p1|Corviknight, L50, M, shiny|
+expect |poke|p1|Camerupt, L50, F, shiny|
+expect |poke|p1|Abomasnow, L50, F|
+expect |poke|p1|Orthworm, L50, M|
+expect |poke|p2|Noivern, L50, M|
+expect |poke|p2|Victreebel, L50, F|
+expect |poke|p2|Kangaskhan, L50, F, shiny|
+expect |poke|p2|Meganium, L50, M, shiny|
+expect |poke|p2|Staraptor, L50, M|
+expect |poke|p2|Toxicroak, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Aromatisse|Aromatisse, L50, M|208/208
+expect |switch|p1a: Aromatisse|Aromatisse, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Corviknight|Corviknight, L50, M, shiny|205/205
+expect |switch|p1b: Corviknight|Corviknight, L50, M, shiny|100/100
+expect |split|p2
+expect |switch|p2a: Toxicroak|Toxicroak, L50, M|160/160
+expect |switch|p2a: Toxicroak|Toxicroak, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Zoë|Victreebel, L50, F|187/187
+expect |switch|p2b: Zoë|Victreebel, L50, F|100/100
+expect |-ability|p1b: Corviknight|Pressure
+expect |turn|1
+expect |
+expect |t:|
+expect |detailschange|p2b: Zoë|Victreebel-Mega, L50, F
+expect |-mega|p2b: Zoë|Victreebel|Victreebelite
+expect |move|p1a: Aromatisse|Protect|p1a: Aromatisse
+expect |-singleturn|p1a: Aromatisse|Protect
+expect |move|p2a: Toxicroak|Gunk Shot|p1a: Aromatisse
+expect |-activate|p1a: Aromatisse|move: Protect
+expect |move|p2b: Zoë|Sludge Bomb|p1b: Corviknight
+expect |-immune|p1b: Corviknight
+expect |move|p1b: Corviknight|Brave Bird|p2a: Toxicroak
+expect |rng|100|15
+expect |rng|24|21
+expect |rng|16|12
+expect |-supereffective|p2a: Toxicroak|1
+expect |split|p2
+expect |-damage|p2a: Toxicroak|0 fnt
+expect |-damage|p2a: Toxicroak|0 fnt
+expect |faint|p2a: Toxicroak
+expect |split|p1
+expect |-damage|p1b: Corviknight|152/205|[from] Recoil
+expect |-damage|p1b: Corviknight|74/100|[from] Recoil
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Meganium|Meganium, L50, M, shiny|187/187
+expect |switch|p2a: Meganium|Meganium, L50, M, shiny|100/100
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p2a: Meganium|Solar Beam||[still]
+expect |-prepare|p2a: Meganium|Solar Beam
+expect |move|p2b: Zoë|Toxic|p1a: Aromatisse
+expect |-status|p1a: Aromatisse|tox
+expect |move|p1b: Corviknight|Brave Bird|p1a: Aromatisse
+expect |rng|100|35
+expect |rng|24|22
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1a: Aromatisse|120/208 tox
+expect |-damage|p1a: Aromatisse|57/100 tox
+expect |split|p1
+expect |-damage|p1b: Corviknight|123/205|[from] Recoil
+expect |-damage|p1b: Corviknight|60/100|[from] Recoil
+expect |move|p1a: Aromatisse|Moonblast|p2a: Meganium
+expect |rng|100|46
+expect |rng|24|9
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2a: Meganium|103/187
+expect |-damage|p2a: Meganium|55/100
+expect |rng|100|5
+expect |-unboost|p2a: Meganium|spa|1
+expect |
+expect |split|p1
+expect |-heal|p1a: Aromatisse|133/208 tox|[from] item: Leftovers
+expect |-heal|p1a: Aromatisse|63/100 tox|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1a: Aromatisse|120/208 tox|[from] psn
+expect |-damage|p1a: Aromatisse|57/100 tox|[from] psn
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Camerupt|Camerupt, L50, F, shiny|177/177
+expect |switch|p1a: Camerupt|Camerupt, L50, F, shiny|100/100
+expect |move|p2a: Meganium|Solar Beam|p2b: Zoë|[from] lockedmove
+expect |rng|100|76
+expect |rng|24|23
+expect |rng|16|7
+expect |-resisted|p2b: Zoë|2
+expect |split|p2
+expect |-damage|p2b: Zoë|172/187
+expect |-damage|p2b: Zoë|91/100
+expect |move|p2b: Zoë|Toxic|p1b: Corviknight
+expect |-immune|p1b: Corviknight
+expect |move|p1b: Corviknight|Body Press|p1a: Camerupt
+expect |rng|100|79
+expect |rng|24|2
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: Camerupt|118/177
+expect |-damage|p1a: Camerupt|66/100
+expect |
+expect |upkeep
+expect |turn|4
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Orthworm|Orthworm, L50, M|177/177
+expect |switch|p1b: Orthworm|Orthworm, L50, M|100/100
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Meganium|Dazzling Gleam|p1a: Camerupt|[spread] p1a,p1b
+expect |rng|100|87
+expect |rng|100|62
+expect |rng|24|17
+expect |rng|16|7
+expect |-resisted|p1a: Camerupt|1
+expect |rng|24|15
+expect |rng|16|1
+expect |-resisted|p1b: Orthworm|1
+expect |split|p1
+expect |-damage|p1a: Camerupt|105/177
+expect |-damage|p1a: Camerupt|59/100
+expect |split|p1
+expect |-damage|p1b: Orthworm|160/177
+expect |-damage|p1b: Orthworm|90/100
+expect |move|p2b: Zoë|Sludge Bomb|p1b: Orthworm
+expect |-immune|p1b: Orthworm
+expect |move|p1a: Camerupt|Fire Blast|p2a: Meganium
+expect |rng|100|9
+expect |rng|24|15
+expect |rng|16|13
+expect |-supereffective|p2a: Meganium|1
+expect |split|p2
+expect |-damage|p2a: Meganium|0 fnt
+expect |-damage|p2a: Meganium|0 fnt
+expect |rng|100|95
+expect |faint|p2a: Meganium
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Kangaskhan|Kangaskhan, L50, F, shiny|212/212
+expect |switch|p2a: Kangaskhan|Kangaskhan, L50, F, shiny|100/100
+expect |turn|5
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Aromatisse|Aromatisse, L50, M|120/208 tox
+expect |switch|p1b: Aromatisse|Aromatisse, L50, M|57/100 tox
+expect |detailschange|p1a: Camerupt|Camerupt-Mega, L50, F, shiny
+expect |-mega|p1a: Camerupt|Camerupt|Cameruptite
+expect |move|p2a: Kangaskhan|Fake Out|p2b: Zoë
+expect |rng|100|36
+expect |rng|24|5
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Zoë|126/187
+expect |-damage|p2b: Zoë|67/100
+expect |rng|100|15
+expect |cant|p2b: Zoë|flinch
+expect |move|p1a: Camerupt|Ancient Power|p1b: Aromatisse
+expect |rng|100|77
+expect |rng|24|15
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Aromatisse|53/208 tox
+expect |-damage|p1b: Aromatisse|25/100 tox
+expect |
+expect |split|p1
+expect |-heal|p1b: Aromatisse|66/208 tox|[from] item: Leftovers
+expect |-heal|p1b: Aromatisse|31/100 tox|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Aromatisse|53/208 tox|[from] psn
+expect |-damage|p1b: Aromatisse|25/100 tox|[from] psn
+expect |upkeep
+expect |turn|6
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Corviknight|Corviknight, L50, M, shiny|123/205
+expect |switch|p1b: Corviknight|Corviknight, L50, M, shiny|60/100
+expect |-ability|p1b: Corviknight|Pressure
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Kangaskhan|Earthquake|p1a: Camerupt|[spread] p2b,p1a
+expect |-immune|p1b: Corviknight
+expect |rng|100|43
+expect |rng|100|25
+expect |rng|24|20
+expect |rng|16|11
+expect |rng|24|4
+expect |rng|16|3
+expect |-supereffective|p1a: Camerupt|1
+expect |split|p2
+expect |-damage|p2b: Zoë|81/187
+expect |-damage|p2b: Zoë|43/100
+expect |split|p1
+expect |-damage|p1a: Camerupt|19/177
+expect |-damage|p1a: Camerupt|10/100
+expect |move|p2b: Zoë|Giga Drain|p1b: Corviknight
+expect |rng|100|29
+expect |rng|24|10
+expect |rng|16|0
+expect |-resisted|p1b: Corviknight|2
+expect |split|p1
+expect |-damage|p1b: Corviknight|102/205
+expect |-damage|p1b: Corviknight|49/100
+expect |split|p2
+expect |-heal|p2b: Zoë|92/187|[from] drain|[of] p1b: Corviknight
+expect |-heal|p2b: Zoë|49/100|[from] drain|[of] p1b: Corviknight
+expect |move|p1a: Camerupt|Fire Blast|p2b: Zoë
+expect |rng|100|46
+expect |rng|24|0
+expect |rng|16|11
+expect |-supereffective|p2b: Zoë|1
+expect |-crit|p2b: Zoë
+expect |split|p2
+expect |-damage|p2b: Zoë|0 fnt
+expect |-damage|p2b: Zoë|0 fnt
+expect |split|p1
+expect |-damage|p1a: Camerupt|0 fnt|[from] ability: Innards Out|[of] p2b: Zoë
+expect |-damage|p1a: Camerupt|0 fnt|[from] ability: Innards Out|[of] p2b: Zoë
+expect |faint|p2b: Zoë
+expect |faint|p1a: Camerupt
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Aromatisse|Aromatisse, L50, M|53/208 tox
+expect |switch|p1a: Aromatisse|Aromatisse, L50, M|25/100 tox
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p1a: Aromatisse|Protect|p1a: Aromatisse
+expect |-singleturn|p1a: Aromatisse|Protect
+expect |move|p2a: Kangaskhan|Double-Edge|p1a: Aromatisse
+expect |-activate|p1a: Aromatisse|move: Protect
+expect |move|p1b: Corviknight|Body Press|p2a: Kangaskhan
+expect |rng|100|23
+expect |rng|24|15
+expect |rng|16|4
+expect |-supereffective|p2a: Kangaskhan|1
+expect |split|p2
+expect |-damage|p2a: Kangaskhan|108/212
+expect |-damage|p2a: Kangaskhan|50/100g
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-heal|p1a: Aromatisse|66/208 tox|[from] item: Leftovers
+expect |-heal|p1a: Aromatisse|31/100 tox|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1a: Aromatisse|53/208 tox|[from] psn
+expect |-damage|p1a: Aromatisse|25/100 tox|[from] psn
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2a: Kangaskhan|Double-Edge|p1b: Corviknight
+expect |rng|100|8
+expect |rng|24|16
+expect |rng|16|8
+expect |-resisted|p1b: Corviknight|1
+expect |split|p1
+expect |-damage|p1b: Corviknight|57/205
+expect |-damage|p1b: Corviknight|27/100
+expect |split|p2
+expect |-damage|p2a: Kangaskhan|73/212|[from] item: Rocky Helmet|[of] p1b: Corviknight
+expect |-damage|p2a: Kangaskhan|34/100|[from] item: Rocky Helmet|[of] p1b: Corviknight
+expect |split|p2
+expect |-damage|p2a: Kangaskhan|58/212|[from] Recoil
+expect |-damage|p2a: Kangaskhan|27/100|[from] Recoil
+expect |move|p1b: Corviknight|Brave Bird|p2a: Kangaskhan
+expect |rng|100|32
+expect |rng|24|21
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Kangaskhan|0 fnt
+expect |-damage|p2a: Kangaskhan|0 fnt
+expect |faint|p2a: Kangaskhan
+expect |split|p1
+expect |-damage|p1b: Corviknight|38/205|[from] Recoil
+expect |-damage|p1b: Corviknight|18/100|[from] Recoil
+expect |
+expect |win|p1

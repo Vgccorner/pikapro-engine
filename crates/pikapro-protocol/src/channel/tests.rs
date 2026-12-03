@@ -338,9 +338,38 @@ fn custom_games_need_no_team_preview() {
 #[test]
 fn series_formats_say_their_length_and_sheets() {
     let info = |s: &str| showdown_format(s).map(|f| (f.format.id, f.best_of, f.open_sheets));
+    assert_eq!(info("gen9championsvgc2026regmdbo3"), Some(("championsvgc", Some(3), OpenSheets::Forced)));
+    assert_eq!(info("gen9championsvgc2026regmd"), Some(("championsvgc", None, OpenSheets::Offered)));
+    assert_eq!(info("gen9championsbssregmd").map(|i| i.0), Some("championsbss"));
     assert_eq!(info("gen9championsvgc2026regmcbo3"), Some(("championsvgc", Some(3), OpenSheets::Forced)));
-    assert_eq!(info("gen9championsvgc2026regmbbo3"), Some(("championsvgc", Some(3), OpenSheets::Forced)));
     assert_eq!(info("gen9championsvgc2026regmc"), Some(("championsvgc", None, OpenSheets::Offered)));
+    // Each regulation's ids read as the family's format in that regulation.
+    for &r in pikapro::Regulation::ALL {
+        for kind in pikapro::RegulationFormatKind::ALL {
+            let f = showdown_format(r.showdown_id(kind)).unwrap().format;
+            // A best-of-3's games are its VGC format's.
+            let game = pikapro::Format::for_regulation(r, kind).unwrap_or(pikapro::Format::champions_vgc_reg(r));
+            assert!(f.same_rules(&game), "{}", r.showdown_id(kind));
+        }
+    }
+    // Reg M-B, on Showdown's frozen `championsregmb` mod, is refused, with
+    // the reason, under a server's suffixed ids and custom rules too; BSS
+    // Reg M-B no longer exists.
+    for id in [
+        "gen9championsvgc2026regmb",
+        "gen9championsvgc2026regmbbo3",
+        "gen9championsvgc2026regmbots",
+        "gen9championsvgc2026regmbotsrandom",
+        "[Gen 9 Champions] VGC 2026 Reg M-B",
+        "gen9championsvgc2026regmb@@@Best of = 3",
+    ] {
+        assert!(showdown_format(id).is_none());
+        assert!(unsupported_reason(id).is_some_and(|why| why.contains("championsregmb")), "{id}");
+    }
+    assert!(
+        showdown_format("gen9championsbssregmb").is_none() && unsupported_reason("gen9championsbssregmb").is_none()
+    );
+    assert!(unsupported_reason("gen9championsvgc2026regmd").is_none());
     assert_eq!(info("gen9vgc2025regi"), Some(("gen9vgc", None, OpenSheets::Offered)));
     assert_eq!(info("gen9vgc2025regibo3"), Some(("gen9vgc", Some(3), OpenSheets::Offered)));
     assert_eq!(info("gen9vgc2025regi@@@Best of = 5"), Some(("gen9vgc", Some(5), OpenSheets::Offered)));
@@ -354,7 +383,14 @@ fn series_formats_say_their_length_and_sheets() {
 #[test]
 fn ladder_formats_validate_teams() {
     let validated = |s: &str| showdown_format(s).map(|f| f.validated);
-    for id in ["gen9championsvgc2026regmc", "gen9championsvgc2026regmbbo3", "gen9vgc2025regi", "gen9vgc2026regfbo3"] {
+    for id in [
+        "gen9championsvgc2026regmd",
+        "gen9championsvgc2026regmdbo3",
+        "gen9championsbssregmd",
+        "gen9championsvgc2026regmc",
+        "gen9vgc2025regi",
+        "gen9vgc2026regfbo3",
+    ] {
         assert_eq!(validated(id), Some(true), "{id}");
     }
     assert_eq!(validated("championsvgc"), Some(true));

@@ -12,7 +12,9 @@
 //! The tables are generated from Pokémon Showdown's data by
 //! `tools/datagen` in the repository, at the Showdown commit the engine is
 //! checked against: [`gen9`] (Scarlet/Violet) and [`champions`] (Showdown's
-//! Pokémon Champions mod), which share one ID space. The `legality`
+//! Pokémon Champions mod), which share one ID space. IDs are append-only
+//! across Showdown versions: new entries go at the end of a table, and an
+//! existing ID never changes meaning. The `legality`
 //! feature adds what team validation needs (learnsets, events, ...).
 
 #![cfg_attr(not(test), no_std)]
@@ -37,6 +39,8 @@ pub mod champions;
 pub mod gen9;
 #[cfg(feature = "legality")]
 pub mod legality;
+/// Pokémon Champions' regulations (generated).
+pub mod regulation;
 
 pub use dex::{
     AbilityData, AbilityFlags, AbilitySlots, Dex, Event, EventHandler, EventPrefix, EventSet, Fraction, GenderRule,
@@ -45,6 +49,7 @@ pub use dex::{
 };
 pub use ids::{AbilityId, ItemId, MoveId, SpeciesId};
 pub use natures::Nature;
+pub use regulation::{Ban, Regulation, RegulationFormatKind, RegulationInfo, RegulationShowdownFormat};
 pub use stats::{BoostId, Stat, Stats};
 pub use types::{Effectiveness, TeraType, Type, TypeSet};
 

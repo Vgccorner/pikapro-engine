@@ -1,0 +1,459 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsbss
+seed a7dd e995 6e1c 412a
+genders drawn
+validate gen9championsbssregmd
+team p1
+Gyarados-Mega (F) @ Gyaradosite
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Waterfall
+- Crunch
+- Power Whip
+- Dragon Dance
+
+X (Golisopod-Mega) (M) @ Golisopite
+Ability: Emergency Exit
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Sucker Punch
+- Iron Head
+- Swords Dance
+- Leech Life
+
+Sharpedo-Mega (F) @ Sharpedonite
+Ability: Speed Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Waterfall
+- Protect
+- Close Combat
+- Crunch
+
+Swampert (M) @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Knock Off
+- Wave Crash
+- Stealth Rock
+- Earthquake
+
+Torterra (M) @ White Herb
+Ability: Overgrow
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Wood Hammer
+- Stone Edge
+- Headlong Rush
+- Shell Smash
+
+Mr. Bubbles (Mawile) (M) @ Life Orb
+Ability: Sheer Force
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Knock Off
+- Stealth Rock
+- Iron Head
+- Play Rough
+end
+team p2
+Mr. Bubbles (Beedrill-Mega) (M) @ Beedrillite
+Ability: Swarm
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Lunge
+- Poison Jab
+- Knock Off
+- Fell Stinger
+
+Scrafty (M) @ Scraftinite
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Knock Off
+- Iron Head
+- Drain Punch
+- Dragon Dance
+
+Garchomp-Mega (F) @ Garchompite
+Ability: Rough Skin
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Stealth Rock
+- Earthquake
+- Draco Meteor
+- Dragon Tail
+
+Slurpuff (F) @ Sitrus Berry
+Ability: Unburden
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Psychic
+- Sticky Web
+- Dazzling Gleam
+- Flamethrower
+
+Banette-Mega (F) @ Banettite
+Ability: Frisk
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Poltergeist
+- Shadow Sneak
+- Gunk Shot
+
+Quaquaval (M) @ Life Orb
+Ability: Moxie
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Aqua Step
+- Knock Off
+- Swords Dance
+- Close Combat
+end
+choice p1 team 245
+choice p2 team 3,5,1
+choice p1 switch 2
+choice p2 move 3
+choice p1 move 3
+choice p2 switch 3
+choice p1 move 3
+choice p2 move 2 mega
+choice p1 move 1
+choice p2 switch banette
+choice p2 default
+choice p1 move 3
+choice p2 move poisonjab
+choice p1 move 4
+choice p2 move 2
+choice p1 switch 2
+choice p2 move 2
+choice p1 move 2
+choice p1 switch Torterra
+choice p2 move 3
+choice p1 switch 3
+choice p2 move 4
+choice p1 move Leech Life
+choice p1 switch torterra
+choice p2 switch 3
+choice p1 move Wood Hammer
+choice p2 move 3
+choice p1 move 2
+choice p2 move 4
+choice p1 default
+choice p2 switch 3
+choice p1 move 4
+choice p2 move 3
+expect |t:|
+expect |gametype|singles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Gyarados, L50, F|
+expect |poke|p1|Golisopod, L50, M|
+expect |poke|p1|Sharpedo, L50, F|
+expect |poke|p1|Swampert, L50, M|
+expect |poke|p1|Torterra, L50, M|
+expect |poke|p1|Mawile, L50, M|
+expect |poke|p2|Beedrill, L50, M|
+expect |poke|p2|Scrafty, L50, M|
+expect |poke|p2|Garchomp, L50, F|
+expect |poke|p2|Slurpuff, L50, F|
+expect |poke|p2|Banette, L50, F|
+expect |poke|p2|Quaquaval, L50, M|
+expect |teampreview|3
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: X|Golisopod, L50, M|182/182
+expect |switch|p1a: X|Golisopod, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Garchomp|Garchomp, L50, F|215/215
+expect |switch|p2a: Garchomp|Garchomp, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Swampert|Swampert, L50, M|207/207
+expect |switch|p1a: Swampert|Swampert, L50, M|100/100
+expect |move|p2a: Garchomp|Draco Meteor|p1a: Swampert
+expect |rng|100|85
+expect |rng|24|15
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1a: Swampert|135/207
+expect |-damage|p1a: Swampert|65/100
+expect |rng|100|59
+expect |-unboost|p2a: Garchomp|spa|2
+expect |
+expect |split|p1
+expect |-heal|p1a: Swampert|147/207|[from] item: Leftovers
+expect |-heal|p1a: Swampert|71/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Beedrill, L50, M|142/142
+expect |switch|p2a: Mr. Bubbles|Beedrill, L50, M|100/100
+expect |move|p1a: Swampert|Stealth Rock|p2a: Mr. Bubbles
+expect |-sidestart|p2: p2|move: Stealth Rock
+expect |
+expect |split|p1
+expect |-heal|p1a: Swampert|159/207|[from] item: Leftovers
+expect |-heal|p1a: Swampert|76/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |detailschange|p2a: Mr. Bubbles|Beedrill-Mega, L50, M
+expect |-mega|p2a: Mr. Bubbles|Beedrill|Beedrillite
+expect |move|p2a: Mr. Bubbles|Poison Jab|p1a: Swampert
+expect |rng|100|79
+expect |rng|24|15
+expect |rng|16|3
+expect |-resisted|p1a: Swampert|1
+expect |split|p1
+expect |-damage|p1a: Swampert|91/207
+expect |-damage|p1a: Swampert|43/100
+expect |rng|100|95
+expect |move|p1a: Swampert|Stealth Rock||[still]
+expect |-fail|p1a: Swampert
+expect |
+expect |split|p1
+expect |-heal|p1a: Swampert|103/207|[from] item: Leftovers
+expect |-heal|p1a: Swampert|49/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Banette|Banette, L50, F|141/141
+expect |switch|p2a: Banette|Banette, L50, F|100/100
+expect |split|p2
+expect |-damage|p2a: Banette|124/141|[from] Stealth Rock
+expect |-damage|p2a: Banette|87/100|[from] Stealth Rock
+expect |-item|p1a: Swampert|Leftovers|[from] ability: Frisk|[of] p2a: Banette
+expect |move|p1a: Swampert|Knock Off|p2a: Banette
+expect |rng|100|38
+expect |rng|24|0
+expect |rng|16|1
+expect |-supereffective|p2a: Banette|1
+expect |-crit|p2a: Banette
+expect |split|p2
+expect |-damage|p2a: Banette|0 fnt
+expect |-damage|p2a: Banette|0 fnt
+expect |faint|p2a: Banette
+expect |
+expect |split|p1
+expect |-heal|p1a: Swampert|115/207|[from] item: Leftovers
+expect |-heal|p1a: Swampert|55/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Beedrill-Mega, L50, M|142/142
+expect |switch|p2a: Mr. Bubbles|Beedrill-Mega, L50, M|100/100
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|107/142|[from] Stealth Rock
+expect |-damage|p2a: Mr. Bubbles|75/100|[from] Stealth Rock
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2a: Mr. Bubbles|Poison Jab|p1a: Swampert
+expect |rng|100|1
+expect |rng|24|22
+expect |rng|16|15
+expect |-resisted|p1a: Swampert|1
+expect |split|p1
+expect |-damage|p1a: Swampert|55/207
+expect |-damage|p1a: Swampert|26/100
+expect |rng|100|54
+expect |move|p1a: Swampert|Stealth Rock||[still]
+expect |-fail|p1a: Swampert
+expect |
+expect |split|p1
+expect |-heal|p1a: Swampert|67/207|[from] item: Leftovers
+expect |-heal|p1a: Swampert|32/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: Mr. Bubbles|Poison Jab|p1a: Swampert
+expect |rng|100|93
+expect |rng|24|19
+expect |rng|16|2
+expect |-resisted|p1a: Swampert|1
+expect |split|p1
+expect |-damage|p1a: Swampert|0 fnt
+expect |-damage|p1a: Swampert|0 fnt
+expect |rng|100|1
+expect |faint|p1a: Swampert
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: X|Golisopod, L50, M|182/182
+expect |switch|p1a: X|Golisopod, L50, M|100/100
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p2a: Mr. Bubbles|Poison Jab|p1a: X
+expect |rng|100|59
+expect |rng|24|7
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: X|86/182
+expect |-damage|p1a: X|47/100
+expect |rng|100|87
+expect |-activate|p1a: X|ability: Emergency Exit
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Torterra|Torterra, L50, M|172/172
+expect |switch|p1a: Torterra|Torterra, L50, M|100/100
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: X|Golisopod, L50, M|86/182
+expect |switch|p1a: X|Golisopod, L50, M|47/100
+expect |move|p2a: Mr. Bubbles|Knock Off|p1a: X
+expect |rng|100|10
+expect |rng|24|4
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1a: X|47/182
+expect |-damage|p1a: X|25/100
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p2a: Mr. Bubbles|Fell Stinger|p1a: X
+expect |rng|100|68
+expect |rng|24|17
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: X|0 fnt
+expect |-damage|p1a: X|0 fnt
+expect |faint|p1a: X
+expect |-boost|p2a: Mr. Bubbles|atk|3
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Torterra|Torterra, L50, M|172/172
+expect |switch|p1a: Torterra|Torterra, L50, M|100/100
+expect |turn|10
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Garchomp|Garchomp, L50, F|215/215
+expect |switch|p2a: Garchomp|Garchomp, L50, F|100/100
+expect |split|p2
+expect |-damage|p2a: Garchomp|202/215|[from] Stealth Rock
+expect |-damage|p2a: Garchomp|93/100|[from] Stealth Rock
+expect |move|p1a: Torterra|Wood Hammer|p2a: Garchomp
+expect |rng|100|40
+expect |rng|24|2
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Garchomp|90/215
+expect |-damage|p2a: Garchomp|41/100
+expect |split|p1
+expect |-damage|p1a: Torterra|151/172|[from] ability: Rough Skin|[of] p2a: Garchomp
+expect |-damage|p1a: Torterra|87/100|[from] ability: Rough Skin|[of] p2a: Garchomp
+expect |split|p1
+expect |-damage|p1a: Torterra|114/172|[from] Recoil
+expect |-damage|p1a: Torterra|66/100|[from] Recoil
+expect |
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Garchomp|Draco Meteor|p1a: Torterra
+expect |rng|100|20
+expect |rng|24|9
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Torterra|41/172
+expect |-damage|p1a: Torterra|23/100
+expect |rng|100|8
+expect |-unboost|p2a: Garchomp|spa|2
+expect |move|p1a: Torterra|Stone Edge|p2a: Garchomp
+expect |rng|100|61
+expect |rng|8|2
+expect |rng|16|2
+expect |-resisted|p2a: Garchomp|1
+expect |split|p2
+expect |-damage|p2a: Garchomp|57/215
+expect |-damage|p2a: Garchomp|26/100
+expect |
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p1a: Torterra|Wood Hammer|p2a: Garchomp
+expect |rng|100|59
+expect |rng|24|16
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Garchomp|0 fnt
+expect |-damage|p2a: Garchomp|0 fnt
+expect |split|p1
+expect |-damage|p1a: Torterra|20/172|[from] ability: Rough Skin|[of] p2a: Garchomp
+expect |-damage|p1a: Torterra|11/100|[from] ability: Rough Skin|[of] p2a: Garchomp
+expect |faint|p2a: Garchomp
+expect |split|p1
+expect |-damage|p1a: Torterra|1/172|[from] Recoil
+expect |-damage|p1a: Torterra|1/100|[from] Recoil
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Beedrill-Mega, L50, M|107/142
+expect |switch|p2a: Mr. Bubbles|Beedrill-Mega, L50, M|75/100
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|72/142|[from] Stealth Rock
+expect |-damage|p2a: Mr. Bubbles|50/100g|[from] Stealth Rock
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p2a: Mr. Bubbles|Knock Off|p1a: Torterra
+expect |rng|100|41
+expect |rng|24|23
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Torterra|0 fnt
+expect |-damage|p1a: Torterra|0 fnt
+expect |-enditem|p1a: Torterra|White Herb|[from] move: Knock Off|[of] p2a: Mr. Bubbles
+expect |faint|p1a: Torterra
+expect |
+expect |win|p2

@@ -101,8 +101,19 @@ fn parse() -> Result<Opts, String> {
                     "championsbss" => vec!["championsbss"],
                     "gen9singles" => vec!["gen9singles"],
                     "gen9ou" => vec!["gen9ou"],
-                    "all" => vec!["gen9vgc", "championsvgc", "championsbss", "gen9singles", "gen9ou"],
-                    f => return Err(format!("no validation format for {f}")),
+                    "all" => {
+                        let mut all = vec!["gen9vgc", "championsvgc", "championsbss", "gen9singles", "gen9ou"];
+                        // Every Champions regulation's VGC format.
+                        all.extend(
+                            pikapro::Regulation::ALL.iter().map(|r| r.showdown_id(pikapro::RegulationFormatKind::Vgc)),
+                        );
+                        all
+                    }
+                    // A regulation's format by its Showdown id.
+                    f => match pikapro::Format::by_id(f).and_then(|g| g.regulation_format()) {
+                        Some((r, kind)) => vec![r.showdown_id(kind)],
+                        None => return Err(format!("no validation format for {f}")),
+                    },
                 }
             }
             "--teams" => o.teams = args.num(flag),

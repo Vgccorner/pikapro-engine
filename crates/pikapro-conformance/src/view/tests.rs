@@ -86,25 +86,34 @@ fn soundness_catches_wrong_claims() {
     assert_eq!(facts, ["item", "hp", "boosts"]);
 }
 
+/// A regulation other than the current one is written by its Showdown id
+/// (`championsvgc` is the current one's), so its fixture reads back in it.
 #[test]
 fn golden_fixtures_round_trip() {
-    let s = setup(Format::champions_vgc(), Source::Sets, 4_500_000);
-    let (facts, played) = golden::facts(&s, Driver::random(s.seed), Checks::ALL).expect("passes");
-    let f = golden::Fixture {
-        setup: s,
-        source: "sets".into(),
-        checks: Checks::ALL,
-        meta: 1,
-        choices: played.choices,
-        records: facts[0].len(),
-        facts,
-    };
-    let text = golden::write(&f);
-    let back = golden::parse(&text).expect("parses");
-    assert_eq!(back.facts, f.facts);
-    assert_eq!(back.choices, f.choices);
-    golden::replay(&back).expect("replays");
-    assert_eq!(golden::write(&back), text);
+    for (format, id) in [
+        (Format::champions_vgc(), "championsvgc"),
+        (Format::champions_vgc_reg(pikapro::Regulation::MC), "gen9championsvgc2026regmc"),
+    ] {
+        let s = setup(format.clone(), Source::Sets, 4_500_000);
+        let (facts, played) = golden::facts(&s, Driver::random(s.seed), Checks::ALL).expect("passes");
+        let f = golden::Fixture {
+            setup: s,
+            source: "sets".into(),
+            checks: Checks::ALL,
+            meta: 1,
+            choices: played.choices,
+            records: facts[0].len(),
+            facts,
+        };
+        let text = golden::write(&f);
+        assert!(text.contains(&format!("\nformat {id}\n")), "{text}");
+        let back = golden::parse(&text).expect("parses");
+        assert!(back.setup.format.same_rules(&format), "{id}");
+        assert_eq!(back.facts, f.facts);
+        assert_eq!(back.choices, f.choices);
+        golden::replay(&back).expect("replays");
+        assert_eq!(golden::write(&back), text);
+    }
 }
 
 #[test]

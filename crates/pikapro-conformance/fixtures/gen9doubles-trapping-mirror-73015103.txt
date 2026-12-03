@@ -439,7 +439,6 @@ expect |-resisted|p1a: Primarina
 expect |split|p1
 expect |-damage|p1a: Primarina|67/173
 expect |-damage|p1a: Primarina|67/173
-expect |-activate|p1a: Primarina|trapped
 expect |rng|2|0
 expect |rng|2|1
 expect |rng|2|1

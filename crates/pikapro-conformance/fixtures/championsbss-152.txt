@@ -192,7 +192,7 @@ expect |rng|2|1
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -327,7 +327,6 @@ expect |rng|16|10
 expect |split|p2
 expect |-damage|p2a: Mr. Bubbles|110/184
 expect |-damage|p2a: Mr. Bubbles|59/100
-expect |-activate|p2a: Mr. Bubbles|trapped
 expect |split|p1
 expect |-damage|p1a: Nibbles|97/127 tox|[from] ability: Rough Skin|[of] p2a: Mr. Bubbles
 expect |-damage|p1a: Nibbles|76/100 tox|[from] ability: Rough Skin|[of] p2a: Mr. Bubbles

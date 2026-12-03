@@ -187,7 +187,7 @@ expect |player|p1|p1||
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -420,9 +420,9 @@ expect |upkeep
 expect |turn|16
 expect |
 expect |t:|
-expect |move|p2a: Sparky|Screech|p1a: Ampharos|[miss]
+expect |move|p2a: Sparky|Screech|p1a: Ampharos
 expect |rng|100|86
-expect |-miss|p2a: Sparky|p1a: Ampharos
+expect |-unboost|p1a: Ampharos|def|2
 expect |move|p1a: Ampharos|Close Combat|p2a: Sparky
 expect |rng|100|8
 expect |rng|24|13

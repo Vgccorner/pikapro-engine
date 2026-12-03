@@ -92,7 +92,7 @@ def format_key(text: str) -> str:
 def series_length(format: str) -> Optional[int]:
     """The games in a best-of series of ``format`` (Showdown's ``Best of =
     N`` rule), ``None`` for single games: a ``…bo3`` format
-    (``gen9championsvgc2026regmcbo3``: Showdown names them "(Bo3)"), or a
+    (``gen9championsvgc2026regmdbo3``: Showdown names them "(Bo3)"), or a
     challenge's ``Best of = N`` custom rule."""
     base, _, rules = format.partition("@@@")
     for rule in rules.split(","):
@@ -105,8 +105,8 @@ def series_length(format: str) -> Optional[int]:
 
 def series_room_format(room: str) -> Tuple[str, Optional[int]]:
     """The format id and the length of a series room id
-    (``game-bestof3-gen9championsvgc2026regmcbo3-12`` ->
-    ``("gen9championsvgc2026regmcbo3", 3)``; Showdown's
+    (``game-bestof3-gen9championsvgc2026regmdbo3-12`` ->
+    ``("gen9championsvgc2026regmdbo3", 3)``; Showdown's
     ``createBattle``); ``("", None)`` for another id."""
     parts = room.split("-")
     if len(parts) < 4 or parts[0] != "game" or not parts[1].startswith("bestof"):
@@ -145,7 +145,7 @@ class Format:
     #: The format id (``toID`` of the name), what ``/search`` and
     #: ``/challenge`` take.
     id: str
-    #: The display name (``"[Gen 9 Champions] VGC 2026 Reg M-C"``).
+    #: The display name (``"[Gen 9 Champions] VGC 2026 Reg M-D"``).
     name: str
     #: The section the client lists it under.
     section: str

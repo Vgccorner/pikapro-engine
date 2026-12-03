@@ -1,0 +1,198 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+team-size 1 6
+seed 7500 0000 7500 0004
+genders drawn
+team p1
+Dragapult
+Ability: Clear Body
+Level: 50
+Hardy Nature
+- Dragon Darts
+- Splash
+
+Duraludon
+Ability: Stalwart
+Level: 50
+Hardy Nature
+- Tackle
+- Splash
+
+Pikachu
+Ability: Static
+Level: 50
+Hardy Nature
+- Thunderbolt
+- Splash
+
+Eevee
+Ability: Run Away
+Level: 50
+Hardy Nature
+- Tackle
+- Splash
+end
+team p2
+Tatsugiri
+Ability: Commander
+Level: 50
+Hardy Nature
+- Sleep Talk
+- Splash
+
+Dondozo
+Ability: Unaware
+Level: 50
+Hardy Nature
+- Sleep Talk
+- Splash
+
+Snorlax
+Ability: Immunity
+Level: 50
+Hardy Nature
+- Splash
+
+Chansey
+Ability: Natural Cure
+Level: 50
+Hardy Nature
+- Splash
+end
+choice p1 team 1234
+choice p2 team 1234
+choice p1 move 1 1, move 1 1
+choice p2 pass, move 1
+choice p1 move 1 1, move 1 1
+choice p2 pass, move 2
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |player|p1|p1||
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Dragapult, L50, F|
+expect |poke|p1|Duraludon, L50, M|
+expect |poke|p1|Pikachu, L50, F|
+expect |poke|p1|Eevee, L50, M|
+expect |poke|p2|Tatsugiri, L50, M|
+expect |poke|p2|Dondozo, L50, F|
+expect |poke|p2|Snorlax, L50, F|
+expect |poke|p2|Chansey, L50, F|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Dragapult|Dragapult, L50, F|163/163
+expect |switch|p1a: Dragapult|Dragapult, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Duraludon|Duraludon, L50, M|145/145
+expect |switch|p1b: Duraludon|Duraludon, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Tatsugiri|Tatsugiri, L50, M|143/143
+expect |switch|p2a: Tatsugiri|Tatsugiri, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Dondozo|Dondozo, L50, F|225/225
+expect |switch|p2b: Dondozo|Dondozo, L50, F|100/100
+expect |-activate|p2a: Tatsugiri|ability: Commander|[of] p2b: Dondozo
+expect |-boost|p2b: Dondozo|atk|2
+expect |-boost|p2b: Dondozo|spa|2
+expect |-boost|p2b: Dondozo|spe|2
+expect |-boost|p2b: Dondozo|def|2
+expect |-boost|p2b: Dondozo|spd|2
+expect |turn|1
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Dragapult|Dragon Darts|p2b: Dondozo
+expect |rng|100|75
+expect |rng|24|3
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2b: Dondozo|209/225
+expect |-damage|p2b: Dondozo|92/100
+expect |-anim|p1a: Dragapult|Dragon Darts|p2b: Dondozo
+expect |rng|24|4
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2b: Dondozo|191/225
+expect |-damage|p2b: Dondozo|84/100
+expect |rng|1|0
+expect |move|p2b: Dondozo|Sleep Talk||[still]
+expect |-fail|p2b: Dondozo
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Duraludon|Tackle|p2b: Dondozo
+expect |rng|100|92
+expect |rng|24|23
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Dondozo|183/225
+expect |-damage|p2b: Dondozo|81/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Dragapult|Dragon Darts|p2b: Dondozo
+expect |rng|100|75
+expect |rng|24|14
+expect |rng|16|8
+expect |split|p2
+expect |-damage|p2b: Dondozo|167/225
+expect |-damage|p2b: Dondozo|74/100
+expect |-anim|p1a: Dragapult|Dragon Darts|p2b: Dondozo
+expect |rng|24|13
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Dondozo|149/225
+expect |-damage|p2b: Dondozo|66/100
+expect |rng|1|0
+expect |move|p2b: Dondozo|Splash|p2b: Dondozo
+expect |-nothing
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Duraludon|Tackle|p2b: Dondozo
+expect |rng|100|53
+expect |rng|24|8
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Dondozo|141/225
+expect |-damage|p2b: Dondozo|62/100
+expect |
+expect |upkeep
+expect |turn|3

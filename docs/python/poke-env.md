@@ -13,7 +13,7 @@ uv pip install 'poke-env>=0.16,<0.17'    # or: pip install 'pikapro[poke-env]'
 from poke_env.player import RandomPlayer, SimpleHeuristicsPlayer
 from pikapro.compat.poke_env import make_player, play, cross_evaluate
 
-a = make_player(SimpleHeuristicsPlayer, "championsvgc")   # battle_format="gen9championsvgc2026regmc", no server
+a = make_player(SimpleHeuristicsPlayer, "championsvgc")   # battle_format="gen9championsvgc2026regmd", no server
 b = make_player(RandomPlayer, "championsvgc")
 result = play(a, b, "championsvgc", 100, seed=0)          # a on side 1
 print(result.summary())      # wins, ties, turns, invalid, unavailable, quirks, errors, battles/s

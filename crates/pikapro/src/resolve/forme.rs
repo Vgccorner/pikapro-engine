@@ -13,6 +13,7 @@ use super::events::{self, Effect};
 use super::{actor, manipulation};
 use crate::battle::Battle;
 use crate::event::{BattleEvent, Cause};
+use crate::format::Mechanics;
 use crate::state::{PokemonState, Position, Volatiles};
 use crate::stats::calc_stat;
 
@@ -118,7 +119,7 @@ pub(crate) fn forme_change(
                 let required = data.required_items.first().copied();
                 battle.emit(BattleEvent::MegaEvolve { actor: target, species: apparent_species, item: required });
                 super::power::set_move_result(battle, pos, crate::state::MoveResult::Succeeded);
-                if battle.format.mechanics != crate::format::Mechanics::Champions {
+                if battle.format.mechanics != Mechanics::Champions {
                     let mon = &mut battle.state.side_mut(pos.side).team[pos.slot as usize];
                     mon.forme_regression = Some(mon.set_species);
                 }

@@ -1,7 +1,7 @@
 //! The Showdown formats this server plays.
 //!
-//! A client names a format by its Showdown id (`/search gen9championsvgc2026regmc`),
-//! and that id is what the room id carries (`battle-gen9championsvgc2026regmc-1`):
+//! A client names a format by its Showdown id (`/search gen9championsvgc2026regmd`),
+//! and that id is what the room id carries (`battle-gen9championsvgc2026regmd-1`):
 //! poke-env matches rooms to players by it. Each id maps to the `formatid`
 //! the room's battle stream (`pikapro-server`) is started with, which sets the
 //! battle, its header, its name and whether it has Open Team Sheets
@@ -12,8 +12,10 @@
 //!
 //! | Showdown id | stream `formatid` (preset) | validation | levels |
 //! |---|---|---|---|
-//! | `gen9championsvgc2026regmc` | the same (`championsvgc`) | `gen9championsvgc2026regmc` | Adjust Level = 50 |
-//! | `gen9championsbssregmc` | the same (`championsbss`) | `gen9championsbssregmc` | Adjust Level = 50 |
+//! | `gen9championsvgc2026regmd` | the same (`championsvgc`) | `gen9championsvgc2026regmd` | Adjust Level = 50 |
+//! | `gen9championsbssregmd` | the same (`championsbss`) | `gen9championsbssregmd` | Adjust Level = 50 |
+//! | `gen9championsvgc2026regmc` | the same (`championsvgc`) | `gen9championsvgc2026regmc` (twelve items banned) | Adjust Level = 50 |
+//! | `gen9championsbssregmc` | the same (`championsbss`) | `gen9championsbssregmc` (twelve items banned) | Adjust Level = 50 |
 //! | `gen9vgc2025regi` | the same (`gen9vgc`) | `gen9vgc2025regi` | Adjust Level = 50 |
 //! | `gen9ou` | the same (`gen9ou`, whose id is Showdown's) | `gen9ou` | as set |
 //! | `gen9randombattle` | the same | none (teams generated) | as set |
@@ -21,8 +23,13 @@
 //! | `gen9customgame` | `gen9customgame@@@!Team Preview` (`gen9singles`) | none (structural) | as set |
 //! | `gen9doublescustomgame` | `gen9doublescustomgame@@@!Team Preview` (`gen9doubles`) | none (structural) | as set |
 //!
-//! Reg M-B (VGC or BSS) isn't offered: on Showdown master it is a legality overlay
-//! (`championsregmb`) on Reg M-C's mechanics that pikapro-validate can't check.
+//! `championsvgc` and `championsbss` are the current Champions regulation
+//! (`pikapro::Regulation::CURRENT`). Each regulation is offered under its
+//! Showdown ids, played as its preset (`Format::for_regulation`) and
+//! validated as itself (Reg M-C bans twelve items). Reg M-B (VGC or BSS)
+//! isn't offered: on Showdown master it runs on a frozen mod of its own
+//! (`championsregmb`), whose move and ability data pikapro doesn't model.
+//! Nor are the best-of-3 formats (`…bo3`): this server runs no series.
 //!
 //! The custom games are played as the presets, without team preview. The
 //! other preset ids (`championsvgc`, `championsbss`, `gen9vgc`, `gen9singles`, `gen9doubles`)
@@ -60,6 +67,23 @@ pub struct ShowdownFormat {
 
 /// Every format, the Showdown ids first.
 pub const FORMATS: &[ShowdownFormat] = &[
+    ShowdownFormat {
+        id: "gen9championsvgc2026regmd",
+        stream_id: "gen9championsvgc2026regmd",
+        validation: Some("gen9championsvgc2026regmd"),
+        level: LevelRule::Adjust(50),
+        vgc_timer: true,
+        listed: true,
+    },
+    ShowdownFormat {
+        id: "gen9championsbssregmd",
+        stream_id: "gen9championsbssregmd",
+        validation: Some("gen9championsbssregmd"),
+        level: LevelRule::Adjust(50),
+        vgc_timer: true,
+        listed: true,
+    },
+    // The older regulations (`pikapro::Regulation`), validated as theirs.
     ShowdownFormat {
         id: "gen9championsvgc2026regmc",
         stream_id: "gen9championsvgc2026regmc",
@@ -133,7 +157,7 @@ pub const FORMATS: &[ShowdownFormat] = &[
     ShowdownFormat {
         id: "championsvgc",
         stream_id: "championsvgc",
-        validation: Some("gen9championsvgc2026regmc"),
+        validation: Some("gen9championsvgc2026regmd"),
         level: LevelRule::Adjust(50),
         vgc_timer: true,
         listed: false,
@@ -141,7 +165,7 @@ pub const FORMATS: &[ShowdownFormat] = &[
     ShowdownFormat {
         id: "championsbss",
         stream_id: "championsbss",
-        validation: Some("gen9championsbssregmc"),
+        validation: Some("gen9championsbssregmd"),
         level: LevelRule::Adjust(50),
         vgc_timer: true,
         listed: false,
@@ -268,7 +292,12 @@ mod tests {
 
     #[test]
     fn formats_resolve() {
-        assert_eq!(find("gen9championsvgc2026regmc").unwrap().format().id, "championsvgc");
+        assert_eq!(find("gen9championsvgc2026regmd").unwrap().format().id, "championsvgc");
+        assert_eq!(find("[Gen 9 Champions] BSS Reg M-D").unwrap().validation, Some("gen9championsbssregmd"));
+        assert!(find("gen9championsvgc2026regmdbo3").is_none());
+        assert_eq!(find("gen9championsvgc2026regmc").unwrap().format().regulation, Some(pikapro::Regulation::MC));
+        assert_eq!(find("gen9championsvgc2026regmc").unwrap().validation, Some("gen9championsvgc2026regmc"));
+        assert_eq!(find("championsvgc").unwrap().validation, Some("gen9championsvgc2026regmd"));
         assert!(find("gen9championsvgc2026regmb").is_none());
         assert_eq!(find("[Gen 9 Champions] BSS Reg M-C").unwrap().format().id, "championsbss");
         assert!(!find("gen9championsbssregmc").unwrap().is_doubles());
@@ -290,6 +319,8 @@ mod tests {
         assert_eq!(
             names,
             [
+                "[Gen 9 Champions] VGC 2026 Reg M-D",
+                "[Gen 9 Champions] BSS Reg M-D",
                 "[Gen 9 Champions] VGC 2026 Reg M-C",
                 "[Gen 9 Champions] BSS Reg M-C",
                 "[Gen 9] VGC 2025 Reg I",
@@ -298,15 +329,18 @@ mod tests {
                 "[Gen 9] Random Doubles Battle",
                 "[Gen 9] Custom Game",
                 "[Gen 9] Doubles Custom Game",
-                "[Gen 9 Champions] VGC 2026 Reg M-C",
-                "[Gen 9 Champions] BSS Reg M-C",
+                "[Gen 9 Champions] VGC 2026 Reg M-D",
+                "[Gen 9 Champions] BSS Reg M-D",
                 "[Gen 9] Doubles Custom Game",
                 "[Gen 9] Custom Game",
                 "[Gen 9] Doubles Custom Game",
             ]
         );
         let ots: Vec<bool> = FORMATS.iter().map(|f| f.open_team_sheets()).collect();
-        assert_eq!(ots, [true, false, true, false, false, false, false, false, true, false, false, false, false]);
+        assert_eq!(
+            ots,
+            [true, false, true, false, true, false, false, false, false, false, true, false, false, false, false]
+        );
         for f in FORMATS {
             if let Some(v) = f.validation {
                 assert!(pikapro_validate::ValidationFormat::by_id(v).is_some(), "{v}");

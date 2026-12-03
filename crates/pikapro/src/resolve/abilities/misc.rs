@@ -136,8 +136,13 @@ pub(super) fn run(battle: &mut Battle, ev: &mut EventCtx<'_>, holder: Position, 
         }
         // `onModifyMove` (priority 1): `move.tracksTarget` (no redirection;
         // `getTarget` is [`tracks_target`]).
+        // The Champions mod's Stalwart also gives the move `bypasssub`
+        // (`data/mods/champions/abilities.ts` `stalwart.onModifyMove`).
         (a::STALWART | a::PROPELLER_TAIL, Event::ModifyMove, On) => {
             battle.move_state.tracks_target = ev.move_data().is_some_and(|d| d.target != MoveTarget::Scripted);
+            if ability == a::STALWART && battle.format.mechanics == Mechanics::Champions {
+                battle.move_state.bypass_sub = true;
+            }
             None
         }
 

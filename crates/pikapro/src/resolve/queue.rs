@@ -15,7 +15,7 @@ use pikapro_data::{MoveId, MoveTarget};
 use super::targeting::{self, Loc};
 use super::{mon_action_speed, multiturn, order, position_of_mon, switching, update_speed_of, volatiles};
 use crate::battle::Battle;
-use crate::format::Gimmick;
+use crate::format::{Gimmick, Mechanics};
 use crate::rng::BattleRng;
 use crate::state::{Position, SideId};
 use crate::util::StackVec;
@@ -607,7 +607,7 @@ fn resolve_action_parts(
     // target it is given is the user (no draw), which becomes its
     // `originalTarget` ([`targets_self`]).
     let mut target_type = None;
-    if battle.format.mechanics == crate::format::Mechanics::Champions
+    if battle.format.mechanics == Mechanics::Champions
         && let (ActionKind::Move { move_id: pikapro_data::gen9::moves::CURSE, .. }, Some(mon)) =
             (action.kind, action.mon)
         && let Some(user) = position_of_mon(battle, mon)
@@ -649,7 +649,7 @@ pub(crate) fn action_move(battle: &Battle, action: &Action) -> (i8, MoveTarget) 
 /// `originalTarget` (a Ghost's can't aim at itself).
 pub(crate) fn targets_self(battle: &Battle, move_id: MoveId, mon: Option<MonRef>, original: Option<MonRef>) -> bool {
     move_id == pikapro_data::gen9::moves::CURSE
-        && battle.format.mechanics == crate::format::Mechanics::Champions
+        && battle.format.mechanics == Mechanics::Champions
         && mon.is_some()
         && original == mon
 }

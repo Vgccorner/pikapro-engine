@@ -1,0 +1,1202 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format gen9randomdoublesbattle
+seed b01a 5878 a484 221d
+genders drawn
+team-seed p1 gen5,ee902e3a1b7783b7
+team-seed p2 sodium,865b34a1f93320d021c14531f090e528
+team p1
+Conkeldurr (M) @ Assault Vest
+Ability: Iron Fist
+Level: 81
+Tera Type: Fighting
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Ice Punch
+- Knock Off
+- Mach Punch
+- Drain Punch
+
+Whimsicott (F) @ Sitrus Berry
+Ability: Prankster
+Level: 81
+Tera Type: Ghost
+EVs: 85 HP / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+IVs: 0 Atk
+- Encore
+- Taunt
+- Tailwind
+- Moonblast
+
+Jirachi @ Choice Scarf
+Ability: Serene Grace
+Level: 80
+Tera Type: Steel
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Iron Head
+- Psychic
+- Thunderbolt
+- Trick
+
+Talonflame (M) @ Sitrus Berry
+Ability: Gale Wings
+Level: 82
+Tera Type: Ground
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Overheat
+- Brave Bird
+- Tailwind
+- U-turn
+
+Krookodile (M) @ Choice Band
+Ability: Intimidate
+Level: 80
+Tera Type: Ground
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Knock Off
+- Rock Slide
+- High Horsepower
+- Gunk Shot
+
+Regirock @ Leftovers
+Ability: Clear Body
+Level: 82
+Tera Type: Fighting
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Body Press
+- Thunder Wave
+- Iron Defense
+- Rock Slide
+end
+team p2
+Mienshao (F) @ Assault Vest
+Ability: Regenerator
+Level: 84
+Tera Type: Dark
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- U-turn
+- Knock Off
+- Fake Out
+- Close Combat
+
+Hydrapple (F) @ Assault Vest
+Ability: Regenerator
+Level: 85
+Tera Type: Steel
+EVs: 85 HP / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+IVs: 0 Atk
+- Fickle Beam
+- Earth Power
+- Pollen Puff
+- Leaf Storm
+
+Gothitelle (F) @ Sitrus Berry
+Ability: Shadow Tag
+Level: 90
+Tera Type: Steel
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD
+Hardy Nature
+IVs: 0 Spe
+- Helping Hand
+- Trick Room
+- Psychic
+- Fake Out
+
+Meowscarada (F) @ Choice Band
+Ability: Protean
+Level: 79
+Tera Type: Grass
+EVs: 85 HP / 85 Atk / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+- Flower Trick
+- U-turn
+- Triple Axel
+- Knock Off
+
+Vaporeon (M) @ Sitrus Berry
+Ability: Water Absorb
+Level: 84
+Tera Type: Dragon
+EVs: 85 HP / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+IVs: 0 Atk
+- Muddy Water
+- Yawn
+- Icy Wind
+- Protect
+
+Klefki (M) @ Light Clay
+Ability: Prankster
+Level: 77
+Tera Type: Flying
+EVs: 85 HP / 85 Def / 85 SpA / 85 SpD / 85 Spe
+Hardy Nature
+IVs: 0 Atk
+- Reflect
+- Light Screen
+- Dazzling Gleam
+- Thunder Wave
+end
+choice p1 switch 4, move 3 terastallize
+choice p2 move 4 2, move 1 1
+choice p1 move U-turn -2 ,  move 2 -1
+choice p2 move 1 1, move 4 2 terastallize
+choice p1 default
+choice p2 switch vaporeon
+choice p1 default
+choice p2 switch 6, move Fickle Beam -1
+choice p1 move 1 -2, move 1 -1
+choice p2 switch 3, move 4 2
+choice p1 pass,switch Krookodile
+choice p2 move 4 2, move 4 -1
+choice p1 move 1 -2, move 1 -1
+choice p2 move 4 1, move 3 -1
+choice p1 move ironhead -2,move knockoff -1
+choice p2 switch 5, move 3 2
+choice p1 move Iron Head 1 ,  move Gunk Shot -1
+choice p1 pass, switch 4
+choice p2 move 2 -2, move 3 2
+choice p1 switch 6,move icepunch -1
+choice p2 move 1 -2, move 4 2
+choice p1 default
+choice p2 switch 5, pass
+choice p1 move 2 1, move 3 2
+choice p2 move Fake Out 2, switch meowscarada
+choice p1 move 1 1, move 4 -1
+choice p2 switch 6, move 3 -1
+choice p1 switch 3, move 4 1
+choice p2 switch 6, switch 5
+choice p1 move 1 -2, move 1 -1
+choice p2 switch 4, switch 3
+choice p1 move overheat -2,move Drain Punch -1
+choice p2 move 4 1, move 4 2
+choice p1 move 4 2, move 3 2
+choice p2 switch 4, move 2
+choice p1 move 2 -2, move 3 -1
+choice p2 switch 3, switch 6
+choice p1 move 3, move 4 -1
+choice p2 switch 6, move 3
+choice p1 switch 6, pass
+choice p2 switch Mienshao ,  move 2 1
+choice p1 move 2 1, switch 3
+choice p2 move 2 2, switch 5
+choice p1 switch 3 ,  move irondefense
+choice p2 move 2 2, move 1 2
+choice p1 move Drain Punch -2, move Rock Slide
+choice p2 move fakeout 1 ,  move 3 -1
+choice p1 move 3 -2, move 4
+choice p2 switch 3, switch 4
+choice p1 move 3 2, move 2 2
+choice p2 move 4 1, move 1 2
+choice p1 pass, switch 3
+choice p2 default
+choice p1 move 1 1, move 3 2
+choice p2 switch 6, move 1 -1
+choice p1 move 2 1, move 3 -1
+choice p2 move Thunder Wave +2 ,  move 3 1
+choice p1 move 3 +1,move Thunderbolt 1
+choice p2 switch 6, pass
+choice p1 move 3 -2, move 3 -1
+choice p2 switch 5, move 2 1
+choice p1 move 2 -2,move thunderbolt 1
+choice p2 switch 5, move 2 1
+choice p1 move 1 2, move 3 1
+choice p2 move 1 -2, move 1 1
+choice p1 pass,move Thunderbolt 1
+choice p2 move 2, move 1 -1
+choice p2 switch 5, pass
+choice p1 pass ,  move thunderbolt +1
+choice p2 move 3, move 1 -1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9] Random Doubles Battle
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|HP Percentage Mod: HP is shown in percentages
+expect |rule|Illusion Level Mod: Illusion disguises the Pokemon's true level
+expect |rule|Sleep Clause Mod: Limit one foe put to sleep
+expect |
+expect |t:|
+expect |teamsize|p1|6
+expect |teamsize|p2|6
+expect |start
+expect |split|p1
+expect |switch|p1a: Conkeldurr|Conkeldurr, L81, M|303/303
+expect |switch|p1a: Conkeldurr|Conkeldurr, L81, M|100/100
+expect |split|p1
+expect |switch|p1b: Whimsicott|Whimsicott, L81, F|230/230
+expect |switch|p1b: Whimsicott|Whimsicott, L81, F|100/100
+expect |split|p2
+expect |switch|p2a: Mienshao|Mienshao, L84, F|246/246
+expect |switch|p2a: Mienshao|Mienshao, L84, F|100/100
+expect |split|p2
+expect |switch|p2b: Hydrapple|Hydrapple, L85, F|319/319
+expect |switch|p2b: Hydrapple|Hydrapple, L85, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Talonflame|Talonflame, L82, M|262/262
+expect |switch|p1a: Talonflame|Talonflame, L82, M|100/100
+expect |-terastallize|p1b: Whimsicott|Ghost
+expect |move|p1b: Whimsicott|Tailwind|p1b: Whimsicott
+expect |-sidestart|p1: p1|move: Tailwind
+expect |move|p2a: Mienshao|Close Combat|p1b: Whimsicott
+expect |-immune|p1b: Whimsicott
+expect |move|p2b: Hydrapple|Fickle Beam|p1a: Talonflame
+expect |rng|100|80
+expect |rng|24|20
+expect |rng|10|4
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Talonflame|139/262
+expect |-damage|p1a: Talonflame|54/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |-terastallize|p2b: Hydrapple|Steel
+expect |move|p1b: Whimsicott|Taunt|p1a: Talonflame
+expect |rng|100|37
+expect |-start|p1a: Talonflame|move: Taunt
+expect |move|p1a: Talonflame|U-turn|p1b: Whimsicott
+expect |rng|100|19
+expect |rng|24|21
+expect |rng|16|1
+expect |-resisted|p1b: Whimsicott
+expect |split|p1
+expect |-damage|p1b: Whimsicott|207/230
+expect |-damage|p1b: Whimsicott|90/100
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Jirachi|Jirachi, L80|291/291|[from] U-turn
+expect |switch|p1a: Jirachi|Jirachi, L80|100/100|[from] U-turn
+expect |move|p2a: Mienshao|U-turn|p1a: Jirachi
+expect |rng|100|32
+expect |rng|24|20
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Jirachi|232/291
+expect |-damage|p1a: Jirachi|80/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|356/356|[from] U-turn
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|100/100|[from] U-turn
+expect |move|p2b: Hydrapple|Leaf Storm|p1b: Whimsicott
+expect |rng|100|41
+expect |rng|24|16
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1b: Whimsicott|27/230
+expect |-damage|p1b: Whimsicott|12/100
+expect |rng|100|41
+expect |-unboost|p2b: Hydrapple|spa|2
+expect |-enditem|p1b: Whimsicott|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1b: Whimsicott|84/230|[from] item: Sitrus Berry
+expect |-heal|p1b: Whimsicott|37/100|[from] item: Sitrus Berry
+expect |
+expect |upkeep
+expect |turn|3
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Klefki|Klefki, L77, M|214/214
+expect |switch|p2a: Klefki|Klefki, L77, M|100/100
+expect |move|p1b: Whimsicott|Encore|p2b: Hydrapple
+expect |rng|100|48
+expect |-start|p2b: Hydrapple|Encore
+expect |move|p1a: Jirachi|Iron Head|p2b: Hydrapple
+expect |rng|100|16
+expect |rng|24|16
+expect |rng|16|2
+expect |-resisted|p2b: Hydrapple
+expect |split|p2
+expect |-damage|p2b: Hydrapple|283/319
+expect |-damage|p2b: Hydrapple|89/100
+expect |rng|100|77
+expect |rng|2|0
+expect |move|p2b: Hydrapple|Leaf Storm|p1a: Jirachi
+expect |rng|100|36
+expect |rng|24|16
+expect |rng|16|5
+expect |-resisted|p1a: Jirachi
+expect |split|p1
+expect |-damage|p1a: Jirachi|190/291
+expect |-damage|p1a: Jirachi|66/100
+expect |rng|100|67
+expect |-unboost|p2b: Hydrapple|spa|2
+expect |
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|272/272
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|100/100
+expect |move|p1b: Whimsicott|Encore|p1a: Jirachi
+expect |rng|100|14
+expect |-start|p1a: Jirachi|Encore
+expect |move|p1a: Jirachi|Iron Head|p1b: Whimsicott
+expect |rng|100|15
+expect |rng|24|10
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1b: Whimsicott|0 fnt
+expect |-damage|p1b: Whimsicott|0 fnt
+expect |rng|100|31
+expect |faint|p1b: Whimsicott
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2b: Hydrapple|Leaf Storm|p1a: Jirachi
+expect |rng|100|18
+expect |rng|24|0
+expect |rng|16|3
+expect |-resisted|p1a: Jirachi
+expect |-crit|p1a: Jirachi
+expect |split|p1
+expect |-damage|p1a: Jirachi|64/291
+expect |-damage|p1a: Jirachi|22/100
+expect |rng|100|99
+expect |-unboost|p2b: Hydrapple|spa|2
+expect |
+expect |-sideend|p1: p1|move: Tailwind
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Krookodile|Krookodile, L80, M|283/283
+expect |switch|p1b: Krookodile|Krookodile, L80, M|100/100
+expect |-ability|p1b: Krookodile|Intimidate|boost
+expect |-unboost|p2a: Gothitelle|atk|1
+expect |-unboost|p2b: Hydrapple|atk|1
+expect |rng|2|1
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2a: Gothitelle|Fake Out|p1b: Krookodile
+expect |rng|100|52
+expect |rng|24|2
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Krookodile|267/283
+expect |-damage|p1b: Krookodile|95/100
+expect |rng|100|74
+expect |move|p1a: Jirachi|Iron Head|p1b: Krookodile
+expect |rng|100|82
+expect |rng|24|0
+expect |rng|16|12
+expect |-crit|p1b: Krookodile
+expect |split|p1
+expect |-damage|p1b: Krookodile|137/283
+expect |-damage|p1b: Krookodile|49/100
+expect |rng|100|39
+expect |cant|p1b: Krookodile|flinch
+expect |move|p2b: Hydrapple|Leaf Storm|p2a: Gothitelle
+expect |rng|100|7
+expect |rng|24|18
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Gothitelle|236/272
+expect |-damage|p2a: Gothitelle|87/100
+expect |rng|100|42
+expect |
+expect |-end|p2b: Hydrapple|Encore
+expect |upkeep
+expect |rng|2|1
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: Gothitelle|Fake Out||[still]
+expect |-hint|Fake Out only works on your first turn out.
+expect |-fail|p2a: Gothitelle
+expect |move|p1a: Jirachi|Iron Head|p1b: Krookodile
+expect |rng|100|72
+expect |rng|24|23
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Krookodile|41/283
+expect |-damage|p1b: Krookodile|15/100
+expect |rng|100|51
+expect |cant|p1b: Krookodile|flinch
+expect |move|p2b: Hydrapple|Pollen Puff|p2a: Gothitelle
+expect |rng|100|12
+expect |split|p2
+expect |-heal|p2a: Gothitelle|272/272
+expect |-heal|p2a: Gothitelle|100/100
+expect |
+expect |-end|p1a: Jirachi|Encore
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mienshao|Mienshao, L84, F|246/246
+expect |switch|p2a: Mienshao|Mienshao, L84, F|100/100
+expect |move|p1a: Jirachi|Iron Head|p2a: Mienshao
+expect |rng|100|23
+expect |rng|24|7
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Mienshao|141/246
+expect |-damage|p2a: Mienshao|58/100
+expect |rng|100|99
+expect |move|p1b: Krookodile|Gunk Shot|p1a: Jirachi
+expect |-immune|p1a: Jirachi
+expect |move|p2b: Hydrapple|Pollen Puff|p1b: Krookodile
+expect |rng|100|33
+expect |rng|24|8
+expect |rng|16|15
+expect |-supereffective|p1b: Krookodile
+expect |split|p1
+expect |-damage|p1b: Krookodile|0 fnt
+expect |-damage|p1b: Krookodile|0 fnt
+expect |faint|p1b: Krookodile
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Conkeldurr|Conkeldurr, L81, M|303/303
+expect |switch|p1b: Conkeldurr|Conkeldurr, L81, M|100/100
+expect |turn|8
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Regirock|Regirock, L82|265/265
+expect |switch|p1a: Regirock|Regirock, L82|100/100
+expect |move|p2a: Mienshao|Knock Off|p2b: Hydrapple
+expect |rng|100|32
+expect |rng|24|2
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Hydrapple|214/319
+expect |-damage|p2b: Hydrapple|68/100
+expect |-enditem|p2b: Hydrapple|Assault Vest|[from] move: Knock Off|[of] p2a: Mienshao
+expect |move|p2b: Hydrapple|Pollen Puff|p1b: Conkeldurr
+expect |rng|100|15
+expect |rng|24|7
+expect |rng|16|4
+expect |-resisted|p1b: Conkeldurr
+expect |split|p1
+expect |-damage|p1b: Conkeldurr|294/303
+expect |-damage|p1b: Conkeldurr|98/100
+expect |move|p1b: Conkeldurr|Ice Punch|p1a: Regirock
+expect |rng|100|4
+expect |rng|24|12
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1a: Regirock|226/265
+expect |-damage|p1a: Regirock|86/100
+expect |rng|100|92
+expect |
+expect |split|p1
+expect |-heal|p1a: Regirock|242/265|[from] item: Leftovers
+expect |-heal|p1a: Regirock|92/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|9
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |move|p2a: Mienshao|U-turn|p2b: Hydrapple
+expect |rng|100|12
+expect |rng|24|7
+expect |rng|16|10
+expect |-resisted|p2b: Hydrapple
+expect |split|p2
+expect |-damage|p2b: Hydrapple|190/319
+expect |-damage|p2b: Hydrapple|60/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|272/272|[from] U-turn
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|100/100|[from] U-turn
+expect |move|p1a: Regirock|Body Press|p2a: Gothitelle
+expect |rng|100|7
+expect |rng|24|3
+expect |rng|16|4
+expect |-resisted|p2a: Gothitelle
+expect |split|p2
+expect |-damage|p2a: Gothitelle|228/272
+expect |-damage|p2a: Gothitelle|84/100
+expect |move|p2b: Hydrapple|Leaf Storm|p1b: Conkeldurr
+expect |rng|100|49
+expect |rng|24|2
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Conkeldurr|255/303
+expect |-damage|p1b: Conkeldurr|85/100
+expect |rng|100|61
+expect |move|p1b: Conkeldurr|Ice Punch|p2a: Gothitelle
+expect |rng|100|54
+expect |rng|24|21
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2a: Gothitelle|154/272
+expect |-damage|p2a: Gothitelle|57/100
+expect |rng|100|28
+expect |
+expect |split|p1
+expect |-heal|p1a: Regirock|258/265|[from] item: Leftovers
+expect |-heal|p1a: Regirock|98/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Meowscarada|Meowscarada, L79, F|250/250
+expect |switch|p2b: Meowscarada|Meowscarada, L79, F|100/100
+expect |move|p2a: Gothitelle|Fake Out|p1b: Conkeldurr
+expect |rng|100|54
+expect |rng|24|18
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Conkeldurr|232/303
+expect |-damage|p1b: Conkeldurr|77/100
+expect |rng|100|55
+expect |cant|p1b: Conkeldurr|flinch
+expect |move|p1a: Regirock|Thunder Wave|p2a: Gothitelle
+expect |rng|100|31
+expect |-status|p2a: Gothitelle|par
+expect |
+expect |split|p1
+expect |-heal|p1a: Regirock|265/265|[from] item: Leftovers
+expect |-heal|p1a: Regirock|100/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|356/356
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|100/100
+expect |move|p2b: Meowscarada|Triple Axel|p2a: Vaporeon
+expect |-start|p2b: Meowscarada|typechange|Ice|[from] ability: Protean
+expect |rng|100|42
+expect |rng|24|21
+expect |rng|16|6
+expect |-resisted|p2a: Vaporeon
+expect |split|p2
+expect |-damage|p2a: Vaporeon|335/356
+expect |-damage|p2a: Vaporeon|95/100
+expect |rng|100|24
+expect |rng|24|10
+expect |rng|16|5
+expect |-resisted|p2a: Vaporeon
+expect |split|p2
+expect |-damage|p2a: Vaporeon|293/356
+expect |-damage|p2a: Vaporeon|83/100
+expect |rng|100|81
+expect |rng|24|11
+expect |rng|16|13
+expect |-resisted|p2a: Vaporeon
+expect |split|p2
+expect |-damage|p2a: Vaporeon|236/356
+expect |-damage|p2a: Vaporeon|67/100
+expect |-hitcount|p2a: Vaporeon|3
+expect |move|p1a: Regirock|Body Press|p2a: Vaporeon
+expect |rng|100|6
+expect |rng|24|14
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Vaporeon|107/356
+expect |-damage|p2a: Vaporeon|31/100
+expect |-enditem|p2a: Vaporeon|Sitrus Berry|[eat]
+expect |split|p2
+expect |-heal|p2a: Vaporeon|196/356|[from] item: Sitrus Berry
+expect |-heal|p2a: Vaporeon|56/100|[from] item: Sitrus Berry
+expect |move|p1b: Conkeldurr|Drain Punch|p1a: Regirock
+expect |rng|100|48
+expect |rng|24|20
+expect |rng|16|15
+expect |-supereffective|p1a: Regirock
+expect |split|p1
+expect |-damage|p1a: Regirock|149/265
+expect |-damage|p1a: Regirock|57/100
+expect |split|p1
+expect |-heal|p1b: Conkeldurr|290/303|[from] drain|[of] p1a: Regirock
+expect |-heal|p1b: Conkeldurr|96/100|[from] drain|[of] p1a: Regirock
+expect |
+expect |split|p1
+expect |-heal|p1a: Regirock|165/265|[from] item: Leftovers
+expect |-heal|p1a: Regirock|63/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Mienshao|Mienshao, L84, F|223/246
+expect |switch|p2b: Mienshao|Mienshao, L84, F|91/100
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|154/272 par
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|57/100 par
+expect |split|p1
+expect |switch|p1a: Talonflame|Talonflame, L82, M|139/262
+expect |switch|p1a: Talonflame|Talonflame, L82, M|54/100
+expect |move|p1b: Conkeldurr|Drain Punch|p2a: Gothitelle
+expect |rng|100|12
+expect |rng|24|6
+expect |rng|16|12
+expect |-resisted|p2a: Gothitelle
+expect |split|p2
+expect |-damage|p2a: Gothitelle|104/272 par
+expect |-damage|p2a: Gothitelle|39/100 par
+expect |split|p1
+expect |-heal|p1b: Conkeldurr|303/303|[from] drain|[of] p2a: Gothitelle
+expect |-heal|p1b: Conkeldurr|100/100|[from] drain|[of] p2a: Gothitelle
+expect |-enditem|p2a: Gothitelle|Sitrus Berry|[eat]
+expect |split|p2
+expect |-heal|p2a: Gothitelle|172/272 par|[from] item: Sitrus Berry
+expect |-heal|p2a: Gothitelle|64/100 par|[from] item: Sitrus Berry
+expect |
+expect |upkeep
+expect |turn|13
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Klefki|Klefki, L77, M|214/214
+expect |switch|p2b: Klefki|Klefki, L77, M|100/100
+expect |split|p2
+expect |switch|p2a: Hydrapple|Hydrapple, L85, F, tera:Steel|296/319
+expect |switch|p2a: Hydrapple|Hydrapple, L85, F, tera:Steel|93/100
+expect |move|p1a: Talonflame|Overheat|p1b: Conkeldurr
+expect |rng|100|59
+expect |rng|24|11
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1b: Conkeldurr|210/303
+expect |-damage|p1b: Conkeldurr|70/100
+expect |rng|100|78
+expect |-unboost|p1a: Talonflame|spa|2
+expect |move|p1b: Conkeldurr|Ice Punch|p1a: Talonflame
+expect |rng|100|53
+expect |rng|24|19
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1a: Talonflame|49/262
+expect |-damage|p1a: Talonflame|19/100
+expect |rng|100|3
+expect |-status|p1a: Talonflame|frz
+expect |-enditem|p1a: Talonflame|Sitrus Berry|[eat]
+expect |split|p1
+expect |-heal|p1a: Talonflame|114/262 frz|[from] item: Sitrus Berry
+expect |-heal|p1a: Talonflame|44/100 frz|[from] item: Sitrus Berry
+expect |
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p2b: Klefki|Thunder Wave|p1b: Conkeldurr
+expect |rng|100|76
+expect |-status|p1b: Conkeldurr|par
+expect |rng|5|4
+expect |cant|p1a: Talonflame|frz
+expect |move|p2a: Hydrapple|Leaf Storm|p1a: Talonflame
+expect |rng|100|68
+expect |rng|24|17
+expect |rng|16|8
+expect |-resisted|p1a: Talonflame
+expect |split|p1
+expect |-damage|p1a: Talonflame|63/262 frz
+expect |-damage|p1a: Talonflame|25/100 frz
+expect |rng|100|87
+expect |-unboost|p2a: Hydrapple|spa|2
+expect |rng|4|0
+expect |cant|p1b: Conkeldurr|par
+expect |
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|172/272 par
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|64/100 par
+expect |move|p2b: Klefki|Light Screen|p2b: Klefki
+expect |-sidestart|p2: p2|move: Light Screen
+expect |rng|4|1
+expect |move|p1b: Conkeldurr|Mach Punch|p2b: Klefki
+expect |rng|100|83
+expect |rng|24|0
+expect |rng|16|0
+expect |-crit|p2b: Klefki
+expect |split|p2
+expect |-damage|p2b: Klefki|102/214
+expect |-damage|p2b: Klefki|48/100
+expect |rng|5|1
+expect |cant|p1a: Talonflame|frz
+expect |
+expect |upkeep
+expect |turn|16
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Vaporeon|Vaporeon, L84, M|196/356
+expect |switch|p2b: Vaporeon|Vaporeon, L84, M|56/100
+expect |split|p2
+expect |switch|p2a: Mienshao|Mienshao, L84, F|246/246
+expect |switch|p2a: Mienshao|Mienshao, L84, F|100/100
+expect |rng|4|0
+expect |cant|p1b: Conkeldurr|par
+expect |rng|5|1
+expect |cant|p1a: Talonflame|frz
+expect |
+expect |upkeep
+expect |turn|17
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Klefki|Klefki, L77, M|102/214
+expect |switch|p2a: Klefki|Klefki, L77, M|48/100
+expect |rng|2|0
+expect |rng|5|0
+expect |-curestatus|p1a: Talonflame|frz|[msg]
+expect |move|p1a: Talonflame|Tailwind|p1a: Talonflame
+expect |-sidestart|p1: p1|move: Tailwind
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Vaporeon|Icy Wind|p1a: Talonflame|[spread] p1a,p1b
+expect |rng|100|90
+expect |rng|100|67
+expect |rng|24|4
+expect |rng|16|4
+expect |rng|24|12
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1a: Talonflame|22/262
+expect |-damage|p1a: Talonflame|9/100
+expect |split|p1
+expect |-damage|p1b: Conkeldurr|181/303 par
+expect |-damage|p1b: Conkeldurr|60/100 par
+expect |rng|100|88
+expect |-unboost|p1a: Talonflame|spe|1
+expect |rng|100|46
+expect |-unboost|p1b: Conkeldurr|spe|1
+expect |rng|4|1
+expect |move|p1b: Conkeldurr|Drain Punch|p1a: Talonflame
+expect |rng|100|50
+expect |rng|24|18
+expect |rng|16|13
+expect |-resisted|p1a: Talonflame
+expect |split|p1
+expect |-damage|p1a: Talonflame|0 fnt
+expect |-damage|p1a: Talonflame|0 fnt
+expect |split|p1
+expect |-heal|p1b: Conkeldurr|192/303 par|[from] drain|[of] p1a: Talonflame
+expect |-heal|p1b: Conkeldurr|64/100 par|[from] drain|[of] p1a: Talonflame
+expect |faint|p1a: Talonflame
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Jirachi|Jirachi, L80|64/291
+expect |switch|p1a: Jirachi|Jirachi, L80|22/100
+expect |turn|18
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Mienshao|Mienshao, L84, F|246/246
+expect |switch|p2a: Mienshao|Mienshao, L84, F|100/100
+expect |split|p1
+expect |switch|p1b: Regirock|Regirock, L82|165/265
+expect |switch|p1b: Regirock|Regirock, L82|63/100
+expect |move|p1a: Jirachi|Psychic|p2a: Mienshao
+expect |rng|100|34
+expect |rng|24|18
+expect |rng|16|10
+expect |-supereffective|p2a: Mienshao
+expect |split|p2
+expect |-damage|p2a: Mienshao|142/246
+expect |-damage|p2a: Mienshao|58/100
+expect |rng|100|12
+expect |-unboost|p2a: Mienshao|spd|1
+expect |move|p2b: Vaporeon|Yawn|p1a: Jirachi
+expect |-start|p1a: Jirachi|move: Yawn|[of] p2b: Vaporeon
+expect |
+expect |split|p1
+expect |-heal|p1b: Regirock|181/265|[from] item: Leftovers
+expect |-heal|p1b: Regirock|69/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|19
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Conkeldurr|Conkeldurr, L81, M|192/303 par
+expect |switch|p1a: Conkeldurr|Conkeldurr, L81, M|64/100 par
+expect |split|p2
+expect |switch|p2b: Meowscarada|Meowscarada, L79, F|250/250
+expect |switch|p2b: Meowscarada|Meowscarada, L79, F|100/100
+expect |move|p1b: Regirock|Iron Defense|p1b: Regirock
+expect |-boost|p1b: Regirock|def|2
+expect |move|p2a: Mienshao|Knock Off|p1b: Regirock
+expect |rng|100|10
+expect |rng|24|20
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Regirock|157/265
+expect |-damage|p1b: Regirock|60/100
+expect |-enditem|p1b: Regirock|Leftovers|[from] move: Knock Off|[of] p2a: Mienshao
+expect |
+expect |upkeep
+expect |turn|20
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Regirock|Rock Slide|p2a: Mienshao|[spread] p2b
+expect |rng|100|95
+expect |-miss|p1b: Regirock|p2a: Mienshao
+expect |rng|100|26
+expect |rng|24|10
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Meowscarada|177/250
+expect |-damage|p2b: Meowscarada|71/100
+expect |rng|100|22
+expect |cant|p2b: Meowscarada|flinch
+expect |move|p2a: Mienshao|Knock Off|p1b: Regirock
+expect |rng|100|81
+expect |rng|24|19
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Regirock|141/265
+expect |-damage|p1b: Regirock|54/100
+expect |rng|4|3
+expect |move|p1a: Conkeldurr|Drain Punch|p1b: Regirock
+expect |rng|100|61
+expect |rng|24|12
+expect |rng|16|8
+expect |-supereffective|p1b: Regirock
+expect |split|p1
+expect |-damage|p1b: Regirock|75/265
+expect |-damage|p1b: Regirock|29/100
+expect |split|p1
+expect |-heal|p1a: Conkeldurr|225/303 par|[from] drain|[of] p1b: Regirock
+expect |-heal|p1a: Conkeldurr|75/100 par|[from] drain|[of] p1b: Regirock
+expect |
+expect |-sideend|p1: p1|move: Tailwind
+expect |upkeep
+expect |turn|21
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2a: Mienshao|Fake Out||[still]
+expect |-hint|Fake Out only works on your first turn out.
+expect |-fail|p2a: Mienshao
+expect |rng|2|1
+expect |rng|4|3
+expect |move|p1a: Conkeldurr|Mach Punch|p1b: Regirock
+expect |rng|100|58
+expect |rng|24|22
+expect |rng|16|2
+expect |-supereffective|p1b: Regirock
+expect |split|p1
+expect |-damage|p1b: Regirock|39/265
+expect |-damage|p1b: Regirock|15/100
+expect |rng|2|0
+expect |move|p2b: Meowscarada|Triple Axel|p2a: Mienshao
+expect |-start|p2b: Meowscarada|typechange|Ice|[from] ability: Protean
+expect |rng|100|15
+expect |rng|24|4
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Mienshao|102/246
+expect |-damage|p2a: Mienshao|42/100
+expect |rng|100|62
+expect |rng|24|18
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Mienshao|21/246
+expect |-damage|p2a: Mienshao|9/100
+expect |rng|100|1
+expect |rng|24|14
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Mienshao|0 fnt
+expect |-damage|p2a: Mienshao|0 fnt
+expect |faint|p2a: Mienshao
+expect |-hitcount|p2: Mienshao|3
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Regirock|Rock Slide|p2b: Meowscarada
+expect |rng|100|24
+expect |rng|24|1
+expect |rng|16|4
+expect |-supereffective|p2b: Meowscarada
+expect |split|p2
+expect |-damage|p2b: Meowscarada|0 fnt
+expect |-damage|p2b: Meowscarada|0 fnt
+expect |rng|100|16
+expect |faint|p2b: Meowscarada
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Hydrapple|Hydrapple, L85, F, tera:Steel|319/319
+expect |switch|p2b: Hydrapple|Hydrapple, L85, F, tera:Steel|100/100
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|172/272 par
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|64/100 par
+expect |turn|22
+expect |
+expect |t:|
+expect |rng|4|0
+expect |cant|p2a: Gothitelle|par
+expect |rng|4|2
+expect |move|p1a: Conkeldurr|Mach Punch|p2b: Hydrapple
+expect |rng|100|12
+expect |rng|24|7
+expect |rng|16|7
+expect |-supereffective|p2b: Hydrapple
+expect |split|p2
+expect |-damage|p2b: Hydrapple|211/319
+expect |-damage|p2b: Hydrapple|67/100
+expect |move|p1b: Regirock|Thunder Wave|p2b: Hydrapple
+expect |rng|100|37
+expect |-status|p2b: Hydrapple|par
+expect |rng|4|3
+expect |move|p2b: Hydrapple|Fickle Beam|p1b: Regirock
+expect |rng|100|99
+expect |rng|24|5
+expect |rng|10|4
+expect |rng|16|9
+expect |split|p1
+expect |-damage|p1b: Regirock|0 fnt
+expect |-damage|p1b: Regirock|0 fnt
+expect |faint|p1b: Regirock
+expect |
+expect |-sideend|p2: p2|move: Light Screen
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Jirachi|Jirachi, L80|64/291
+expect |switch|p1b: Jirachi|Jirachi, L80|22/100
+expect |turn|23
+expect |rng|1|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|4|3
+expect |move|p2a: Gothitelle|Helping Hand|p2b: Hydrapple
+expect |-singleturn|p2b: Hydrapple|Helping Hand|[of] p2a: Gothitelle
+expect |move|p1b: Jirachi|Thunderbolt|p2b: Hydrapple
+expect |rng|100|43
+expect |rng|24|16
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Hydrapple|144/319 par
+expect |-damage|p2b: Hydrapple|46/100 par
+expect |rng|100|48
+expect |rng|4|0
+expect |cant|p2b: Hydrapple|par
+expect |rng|4|0
+expect |cant|p1a: Conkeldurr|par
+expect |
+expect |upkeep
+expect |turn|24
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Klefki|Klefki, L77, M|102/214
+expect |switch|p2a: Klefki|Klefki, L77, M|48/100
+expect |move|p1b: Jirachi|Thunderbolt|p1a: Conkeldurr
+expect |rng|100|79
+expect |rng|24|0
+expect |rng|16|10
+expect |-crit|p1a: Conkeldurr
+expect |split|p1
+expect |-damage|p1a: Conkeldurr|149/303 par
+expect |-damage|p1a: Conkeldurr|50/100 par
+expect |rng|100|98
+expect |rng|4|3
+expect |move|p2b: Hydrapple|Fickle Beam|p2a: Klefki
+expect |-immune|p2a: Klefki
+expect |rng|4|2
+expect |move|p1a: Conkeldurr|Knock Off|p2a: Klefki
+expect |rng|100|18
+expect |rng|24|14
+expect |rng|16|7
+expect |-resisted|p2a: Klefki
+expect |split|p2
+expect |-damage|p2a: Klefki|56/214
+expect |-damage|p2a: Klefki|27/100
+expect |-enditem|p2a: Klefki|Light Clay|[from] move: Knock Off|[of] p1a: Conkeldurr
+expect |
+expect |upkeep
+expect |turn|25
+expect |
+expect |t:|
+expect |move|p2a: Klefki|Thunder Wave|p1b: Jirachi
+expect |rng|100|80
+expect |-status|p1b: Jirachi|par
+expect |rng|4|0
+expect |cant|p1a: Conkeldurr|par
+expect |rng|4|3
+expect |move|p1b: Jirachi|Thunderbolt|p2a: Klefki
+expect |rng|100|18
+expect |rng|24|11
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Klefki|0 fnt
+expect |-damage|p2a: Klefki|0 fnt
+expect |rng|100|89
+expect |faint|p2a: Klefki
+expect |rng|4|1
+expect |move|p2b: Hydrapple|Pollen Puff|p1a: Conkeldurr
+expect |rng|100|94
+expect |rng|24|2
+expect |rng|16|6
+expect |-resisted|p1a: Conkeldurr
+expect |split|p1
+expect |-damage|p1a: Conkeldurr|115/303 par
+expect |-damage|p1a: Conkeldurr|38/100 par
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|172/272 par
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|64/100 par
+expect |turn|26
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|196/356
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|56/100
+expect |rng|4|3
+expect |move|p1a: Conkeldurr|Mach Punch|p1b: Jirachi
+expect |rng|100|84
+expect |rng|24|15
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1b: Jirachi|1/291 par
+expect |-damage|p1b: Jirachi|1/100 par
+expect |rng|4|3
+expect |move|p1b: Jirachi|Thunderbolt|p1a: Conkeldurr
+expect |rng|100|93
+expect |rng|24|14
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Conkeldurr|65/303 par
+expect |-damage|p1a: Conkeldurr|22/100 par
+expect |rng|100|44
+expect |rng|4|0
+expect |cant|p2b: Hydrapple|par
+expect |
+expect |upkeep
+expect |turn|27
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|172/272 par
+expect |switch|p2a: Gothitelle|Gothitelle, L90, F|64/100 par
+expect |rng|4|2
+expect |move|p1b: Jirachi|Thunderbolt|p2a: Gothitelle
+expect |rng|100|43
+expect |rng|24|10
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Gothitelle|126/272 par
+expect |-damage|p2a: Gothitelle|47/100 par
+expect |rng|100|35
+expect |rng|4|1
+expect |move|p2b: Hydrapple|Earth Power|p1a: Conkeldurr
+expect |rng|100|72
+expect |rng|24|20
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Conkeldurr|1/303 par
+expect |-damage|p1a: Conkeldurr|1/100 par
+expect |rng|100|52
+expect |rng|4|0
+expect |cant|p1a: Conkeldurr|par
+expect |
+expect |upkeep
+expect |turn|28
+expect |
+expect |t:|
+expect |rng|4|0
+expect |cant|p2a: Gothitelle|par
+expect |rng|4|1
+expect |move|p1b: Jirachi|Thunderbolt|p2a: Gothitelle
+expect |rng|100|36
+expect |rng|24|13
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Gothitelle|82/272 par
+expect |-damage|p2a: Gothitelle|31/100 par
+expect |rng|100|69
+expect |rng|4|2
+expect |move|p2b: Hydrapple|Fickle Beam|p1a: Conkeldurr
+expect |rng|100|87
+expect |rng|24|21
+expect |rng|10|8
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Conkeldurr|0 fnt
+expect |-damage|p1a: Conkeldurr|0 fnt
+expect |faint|p1a: Conkeldurr
+expect |
+expect |upkeep
+expect |turn|29
+expect |
+expect |t:|
+expect |rng|4|0
+expect |cant|p1b: Jirachi|par
+expect |rng|4|3
+expect |move|p2b: Hydrapple|Fickle Beam|p2a: Gothitelle
+expect |rng|100|33
+expect |rng|24|16
+expect |rng|10|8
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2a: Gothitelle|0 fnt
+expect |-damage|p2a: Gothitelle|0 fnt
+expect |faint|p2a: Gothitelle
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|196/356
+expect |switch|p2a: Vaporeon|Vaporeon, L84, M|56/100
+expect |turn|30
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2a: Vaporeon|Icy Wind|p1b: Jirachi
+expect |rng|100|92
+expect |rng|24|20
+expect |rng|16|11
+expect |-resisted|p1b: Jirachi
+expect |split|p1
+expect |-damage|p1b: Jirachi|0 fnt
+expect |-damage|p1b: Jirachi|0 fnt
+expect |rng|100|24
+expect |faint|p1b: Jirachi
+expect |
+expect |win|p2

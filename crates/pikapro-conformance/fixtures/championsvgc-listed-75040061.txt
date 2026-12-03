@@ -1,0 +1,572 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 72b5 de94 a8d1 1b93
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Ninetales (F) @ Life Orb
+Ability: Drought
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Scorching Sands
+- Solar Beam
+- Fire Blast
+- Nasty Plot
+
+X (Politoed) (F) @ Leftovers
+Ability: Drizzle
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Hypnosis
+- Encore
+- Ice Beam
+- Surf
+
+Sir Hops-a-Lot (Krookodile) (F) @ Choice Scarf
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Close Combat
+- Knock Off
+- Earthquake
+- Gunk Shot
+
+Infernape (M) @ Focus Sash
+Ability: Blaze
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Stone Edge
+- Close Combat
+- Overheat
+- Stealth Rock
+
+Scizor-Mega (F) @ Scizorite
+Ability: Light Metal
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Roost
+- Bullet Punch
+- Swords Dance
+- Close Combat
+
+Nibbles (Gyarados) (M) @ Gyaradosite
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Crunch
+- Earthquake
+- Waterfall
+- Dragon Dance
+end
+team p2
+Zoroark-Hisui (M) @ Life Orb
+Ability: Illusion
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Nasty Plot
+- Bitter Malice
+- Hyper Voice
+- Focus Blast
+
+Skarmory (M) @ Rocky Helmet
+Ability: Sturdy
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Brave Bird
+- Roost
+- Stealth Rock
+- Spikes
+
+Arboliva (F) @ Sitrus Berry
+Ability: Harvest
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Substitute
+- Leech Seed
+- Protect
+- Hyper Voice
+
+Gourgeist-Small (F) @ Leftovers
+Ability: Frisk
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Leech Seed
+- Power Whip
+- Poltergeist
+- Substitute
+
+Tsareena (F) @ Choice Scarf
+Ability: Queenly Majesty
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- High Jump Kick
+- U-turn
+- Knock Off
+- Power Whip
+
+Serperior (M) @ Miracle Seed
+Ability: Contrary
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Synthesis
+- Leaf Storm
+- Dragon Pulse
+- Glare
+end
+choice p1 team 5263
+choice p2 team 5326
+choice p1 move 1 ,  switch Sir Hops-a-Lot
+choice p2 move Knock Off +2 ,  switch skarmory
+choice p1 move 3 mega, move 2 2
+choice p2 switch 4, move 1 -1
+choice p1 move 1, move 1 -1
+choice p2 move 3 1, move Brave Bird 2
+choice p1 move 2 1, switch 3
+choice p2 switch Tsareena, move Brave Bird -1
+choice p1 move 1, move 3 -1
+choice p2 move 2 2, move 4
+choice p2 switch 4, pass
+choice p1 move Bullet Punch -2, move Crunch -1
+choice p2 switch 3, move 3
+choice p1 move 3, move 1 2
+choice p2 move 4,move roost
+choice p2 pass, switch 4
+choice p1 move Close Combat 2,move Waterfall -1
+choice p2 move 2 2, move 2 2
+choice p2 pass ,  switch Serperior
+choice p1 switch 3, switch 4
+choice p2 move Hyper Voice,move Dragon Pulse +2
+choice p1 pass, move 4
+choice p2 pass,switch 3
+choice p1 pass, move 1 2
+choice p2 move Protect ,  move High Jump Kick 2
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Ninetales, L50, F|
+expect |poke|p1|Politoed, L50, F|
+expect |poke|p1|Krookodile, L50, F|
+expect |poke|p1|Infernape, L50, M|
+expect |poke|p1|Scizor, L50, F|
+expect |poke|p1|Gyarados, L50, M|
+expect |poke|p2|Zoroark-Hisui, L50, M|
+expect |poke|p2|Skarmory, L50, M|
+expect |poke|p2|Arboliva, L50, F|
+expect |poke|p2|Gourgeist-Small, L50, F, shiny|
+expect |poke|p2|Tsareena, L50, F|
+expect |poke|p2|Serperior, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Scizor|Scizor, L50, F|177/177
+expect |switch|p1a: Scizor|Scizor, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: X|Politoed, L50, F|197/197
+expect |switch|p1b: X|Politoed, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Tsareena|Tsareena, L50, F|149/149
+expect |switch|p2a: Tsareena|Tsareena, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Arboliva|Arboliva, L50, F|185/185
+expect |switch|p2b: Arboliva|Arboliva, L50, F|100/100
+expect |-weather|RainDance|[from] ability: Drizzle|[of] p1b: X
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Sir Hops-a-Lot|Krookodile, L50, F|172/172
+expect |switch|p1b: Sir Hops-a-Lot|Krookodile, L50, F|100/100
+expect |-ability|p1b: Sir Hops-a-Lot|Intimidate|boost
+expect |-unboost|p2a: Tsareena|atk|1
+expect |-unboost|p2b: Arboliva|atk|1
+expect |split|p2
+expect |switch|p2b: Skarmory|Skarmory, L50, M|172/172
+expect |switch|p2b: Skarmory|Skarmory, L50, M|100/100
+expect |move|p2a: Tsareena|Knock Off|p1b: Sir Hops-a-Lot
+expect |rng|100|41
+expect |rng|24|14
+expect |rng|16|11
+expect |-resisted|p1b: Sir Hops-a-Lot|1
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|150/172
+expect |-damage|p1b: Sir Hops-a-Lot|87/100
+expect |-enditem|p1b: Sir Hops-a-Lot|Choice Scarf|[from] move: Knock Off|[of] p2a: Tsareena
+expect |move|p1a: Scizor|Roost||[still]
+expect |-fail|p1a: Scizor|heal
+expect |
+expect |-weather|RainDance|[upkeep]
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Serperior|Serperior, L50, M|152/152
+expect |switch|p2a: Serperior|Serperior, L50, M|100/100
+expect |detailschange|p1a: Scizor|Scizor-Mega, L50, F
+expect |-mega|p1a: Scizor|Scizor|Scizorite
+expect |move|p1b: Sir Hops-a-Lot|Knock Off|p2b: Skarmory
+expect |rng|100|86
+expect |rng|24|4
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2b: Skarmory|123/172
+expect |-damage|p2b: Skarmory|71/100
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|122/172|[from] item: Rocky Helmet|[of] p2b: Skarmory
+expect |-damage|p1b: Sir Hops-a-Lot|70/100|[from] item: Rocky Helmet|[of] p2b: Skarmory
+expect |-enditem|p2b: Skarmory|Rocky Helmet|[from] move: Knock Off|[of] p1b: Sir Hops-a-Lot
+expect |move|p1a: Scizor|Swords Dance|p1a: Scizor
+expect |-boost|p1a: Scizor|atk|2
+expect |move|p2b: Skarmory|Brave Bird|p2a: Serperior
+expect |rng|100|16
+expect |rng|24|2
+expect |rng|16|10
+expect |-supereffective|p2a: Serperior|1
+expect |split|p2
+expect |-damage|p2a: Serperior|26/152
+expect |-damage|p2a: Serperior|17/100
+expect |split|p2
+expect |-damage|p2b: Skarmory|81/172|[from] Recoil
+expect |-damage|p2b: Skarmory|47/100|[from] Recoil
+expect |
+expect |-weather|RainDance|[upkeep]
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2a: Serperior|Dragon Pulse|p1a: Scizor
+expect |rng|100|20
+expect |rng|24|22
+expect |rng|16|2
+expect |-resisted|p1a: Scizor|1
+expect |split|p1
+expect |-damage|p1a: Scizor|157/177
+expect |-damage|p1a: Scizor|88/100
+expect |move|p1b: Sir Hops-a-Lot|Close Combat|p1a: Scizor
+expect |rng|100|60
+expect |rng|24|4
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Scizor|107/177
+expect |-damage|p1a: Scizor|60/100
+expect |rng|100|74
+expect |-unboost|p1b: Sir Hops-a-Lot|def|1
+expect |-unboost|p1b: Sir Hops-a-Lot|spd|1
+expect |move|p1a: Scizor|Roost|p1a: Scizor
+expect |split|p1
+expect |-heal|p1a: Scizor|177/177
+expect |-heal|p1a: Scizor|100/100
+expect |-singleturn|p1a: Scizor|move: Roost
+expect |move|p2b: Skarmory|Brave Bird|p1b: Sir Hops-a-Lot
+expect |rng|100|37
+expect |rng|24|20
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Sir Hops-a-Lot|17/172
+expect |-damage|p1b: Sir Hops-a-Lot|9/100
+expect |split|p2
+expect |-damage|p2b: Skarmory|46/172|[from] Recoil
+expect |-damage|p2b: Skarmory|26/100|[from] Recoil
+expect |
+expect |-weather|RainDance|[upkeep]
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Tsareena|Tsareena, L50, F|149/149
+expect |switch|p2a: Tsareena|Tsareena, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Nibbles|Gyarados, L50, M|172/172
+expect |switch|p1b: Nibbles|Gyarados, L50, M|100/100
+expect |-ability|p1b: Nibbles|Intimidate|boost
+expect |-unboost|p2a: Tsareena|atk|1
+expect |-unboost|p2b: Skarmory|atk|1
+expect |move|p1a: Scizor|Bullet Punch||[still]
+expect |cant|p2a: Tsareena|ability: Queenly Majesty|Bullet Punch|[of] p1a: Scizor
+expect |move|p2b: Skarmory|Brave Bird|p2a: Tsareena
+expect |rng|100|94
+expect |rng|24|15
+expect |rng|16|6
+expect |-supereffective|p2a: Tsareena|1
+expect |split|p2
+expect |-damage|p2a: Tsareena|63/149
+expect |-damage|p2a: Tsareena|42/100
+expect |split|p2
+expect |-damage|p2b: Skarmory|18/172|[from] Recoil
+expect |-damage|p2b: Skarmory|10/100|[from] Recoil
+expect |
+expect |-weather|RainDance|[upkeep]
+expect |upkeep
+expect |turn|5
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p2a: Tsareena|U-turn|p1b: Nibbles
+expect |rng|100|94
+expect |rng|24|17
+expect |rng|16|15
+expect |-resisted|p1b: Nibbles|1
+expect |split|p1
+expect |-damage|p1b: Nibbles|157/172
+expect |-damage|p1b: Nibbles|91/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Serperior|Serperior, L50, M|26/152|[from] U-turn
+expect |switch|p2a: Serperior|Serperior, L50, M|17/100|[from] U-turn
+expect |rng|2|1
+expect |move|p1b: Nibbles|Waterfall|p1a: Scizor
+expect |rng|100|68
+expect |rng|24|13
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1a: Scizor|92/177
+expect |-damage|p1a: Scizor|51/100
+expect |rng|100|17
+expect |rng|2|1
+expect |cant|p1a: Scizor|flinch
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Skarmory|Spikes|p1a: Scizor
+expect |-sidestart|p1: p1|Spikes
+expect |
+expect |-weather|none
+expect |upkeep
+expect |turn|6
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Arboliva|Arboliva, L50, F|185/185
+expect |switch|p2a: Arboliva|Arboliva, L50, F|100/100
+expect |rng|2|0
+expect |move|p1a: Scizor|Bullet Punch|p1b: Nibbles
+expect |rng|100|45
+expect |rng|24|17
+expect |rng|16|12
+expect |-resisted|p1b: Nibbles|1
+expect |split|p1
+expect |-damage|p1b: Nibbles|79/172
+expect |-damage|p1b: Nibbles|45/100
+expect |rng|2|0
+expect |move|p1b: Nibbles|Crunch|p1a: Scizor
+expect |rng|100|13
+expect |rng|24|20
+expect |rng|16|15
+expect |split|p1
+expect |-damage|p1a: Scizor|55/177
+expect |-damage|p1a: Scizor|31/100
+expect |rng|100|86
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Skarmory|Stealth Rock|p1a: Scizor
+expect |-sidestart|p1: p1|move: Stealth Rock
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |turn|7
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |move|p1b: Nibbles|Crunch|p2b: Skarmory
+expect |rng|100|57
+expect |rng|24|16
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Skarmory|0 fnt
+expect |-damage|p2b: Skarmory|0 fnt
+expect |rng|100|52
+expect |faint|p2b: Skarmory
+expect |rng|2|1
+expect |move|p1a: Scizor|Swords Dance|p1a: Scizor
+expect |-boost|p1a: Scizor|atk|2
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Arboliva|Hyper Voice|p1a: Scizor|[spread] p1a,p1b
+expect |rng|100|29
+expect |rng|100|54
+expect |rng|24|3
+expect |rng|16|9
+expect |-resisted|p1a: Scizor|1
+expect |rng|24|16
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Scizor|31/177
+expect |-damage|p1a: Scizor|17/100
+expect |split|p1
+expect |-damage|p1b: Nibbles|28/172
+expect |-damage|p1b: Nibbles|16/100
+expect |
+expect |rng|2|0
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Tsareena|Tsareena, L50, F|63/149
+expect |switch|p2b: Tsareena|Tsareena, L50, F|42/100
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2b: Tsareena|U-turn|p1b: Nibbles
+expect |rng|100|66
+expect |rng|24|1
+expect |rng|16|8
+expect |-resisted|p1b: Nibbles|1
+expect |split|p1
+expect |-damage|p1b: Nibbles|3/172
+expect |-damage|p1b: Nibbles|1/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Serperior|Serperior, L50, M|26/152|[from] U-turn
+expect |switch|p2b: Serperior|Serperior, L50, M|17/100|[from] U-turn
+expect |move|p1b: Nibbles|Waterfall|p1a: Scizor
+expect |rng|100|70
+expect |rng|24|18
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Scizor|0 fnt
+expect |-damage|p1a: Scizor|0 fnt
+expect |rng|100|82
+expect |faint|p1a: Scizor
+expect |move|p2a: Arboliva|Leech Seed|p1b: Nibbles
+expect |rng|100|44
+expect |-start|p1b: Nibbles|move: Leech Seed
+expect |
+expect |split|p1
+expect |-damage|p1b: Nibbles|0 fnt|[from] Leech Seed|[of] p2a: Arboliva
+expect |-damage|p1b: Nibbles|0 fnt|[from] Leech Seed|[of] p2a: Arboliva
+expect |faint|p1b: Nibbles
+expect |rng|2|0
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: X|Politoed, L50, F|197/197
+expect |switch|p1b: X|Politoed, L50, F|100/100
+expect |split|p1
+expect |switch|p1a: Sir Hops-a-Lot|Krookodile, L50, F|17/172
+expect |switch|p1a: Sir Hops-a-Lot|Krookodile, L50, F|9/100
+expect |split|p1
+expect |-damage|p1a: Sir Hops-a-Lot|0 fnt|[from] Spikes
+expect |-damage|p1a: Sir Hops-a-Lot|0 fnt|[from] Spikes
+expect |faint|p1a: Sir Hops-a-Lot
+expect |split|p1
+expect |-damage|p1b: X|173/197|[from] Spikes
+expect |-damage|p1b: X|87/100|[from] Spikes
+expect |split|p1
+expect |-damage|p1b: X|149/197|[from] Stealth Rock
+expect |-damage|p1b: X|75/100|[from] Stealth Rock
+expect |-weather|RainDance|[from] ability: Drizzle|[of] p1b: X
+expect |turn|9
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|1|0
+expect |move|p2b: Serperior|Dragon Pulse|p1b: X
+expect |rng|100|61
+expect |rng|24|7
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1b: X|113/197
+expect |-damage|p1b: X|57/100
+expect |rng|2|0
+expect |rng|1|0
+expect |rng|2|1
+expect |move|p1b: X|Surf|p2b: Serperior|[spread] p2a,p2b
+expect |rng|100|7
+expect |rng|100|18
+expect |rng|24|11
+expect |rng|16|10
+expect |-resisted|p2a: Arboliva|1
+expect |rng|24|19
+expect |rng|16|13
+expect |-resisted|p2b: Serperior|1
+expect |split|p2
+expect |-damage|p2a: Arboliva|152/185
+expect |-damage|p2a: Arboliva|82/100
+expect |split|p2
+expect |-damage|p2b: Serperior|0 fnt
+expect |-damage|p2b: Serperior|0 fnt
+expect |faint|p2b: Serperior
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2a: Arboliva|Hyper Voice|p1b: X
+expect |rng|100|8
+expect |rng|24|12
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: X|49/197
+expect |-damage|p1b: X|24/100
+expect |
+expect |-weather|RainDance|[upkeep]
+expect |split|p1
+expect |-heal|p1b: X|61/197|[from] item: Leftovers
+expect |-heal|p1b: X|30/100|[from] item: Leftovers
+expect |rng|2|0
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Tsareena|Tsareena, L50, F|63/149
+expect |switch|p2b: Tsareena|Tsareena, L50, F|42/100
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p2a: Arboliva|Protect|p2a: Arboliva
+expect |-singleturn|p2a: Arboliva|Protect
+expect |move|p2b: Tsareena|High Jump Kick|p1b: X
+expect |rng|100|7
+expect |rng|24|3
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1b: X|0 fnt
+expect |-damage|p1b: X|0 fnt
+expect |faint|p1b: X
+expect |
+expect |win|p2

@@ -109,6 +109,7 @@ const VOLATILES: &[(u64, u128, bool)] = &[
     (V::TRANSFORMED, Volatiles::TRANSFORMED, true),
     (V::MIMIC, Volatiles::MIMIC, true),
     (V::ABILITY_SUPPRESSED, Volatiles::GASTRO_ACID, true),
+    // Not exact in Champions: see `check_sound`.
     (V::FLASH_FIRE, Volatiles::FLASH_FIRE, true),
     (V::PARADOX_BOOST, Volatiles::PROTOSYNTHESIS | Volatiles::QUARK_DRIVE, true),
     (V::COMMANDING, Volatiles::COMMANDING, true),
@@ -292,7 +293,10 @@ pub fn check_sound(tracker: &PublicTracker, battle: &Battle) -> Result<(), Viola
             for &(bit, engine, exact) in VOLATILES {
                 // Champions' No Retreat on a Pokémon already trapped stays
                 // without a `-start`.
-                let exact = exact && !(bit == V::NO_RETREAT && format.mechanics == pikapro::Mechanics::Champions);
+                // Nor does Champions' Flash Fire write a line (its
+                // condition has no `onStart`), so its boost is unseen.
+                let champions = format.mechanics == pikapro::Mechanics::Champions;
+                let exact = exact && !(champions && (bit == V::NO_RETREAT || bit == V::FLASH_FIRE));
                 let (shown, has) = (av.volatiles.has(bit), mon.volatiles.has(engine));
                 if shown && !has || exact && has && !shown {
                     return fail(

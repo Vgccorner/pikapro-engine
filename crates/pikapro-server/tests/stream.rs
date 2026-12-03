@@ -65,7 +65,7 @@ fn plays_a_battle_through_the_api() {
 fn accepts_preset_ids_as_their_showdown_formats() {
     for (id, tier) in [
         ("gen9singles", "[Gen 9] Custom Game"),
-        ("championsvgc", "[Gen 9 Champions] VGC 2026 Reg M-C"),
+        ("championsvgc", "[Gen 9 Champions] VGC 2026 Reg M-D"),
         ("gen9vgc", "[Gen 9] Doubles Custom Game"),
         ("gen9ou", "[Gen 9] OU"),
     ] {
@@ -82,6 +82,19 @@ fn accepts_preset_ids_as_their_showdown_formats() {
     let mut s = stream();
     let err = s.write(r#">start {"formatid":"gen9ubers"}"#).unwrap_err();
     assert_eq!(err.message, "Unrecognized format \"gen9ubers\"");
+    // Reg M-B, on Showdown's frozen `championsregmb` mod: refused, with the
+    // reason.
+    for id in ["gen9championsvgc2026regmb", "gen9championsvgc2026regmbbo3"] {
+        let mut s = stream();
+        let err = s.write(&format!(r#">start {{"formatid":"{id}"}}"#)).unwrap_err();
+        assert_eq!(
+            err.message,
+            format!(
+                "unsupported format \"{id}\": Reg M-B runs on Showdown's frozen `championsregmb` mod (older move \
+                 and ability data), which pikapro doesn't model"
+            )
+        );
+    }
 }
 
 #[test]

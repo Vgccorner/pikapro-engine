@@ -47,7 +47,7 @@ pub fn dump(setup: &Setup, driver: Driver, checks: Checks) -> (Dump, Result<Play
             let request = (!over).then(|| renderers[side.index()].request_json(&u.battle.request_data(side)));
             let head = |extra: Vec<(&str, Json)>| {
                 let mut fields = vec![
-                    ("format", Json::str(setup.format.id)),
+                    ("format", Json::str(setup.format.lookup_id())),
                     ("seed", Json::Int(setup.seed as i64)),
                     ("side", Json::str(pikapro_protocol::side_id(side))),
                     ("index", Json::Int(u.index as i64)),

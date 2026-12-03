@@ -10,7 +10,9 @@
 //! <format>` prints them); the validator branches on these fields only.
 
 use pikapro_data::legality::{Legality, SpeciesLegality, SpeciesTags, Tier};
-use pikapro_data::{AbilityId, Dex, ItemId, MoveId, Nature, Nonstandard, SpeciesId};
+use pikapro_data::{
+    AbilityId, Ban, Dex, ItemId, MoveId, Nature, Nonstandard, Regulation, RegulationFormatKind, SpeciesId,
+};
 
 /// A rule's prefix in a rule table: `-` bans, `+` allows, `*` restricts.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -137,6 +139,11 @@ pub enum Target {
     /// `unreleased` (Showdown's `Unreleased` ban; only read for unreleased
     /// Hidden Abilities).
     Unreleased,
+    /// A regulation's ban of a kind this validator doesn't check (a newer
+    /// `pikapro-data` than it knows: [`Ban`] is `#[non_exhaustive]`). It
+    /// fails every team ([`ProblemKind::UnportedBan`](crate::ProblemKind::UnportedBan)),
+    /// as a team can't be told legal without it.
+    Unported(Ban),
 }
 
 /// One entry of a rule table: `sign` + `target`, added by `source` (the
@@ -296,6 +303,64 @@ const OBTAINABLE_BANS: [Rule; 3] = [
     Rule::ban(Target::Tag(Tag::Nonexistent), "Obtainable"),
 ];
 
+/// Flat Rules' bans: Obtainable's, then `Mythical` and `Restricted
+/// Legendary`.
+const FLAT_RULES_BANS: [Rule; 5] = [
+    OBTAINABLE_BANS[0],
+    OBTAINABLE_BANS[1],
+    OBTAINABLE_BANS[2],
+    Rule::ban(Target::Tag(Tag::Mythical), "Flat Rules"),
+    Rule::ban(Target::Tag(Tag::RestrictedLegendary), "Flat Rules"),
+];
+
+/// A Champions regulation's rule table: Flat Rules' bans, then the
+/// regulation's banlist (in Showdown's order, each with no source: the
+/// format's own), built once per regulation.
+fn regulation_rules(regulation: Regulation) -> &'static [Rule] {
+    use std::sync::OnceLock;
+    static TABLES: OnceLock<Vec<Vec<Rule>>> = OnceLock::new();
+    let tables = TABLES.get_or_init(|| {
+        Regulation::ALL
+            .iter()
+            .map(|&r| {
+                let bans = r.info().bans.iter().map(|&ban| {
+                    let target = match ban {
+                        Ban::Pokemon(s) => Target::Pokemon(s),
+                        Ban::BasePokemon(s) => Target::BasePokemon(s),
+                        Ban::Move(m) => Target::Move(m),
+                        Ban::Ability(a) => Target::Ability(a),
+                        Ban::Item(i) => Target::Item(i),
+                        // Datagen stops on a ban it can't generate, so
+                        // only a newer pikapro-data has one.
+                        _ => Target::Unported(ban),
+                    };
+                    Rule::ban(target, "")
+                });
+                FLAT_RULES_BANS.into_iter().chain(bans).collect()
+            })
+            .collect()
+    });
+    let i = Regulation::ALL.iter().position(|&r| r == regulation).expect("a regulation");
+    &tables[i]
+}
+
+/// The Showdown id a preset outside Champions validates as.
+fn other_preset(preset_id: &str) -> Option<&'static str> {
+    const AG: &str = "gen9anythinggoes@@@Species Clause";
+    const PRESETS: [(&str, &str); 6] = [
+        ("gen9ou", "gen9ou"),
+        // Showdown doesn't validate a random battle's teams; these
+        // validate a team someone brings to a random-battle preset
+        // anyway, in a format they can pass.
+        ("gen9randombattle", AG),
+        ("gen9randomdoublesbattle", AG),
+        ("gen9vgc", "gen9vgc2025regi"),
+        ("gen9singles", AG),
+        ("gen9doubles", AG),
+    ];
+    PRESETS.iter().find(|(p, _)| pikapro_data::id_eq(p, preset_id)).map(|&(_, id)| id)
+}
+
 impl ValidationFormat {
     /// `[Gen 9] VGC 2025 Reg I`: Flat Rules, `!! Adjust Level = 50`,
     /// `Min Source Gen = 9`, VGC Timer, Open Team Sheets, Limit Two
@@ -342,28 +407,31 @@ impl ValidationFormat {
         }
     }
 
-    /// `[Gen 9 Champions] VGC 2026 Reg M-C`: the Champions mod's Flat Rules
+    /// A Champions regulation's format (`config/formats.ts`, generated
+    /// into [`pikapro_data::Regulation`]): the Champions mod's Flat Rules
     /// (Adjust Level = 50, Min Team Size = 6, bans Mythical and Restricted
-    /// Legendary), VGC Timer, Open Team Sheets. (Reg M-B has the same rules
-    /// on Showdown master, but its own mod's legality, `championsregmb`,
-    /// which pikapro-data doesn't generate.)
-    pub fn champions_vgc_2026_reg_mc() -> ValidationFormat {
-        const RULES: [Rule; 5] = [
-            OBTAINABLE_BANS[0],
-            OBTAINABLE_BANS[1],
-            OBTAINABLE_BANS[2],
-            Rule::ban(Target::Tag(Tag::Mythical), "Flat Rules"),
-            Rule::ban(Target::Tag(Tag::RestrictedLegendary), "Flat Rules"),
-        ];
+    /// Legendary), VGC Timer and, in VGC, Open Team Sheets, then the
+    /// regulation's banlist. Its id and name are the Showdown format's. A
+    /// best-of-3 format validates as its VGC format, whose id and name it
+    /// takes: the rules are the same. Showdown's validator never reads the
+    /// game type, and `Picked Team Size = Auto` (3 in singles) is below
+    /// Flat Rules' `Min Team Size = 6`, so a team is valid in BSS iff it is
+    /// in VGC.
+    pub fn for_regulation(regulation: Regulation, kind: RegulationFormatKind) -> ValidationFormat {
+        let kind = match kind {
+            RegulationFormatKind::VgcBestOf3 => RegulationFormatKind::Vgc,
+            kind => kind,
+        };
+        let format = regulation.format(kind);
         ValidationFormat {
-            id: "gen9championsvgc2026regmc",
-            name: "[Gen 9 Champions] VGC 2026 Reg M-C",
+            id: format.id,
+            name: format.name,
             dex: &pikapro_data::champions::DEX,
             legality: &pikapro_data::legality::champions::LEGALITY,
             champions_mod: true,
             min_team_size: 6,
             ev_limit: Some(66),
-            rules: &RULES,
+            rules: regulation_rules(regulation),
             team_rules: &[
                 TeamRule::Obtainable,
                 TeamRule::SpeciesClause,
@@ -374,18 +442,16 @@ impl ValidationFormat {
         }
     }
 
-    /// `[Gen 9 Champions] BSS Reg M-C`: the same rule table as
-    /// [`ValidationFormat::champions_vgc_2026_reg_mc`] (the Champions mod's
-    /// Flat Rules, VGC Timer; no Open Team Sheets, which the validator
-    /// doesn't read). Showdown's validator never reads the game type, and
-    /// `Picked Team Size = Auto` (3 in singles) is below Flat Rules' `Min
-    /// Team Size = 6`, so a team is valid here iff it is valid in VGC.
+    /// `[Gen 9 Champions] VGC 2026 Reg M-C`
+    /// ([`ValidationFormat::for_regulation`]: Flat Rules and Reg M-C's
+    /// banlist of twelve items).
+    pub fn champions_vgc_2026_reg_mc() -> ValidationFormat {
+        ValidationFormat::for_regulation(Regulation::MC, RegulationFormatKind::Vgc)
+    }
+
+    /// `[Gen 9 Champions] BSS Reg M-C` ([`ValidationFormat::for_regulation`]).
     pub fn champions_bss_reg_mc() -> ValidationFormat {
-        ValidationFormat {
-            id: "gen9championsbssregmc",
-            name: "[Gen 9 Champions] BSS Reg M-C",
-            ..ValidationFormat::champions_vgc_2026_reg_mc()
-        }
+        ValidationFormat::for_regulation(Regulation::MC, RegulationFormatKind::Bss)
     }
 
     /// `[Gen 9] Anything Goes` with Species Clause: Smogon's legality floor
@@ -471,48 +537,62 @@ impl ValidationFormat {
         }
     }
 
-    /// Every validation format.
+    /// The presets' validation formats (the Champions ones in the current
+    /// regulation). The other regulations' come from
+    /// [`ValidationFormat::for_regulation`]; [`ValidationFormat::by_id`]
+    /// finds both.
     pub fn all() -> [ValidationFormat; 5] {
+        let current = |kind| ValidationFormat::for_regulation(Regulation::CURRENT, kind);
         [
             ValidationFormat::gen9_ou(),
             ValidationFormat::gen9_vgc_2025_reg_i(),
-            ValidationFormat::champions_vgc_2026_reg_mc(),
-            ValidationFormat::champions_bss_reg_mc(),
+            current(RegulationFormatKind::Vgc),
+            current(RegulationFormatKind::Bss),
             ValidationFormat::gen9_anything_goes_species_clause(),
         ]
     }
 
-    /// The validation format for a pikapro preset: `gen9vgc` validates as
-    /// `gen9vgc2025regi`, `championsvgc` as `gen9championsvgc2026regmc`,
-    /// `championsbss` as `gen9championsbssregmc`, `gen9ou` as `gen9ou`, and
-    /// the custom games (`gen9singles`, `gen9doubles`) and the random battles
-    /// as Anything Goes with Species Clause.
-    pub fn for_preset(preset_id: &str) -> Option<ValidationFormat> {
-        ValidationFormat::by_id(ValidationFormat::preset_id(preset_id)?)
+    /// The validation format for a pikapro format id ([`pikapro::Format::by_id`])
+    /// or a Champions regulation's Showdown id: `gen9vgc` validates as
+    /// `gen9vgc2025regi`, `championsvgc` and `championsbss` as the current
+    /// Champions regulation ([`Regulation::CURRENT`]), a regulation's
+    /// Showdown id as that regulation (a best-of-3 as its VGC format:
+    /// [`ValidationFormat::for_regulation`]), `gen9ou` as `gen9ou`, and the
+    /// custom games (`gen9singles`, `gen9doubles`) and the random battles
+    /// as Anything Goes with Species Clause. For a [`pikapro::Format`]
+    /// value, use [`ValidationFormat::for_format`].
+    pub fn for_preset(id: &str) -> Option<ValidationFormat> {
+        let regulation = Regulation::from_showdown_id(id).or_else(|| pikapro::Format::by_id(id)?.regulation_format());
+        match regulation {
+            Some((r, kind)) => Some(ValidationFormat::for_regulation(r, kind)),
+            None => ValidationFormat::by_id(other_preset(id)?),
+        }
     }
 
-    /// The Showdown id of [`ValidationFormat::for_preset`]'s format: the one
-    /// table of which preset validates as what.
-    pub fn preset_id(preset_id: &str) -> Option<&'static str> {
-        const AG: &str = "gen9anythinggoes@@@Species Clause";
-        const PRESETS: [(&str, &str); 8] = [
-            ("gen9ou", "gen9ou"),
-            // Showdown doesn't validate a random battle's teams; these
-            // validate a team someone brings to a random-battle preset
-            // anyway, in a format they can pass.
-            ("gen9randombattle", AG),
-            ("gen9randomdoublesbattle", AG),
-            ("gen9vgc", "gen9vgc2025regi"),
-            ("championsvgc", "gen9championsvgc2026regmc"),
-            ("championsbss", "gen9championsbssregmc"),
-            ("gen9singles", AG),
-            ("gen9doubles", AG),
-        ];
-        PRESETS.iter().find(|(p, _)| pikapro_data::id_eq(p, preset_id)).map(|&(_, id)| id)
+    /// The validation format of a [`pikapro::Format`]: a Champions format's
+    /// regulation's ([`pikapro::Format::regulation_format`]; its id,
+    /// `championsvgc`, doesn't say which), otherwise
+    /// [`ValidationFormat::for_preset`] of its id.
+    pub fn for_format(format: &pikapro::Format) -> Option<ValidationFormat> {
+        match format.regulation_format() {
+            Some((r, kind)) => Some(ValidationFormat::for_regulation(r, kind)),
+            None => ValidationFormat::for_preset(format.id),
+        }
     }
 
-    /// A validation format by its Showdown id.
+    /// The Showdown id of [`ValidationFormat::for_preset`]'s format.
+    pub fn preset_id(id: &str) -> Option<&'static str> {
+        ValidationFormat::for_preset(id).map(|f| f.id)
+    }
+
+    /// A validation format by its Showdown id: one of
+    /// [`ValidationFormat::all`], or a Champions regulation's format
+    /// ([`ValidationFormat::for_regulation`]: a best-of-3 id gives its VGC
+    /// format).
     pub fn by_id(id: &str) -> Option<ValidationFormat> {
+        if let Some((r, kind)) = Regulation::from_showdown_id(id) {
+            return Some(ValidationFormat::for_regulation(r, kind));
+        }
         ValidationFormat::all().into_iter().find(|f| pikapro_data::id_eq(f.id, id))
     }
 
@@ -659,10 +739,63 @@ mod tests {
     #[test]
     fn presets_map_to_validation_formats() {
         assert_eq!(ValidationFormat::for_preset("gen9vgc").map(|f| f.id), Some("gen9vgc2025regi"));
-        assert_eq!(ValidationFormat::for_preset("championsvgc").map(|f| f.id), Some("gen9championsvgc2026regmc"));
-        assert_eq!(ValidationFormat::for_preset("championsbss").map(|f| f.id), Some("gen9championsbssregmc"));
+        assert_eq!(ValidationFormat::for_preset("championsvgc").map(|f| f.id), Some("gen9championsvgc2026regmd"));
+        assert_eq!(ValidationFormat::for_preset("championsbss").map(|f| f.id), Some("gen9championsbssregmd"));
         let ag = Some("gen9anythinggoes@@@Species Clause");
         assert_eq!(ValidationFormat::for_preset("gen9singles").map(|f| f.id), ag);
         assert_eq!(ValidationFormat::for_preset("gen9doubles").map(|f| f.id), ag);
+        // A regulation's formats validate as that regulation, a best-of-3
+        // as its VGC format.
+        for &r in Regulation::ALL {
+            for kind in RegulationFormatKind::ALL {
+                let expected = if kind == RegulationFormatKind::VgcBestOf3 { RegulationFormatKind::Vgc } else { kind };
+                let id = r.showdown_id(kind);
+                assert_eq!(ValidationFormat::for_regulation(r, kind).id, r.showdown_id(expected));
+                assert_eq!(ValidationFormat::for_preset(id).map(|f| f.name), Some(r.format(expected).name));
+                assert_eq!(ValidationFormat::by_id(id).map(|f| f.name), Some(r.format(expected).name));
+            }
+        }
+    }
+
+    /// Reg M-C's banlist is twelve item bans after Flat Rules', in
+    /// Showdown's order; Reg M-D has none.
+    #[test]
+    fn regulations_carry_their_banlists() {
+        let mc = ValidationFormat::champions_vgc_2026_reg_mc();
+        assert_eq!(mc.rules.len(), 5 + 12);
+        assert!(mc.is_banned(Target::Item(pikapro_data::gen9::items::CHOICE_BAND)));
+        assert_eq!(mc.rules[5].source, "");
+        let md = ValidationFormat::for_regulation(Regulation::MD, RegulationFormatKind::Vgc);
+        assert_eq!(md.rules.len(), 5);
+        assert!(!md.is_banned(Target::Item(pikapro_data::gen9::items::CHOICE_BAND)));
+        // Every generated ban is one the validator checks.
+        for &r in Regulation::ALL {
+            let rules = regulation_rules(r);
+            assert!(rules.iter().all(|rule| !matches!(rule.target, Target::Unported(_))), "{}", r.name());
+        }
+    }
+
+    /// A ban the validator doesn't check (a newer pikapro-data's kind)
+    /// fails every team, with a message saying why, rather than panicking.
+    #[test]
+    fn an_unported_ban_fails_every_team() {
+        let ban = Ban::Item(pikapro_data::gen9::items::CHOICE_BAND);
+        let mut rules = regulation_rules(Regulation::MD).to_vec();
+        rules.push(Rule::ban(Target::Unported(ban), ""));
+        let format = ValidationFormat {
+            rules: Vec::leak(rules),
+            ..ValidationFormat::for_regulation(Regulation::MD, RegulationFormatKind::Vgc)
+        };
+        let team = pikapro::testing::sample_team(&pikapro::Format::champions_vgc());
+        let ok = crate::Validator::new(ValidationFormat::for_regulation(Regulation::MD, RegulationFormatKind::Vgc));
+        assert!(ok.check(&team, &[]).problems.is_empty());
+        let v = crate::Validator::new(format);
+        let problems = v.check(&team, &[]).problems;
+        assert_eq!(problems.len(), 1);
+        assert_eq!(problems[0].kind, crate::ProblemKind::UnportedBan(ban));
+        assert_eq!(
+            v.messages(&problems),
+            ["This format has a ban pikapro-validate doesn't check (Item(ItemId(64))): update pikapro-validate."]
+        );
     }
 }

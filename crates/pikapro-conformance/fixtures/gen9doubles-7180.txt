@@ -223,8 +223,8 @@ expect |-damage|p2a: Gabite|112/158
 expect |-damage|p2a: Gabite|112/158
 expect |rng|100|38
 expect |-unboost|p1b: Greninja|spe|2
-expect |move|p2a: Gabite|Block||[still]
-expect |-fail|p2a: Gabite
+expect |move|p2a: Gabite|Block|p1a: Banette
+expect |-immune|p1a: Banette
 expect |move|p1a: Banette|Ice Fang|p2a: Gabite
 expect |rng|100|26
 expect |rng|24|7

@@ -25,9 +25,9 @@ pub fn active_speed(battle: &Battle, side: SideId, slot: usize) -> Option<u32> {
 /// (`pikapro-validate`'s `validate_preset`, and Showdown's
 /// `validate-team`):
 ///
-/// * Champions (`championsvgc`, `championsbss`): legal in VGC 2026 Reg M-C
-///   and BSS Reg M-C, with two Mega Stone holders (Charizard, Garchomp) and
-///   Stat Points;
+/// * Champions (`championsvgc`, `championsbss`): legal in the current
+///   regulation's VGC and BSS formats ([`crate::Regulation::CURRENT`]),
+///   with two Mega Stone holders (Charizard, Garchomp) and Stat Points;
 /// * Scarlet/Violet (`gen9vgc`, `gen9singles`, `gen9doubles`): legal in
 ///   VGC 2025 Reg I and in Anything Goes with Species Clause (the custom
 ///   games' rules), with a Tera Type each and EVs;

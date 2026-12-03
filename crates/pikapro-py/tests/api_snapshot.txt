@@ -40,6 +40,7 @@ class Battle(format, teams, seed=None, *, log=True, players=None)
     parse_choice(self, /, side, choice)
     players: attribute
     raw_log(self, /, start=0)
+    regulation: attribute
     request(self, /, side)
     request_json(self, /, side)
     request_kind(self, /, side)
@@ -90,6 +91,7 @@ class RandomTeams(format, mode='uniform', *, level=None, team_size=None, spreads
     format: attribute
     mode: attribute
     pair(self, /, seed, packed=False)
+    regulation: attribute
     team(self, /, seed, packed=False)
 class Record()
     __contains__(self, key, /)
@@ -114,6 +116,7 @@ def kind(value)
 def names(table, format='gen9vgc')
 def pack(team, format)
 def random_team(format, mode='uniform', seed=0, *, packed=False, **options)
+def regulations()
 def sample_slots(pool, rng)
 def sample_team(format)
 def sample_uniform(masks, rng)
@@ -168,6 +171,7 @@ class ChannelSeries(format_id, best_of=None)
     over: property
     record(self, session, winner=None, tie=False)
     recorded: property
+    regulation: property
     result: property
     settle(self, winner=None, tie=False)
     ties: property
@@ -187,6 +191,7 @@ class ChannelSession(format_id, *, observation='basic', masks='factored', switch
     needs_action: property
     obs: property
     observation: property
+    regulation: property
     request_kind: property
     series_row: property
     settle_series(self, winner=None, tie=False)
@@ -284,6 +289,7 @@ class TeamPool(texts, format, labels=None)
     __len__(self, /)
     format: attribute
     labels: attribute
+    regulation: attribute
     rejected: attribute
     team(self, /, i, packed=False)
     teams(self, /, packed=False)
@@ -415,6 +421,7 @@ class TeamPool(texts, format, labels=None)
     __len__(self, /)
     format: attribute
     labels: attribute
+    regulation: attribute
     rejected: attribute
     team(self, /, i, packed=False)
     teams(self, /, packed=False)
@@ -535,7 +542,7 @@ class PlayResults(format, players, battles, seconds)
     turns: property
     unavailable: property
     wins: property
-SHOWDOWN_FORMATS: dict = <dict of 8, 22db9bc9bd5a3f8a>
+SHOWDOWN_FORMATS: dict = <dict of 8, c77675780089eb1b>
 UNKNOWN: str = '?'
 def action_to_index(action, battle, pikapro_battle, side, *, fake=False, strict=True)
 def choice_text(message)

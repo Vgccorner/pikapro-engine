@@ -1,0 +1,355 @@
+# championsvgc-gen5-75900004-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@option replay omniscient
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"gen5,8dc9fa86231d18bd","rated":"Tournament battle"}
+>player p1 {"name":"Alice","team":"Torkoal||RoseliBerry|Drought|Reversal|Lonely|4,,24,26,,10|M|||50|,,,,,Grass]Mudsdale|||Stamina|Charm,TrickRoom,NastyPlot,MorningSun|Mild|9,3,17,19,11,5|M|||50|,,,,,Normal]Alcremie-Lemon-Cream||MistySeed|SweetVeil|HyperBeam|Timid|18,7,20,3,4,12||||50|,,,,,Fairy]Nibbles|Tyrantrum||StrongJaw|RageFist|Modest|8,22,,18,17,1|F|||50|,,,,,Steel]Falinks||Falinksite|BattleArmor|BulkUp,HeatWave,Endure,Moonlight|Careful|3,4,21,,11,21||||50|,,PokeBall,,,Bug]Forretress||SharpBeak|Sturdy|Feint|Relaxed|2,24,,7,28,4||||50|,,,,,Ghost","rating":1500}
+>player p2 {"name":"Bob","team":"Sparky|Venusaur|Venusaurite|Overgrow|Howl|Adamant|3,2,29,8,3,10|F|||50|,,GreatBall,,,Dragon]Inteleon||PayapaBerry|Torrent|Superpower,SludgeWave|Bold|6,1,27,18,7,7||||50|,,FriendBall,,,Fighting]Raichu-Alola||WacanBerry|SurgeSurfer|ShadowPunch,StompingTantrum|Gentle|31,,13,20,,2||||50|,,,,,Poison]Hydreigon||IronBall|Levitate|ExpandingForce,DrainingKiss,SoftBoiled|Brave|1,15,21,,29,||||50|,,,,,Poison]Simipour||FocusSash|Gluttony|GastroAcid,SleepTalk,Hypnosis,GuardSplit|Gentle|12,10,1,27,4,11|M|||50|,,,,,Stellar]Zoë|Mawile|BlackGlasses|Intimidate|SpiritBreak,BodyPress|Timid|3,,27,2,32,1|F||S|50|,,,,,Ground","rating":1500}
+>p2 team 1 2
+
+>p1 team 0x2, 1
+>p2 team 2165
+>p1 move 4, switch 3
+@write
+>p2 switch 4, move 1 mega
+>p1 move 2, switch 3
+>p2 move 1 1, switch 4
+>p2 move 3 2, switch 4
+@write
+
+>p1 move 3, move 1 2
+>p2 switch 0
+>p2 move 4 2, switch 4
+@write
+>p1 move 3, switch 4
+>p2 switch 4, move 2
+>p1 move 2, move 1 -1
+>p2 switch 4, switch 3
+>p2 move 1
+>p1 move 1 +2,move Rage Fist +1
+@write
+# a comment
+>p2 move 1, move 1 +2
+>p2 switch 3, move 1 2
+>p1 default
+>p1 move trickroom ,  move 1 +1
+>p2 switch 4, move 1 1
+@write
+>p1 move 1 2, move 1 2
+>p1 undo
+>p2 move sleeptalk 3 mega, switch venusaur-mega
+@write
+>p2 move 1 1, switch 3
+>p1 
+>p1 switch 3, switch 4
+>p2 move 3 2, move 1
+@write
+>p1 default
+>p2 switch Zoë, skip
+>p1 move 1, switch 4
+>p2 switch 3, move 1
+>p1 move 1 -1 mega
+@write
+>p2 switch mawile ,  move 1
+>p1 move 1 1, switch 4
+>p2 shift
+@write
+>p1 move 1, switch mudsdale
+@write
+>p2 move 1　1
+>p2 move 2 -2, switch 3
+>p1 move 1 -2, move 3
+>p2 default
+>p2 switch 3
+>p2 move 2 -2, move 2
+>p1 move 1, move 1 2
+@write
+>p2 move 1 2, move 1 1
+>tiebreak
+@message
+|t:|
+|gametype|doubles
+|player|p1|Alice||1500
+|player|p2|Bob||1500
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rated|Tournament battle
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Torkoal, L50, M|
+|poke|p1|Mudsdale, L50, M|
+|poke|p1|Alcremie-Lemon-Cream, L50, F|
+|poke|p1|Tyrantrum, L50, F|
+|poke|p1|Falinks, L50|
+|poke|p1|Forretress, L50, M|
+|poke|p2|Venusaur, L50, F|
+|poke|p2|Inteleon, L50, M|
+|poke|p2|Raichu-Alola, L50, M|
+|poke|p2|Hydreigon, L50, M|
+|poke|p2|Simipour, L50, M|
+|poke|p2|Mawile, L50, F, shiny|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|uhtmlchange|otsrequest|
+|switch|p1a: Mudsdale|Mudsdale, L50, M|184/184
+|switch|p1b: Torkoal|Torkoal, L50, M|149/149
+|switch|p2a: Inteleon|Inteleon, L50, M|151/151
+|switch|p2b: Sparky|Venusaur, L50, F|158/158
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Torkoal
+|turn|1
+@message
+|
+|t:|
+|switch|p2a: Simipour|Simipour, L50, M|162/162
+|switch|p1b: Alcremie|Alcremie-Lemon-Cream, L50, F|158/158
+|detailschange|p2b: Sparky|Venusaur-Mega, L50, F
+|-mega|p2b: Sparky|Venusaur|Venusaurite
+|move|p2b: Sparky|Howl|p2b: Sparky|[spread] p2a,p2b
+|-boost|p2a: Simipour|atk|1
+|-boost|p2b: Sparky|atk|1
+|move|p1a: Mudsdale|Morning Sun|p1a: Mudsdale
+|-fail|p1a: Mudsdale|heal
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|2
+|
+|t:|
+|switch|p2b: Inteleon|Inteleon, L50, M|151/151
+|switch|p1b: Torkoal|Torkoal, L50, M|149/149
+|move|p2a: Simipour|Gastro Acid|p1a: Mudsdale
+|-endability|p1a: Mudsdale
+|move|p1a: Mudsdale|Trick Room|p1a: Mudsdale
+|-fieldstart|move: Trick Room|[of] p1a: Mudsdale
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|3
+@message
+|
+|t:|
+|switch|p2b: Sparky|Venusaur-Mega, L50, F|158/158
+|move|p1b: Torkoal|Reversal|p2b: Sparky
+|-resisted|p2b: Sparky|1
+|-damage|p2b: Sparky|155/158
+|move|p1a: Mudsdale|Nasty Plot|p1a: Mudsdale
+|-boost|p1a: Mudsdale|spa|2
+|move|p2a: Simipour|Hypnosis|p1b: Torkoal|[miss]
+|-miss|p2a: Simipour|p1b: Torkoal
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|4
+@message
+|
+|t:|
+|switch|p1b: Nibbles|Tyrantrum, L50, F|165/165
+|switch|p2b: Inteleon|Inteleon, L50, M|151/151
+|move|p1a: Mudsdale|Nasty Plot|p1a: Mudsdale
+|-boost|p1a: Mudsdale|spa|2
+|move|p2a: Simipour|Guard Split|p1b: Nibbles
+|-activate|p2a: Simipour|move: Guard Split|[of] p1b: Nibbles
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|5
+|
+|t:|
+|switch|p2a: Sparky|Venusaur-Mega, L50, F|155/158
+|move|p1b: Nibbles|Rage Fist|p1a: Mudsdale
+|-damage|p1a: Mudsdale|158/184
+|move|p2b: Inteleon|Sludge Wave|p1b: Nibbles|[spread] p2a,p1a,p1b
+|-crit|p2a: Sparky
+|-resisted|p1a: Mudsdale|1
+|-resisted|p1b: Nibbles|1
+|-damage|p2a: Sparky|102/158
+|-damage|p1a: Mudsdale|138/184
+|-damage|p1b: Nibbles|139/165
+|move|p1a: Mudsdale|Trick Room|p1a: Mudsdale
+|-fieldend|move: Trick Room
+|
+|-weather|none
+|upkeep
+|turn|6
+@message
+|
+|t:|
+|move|p2b: Inteleon|Superpower|p1b: Nibbles
+|-supereffective|p1b: Nibbles|1
+|-damage|p1b: Nibbles|59/165
+|-unboost|p2b: Inteleon|atk|1
+|-unboost|p2b: Inteleon|def|1
+|move|p2a: Sparky|Howl|p2a: Sparky|[spread] p2a,p2b
+|-boost|p2a: Sparky|atk|1
+|-boost|p2b: Inteleon|atk|1
+|move|p1b: Nibbles|Rage Fist|p2a: Sparky
+|-damage|p2a: Sparky|49/158
+|move|p1a: Mudsdale|Charm|p2b: Inteleon
+|-unboost|p2b: Inteleon|atk|2
+|
+|upkeep
+|turn|7
+|
+|t:|
+|switch|p2a: Zoë|Mawile, L50, F, shiny|128/128
+|-ability|p2a: Zoë|Intimidate|boost
+|-unboost|p1a: Mudsdale|atk|1
+|-unboost|p1b: Nibbles|atk|1
+|move|p2b: Inteleon|Superpower|p1b: Nibbles
+|-supereffective|p1b: Nibbles|1
+|-damage|p1b: Nibbles|11/165
+|-unboost|p2b: Inteleon|atk|1
+|-unboost|p2b: Inteleon|def|1
+|move|p1b: Nibbles|Rage Fist|p2a: Zoë
+|-damage|p2a: Zoë|62/128
+|move|p1a: Mudsdale|Charm|p2b: Inteleon
+|-unboost|p2b: Inteleon|atk|2
+|
+|upkeep
+|turn|8
+|
+|t:|
+|switch|p2a: Simipour|Simipour, L50, M|162/162
+|move|p2b: Inteleon|Superpower|p1a: Mudsdale
+|-damage|p1a: Mudsdale|127/184
+|-unboost|p2b: Inteleon|atk|1
+|-unboost|p2b: Inteleon|def|1
+|move|p1b: Nibbles|Rage Fist|p2a: Simipour
+|-crit|p2a: Simipour
+|-enditem|p2a: Simipour|Focus Sash
+|-damage|p2a: Simipour|1/162
+|move|p1a: Mudsdale|Trick Room|p1a: Mudsdale
+|-fieldstart|move: Trick Room|[of] p1a: Mudsdale
+|
+|upkeep
+|turn|9
+@message
+|
+|t:|
+|switch|p1a: Alcremie|Alcremie-Lemon-Cream, L50, F|158/158
+|switch|p1b: Torkoal|Torkoal, L50, M|149/149
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Torkoal
+|switch|p2b: Sparky|Venusaur-Mega, L50, F|49/158
+|move|p2a: Simipour|Gastro Acid|p1a: Alcremie
+|-endability|p1a: Alcremie
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|10
+@message
+|
+|t:|
+|move|p1b: Torkoal|Reversal|p2b: Sparky
+|-resisted|p2b: Sparky|1
+|-damage|p2b: Sparky|46/158
+|move|p1a: Alcremie|Hyper Beam|p2a: Simipour
+|-damage|p2a: Simipour|0 fnt
+|-mustrecharge|p1a: Alcremie
+|faint|p2a: Simipour
+|move|p2b: Sparky|Howl|p2b: Sparky
+|-boost|p2b: Sparky|atk|1
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|
+|switch|p2a: Zoë|Mawile, L50, F, shiny|62/128
+|-ability|p2a: Zoë|Intimidate|boost
+|-unboost|p1a: Alcremie|atk|1
+|-unboost|p1b: Torkoal|atk|1
+|turn|11
+|
+|t:|
+|switch|p1b: Nibbles|Tyrantrum, L50, F|11/165
+|switch|p2a: Inteleon|Inteleon, L50, M|151/151
+|cant|p1a: Alcremie|recharge
+|move|p2b: Sparky|Howl|p2b: Sparky|[spread] p2a,p2b
+|-boost|p2a: Inteleon|atk|1
+|-boost|p2b: Sparky|atk|1
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|12
+@message
+|
+|t:|
+|switch|p1b: Torkoal|Torkoal, L50, M|149/149
+|switch|p2a: Zoë|Mawile, L50, F, shiny|62/128
+|-ability|p2a: Zoë|Intimidate|boost
+|-unboost|p1a: Alcremie|atk|1
+|-unboost|p1b: Torkoal|atk|1
+|move|p1a: Alcremie|Hyper Beam|p2a: Zoë
+|-resisted|p2a: Zoë|1
+|-damage|p2a: Zoë|26/128
+|-mustrecharge|p1a: Alcremie
+|move|p2b: Sparky|Howl|p2b: Sparky|[spread] p2a,p2b
+|-boost|p2a: Zoë|atk|1
+|-boost|p2b: Sparky|atk|1
+|
+|-weather|SunnyDay|[upkeep]
+|-fieldend|move: Trick Room
+|upkeep
+|turn|13
+@message
+|
+|t:|
+|switch|p2b: Inteleon|Inteleon, L50, M|151/151
+|switch|p1b: Mudsdale|Mudsdale, L50, M|127/184
+|cant|p1a: Alcremie|recharge
+|move|p2a: Zoë|Body Press|p2b: Inteleon
+|-crit|p2b: Inteleon
+|-damage|p2b: Inteleon|102/151
+|
+|-weather|none
+|upkeep
+|turn|14
+|
+|t:|
+|move|p2b: Inteleon|Superpower|p1a: Alcremie
+|-resisted|p1a: Alcremie|1
+|-damage|p1a: Alcremie|138/158
+|-unboost|p2b: Inteleon|atk|1
+|-unboost|p2b: Inteleon|def|1
+|move|p1a: Alcremie|Hyper Beam|p1b: Mudsdale
+|-damage|p1b: Mudsdale|51/184
+|-mustrecharge|p1a: Alcremie
+|-ability|p1b: Mudsdale|Stamina|boost
+|-boost|p1b: Mudsdale|def|1
+|move|p2a: Zoë|Spirit Break|p1a: Alcremie
+|-damage|p1a: Alcremie|80/158
+|-unboost|p1a: Alcremie|spa|1
+|move|p1b: Mudsdale|Nasty Plot|p1b: Mudsdale
+|-boost|p1b: Mudsdale|spa|2
+|
+|upkeep
+|turn|15
+|
+|t:|
+|move|p2b: Inteleon|Sludge Wave|p1a: Alcremie|[spread] p1a,p1b
+|-immune|p2a: Zoë
+|-supereffective|p1a: Alcremie|1
+|-resisted|p1b: Mudsdale|1
+|-damage|p1a: Alcremie|12/158
+|-damage|p1b: Mudsdale|30/184
+|-ability|p1b: Mudsdale|Stamina|boost
+|-boost|p1b: Mudsdale|def|1
+|cant|p1a: Alcremie|recharge
+|move|p2a: Zoë|Body Press|p2b: Inteleon
+|-damage|p2b: Inteleon|50/151
+|move|p1b: Mudsdale|Charm|p2b: Inteleon
+|-unboost|p2b: Inteleon|atk|2
+|
+|upkeep
+|turn|16
+@message
+|message|Time's up! Going to tiebreaker...
+|-message|Alice: 4 Pokemon left; Bob: 3 Pokemon left
+|
+|win|Alice

@@ -1,0 +1,608 @@
+# championsvgc-sodium-75900105-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,a45604ac6d7e9f4c"}
+>player p1 {"name":"Alice","team":"Sandaconda|||SandSpit|RisingVoltage,Disable,SkitterSmack,Quash|Docile|26,5,,,32,3|F|||50|,,,,,Fighting]ThisNameIsFarTooLongToKeep|VivillonFancy|PasshoBerry|ShieldDust|PsychicNoise|Bashful|6,5,20,5,7,13|F|||50|,,,,,Fire]Hydreigon||RoseliBerry|Levitate|LuminaCrash,FieryDance,FlowerTrick,RagingBull|Jolly|20,29,,,16,1||||50|,,QuickBall,,,Fire]Corviknight|||Pressure|HealingWish|Serious|1,12,8,8,1,32||||50|,,,,,Rock]Sirfetch’d||BlackGlasses|Scrappy|Inferno,SunnyDay|Lonely|1,5,22,,12,19|F||S|50|,,NestBall,,,Fire]Slowking|||Oblivious|Hypnosis|Lax|1,20,23,19,3,||||50|,,,,,Fire","rating":1500}
+>player p2 {"name":"Bob","team":"Pinsir||ColburBerry|Moxie|FlashCannon|Brave|10,26,27,,3,|M|||50|,,BeastBall,,,Fairy]Big Tony's Pal|Ceruledge|PoisonBarb|FlashFire|WaveCrash,SmackDown|Careful|,13,13,23,2,12|F|||50|,,,,,Rock]Luxray|||Intimidate|Comeuppance,Inferno|Docile|2,4,18,11,21,|M|||50|,,,,,Psychic]Tauros-Paldea-Aqua|||CudChew|Instruct,Reflect|Gentle|1,1,4,5,32,23||||50|,,PremierBall,,,Poison]Sneasler||FlameOrb|Pressure|StormThrow,Sandstorm,PinMissile|Quiet|6,6,,12,11,24||||50|,,,,,Steel]Sir Hops-a-Lot|Falinks|Falinksite|Defiant|MachPunch,Tickle|Timid|3,12,26,16,,9|||S|50|,,,,,Psychic"}
+>p2 team 4362
+@write
+>p1 Move 1
+>p1 team 1234
+>p2 switch 4, move 2 1
+>p2 ﻿switch 3　
+>p1 move 4 -2, move 1 -1
+>p1 switch 1
+>p2 move 1 -2, move 2 1
+@write
+# a comment
+>p1 move 1 1, move 1 2
+# a comment
+>p1 move skittersmack -2, move Psychic Noise -1
+>p2 switch Big Tony's Pal,switch Sir Hops-a-Lot
+>p2 switch luxray
+>p1 move 4 2, switch 4
+@write
+>p2 switch 4, move 1 2 mega
+>p1 move 1 1 ,  switch ThisNameIsFarTooLong
+>p1 default
+>p2 switch 3, move tickle 1
+@write
+>p1 pass, switch 3
+>p1 move 3 1 mega
+>p1 undo
+>p1 move 4 1, move 4 2
+@write
+
+>p2 switch 4, move 1 1
+>p1 move Skitter Smack +1,move Lumina Crash 2
+>p2 move 1 2, move 1 1
+@write
+>p1 switch 4, pass
+>p1 switch 4, pass
+
+>p2 switch -0
+>p2 pass, switch 3
+# a comment
+>p1 move 1 1, move 3 2
+>p2 move 2 -2, switch 4
+>p2 pass, switch 4
+>p2 move 1 1 mega
+@write
+>p1 move 1 -2, move 1 1
+>p2 move 2 1, move 2
+@write
+>p1 pass, move 2 1
+>p2 move 1 2, move 1 -1
+@write
+# a comment
+>p2 move 1 2, move 2
+@write
+>p1 pass ,  move Fiery Dance +1
+
+>p1 switch corviknight
+>p1 pass, move 4 2
+>p1 move 1
+>p1 pass, move flowertrick +2
+>p2 move 99999999999999999999
+>p2 pass, move 2
+>p1 move 1
+@message
+update
+|t:|
+|gametype|doubles
+|player|p1|Alice||1500
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Sandaconda, L50, F|
+|poke|p1|Vivillon-Fancy, L50, F|
+|poke|p1|Hydreigon, L50, F|
+|poke|p1|Corviknight, L50, F|
+|poke|p1|Sirfetch’d, L50, F, shiny|
+|poke|p1|Slowking, L50, M|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Ceruledge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Tauros-Paldea-Aqua, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Falinks, L50, shiny|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+@message
+sideupdate
+p1
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"173/173","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"161/161","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"187/187","active":false,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"174/174","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: Sirfetch’d","details":"Sirfetch’d, L50, F, shiny","condition":"138/138","active":false,"stats":{"atk":176,"def":123,"spa":88,"spd":114,"spe":104},"moves":["inferno","sunnyday"],"baseAbility":"scrappy","item":"blackglasses","pokeball":"nestball","ability":"scrappy","commanding":false,"reviving":false},{"ident":"p1: Slowking","details":"Slowking, L50, M","condition":"171/171","active":false,"stats":{"atk":115,"def":135,"spa":139,"spd":119,"spe":50},"moves":["hypnosis"],"baseAbility":"oblivious","item":"","pokeball":"pokeball","ability":"oblivious","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Pinsir","details":"Pinsir, L50, M","condition":"150/150","active":true,"stats":{"atk":188,"def":147,"spa":75,"spd":93,"spe":94},"moves":["flashcannon"],"baseAbility":"moxie","item":"colburberry","pokeball":"beastball","ability":"moxie","commanding":false,"reviving":false},{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"150/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"157/157","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"151/151","active":false,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Sneasler","details":"Sneasler, L50, F","condition":"161/161","active":false,"stats":{"atk":156,"def":80,"spa":79,"spd":111,"spe":147},"moves":["stormthrow","sandstorm","pinmissile"],"baseAbility":"pressure","item":"flameorb","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks, L50, shiny","condition":"143/143","active":false,"stats":{"atk":118,"def":146,"spa":106,"spd":80,"spe":114},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Unrecognized choice: Move 1
+@message
+sideupdate
+p2
+|error|[Invalid choice] Incomplete choice: ﻿switch 3　 - missing other pokemon
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+update
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Sandaconda|Sandaconda, L50, F|173/173
+|switch|p1a: Sandaconda|Sandaconda, L50, F|100/100
+|split|p1
+|switch|p1b: ThisNameIsFarTooLong|Vivillon-Fancy, L50, F|161/161
+|switch|p1b: ThisNameIsFarTooLong|Vivillon-Fancy, L50, F|100/100
+|split|p2
+|switch|p2a: Tauros|Tauros-Paldea-Aqua, L50, M|151/151
+|switch|p2a: Tauros|Tauros-Paldea-Aqua, L50, M|100/100
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|157/157
+|switch|p2b: Luxray|Luxray, L50, M|100/100
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Sandaconda|atk|1
+|-unboost|p1b: ThisNameIsFarTooLong|atk|1
+|turn|1
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Rising Voltage","id":"risingvoltage","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Disable","id":"disable","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Skitter Smack","id":"skittersmack","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Quash","id":"quash","pp":16,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Psychic Noise","id":"psychicnoise","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"173/173","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"161/161","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"187/187","active":false,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"174/174","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Instruct","id":"instruct","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Reflect","id":"reflect","pp":20,"maxpp":20,"target":"allySide","disabled":false}]},{"moves":[{"move":"Comeuppance","id":"comeuppance","pp":12,"maxpp":12,"target":"scripted","disabled":false},{"move":"Inferno","id":"inferno","pp":8,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"151/151","active":true,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"157/157","active":true,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks, L50, shiny","condition":"143/143","active":false,"stats":{"atk":118,"def":146,"spa":106,"spd":80,"spe":114},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"150/150","active":false,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Incomplete choice: switch luxray - missing other pokemon
+@message
+update
+|
+|t:|
+|move|p2a: Tauros|Instruct||[still]
+|-fail|p2a: Tauros
+|move|p1b: ThisNameIsFarTooLong|Psychic Noise|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|126/157
+|-damage|p2b: Luxray|80/100
+|-start|p2b: Luxray|move: Heal Block
+|move|p1a: Sandaconda|Rising Voltage|p2a: Tauros
+|-supereffective|p2a: Tauros|1
+|-crit|p2a: Tauros
+|split|p2
+|-damage|p2a: Tauros|95/151
+|-damage|p2a: Tauros|62/100
+|move|p2b: Luxray|Inferno|p1a: Sandaconda
+|split|p1
+|-damage|p1a: Sandaconda|127/173
+|-damage|p1a: Sandaconda|73/100
+|-status|p1a: Sandaconda|brn
+|-weather|Sandstorm|[from] ability: Sand Spit|[of] p1a: Sandaconda
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Tauros|86/151|[from] Sandstorm
+|-damage|p2a: Tauros|56/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: ThisNameIsFarTooLong|151/161|[from] Sandstorm
+|-damage|p1b: ThisNameIsFarTooLong|93/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Luxray|117/157|[from] Sandstorm
+|-damage|p2b: Luxray|74/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sandaconda|117/173 brn|[from] brn
+|-damage|p1a: Sandaconda|67/100 brn|[from] brn
+|upkeep
+|turn|2
+|
+|t:|
+|split|p2
+|switch|p2a: Big Tony's Pal|Ceruledge, L50, F|150/150
+|switch|p2a: Big Tony's Pal|Ceruledge, L50, F|100/100
+|split|p2
+|switch|p2b: Sir Hops-a-Lot|Falinks, L50, shiny|143/143
+|switch|p2b: Sir Hops-a-Lot|Falinks, L50, shiny|100/100
+|move|p1b: ThisNameIsFarTooLong|Psychic Noise|p1a: Sandaconda
+|split|p1
+|-damage|p1a: Sandaconda|84/173 brn
+|-damage|p1a: Sandaconda|48/100 brn
+|-start|p1a: Sandaconda|move: Heal Block
+|move|p1a: Sandaconda|Skitter Smack|p1b: ThisNameIsFarTooLong
+|-resisted|p1b: ThisNameIsFarTooLong|1
+|split|p1
+|-damage|p1b: ThisNameIsFarTooLong|144/161
+|-damage|p1b: ThisNameIsFarTooLong|89/100
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: ThisNameIsFarTooLong|134/161|[from] Sandstorm
+|-damage|p1b: ThisNameIsFarTooLong|83/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Big Tony's Pal|141/150|[from] Sandstorm
+|-damage|p2a: Big Tony's Pal|94/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Sir Hops-a-Lot|135/143|[from] Sandstorm
+|-damage|p2b: Sir Hops-a-Lot|94/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sandaconda|74/173 brn|[from] brn
+|-damage|p1a: Sandaconda|42/100 brn|[from] brn
+|upkeep
+|turn|3
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Rising Voltage","id":"risingvoltage","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Disable","id":"disable","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Skitter Smack","id":"skittersmack","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Quash","id":"quash","pp":16,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Psychic Noise","id":"psychicnoise","pp":10,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"74/173 brn","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"134/161","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"187/187","active":false,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"174/174","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Wave Crash","id":"wavecrash","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Smack Down","id":"smackdown","pp":16,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Mach Punch","id":"machpunch","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Tickle","id":"tickle","pp":20,"maxpp":20,"target":"normal","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"141/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks, L50, shiny","condition":"135/143","active":true,"stats":{"atk":118,"def":146,"spa":106,"spd":80,"spe":114},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"117/157","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"86/151","active":false,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Corviknight|Corviknight, L50, F|174/174
+|switch|p1b: Corviknight|Corviknight, L50, F|100/100
+|-ability|p1b: Corviknight|Pressure
+|split|p2
+|switch|p2a: Tauros|Tauros-Paldea-Aqua, L50, M|86/151
+|switch|p2a: Tauros|Tauros-Paldea-Aqua, L50, M|56/100
+|detailschange|p2b: Sir Hops-a-Lot|Falinks-Mega, L50, shiny
+|-mega|p2b: Sir Hops-a-Lot|Falinks|Falinksite
+|move|p2b: Sir Hops-a-Lot|Mach Punch|p1b: Corviknight
+|split|p1
+|-damage|p1b: Corviknight|144/174
+|-damage|p1b: Corviknight|82/100
+|move|p1a: Sandaconda|Quash||[still]
+|-fail|p1a: Sandaconda
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Tauros|77/151|[from] Sandstorm
+|-damage|p2a: Tauros|50/100g|[from] Sandstorm
+|split|p2
+|-damage|p2b: Sir Hops-a-Lot|127/143|[from] Sandstorm
+|-damage|p2b: Sir Hops-a-Lot|88/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sandaconda|64/173 brn|[from] brn
+|-damage|p1a: Sandaconda|36/100 brn|[from] brn
+|-end|p1a: Sandaconda|move: Heal Block
+|upkeep
+|turn|4
+|
+|t:|
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, M|117/157
+|switch|p2a: Luxray|Luxray, L50, M|74/100
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Sandaconda|atk|1
+|-unboost|p1b: Corviknight|atk|1
+|move|p2b: Sir Hops-a-Lot|Tickle|p1a: Sandaconda
+|-unboost|p1a: Sandaconda|atk|1
+|-unboost|p1a: Sandaconda|def|1
+|move|p1b: Corviknight|Healing Wish|p1b: Corviknight
+|faint|p1b: Corviknight
+|move|p1a: Sandaconda|Rising Voltage|p2a: Luxray
+|-resisted|p2a: Luxray|1
+|split|p2
+|-damage|p2a: Luxray|106/157
+|-damage|p2a: Luxray|67/100
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Sir Hops-a-Lot|119/143|[from] Sandstorm
+|-damage|p2b: Sir Hops-a-Lot|83/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Luxray|97/157|[from] Sandstorm
+|-damage|p2a: Luxray|61/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sandaconda|54/173 brn|[from] brn
+|-damage|p1a: Sandaconda|31/100 brn|[from] brn
+|upkeep
+@message
+sideupdate
+p1
+|request|{"forceSwitch":[false,true],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"54/173 brn","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":true,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"187/187","active":false,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"134/161","active":false,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false}]},"noCancel":true}
+@message
+sideupdate
+p2
+|request|{"wait":true,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"97/157","active":true,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"119/143","active":true,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"77/151","active":false,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"141/150","active":false,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Sandaconda can't mega evolve
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Hydreigon|Hydreigon, L50, F|187/187
+|switch|p1b: Hydreigon|Hydreigon, L50, F|100/100
+|turn|5
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Rising Voltage","id":"risingvoltage","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"Disable","id":"disable","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Skitter Smack","id":"skittersmack","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Quash","id":"quash","pp":15,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Lumina Crash","id":"luminacrash","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Fiery Dance","id":"fierydance","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Flower Trick","id":"flowertrick","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Raging Bull","id":"ragingbull","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"54/173 brn","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"187/187","active":true,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"134/161","active":false,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Comeuppance","id":"comeuppance","pp":12,"maxpp":12,"target":"scripted","disabled":false},{"move":"Inferno","id":"inferno","pp":7,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Mach Punch","id":"machpunch","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"Tickle","id":"tickle","pp":19,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"97/157","active":true,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"119/143","active":true,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"77/151","active":false,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"141/150","active":false,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: Big Tony's Pal|Ceruledge, L50, F|141/150
+|switch|p2a: Big Tony's Pal|Ceruledge, L50, F|94/100
+|move|p2b: Sir Hops-a-Lot|Mach Punch|p1a: Sandaconda
+|split|p1
+|-damage|p1a: Sandaconda|14/173 brn
+|-damage|p1a: Sandaconda|8/100 brn
+|move|p1b: Hydreigon|Raging Bull|p2b: Sir Hops-a-Lot
+|split|p2
+|-damage|p2b: Sir Hops-a-Lot|89/143
+|-damage|p2b: Sir Hops-a-Lot|62/100
+|move|p1a: Sandaconda|Quash||[still]
+|-fail|p1a: Sandaconda
+|
+|-weather|none
+|split|p1
+|-damage|p1a: Sandaconda|4/173 brn|[from] brn
+|-damage|p1a: Sandaconda|2/100 brn|[from] brn
+|upkeep
+|turn|6
+|
+|t:|
+|move|p2b: Sir Hops-a-Lot|Mach Punch|p1a: Sandaconda
+|split|p1
+|-damage|p1a: Sandaconda|0 fnt
+|-damage|p1a: Sandaconda|0 fnt
+|-weather|Sandstorm|[from] ability: Sand Spit|[of] p1a: Sandaconda
+|faint|p1a: Sandaconda
+|move|p1b: Hydreigon|Lumina Crash|p2b: Sir Hops-a-Lot
+|-supereffective|p2b: Sir Hops-a-Lot|1
+|split|p2
+|-damage|p2b: Sir Hops-a-Lot|0 fnt
+|-damage|p2b: Sir Hops-a-Lot|0 fnt
+|faint|p2b: Sir Hops-a-Lot
+|move|p2a: Big Tony's Pal|Wave Crash|p1b: Hydreigon
+|-resisted|p1b: Hydreigon|1
+|split|p1
+|-damage|p1b: Hydreigon|152/187
+|-damage|p1b: Hydreigon|81/100
+|split|p2
+|-damage|p2a: Big Tony's Pal|129/150|[from] Recoil
+|-damage|p2a: Big Tony's Pal|86/100|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Hydreigon|141/187|[from] Sandstorm
+|-damage|p1b: Hydreigon|75/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Big Tony's Pal|120/150|[from] Sandstorm
+|-damage|p2a: Big Tony's Pal|80/100|[from] Sandstorm
+|upkeep
+@message
+sideupdate
+p1
+|request|{"forceSwitch":[true,false],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"0 fnt","active":true,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"141/187","active":true,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"134/161","active":false,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"forceSwitch":[false,true],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"120/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"0 fnt","active":true,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"77/151","active":false,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"97/157","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You do not have a Pokémon named "-0" to switch to
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Big Tony's Pal can't mega evolve
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: Tauros|Tauros-Paldea-Aqua, L50, M|77/151
+|switch|p2b: Tauros|Tauros-Paldea-Aqua, L50, M|50/100g
+|split|p1
+|switch|p1a: ThisNameIsFarTooLong|Vivillon-Fancy, L50, F|134/161
+|switch|p1a: ThisNameIsFarTooLong|Vivillon-Fancy, L50, F|83/100
+|turn|7
+|
+|t:|
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|97/157
+|switch|p2b: Luxray|Luxray, L50, M|61/100
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: ThisNameIsFarTooLong|atk|1
+|-unboost|p1b: Hydreigon|atk|1
+|move|p1b: Hydreigon|Flower Trick|p2b: Luxray
+|-crit|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|39/157
+|-damage|p2b: Luxray|24/100
+|move|p1a: ThisNameIsFarTooLong|Psychic Noise|p2a: Big Tony's Pal
+|-crit|p2a: Big Tony's Pal
+|split|p2
+|-damage|p2a: Big Tony's Pal|77/150
+|-damage|p2a: Big Tony's Pal|51/100
+|-start|p2a: Big Tony's Pal|move: Heal Block
+|move|p2a: Big Tony's Pal|Smack Down|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|9/157
+|-damage|p2b: Luxray|5/100
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Hydreigon|130/187|[from] Sandstorm
+|-damage|p1b: Hydreigon|69/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: ThisNameIsFarTooLong|124/161|[from] Sandstorm
+|-damage|p1a: ThisNameIsFarTooLong|77/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Big Tony's Pal|68/150|[from] Sandstorm
+|-damage|p2a: Big Tony's Pal|45/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Luxray|0 fnt|[from] Sandstorm
+|-damage|p2b: Luxray|0 fnt|[from] Sandstorm
+|faint|p2b: Luxray
+|upkeep
+|
+|t:|
+|split|p2
+|switch|p2b: Tauros|Tauros-Paldea-Aqua, L50, M|77/151
+|switch|p2b: Tauros|Tauros-Paldea-Aqua, L50, M|50/100g
+|turn|8
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Psychic Noise","id":"psychicnoise","pp":9,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Lumina Crash","id":"luminacrash","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Fiery Dance","id":"fierydance","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Flower Trick","id":"flowertrick","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Raging Bull","id":"ragingbull","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"124/161","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"130/187","active":true,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"0 fnt","active":false,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Wave Crash","id":"wavecrash","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Smack Down","id":"smackdown","pp":15,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Instruct","id":"instruct","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Reflect","id":"reflect","pp":20,"maxpp":20,"target":"allySide","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"68/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"77/151","active":true,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"0 fnt","active":false,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"0 fnt","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2b: Tauros|Reflect|p2b: Tauros
+|-sidestart|p2: Bob|Reflect
+|move|p1b: Hydreigon|Lumina Crash|p2a: Big Tony's Pal
+|split|p2
+|-damage|p2a: Big Tony's Pal|34/150
+|-damage|p2a: Big Tony's Pal|22/100
+|-unboost|p2a: Big Tony's Pal|spd|2
+|move|p1a: ThisNameIsFarTooLong|Psychic Noise|p1b: Hydreigon
+|-immune|p1b: Hydreigon
+|move|p2a: Big Tony's Pal|Smack Down|p1a: ThisNameIsFarTooLong
+|-supereffective|p1a: ThisNameIsFarTooLong|2
+|split|p1
+|-damage|p1a: ThisNameIsFarTooLong|0 fnt
+|-damage|p1a: ThisNameIsFarTooLong|0 fnt
+|faint|p1a: ThisNameIsFarTooLong
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Tauros|68/151|[from] Sandstorm
+|-damage|p2b: Tauros|45/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: Hydreigon|119/187|[from] Sandstorm
+|-damage|p1b: Hydreigon|63/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Big Tony's Pal|25/150|[from] Sandstorm
+|-damage|p2a: Big Tony's Pal|16/100|[from] Sandstorm
+|-end|p2a: Big Tony's Pal|move: Heal Block
+|upkeep
+|turn|9
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Psychic Noise","id":"psychicnoise","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Lumina Crash","id":"luminacrash","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Fiery Dance","id":"fierydance","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Flower Trick","id":"flowertrick","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Raging Bull","id":"ragingbull","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"0 fnt","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"119/187","active":true,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"0 fnt","active":false,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Wave Crash","id":"wavecrash","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Smack Down","id":"smackdown","pp":14,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Instruct","id":"instruct","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Reflect","id":"reflect","pp":19,"maxpp":20,"target":"allySide","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"25/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"68/151","active":true,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"0 fnt","active":false,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"0 fnt","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2b: Tauros|Instruct|p2a: Big Tony's Pal
+|-singleturn|p2a: Big Tony's Pal|move: Instruct|[of] p2b: Tauros
+|move|p2a: Big Tony's Pal|Smack Down|p1b: Hydreigon
+|split|p1
+|-damage|p1b: Hydreigon|86/187
+|-damage|p1b: Hydreigon|45/100
+|-start|p1b: Hydreigon|Smack Down
+|move|p1b: Hydreigon|Fiery Dance|p2a: Big Tony's Pal
+|move|p2a: Big Tony's Pal|Wave Crash|p1b: Hydreigon
+|-resisted|p1b: Hydreigon|1
+|split|p1
+|-damage|p1b: Hydreigon|48/187
+|-damage|p1b: Hydreigon|25/100
+|split|p2
+|-damage|p2a: Big Tony's Pal|12/150|[from] Recoil
+|-damage|p2a: Big Tony's Pal|8/100|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Tauros|59/151|[from] Sandstorm
+|-damage|p2b: Tauros|39/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: Hydreigon|37/187|[from] Sandstorm
+|-damage|p1b: Hydreigon|19/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Big Tony's Pal|3/150|[from] Sandstorm
+|-damage|p2a: Big Tony's Pal|2/100|[from] Sandstorm
+|upkeep
+|turn|10
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Psychic Noise","id":"psychicnoise","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Lumina Crash","id":"luminacrash","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Fiery Dance","id":"fierydance","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Flower Trick","id":"flowertrick","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Raging Bull","id":"ragingbull","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: ThisNameIsFarTooLong","details":"Vivillon-Fancy, L50, F","condition":"0 fnt","active":true,"stats":{"atk":77,"def":90,"spa":115,"spd":77,"spe":122},"moves":["psychicnoise"],"baseAbility":"shielddust","item":"passhoberry","pokeball":"pokeball","ability":"shielddust","commanding":false,"reviving":false},{"ident":"p1: Hydreigon","details":"Hydreigon, L50, F","condition":"37/187","active":true,"stats":{"atk":154,"def":110,"spa":130,"spd":126,"spe":130},"moves":["luminacrash","fierydance","flowertrick","ragingbull"],"baseAbility":"levitate","item":"roseliberry","pokeball":"quickball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Corviknight","details":"Corviknight, L50, F","condition":"0 fnt","active":false,"stats":{"atk":119,"def":133,"spa":81,"spd":106,"spe":119},"moves":["healingwish"],"baseAbility":"pressure","item":"","pokeball":"pokeball","ability":"pressure","commanding":false,"reviving":false},{"ident":"p1: Sandaconda","details":"Sandaconda, L50, F","condition":"0 fnt","active":false,"stats":{"atk":132,"def":145,"spa":85,"spd":122,"spe":94},"moves":["risingvoltage","disable","skittersmack","quash"],"baseAbility":"sandspit","item":"","pokeball":"pokeball","ability":"sandspit","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Wave Crash","id":"wavecrash","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Smack Down","id":"smackdown","pp":13,"maxpp":16,"target":"normal","disabled":false}]},{"moves":[{"move":"Instruct","id":"instruct","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Reflect","id":"reflect","pp":19,"maxpp":20,"target":"allySide","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Big Tony's Pal","details":"Ceruledge, L50, F","condition":"3/150","active":true,"stats":{"atk":158,"def":113,"spa":92,"spd":134,"spe":117},"moves":["wavecrash","smackdown"],"baseAbility":"flashfire","item":"poisonbarb","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p2: Tauros","details":"Tauros-Paldea-Aqua, L50, M","condition":"59/151","active":true,"stats":{"atk":131,"def":116,"spa":55,"spd":134,"spe":143},"moves":["instruct","reflect"],"baseAbility":"cudchew","item":"","pokeball":"premierball","ability":"cudchew","commanding":false,"reviving":false},{"ident":"p2: Sir Hops-a-Lot","details":"Falinks-Mega, L50, shiny","condition":"0 fnt","active":false,"stats":{"atk":150,"def":181,"spa":106,"spd":85,"spe":141},"moves":["machpunch","tickle"],"baseAbility":"defiant","item":"falinksite","pokeball":"pokeball","ability":"defiant","commanding":false,"reviving":false},{"ident":"p2: Luxray","details":"Luxray, L50, M","condition":"0 fnt","active":false,"stats":{"atk":144,"def":117,"spa":126,"spd":120,"spe":90},"moves":["comeuppance","inferno"],"baseAbility":"intimidate","item":"","pokeball":"pokeball","ability":"intimidate","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You can't switch to a fainted Pokémon
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Lumina Crash needs a target
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Your Tauros doesn't have a move 100000000000000000000
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't do anything: The game is over
+@message
+update
+|
+|t:|
+|move|p2b: Tauros|Reflect||[still]
+|-fail|p2b: Tauros
+|move|p1b: Hydreigon|Fiery Dance|p2a: Big Tony's Pal
+|-immune|p2a: Big Tony's Pal|[from] ability: Flash Fire
+|move|p2a: Big Tony's Pal|Wave Crash|p1b: Hydreigon
+|-resisted|p1b: Hydreigon|1
+|split|p1
+|-damage|p1b: Hydreigon|1/187
+|-damage|p1b: Hydreigon|1/100
+|split|p2
+|-damage|p2a: Big Tony's Pal|0 fnt|[from] Recoil
+|-damage|p2a: Big Tony's Pal|0 fnt|[from] Recoil
+|faint|p2a: Big Tony's Pal
+|
+|-weather|none
+|upkeep
+|turn|11
+|
+|t:|
+|move|p2b: Tauros|Reflect||[still]
+|-fail|p2b: Tauros
+|move|p1b: Hydreigon|Flower Trick|p2b: Tauros
+|-supereffective|p2b: Tauros|1
+|-crit|p2b: Tauros
+|split|p2
+|-damage|p2b: Tauros|0 fnt
+|-damage|p2b: Tauros|0 fnt
+|faint|p2b: Tauros
+|
+|win|Alice
+@message
+sideupdate
+p1
+|request|null
+@message
+sideupdate
+p2
+|request|null
+@message
+end
+{"winner":"Alice","seed":"sodium,a45604ac6d7e9f4c","turns":11,"p1":"Alice","p2":"Bob","p1team":[{"name":"Sandaconda","species":"Sandaconda","item":"","ability":"Sand Spit","moves":["Rising Voltage","Disable","Skitter Smack","Quash"],"nature":"Docile","evs":{"hp":26,"atk":5,"def":0,"spa":0,"spd":32,"spe":3},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fighting","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"ThisNameIsFarTooLongToKeep","species":"Vivillon-Fancy","item":"Passho Berry","ability":"Shield Dust","moves":["Psychic Noise"],"nature":"Bashful","evs":{"hp":6,"atk":5,"def":20,"spa":5,"spd":7,"spe":13},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Hydreigon","species":"Hydreigon","item":"Roseli Berry","ability":"Levitate","moves":["Lumina Crash","Fiery Dance","Flower Trick","Raging Bull"],"nature":"Jolly","evs":{"hp":20,"atk":29,"def":0,"spa":0,"spd":16,"spe":1},"level":50,"happiness":255,"hpType":"","pokeball":"Quick Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Corviknight","species":"Corviknight","item":"","ability":"Pressure","moves":["Healing Wish"],"nature":"Serious","evs":{"hp":1,"atk":12,"def":8,"spa":8,"spd":1,"spe":32},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Rock","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sirfetch’d","species":"Sirfetch’d","item":"Black Glasses","ability":"Scrappy","moves":["Inferno","Sunny Day"],"nature":"Lonely","evs":{"hp":1,"atk":5,"def":22,"spa":0,"spd":12,"spe":19},"gender":"F","shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"Nest Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Slowking","species":"Slowking","item":"","ability":"Oblivious","moves":["Hypnosis"],"nature":"Lax","evs":{"hp":1,"atk":20,"def":23,"spa":19,"spd":3,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Pinsir","species":"Pinsir","item":"Colbur Berry","ability":"Moxie","moves":["Flash Cannon"],"nature":"Brave","evs":{"hp":10,"atk":26,"def":27,"spa":0,"spd":3,"spe":0},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"Beast Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Big Tony's Pal","species":"Ceruledge","item":"Poison Barb","ability":"Flash Fire","moves":["Wave Crash","Smack Down"],"nature":"Careful","evs":{"hp":0,"atk":13,"def":13,"spa":23,"spd":2,"spe":12},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Rock","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Luxray","species":"Luxray","item":"","ability":"Intimidate","moves":["Comeuppance","Inferno"],"nature":"Docile","evs":{"hp":2,"atk":4,"def":18,"spa":11,"spd":21,"spe":0},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Tauros","species":"Tauros-Paldea-Aqua","item":"","ability":"Cud Chew","moves":["Instruct","Reflect"],"nature":"Gentle","evs":{"hp":1,"atk":1,"def":4,"spa":5,"spd":32,"spe":23},"level":50,"happiness":255,"hpType":"","pokeball":"Premier Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sneasler","species":"Sneasler","item":"Flame Orb","ability":"Pressure","moves":["Storm Throw","Sandstorm","Pin Missile"],"nature":"Quiet","evs":{"hp":6,"atk":6,"def":0,"spa":12,"spd":11,"spe":24},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sir Hops-a-Lot","species":"Falinks","item":"Falinksite","ability":"Defiant","moves":["Mach Punch","Tickle"],"nature":"Timid","evs":{"hp":3,"atk":12,"def":26,"spa":16,"spd":0,"spe":9},"shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[1,0],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmd\",\"seed\":\"sodium,a45604ac6d7e9f4c\"}",">player p1 {\"name\":\"Alice\",\"team\":\"Sandaconda|||SandSpit|RisingVoltage,Disable,SkitterSmack,Quash|Docile|26,5,,,32,3|F|||50|,,,,,Fighting]ThisNameIsFarTooLongToKeep|VivillonFancy|PasshoBerry|ShieldDust|PsychicNoise|Bashful|6,5,20,5,7,13|F|||50|,,,,,Fire]Hydreigon||RoseliBerry|Levitate|LuminaCrash,FieryDance,FlowerTrick,RagingBull|Jolly|20,29,,,16,1||||50|,,QuickBall,,,Fire]Corviknight|||Pressure|HealingWish|Serious|1,12,8,8,1,32||||50|,,,,,Rock]Sirfetch’d||BlackGlasses|Scrappy|Inferno,SunnyDay|Lonely|1,5,22,,12,19|F||S|50|,,NestBall,,,Fire]Slowking|||Oblivious|Hypnosis|Lax|1,20,23,19,3,||||50|,,,,,Fire\",\"rating\":1500}",">player p2 {\"name\":\"Bob\",\"team\":\"Pinsir||ColburBerry|Moxie|FlashCannon|Brave|10,26,27,,3,|M|||50|,,BeastBall,,,Fairy]Big Tony's Pal|Ceruledge|PoisonBarb|FlashFire|WaveCrash,SmackDown|Careful|,13,13,23,2,12|F|||50|,,,,,Rock]Luxray|||Intimidate|Comeuppance,Inferno|Docile|2,4,18,11,21,|M|||50|,,,,,Psychic]Tauros-Paldea-Aqua|||CudChew|Instruct,Reflect|Gentle|1,1,4,5,32,23||||50|,,PremierBall,,,Poison]Sneasler||FlameOrb|Pressure|StormThrow,Sandstorm,PinMissile|Quiet|6,6,,12,11,24||||50|,,,,,Steel]Sir Hops-a-Lot|Falinks|Falinksite|Defiant|MachPunch,Tickle|Timid|3,12,26,16,,9|||S|50|,,,,,Psychic\"}",">p1 team 1, 2, 3, 4",">p2 team 4, 3, 6, 2",">p1 move risingvoltage +1, move psychicnoise +2",">p2 move instruct -2, move inferno +1",">p1 move skittersmack -2, move psychicnoise -1",">p2 switch 4, switch 3",">p1 move quash +2, switch 4",">p2 switch 4, move machpunch +2 mega",">p1 move risingvoltage, move healingwish",">p2 switch 3, move tickle +1",">p1 pass, switch 3",">p1 move quash +1, move ragingbull +2",">p2 switch 4, move machpunch +1",">p1 move skittersmack +1, move luminacrash +2",">p2 move wavecrash +2, move machpunch +1",">p1 switch 4, pass",">p2 pass, switch 3",">p1 move psychicnoise +1, move flowertrick +2",">p2 move smackdown -2, switch 4",">p2 pass, switch 4",">p1 move psychicnoise -2, move luminacrash +1",">p2 move smackdown +1, move reflect",">p1 pass, move fierydance +1",">p2 move wavecrash +2, move instruct -1",">p1 pass, move fierydance +1",">p2 move wavecrash +2, move reflect",">p1 pass, move flowertrick +2",">p2 pass, move reflect"]}

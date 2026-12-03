@@ -1444,8 +1444,12 @@ impl PublicTracker {
                     tick(v.has(V::MAGNET_RISE), &mut c.magnet_rise_turns);
                     tick(v.has(V::PARTIALLY_TRAPPED), &mut c.partial_trap_turns);
                     tick(v.has(V::UPROAR), &mut c.uproar_turns);
+                    // Slow Start counts down only once the Pokémon has
+                    // been in at a `|turn|` (`onResidual`: `if
+                    // (pokemon.activeTurns && ...)`): not at the residuals
+                    // of the turn it came in.
                     let suppressed = gas || v.has(V::ABILITY_SUPPRESSED);
-                    tick(v.has(V::SLOW_START) && !suppressed, &mut c.slow_start_turns);
+                    tick(v.has(V::SLOW_START) && !suppressed && av.turns_active > 0, &mut c.slow_start_turns);
                     tick(v.has(V::SYRUP_BOMB), &mut c.syrup_bomb_turns);
                 }
                 // A charge or a recharge whose turn was skipped.
@@ -3674,8 +3678,13 @@ impl PublicTracker {
             }
             EffectName::Item(item) => {
                 // Its `-enditem` came first, and Symbiosis may have passed
-                // it another since (Custap Berry).
-                let ended = self.ctx.item_ended.is_some_and(|(c, i)| same_mon(c, actor) && i == item);
+                // it another since (Custap Berry). Or Cud Chew ate the berry
+                // again (`-activate|...|ability: Cud Chew`, then the berry's
+                // `-enditem|...|[eat]` and its effect: Leppa Berry's
+                // `[consumed]`): a berry eaten last turn, maybe one Fling
+                // fed it, not the item it holds.
+                let ended = self.ctx.item_ended.is_some_and(|(c, i)| same_mon(c, actor) && i == item)
+                    || self.ctx.chewed.is_some_and(|(c, i)| same_mon(c, actor) && i == item);
                 if consumed {
                     if !ended
                         && let Some(mon) = self.mon_mut(actor)

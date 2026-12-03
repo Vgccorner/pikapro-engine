@@ -178,7 +178,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -448,9 +448,9 @@ expect |-boost|p1b: Basculegion|evasion|2
 expect |move|p1a: Araquanid|Acupressure|p1a: Araquanid
 expect |rng|7|2
 expect |-boost|p1a: Araquanid|spa|2
-expect |move|p2b: Toucannon|Metal Sound|p1a: Araquanid|[miss]
+expect |move|p2b: Toucannon|Metal Sound|p1a: Araquanid
 expect |rng|100|91
-expect |-miss|p2b: Toucannon|p1a: Araquanid
+expect |-unboost|p1a: Araquanid|spd|2
 expect |
 expect |upkeep
 expect |turn|12
@@ -470,8 +470,8 @@ expect |rng|100|7
 expect |rng|24|19
 expect |rng|16|12
 expect |split|p1
-expect |-damage|p1a: Araquanid|133/161
-expect |-damage|p1a: Araquanid|82/100
+expect |-damage|p1a: Araquanid|106/161
+expect |-damage|p1a: Araquanid|65/100
 expect |
 expect |upkeep
 expect |turn|13
@@ -486,9 +486,9 @@ expect |switch|p1a: Forretress|Forretress, L50, M|100/100
 expect |move|p1b: Basculegion|Horn Drill|p2b: Toucannon|[miss]
 expect |rng|100|88
 expect |-miss|p1b: Basculegion|p2b: Toucannon
-expect |move|p2b: Toucannon|Metal Sound|p1a: Forretress|[miss]
+expect |move|p2b: Toucannon|Metal Sound|p1a: Forretress
 expect |rng|100|94
-expect |-miss|p2b: Toucannon|p1a: Forretress
+expect |-unboost|p1a: Forretress|spd|2
 expect |
 expect |upkeep
 expect |turn|14
@@ -508,8 +508,8 @@ expect |rng|100|42
 expect |rng|24|14
 expect |rng|16|3
 expect |split|p1
-expect |-damage|p1a: Forretress|95/150
-expect |-damage|p1a: Forretress|63/100
+expect |-damage|p1a: Forretress|40/150
+expect |-damage|p1a: Forretress|26/100
 expect |move|p1a: Forretress|Stomping Tantrum|p2a: Excadrill
 expect |rng|100|8
 expect |rng|24|18
@@ -520,14 +520,14 @@ expect |-damage|p2a: Excadrill|100/190
 expect |-damage|p2a: Excadrill|52/100
 expect |
 expect |split|p1
-expect |-heal|p1a: Forretress|104/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|69/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|49/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|32/100|[from] item: Leftovers
 expect |upkeep
 expect |
 expect |t:|
 expect |split|p1
-expect |switch|p1b: Araquanid|Araquanid, L50, M|133/161
-expect |switch|p1b: Araquanid|Araquanid, L50, M|82/100
+expect |switch|p1b: Araquanid|Araquanid, L50, M|106/161
+expect |switch|p1b: Araquanid|Araquanid, L50, M|65/100
 expect |turn|15
 expect |
 expect |t:|
@@ -540,8 +540,8 @@ expect |rng|24|7
 expect |rng|16|5
 expect |-resisted|p1a: Forretress|2
 expect |split|p1
-expect |-damage|p1a: Forretress|92/150
-expect |-damage|p1a: Forretress|61/100
+expect |-damage|p1a: Forretress|37/150
+expect |-damage|p1a: Forretress|24/100
 expect |move|p1b: Araquanid|Morning Sun|p1b: Araquanid
 expect |split|p1
 expect |-heal|p1b: Araquanid|161/161
@@ -550,8 +550,8 @@ expect |move|p1a: Forretress|Guard Swap|p2b: Leafeon
 expect |-swapboost|p1a: Forretress|p2b: Leafeon|def, spd|[from] move: Guard Swap
 expect |
 expect |split|p1
-expect |-heal|p1a: Forretress|101/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|67/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|46/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|30/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|16
 expect |
@@ -568,8 +568,8 @@ expect |rng|24|8
 expect |rng|16|0
 expect |-resisted|p1a: Forretress|2
 expect |split|p1
-expect |-damage|p1a: Forretress|88/150
-expect |-damage|p1a: Forretress|58/100
+expect |-damage|p1a: Forretress|33/150
+expect |-damage|p1a: Forretress|22/100
 expect |move|p1a: Forretress|Stomping Tantrum|p2a: Excadrill
 expect |rng|100|43
 expect |rng|24|23
@@ -580,8 +580,8 @@ expect |-damage|p2a: Excadrill|18/190
 expect |-damage|p2a: Excadrill|9/100
 expect |
 expect |split|p1
-expect |-heal|p1a: Forretress|97/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|64/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|42/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|28/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|17
 expect |
@@ -618,8 +618,8 @@ expect |-damage|p2a: Excadrill|0 fnt
 expect |faint|p2a: Excadrill
 expect |
 expect |split|p1
-expect |-heal|p1a: Forretress|106/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|70/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|51/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|34/100|[from] item: Leftovers
 expect |upkeep
 expect |
 expect |t:|
@@ -656,8 +656,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|155/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|88/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|115/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|76/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|60/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|40/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|19
 expect |
@@ -688,8 +688,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|140/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|79/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|124/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|82/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|69/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|46/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|20
 expect |
@@ -720,8 +720,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|124/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|70/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|133/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|88/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|78/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|52/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|21
 expect |rng|2|1
@@ -741,8 +741,8 @@ expect |move|p2a: Leafeon|Struggle|p1a: Forretress
 expect |rng|24|10
 expect |rng|16|3
 expect |split|p1
-expect |-damage|p1a: Forretress|111/150
-expect |-damage|p1a: Forretress|74/100
+expect |-damage|p1a: Forretress|56/150
+expect |-damage|p1a: Forretress|37/100
 expect |split|p2
 expect |-damage|p2a: Leafeon|89/143|[from] recoil
 expect |-damage|p2a: Leafeon|62/100|[from] recoil
@@ -760,8 +760,8 @@ expect |rng|24|13
 expect |rng|16|14
 expect |-supereffective|p1b: Araquanid|1
 expect |split|p1
-expect |-damage|p1a: Forretress|84/150
-expect |-damage|p1a: Forretress|56/100
+expect |-damage|p1a: Forretress|29/150
+expect |-damage|p1a: Forretress|19/100
 expect |split|p1
 expect |-damage|p1b: Araquanid|89/161
 expect |-damage|p1b: Araquanid|55/100
@@ -772,8 +772,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|135/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|76/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|93/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|62/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|38/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|25/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|22
 expect |rng|2|1
@@ -814,8 +814,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|115/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|65/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|102/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|68/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|47/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|31/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|23
 expect |rng|2|0
@@ -832,8 +832,8 @@ expect |move|p2a: Leafeon|Struggle|p1a: Forretress
 expect |rng|24|13
 expect |rng|16|10
 expect |split|p1
-expect |-damage|p1a: Forretress|81/150
-expect |-damage|p1a: Forretress|54/100
+expect |-damage|p1a: Forretress|26/150
+expect |-damage|p1a: Forretress|17/100
 expect |split|p2
 expect |-damage|p2a: Leafeon|0 fnt|[from] recoil
 expect |-damage|p2a: Leafeon|0 fnt|[from] recoil
@@ -848,8 +848,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|126/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|71/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|90/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|60/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|35/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|23/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|24
 expect |rng|2|0
@@ -868,8 +868,8 @@ expect |-miss|p2b: Toucannon|p1b: Beartic
 expect |rng|24|18
 expect |rng|16|4
 expect |split|p1
-expect |-damage|p1a: Forretress|64/150
-expect |-damage|p1a: Forretress|42/100
+expect |-damage|p1a: Forretress|9/150
+expect |-damage|p1a: Forretress|6/100
 expect |move|p1a: Forretress|Guard Swap|p2b: Toucannon
 expect |-swapboost|p1a: Forretress|p2b: Toucannon|def, spd|[from] move: Guard Swap
 expect |
@@ -877,8 +877,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|137/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|77/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|73/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|48/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|18/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|12/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|25
 expect |
@@ -911,8 +911,8 @@ expect |split|p2
 expect |-heal|p2b: Toucannon|38/176|[from] item: Leftovers
 expect |-heal|p2b: Toucannon|21/100|[from] item: Leftovers
 expect |split|p1
-expect |-heal|p1a: Forretress|82/150|[from] item: Leftovers
-expect |-heal|p1a: Forretress|54/100|[from] item: Leftovers
+expect |-heal|p1a: Forretress|27/150|[from] item: Leftovers
+expect |-heal|p1a: Forretress|18/100|[from] item: Leftovers
 expect |upkeep
 expect |turn|26
 expect |

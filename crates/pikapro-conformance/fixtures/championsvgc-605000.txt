@@ -172,7 +172,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -386,9 +386,9 @@ expect |split|p1
 expect |-damage|p1a: Meowstic|56/181
 expect |-damage|p1a: Meowstic|30/100
 expect |rng|100|28
-expect |move|p2b: Sylveon|Metal Sound|p1b: Conkeldurr|[miss]
+expect |move|p2b: Sylveon|Metal Sound|p1b: Conkeldurr
 expect |rng|100|98
-expect |-miss|p2b: Sylveon|p1b: Conkeldurr
+expect |-unboost|p1b: Conkeldurr|spd|2
 expect |move|p1b: Conkeldurr|Fly||[still]
 expect |-prepare|p1b: Conkeldurr|Fly
 expect |move|p1a: Meowstic|Roar|p2a: Jolteon

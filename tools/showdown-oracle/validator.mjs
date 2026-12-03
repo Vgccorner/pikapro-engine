@@ -5,7 +5,7 @@
 //
 // Input (JSON, from the file given as the first argument or stdin):
 //   {
-//     "formatid": "gen9championsvgc2026regmc",   // any Showdown format id
+//     "formatid": "gen9championsvgc2026regmd",   // any Showdown format id
 //     "teams": [
 //       [{"species": "Garchomp", "ability": "Rough Skin", "moves": ["Earthquake"], ...}, ...],
 //       "<Showdown export text>",

@@ -1,0 +1,1089 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed f751 adde 6515 2180
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Vaporeon (M) @ Leftovers
+Ability: Water Absorb
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Protect
+- Flip Turn
+- Wish
+- Scald
+
+Archaludon (F) @ Choice Scarf
+Ability: Sturdy
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Thunderbolt
+- Earthquake
+- Flash Cannon
+- Draco Meteor
+
+Falinks @ Life Orb
+Ability: Defiant
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- No Retreat
+- Close Combat
+- Knock Off
+- Iron Head
+
+Froslass (F) @ Wide Lens
+Ability: Cursed Body
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Poltergeist
+- Triple Axel
+- Spikes
+- Taunt
+
+Avalugg-Hisui (F) @ Rocky Helmet
+Ability: Sturdy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Recover
+- Stone Edge
+- Rapid Spin
+- Mountain Gale
+
+Pyroar-Mega (F) @ Pyroarite
+Ability: Unnerve
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Hyper Voice
+- Taunt
+- Fire Blast
+- Will-O-Wisp
+end
+team p2
+Floette-Eternal (F) @ Choice Scarf
+Ability: Flower Veil
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Light of Ruin
+- Moonblast
+- Psychic
+- Trick
+
+Sir Hops-a-Lot (Azumarill) (F) @ Sitrus Berry
+Ability: Huge Power
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Liquidation
+- Aqua Jet
+- Belly Drum
+- Play Rough
+
+Banette-Mega (F) @ Banettite
+Ability: Frisk
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Poltergeist
+- Encore
+- Destiny Bond
+- Will-O-Wisp
+
+Alcremie (F) @ Leftovers
+Ability: Aroma Veil
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Alluring Voice
+- Recover
+- Calm Mind
+- Mystical Fire
+
+Clawitzer (F) @ Life Orb
+Ability: Mega Launcher
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Mild Nature
+- Ice Beam
+- Water Pulse
+- U-turn
+- Dragon Pulse
+
+Orthworm (F) @ Chesto Berry
+Ability: Earth Eater
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Coil
+- Body Press
+- Iron Tail
+- Rest
+end
+choice p1 team 6134
+choice p2 team 5216
+choice p1 move Will-O-Wisp +2,move Scald 1
+choice p2 move 1 2, switch 4
+choice p1 move 3 2 mega, move 2 2
+choice p2 move 1 2, switch 3
+choice p1 pass, switch 4
+choice p2 pass, switch 4
+choice p1 move Will-O-Wisp -2,move Poltergeist 1
+choice p2 move 2 2, move 2 2
+choice p1 pass, switch 4
+choice p2 move 1 2, move 1 2
+choice p1 move 4 2, move 2 -1
+choice p1 pass, switch 3
+choice p2 switch 3,pass
+choice p1 move 4 2, move 2 -1
+choice p2 move 3 -2, move 1 -1
+choice p1 switch Vaporeon, pass
+choice p2 move Body Press +1,move Liquidation +2
+choice p1 move 2 2, move 2 -1
+choice p2 default
+choice p1 move 2 -2, move 2 2
+choice p2 move 2 -2,move aquajet -1
+choice p1 move 3, pass
+choice p2 move 4,move liquidation +1
+choice p1 move 3, pass
+choice p2 move 3 1, pass
+choice p1 default
+choice p2 move 1, pass
+choice p1 move 2 1, pass
+choice p2 move 4, pass
+choice p1 move 2 1, pass
+choice p2 move 4,skip
+choice p1 move 1, pass
+choice p2 move 4, pass
+choice p1 move 3, pass
+choice p2 move 3 1, pass
+choice p1 move 4 1, pass
+choice p2 move Iron Tail +1,skip
+choice p1 default
+choice p2 move 3 1, pass
+choice p1 move 3, pass
+choice p2 move 1, pass
+choice p1 move 1, pass
+choice p2 move 4, pass
+choice p1 move 1, pass
+choice p2 move 1, pass
+choice p1 move 4 1, pass
+choice p2 move 3 1, pass
+choice p1 move 4 1, pass
+choice p2 move 3 1, pass
+choice p1 move 1, pass
+choice p2 move 4, pass
+choice p1 move 3, pass
+choice p2 move 3 1, pass
+choice p1 move 4 1, pass
+choice p2 move 3 1, pass
+choice p1 move Scald +1, pass
+choice p2 move 1, pass
+choice p1 move 4 1 ,  skip
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Vaporeon, L50, M|
+expect |poke|p1|Archaludon, L50, F|
+expect |poke|p1|Falinks, L50|
+expect |poke|p1|Froslass, L50, F, shiny|
+expect |poke|p1|Avalugg-Hisui, L50, F|
+expect |poke|p1|Pyroar, L50, F|
+expect |poke|p2|Floette-Eternal, L50, F|
+expect |poke|p2|Azumarill, L50, F, shiny|
+expect |poke|p2|Banette, L50, F|
+expect |poke|p2|Alcremie, L50, F|
+expect |poke|p2|Clawitzer, L50, F|
+expect |poke|p2|Orthworm, L50, F|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Pyroar|Pyroar, L50, F|163/163
+expect |switch|p1a: Pyroar|Pyroar, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Vaporeon|Vaporeon, L50, M|237/237
+expect |switch|p1b: Vaporeon|Vaporeon, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Clawitzer|Clawitzer, L50, F|148/148
+expect |switch|p2a: Clawitzer|Clawitzer, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Sir Hops-a-Lot|Azumarill, L50, F, shiny|177/177
+expect |switch|p2b: Sir Hops-a-Lot|Azumarill, L50, F, shiny|100/100
+expect |-ability|p1a: Pyroar|Unnerve
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Orthworm|Orthworm, L50, F|177/177
+expect |switch|p2b: Orthworm|Orthworm, L50, F|100/100
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Pyroar|Will-O-Wisp|p2b: Orthworm
+expect |rng|100|46
+expect |-status|p2b: Orthworm|brn
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2a: Clawitzer|Ice Beam|p1b: Vaporeon
+expect |rng|100|99
+expect |rng|24|21
+expect |rng|16|9
+expect |-resisted|p1b: Vaporeon|1
+expect |split|p1
+expect |-damage|p1b: Vaporeon|203/237
+expect |-damage|p1b: Vaporeon|85/100
+expect |rng|100|4
+expect |-status|p1b: Vaporeon|frz
+expect |rng|2|1
+expect |rng|2|1
+expect |split|p2
+expect |-damage|p2a: Clawitzer|134/148|[from] item: Life Orb
+expect |-damage|p2a: Clawitzer|90/100|[from] item: Life Orb
+expect |rng|2|1
+expect |-curestatus|p1b: Vaporeon|frz|[from] move: Scald
+expect |move|p1b: Vaporeon|Scald|p2a: Clawitzer
+expect |rng|100|2
+expect |rng|24|10
+expect |rng|16|5
+expect |-resisted|p2a: Clawitzer|1
+expect |split|p2
+expect |-damage|p2a: Clawitzer|104/148
+expect |-damage|p2a: Clawitzer|70/100
+expect |rng|100|79
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |split|p1
+expect |-heal|p1b: Vaporeon|217/237|[from] item: Leftovers
+expect |-heal|p1b: Vaporeon|91/100|[from] item: Leftovers
+expect |split|p2
+expect |-damage|p2b: Orthworm|166/177 brn|[from] brn
+expect |-damage|p2b: Orthworm|93/100 brn|[from] brn
+expect |upkeep
+expect |rng|2|1
+expect |turn|2
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |split|p2
+expect |switch|p2b: Floette|Floette-Eternal, L50, F|151/151
+expect |switch|p2b: Floette|Floette-Eternal, L50, F|100/100
+expect |detailschange|p1a: Pyroar|Pyroar-Mega, L50, F
+expect |-mega|p1a: Pyroar|Pyroar|Pyroarite
+expect |move|p1a: Pyroar|Fire Blast|p2b: Floette
+expect |rng|100|20
+expect |rng|24|20
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2b: Floette|30/151
+expect |-damage|p2b: Floette|19/100
+expect |rng|100|19
+expect |move|p2a: Clawitzer|Ice Beam|p1b: Vaporeon
+expect |rng|100|27
+expect |rng|24|3
+expect |rng|16|9
+expect |-resisted|p1b: Vaporeon|1
+expect |split|p1
+expect |-damage|p1b: Vaporeon|183/237
+expect |-damage|p1b: Vaporeon|77/100
+expect |rng|100|81
+expect |split|p2
+expect |-damage|p2a: Clawitzer|90/148|[from] item: Life Orb
+expect |-damage|p2a: Clawitzer|60/100|[from] item: Life Orb
+expect |move|p1b: Vaporeon|Flip Turn|p2b: Floette
+expect |rng|100|91
+expect |rng|24|3
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2b: Floette|0 fnt
+expect |-damage|p2b: Floette|0 fnt
+expect |faint|p2b: Floette
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Froslass|Froslass, L50, F, shiny|177/177|[from] Flip Turn
+expect |switch|p1b: Froslass|Froslass, L50, F, shiny|100/100|[from] Flip Turn
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Sir Hops-a-Lot|Azumarill, L50, F, shiny|177/177
+expect |switch|p2b: Sir Hops-a-Lot|Azumarill, L50, F, shiny|100/100
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2b: Sir Hops-a-Lot|Aqua Jet|p1b: Froslass
+expect |rng|100|76
+expect |rng|24|17
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1b: Froslass|120/177
+expect |-damage|p1b: Froslass|67/100
+expect |rng|10|4
+expect |move|p1a: Pyroar|Will-O-Wisp|p1b: Froslass|[miss]
+expect |rng|100|85
+expect |-miss|p1a: Pyroar|p1b: Froslass
+expect |move|p1b: Froslass|Poltergeist|p2a: Clawitzer
+expect |rng|100|21
+expect |-activate|p2a: Clawitzer|move: Poltergeist|Life Orb
+expect |rng|24|22
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Clawitzer|20/148
+expect |-damage|p2a: Clawitzer|13/100
+expect |move|p2a: Clawitzer|Water Pulse|p1b: Froslass
+expect |rng|100|33
+expect |rng|24|19
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Froslass|0 fnt
+expect |-damage|p1b: Froslass|0 fnt
+expect |rng|100|0
+expect |rng|10|1
+expect |-start|p2a: Clawitzer|Disable|Water Pulse|[from] ability: Cursed Body|[of] p1b: Froslass
+expect |faint|p1b: Froslass
+expect |split|p2
+expect |-damage|p2a: Clawitzer|6/148|[from] item: Life Orb
+expect |-damage|p2a: Clawitzer|4/100|[from] item: Life Orb
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Vaporeon|Vaporeon, L50, M|183/237
+expect |switch|p1b: Vaporeon|Vaporeon, L50, M|77/100
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Pyroar|Will-O-Wisp|p2b: Sir Hops-a-Lot
+expect |rng|100|32
+expect |-status|p2b: Sir Hops-a-Lot|brn
+expect |move|p2a: Clawitzer|Ice Beam|p1b: Vaporeon
+expect |rng|100|90
+expect |rng|24|11
+expect |rng|16|6
+expect |-resisted|p1b: Vaporeon|1
+expect |split|p1
+expect |-damage|p1b: Vaporeon|148/237
+expect |-damage|p1b: Vaporeon|62/100
+expect |rng|100|75
+expect |split|p2
+expect |-damage|p2a: Clawitzer|0 fnt|[from] item: Life Orb
+expect |-damage|p2a: Clawitzer|0 fnt|[from] item: Life Orb
+expect |faint|p2a: Clawitzer
+expect |move|p2b: Sir Hops-a-Lot|Liquidation|p1b: Vaporeon
+expect |split|p1
+expect |-heal|p1b: Vaporeon|207/237|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |-heal|p1b: Vaporeon|87/100|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |move|p1b: Vaporeon|Flip Turn|p1a: Pyroar
+expect |rng|100|68
+expect |rng|24|3
+expect |rng|16|9
+expect |-supereffective|p1a: Pyroar|1
+expect |split|p1
+expect |-damage|p1a: Pyroar|113/163
+expect |-damage|p1a: Pyroar|69/100
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Falinks|Falinks, L50|142/142|[from] Flip Turn
+expect |switch|p1b: Falinks|Falinks, L50|100/100|[from] Flip Turn
+expect |
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|166/177 brn|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|93/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Orthworm|Orthworm, L50, F|166/177 brn
+expect |switch|p2a: Orthworm|Orthworm, L50, F|93/100 brn
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Pyroar|Will-O-Wisp|p2b: Sir Hops-a-Lot
+expect |rng|100|58
+expect |-fail|p2b: Sir Hops-a-Lot|brn
+expect |move|p1b: Falinks|Close Combat|p1a: Pyroar
+expect |rng|100|15
+expect |rng|24|18
+expect |rng|16|8
+expect |-supereffective|p1a: Pyroar|1
+expect |split|p1
+expect |-damage|p1a: Pyroar|0 fnt
+expect |-damage|p1a: Pyroar|0 fnt
+expect |rng|100|59
+expect |-unboost|p1b: Falinks|def|1
+expect |-unboost|p1b: Falinks|spd|1
+expect |faint|p1a: Pyroar
+expect |split|p1
+expect |-damage|p1b: Falinks|128/142|[from] item: Life Orb
+expect |-damage|p1b: Falinks|90/100|[from] item: Life Orb
+expect |move|p2b: Sir Hops-a-Lot|Liquidation|p2a: Orthworm
+expect |rng|100|16
+expect |rng|24|13
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Orthworm|127/177 brn
+expect |-damage|p2a: Orthworm|71/100 brn
+expect |rng|100|92
+expect |move|p2a: Orthworm|Iron Tail|p2b: Sir Hops-a-Lot
+expect |rng|100|46
+expect |rng|24|17
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|122/177 brn
+expect |-damage|p2b: Sir Hops-a-Lot|68/100 brn
+expect |rng|100|40
+expect |
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|111/177 brn|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|62/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2a: Orthworm|116/177 brn|[from] brn
+expect |-damage|p2a: Orthworm|65/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Vaporeon|Vaporeon, L50, M|207/237
+expect |switch|p1a: Vaporeon|Vaporeon, L50, M|87/100
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |turn|6
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1b: Falinks|Close Combat|p1a: Vaporeon
+expect |rng|100|12
+expect |rng|24|14
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Vaporeon|54/237
+expect |-damage|p1a: Vaporeon|22/100
+expect |rng|100|34
+expect |-unboost|p1b: Falinks|def|1
+expect |-unboost|p1b: Falinks|spd|1
+expect |rng|2|0
+expect |rng|2|0
+expect |split|p1
+expect |-damage|p1b: Falinks|114/142|[from] item: Life Orb
+expect |-damage|p1b: Falinks|80/100|[from] item: Life Orb
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2b: Sir Hops-a-Lot|Liquidation|p1b: Falinks
+expect |rng|100|36
+expect |rng|24|9
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Falinks|13/142
+expect |-damage|p1b: Falinks|9/100
+expect |rng|100|99
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Flip Turn|p2b: Sir Hops-a-Lot
+expect |rng|100|80
+expect |rng|24|17
+expect |rng|16|12
+expect |-resisted|p2b: Sir Hops-a-Lot|1
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|97/177 brn
+expect |-damage|p2b: Sir Hops-a-Lot|54/100 brn
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Orthworm|Body Press|p1a: Vaporeon
+expect |rng|100|92
+expect |rng|24|11
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Vaporeon|28/237
+expect |-damage|p1a: Vaporeon|11/100
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|42/237|[from] item: Leftovers
+expect |-heal|p1a: Vaporeon|17/100|[from] item: Leftovers
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|86/177 brn|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|48/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2a: Orthworm|105/177 brn|[from] brn
+expect |-damage|p2a: Orthworm|59/100 brn|[from] brn
+expect |upkeep
+expect |rng|2|0
+expect |-enditem|p2b: Sir Hops-a-Lot|Sitrus Berry|[eat]
+expect |split|p2
+expect |-heal|p2b: Sir Hops-a-Lot|130/177 brn|[from] item: Sitrus Berry
+expect |-heal|p2b: Sir Hops-a-Lot|73/100 brn|[from] item: Sitrus Berry
+expect |turn|7
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Falinks|Close Combat|p2b: Sir Hops-a-Lot
+expect |rng|100|22
+expect |rng|24|16
+expect |rng|16|1
+expect |-resisted|p2b: Sir Hops-a-Lot|1
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|44/177 brn
+expect |-damage|p2b: Sir Hops-a-Lot|24/100 brn
+expect |rng|100|17
+expect |-unboost|p1b: Falinks|def|1
+expect |-unboost|p1b: Falinks|spd|1
+expect |rng|2|1
+expect |rng|2|1
+expect |split|p1
+expect |-damage|p1b: Falinks|0 fnt|[from] item: Life Orb
+expect |-damage|p1b: Falinks|0 fnt|[from] item: Life Orb
+expect |faint|p1b: Falinks
+expect |rng|2|1
+expect |rng|1|0
+expect |rng|2|1
+expect |rng|1|0
+expect |move|p2b: Sir Hops-a-Lot|Liquidation|p1a: Vaporeon
+expect |split|p1
+expect |-heal|p1a: Vaporeon|101/237|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |-heal|p1a: Vaporeon|42/100|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Flip Turn|p1: Falinks|[notarget]
+expect |-fail|p1a: Vaporeon
+expect |rng|2|1
+expect |move|p2a: Orthworm|Coil|p2a: Orthworm
+expect |-boost|p2a: Orthworm|atk|1
+expect |-boost|p2a: Orthworm|def|1
+expect |-boost|p2a: Orthworm|accuracy|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|115/237|[from] item: Leftovers
+expect |-heal|p1a: Vaporeon|48/100|[from] item: Leftovers
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|33/177 brn|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|18/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2a: Orthworm|94/177 brn|[from] brn
+expect |-damage|p2a: Orthworm|53/100 brn|[from] brn
+expect |upkeep
+expect |rng|2|0
+expect |turn|8
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Sir Hops-a-Lot|Aqua Jet|p2a: Orthworm
+expect |rng|100|67
+expect |rng|24|19
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Orthworm|82/177 brn
+expect |-damage|p2a: Orthworm|46/100 brn
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Wish|p1a: Vaporeon
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Orthworm|Body Press|p2b: Sir Hops-a-Lot
+expect |rng|100|30
+expect |rng|24|6
+expect |rng|16|14
+expect |-resisted|p2b: Sir Hops-a-Lot|1
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|14/177 brn
+expect |-damage|p2b: Sir Hops-a-Lot|7/100 brn
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|129/237|[from] item: Leftovers
+expect |-heal|p1a: Vaporeon|54/100|[from] item: Leftovers
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|3/177 brn|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|1/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2a: Orthworm|71/177 brn|[from] brn
+expect |-damage|p2a: Orthworm|40/100 brn|[from] brn
+expect |upkeep
+expect |rng|2|1
+expect |turn|9
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Sir Hops-a-Lot|Liquidation|p1a: Vaporeon
+expect |split|p1
+expect |-heal|p1a: Vaporeon|188/237|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |-heal|p1a: Vaporeon|79/100|[from] ability: Water Absorb|[of] p2b: Sir Hops-a-Lot
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Wish||[still]
+expect |-fail|p1a: Vaporeon
+expect |rng|2|0
+expect |move|p2a: Orthworm|Rest|p2a: Orthworm
+expect |-status|p2a: Orthworm|slp|[from] move: Rest
+expect |rng|3|2
+expect |split|p2
+expect |-heal|p2a: Orthworm|177/177 slp|[silent]
+expect |-heal|p2a: Orthworm|100/100 slp|[silent]
+expect |rng|2|0
+expect |-enditem|p2a: Orthworm|Chesto Berry|[eat]
+expect |-curestatus|p2a: Orthworm|slp|[msg]
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|237/237|[from] move: Wish|[wisher] Vaporeon
+expect |-heal|p1a: Vaporeon|100/100|[from] move: Wish|[wisher] Vaporeon
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|0 fnt|[from] brn
+expect |-damage|p2b: Sir Hops-a-Lot|0 fnt|[from] brn
+expect |faint|p2b: Sir Hops-a-Lot
+expect |upkeep
+expect |rng|2|0
+expect |turn|10
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2a: Orthworm|Iron Tail|p1a: Vaporeon
+expect |-activate|p1a: Vaporeon|move: Protect
+expect |rng|2|0
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |rng|2|1
+expect |turn|11
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Orthworm|Coil|p2a: Orthworm
+expect |-boost|p2a: Orthworm|atk|1
+expect |-boost|p2a: Orthworm|def|1
+expect |-boost|p2a: Orthworm|accuracy|1
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Flip Turn|p2a: Orthworm
+expect |rng|100|77
+expect |rng|24|14
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Orthworm|167/177
+expect |-damage|p2a: Orthworm|94/100
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|12
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Flip Turn|p2a: Orthworm
+expect |rng|100|56
+expect |rng|24|13
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Orthworm|157/177
+expect |-damage|p2a: Orthworm|88/100
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Orthworm|Rest|p2a: Orthworm
+expect |-status|p2a: Orthworm|slp|[from] move: Rest
+expect |rng|3|1
+expect |split|p2
+expect |-heal|p2a: Orthworm|177/177 slp|[silent]
+expect |-heal|p2a: Orthworm|100/100 slp|[silent]
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|13
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|1
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |rng|2|1
+expect |turn|14
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Wish|p1a: Vaporeon
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|15
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|56
+expect |rng|24|20
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Orthworm|83/177 slp
+expect |-damage|p2a: Orthworm|46/100 slp
+expect |rng|100|97
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |-curestatus|p2a: Orthworm|slp|[msg]
+expect |move|p2a: Orthworm|Iron Tail|p1a: Vaporeon
+expect |rng|100|60
+expect |rng|24|20
+expect |rng|16|9
+expect |-resisted|p1a: Vaporeon|1
+expect |split|p1
+expect |-damage|p1a: Vaporeon|152/237
+expect |-damage|p1a: Vaporeon|64/100
+expect |rng|100|80
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|237/237|[from] move: Wish|[wisher] Vaporeon
+expect |-heal|p1a: Vaporeon|100/100|[from] move: Wish|[wisher] Vaporeon
+expect |upkeep
+expect |rng|2|0
+expect |turn|16
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Orthworm|Iron Tail|p1a: Vaporeon
+expect |-activate|p1a: Vaporeon|move: Protect
+expect |rng|2|0
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |rng|2|1
+expect |turn|17
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Orthworm|Iron Tail|p1a: Vaporeon
+expect |rng|100|8
+expect |rng|24|19
+expect |rng|16|4
+expect |-resisted|p1a: Vaporeon|1
+expect |split|p1
+expect |-damage|p1a: Vaporeon|147/237
+expect |-damage|p1a: Vaporeon|62/100
+expect |rng|100|24
+expect |-unboost|p1a: Vaporeon|def|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Wish|p1a: Vaporeon
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |split|p1
+expect |-heal|p1a: Vaporeon|161/237|[from] item: Leftovers
+expect |-heal|p1a: Vaporeon|67/100|[from] item: Leftovers
+expect |upkeep
+expect |rng|2|0
+expect |turn|18
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Orthworm|Coil|p2a: Orthworm
+expect |-boost|p2a: Orthworm|atk|1
+expect |-boost|p2a: Orthworm|def|1
+expect |-boost|p2a: Orthworm|accuracy|1
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |rng|2|0
+expect |split|p1
+expect |-heal|p1a: Vaporeon|237/237|[from] move: Wish|[wisher] Vaporeon
+expect |-heal|p1a: Vaporeon|100/100|[from] move: Wish|[wisher] Vaporeon
+expect |upkeep
+expect |rng|2|1
+expect |turn|19
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |rng|3|0
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Orthworm|Rest|p2a: Orthworm
+expect |-status|p2a: Orthworm|slp|[from] move: Rest
+expect |rng|3|2
+expect |split|p2
+expect |-heal|p2a: Orthworm|177/177 slp|[silent]
+expect |-heal|p2a: Orthworm|100/100 slp|[silent]
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |rng|2|0
+expect |turn|20
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|79
+expect |rng|24|17
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Orthworm|86/177 slp
+expect |-damage|p2a: Orthworm|48/100 slp
+expect |rng|100|98
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|21
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|11
+expect |rng|24|3
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Orthworm|5/177 slp
+expect |-damage|p2a: Orthworm|2/100 slp
+expect |rng|100|59
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|22
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Protect|p1a: Vaporeon
+expect |-singleturn|p1a: Vaporeon|Protect
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |-curestatus|p2a: Orthworm|slp|[msg]
+expect |move|p2a: Orthworm|Iron Tail|p1a: Vaporeon
+expect |-activate|p1a: Vaporeon|move: Protect
+expect |rng|2|1
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |rng|2|0
+expect |turn|23
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Orthworm|Rest|p2a: Orthworm
+expect |-status|p2a: Orthworm|slp|[from] move: Rest
+expect |rng|3|2
+expect |split|p2
+expect |-heal|p2a: Orthworm|177/177 slp|[silent]
+expect |-heal|p2a: Orthworm|100/100 slp|[silent]
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Wish|p1a: Vaporeon
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|24
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|36
+expect |rng|24|13
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Orthworm|98/177 slp
+expect |-damage|p2a: Orthworm|55/100 slp
+expect |rng|100|49
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|0
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|25
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|5
+expect |rng|24|6
+expect |rng|16|8
+expect |split|p2
+expect |-damage|p2a: Orthworm|13/177 slp
+expect |-damage|p2a: Orthworm|7/100 slp
+expect |rng|100|1
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |cant|p2a: Orthworm|slp
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|26
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Vaporeon|Scald|p2a: Orthworm
+expect |rng|100|26
+expect |rng|24|0
+expect |rng|16|12
+expect |-crit|p2a: Orthworm
+expect |split|p2
+expect |-damage|p2a: Orthworm|0 fnt
+expect |-damage|p2a: Orthworm|0 fnt
+expect |rng|100|54
+expect |rng|2|1
+expect |faint|p2a: Orthworm
+expect |
+expect |win|p1

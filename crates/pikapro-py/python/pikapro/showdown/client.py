@@ -214,9 +214,9 @@ PIKAPRO = replace(LOCAL, format_aliases=PIKAPRO_FORMAT_ALIASES, series=False)
 #: battles without accepting them (:attr:`ServerConfig.auto_battles`;
 #: ``/search`` does nothing, challenges start unrated practice battles):
 #: one at a time, or up to 5 if its owner allows it on the site
-#: (``max_concurrent`` must be at least that setting). Its ladders
-#: (``gen9championsvgc2026regmc`` and that id + ``ots``, ``random`` or
-#: ``otsrandom``) are all played as the format without the suffix
+#: (``max_concurrent`` must be at least that setting). Its ladders (a
+#: Showdown format id, or that id + ``ots``, ``random`` or ``otsrandom``)
+#: are all played as the format without the suffix
 #: (:attr:`ServerConfig.format_suffixes`). The server takes only the
 #: commands below, and ``/cancelsearch`` stops a bot without losing
 #: anything (:meth:`ShowdownClient.cancel_search`). For the arena at
@@ -840,7 +840,7 @@ class ShowdownClient:
     ::
 
         async with ShowdownClient("my-bot", server="local", handler=SessionHandler("simple_heuristics")) as c:
-            results = await c.ladder(10, "gen9championsvgc2026regmc", team=open("team.txt").read())
+            results = await c.ladder(10, "gen9championsvgc2026regmd", team=open("team.txt").read())
 
     A local server takes a name and no login. Without a ``username`` the
     client takes a random ``pikapro-…`` name (``guest=True`` stays a guest

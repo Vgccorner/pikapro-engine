@@ -66,7 +66,8 @@ pub struct Setup {
 impl Setup {
     /// A fresh battle.
     pub fn battle(&self) -> Battle {
-        self.try_battle().unwrap_or_else(|e| panic!("{} seed {}: invalid teams: {e}", self.format.id, self.seed))
+        self.try_battle()
+            .unwrap_or_else(|e| panic!("{} seed {}: invalid teams: {e}", self.format.lookup_id(), self.seed))
     }
 
     /// A fresh battle, or why the teams are invalid.
@@ -165,7 +166,7 @@ pub struct Generator {
 
 impl std::fmt::Debug for Generator {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
-        f.debug_struct("Generator").field("format", &self.format.id).field("source", &self.source).finish()
+        f.debug_struct("Generator").field("format", &self.format.lookup_id()).field("source", &self.source).finish()
     }
 }
 
@@ -179,7 +180,7 @@ impl Generator {
         let teams = match mode {
             Some(mode) => Some(
                 pikapro_teams::TeamGenerator::with_options(format, mode, pikapro_teams::Options::default())
-                    .map_err(|e| format!("{}: {e:?}", format.id))?,
+                    .map_err(|e| format!("{}: {e:?}", format.lookup_id()))?,
             ),
             None => None,
         };

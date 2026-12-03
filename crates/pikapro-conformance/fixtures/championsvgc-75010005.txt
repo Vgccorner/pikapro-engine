@@ -1,0 +1,768 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed e2c3 520d 4224 c6bf
+genders drawn
+team p1
+Gengar (F) @ Gengarite
+Ability: Cursed Body
+Level: 50
+Tera Type: Rock
+EVs: 8 HP / 2 Atk / 31 Def / 1 SpA / 13 SpD / 10 Spe
+Relaxed Nature
+- Double Hit
+- Clangorous Soul
+- Transform
+- Poison Jab
+
+Maushold
+Ability: Technician
+Level: 50
+Tera Type: Electric
+EVs: 4 HP / 22 Atk / 26 Def / 1 SpA / 3 SpD / 7 Spe
+Quiet Nature
+- Tri Attack
+- Psychic
+- Mountain Gale
+- Rock Blast
+
+Cofagrigus @ Miracle Seed
+Ability: Mummy
+Level: 50
+Tera Type: Stellar
+EVs: 29 Atk / 1 Def / 8 SpA / 1 SpD / 27 Spe
+Gentle Nature
+- Focus Energy
+- Self-Destruct
+- Night Daze
+
+Gogoat (F)
+Ability: Sap Sipper
+Level: 50
+Tera Type: Flying
+EVs: 2 HP / 18 Atk / 25 SpA / 12 SpD / 9 Spe
+Timid Nature
+- Stockpile
+- Healing Wish
+- Screech
+
+Alcremie (F)
+Ability: Aroma Veil
+Level: 50
+Tera Type: Fairy
+EVs: 29 HP / 5 Atk / 12 Def / 3 SpA
+Naive Nature
+- Psychic Noise
+- Power Whip
+
+Steelix
+Ability: Sheer Force
+Level: 50
+Tera Type: Fire
+EVs: 19 HP / 5 Atk / 30 Def / 8 SpA / 2 SpD / 2 Spe
+Hardy Nature
+- Psych Up
+end
+team p2
+Feraligatr
+Ability: Sheer Force
+Level: 50
+Tera Type: Electric
+EVs: 1 HP / 21 Atk / 9 Def / 30 SpA / 5 Spe
+Quiet Nature
+- Whirlpool
+- Scald
+
+Pikachu (Seviper) @ Electric Seed
+Ability: Shed Skin
+Level: 50
+Shiny: Yes
+Tera Type: Fire
+EVs: 5 HP / 1 Atk / 25 Def / 10 SpA / 15 SpD / 2 Spe
+Modest Nature
+- Shadow Punch
+
+Zoë (Quaquaval) @ Leftovers
+Ability: Torrent
+Level: 50
+Tera Type: Bug
+EVs: 5 HP / 8 Atk / 26 Def / 6 SpA / 13 SpD / 8 Spe
+Adamant Nature
+- Body Slam
+- Eruption
+- Slash
+
+Chomp (Annihilape) (F)
+Ability: Vital Spirit
+Level: 50
+Tera Type: Grass
+EVs: 13 HP / 25 Atk / 7 Def / 21 Spe
+Gentle Nature
+- Dragon Cheer
+
+X (Krookodile) (M) @ Spell Tag
+Ability: Intimidate
+Level: 50
+Tera Type: Ice
+EVs: 9 HP / 2 Atk / 10 Def / 23 SpA / 11 SpD / 7 Spe
+Sassy Nature
+- Shelter
+- Rock Polish
+- Cross Poison
+
+Sir Hops-a-Lot (Swalot) @ Pecha Berry
+Ability: Gluttony
+Level: 50
+Shiny: Yes
+Tera Type: Ground
+EVs: 4 HP / 22 Atk / 17 Def / 19 SpA / 3 SpD
+Modest Nature
+- Triple Arrows
+- Role Play
+- Lumina Crash
+end
+choice p1 team [6, 2, 4, 5]
+choice p2 team [3, 5, 2, 4]
+choice p1 move 1 -2, move 3 1
+choice p2 switch 3, move 3 2
+choice p1 switch 3, move 2 1
+choice p2 move 1 -2, switch 3
+choice p1 move 3 -2, switch 3
+choice p2 switch 3, move 3 1
+choice p1 move 1, move 1 2
+choice p2 move crosspoison 1 ,  switch Pikachu
+choice p1 default
+choice p2 switch 4, switch 3
+choice p1 switch 3, move 1 2
+choice p2 move 1 -2, move 3 2
+choice p1 move 1 1, move 1 1
+choice p2 move 1 -2, move 2
+choice p1 switch 4, pass
+choice p2 move 1 -2, move 3 1
+choice p1 move 1 2, move 1 2
+choice p2 move Dragon Cheer -2, move 3 -1
+choice p1 move 2 2, move 1 2
+choice p2 switch 3, move 3 -1
+choice p1 move 2 2, move 1 1
+choice p2 switch 3, switch 4
+choice p1 move 2 1, move 1 -1
+choice p2 move Dragon Cheer -2, move 1
+choice p1 switch 3, move 1 2
+choice p2 move 1 -2, move 3 2
+choice p1 move 3 1, switch 3
+choice p2 move 1 -2,move 3 2
+choice p1 move 1, move 1 -1
+choice p2 move 1 -2, move 1
+choice p1 move 3 1, move 1 1
+choice p2 move dragoncheer -2, move crosspoison -1
+choice p1 move 1, move 2 -1
+choice p2 default
+choice p1 move 3 +1,move 1 2
+choice p2 move 1 -2, move 3 1
+choice p1 switch Steelix
+choice p2 move 1 -2, move 1
+choice p1 move 1 2, move 2 -1
+choice p2 move 1 -2, move 3 -1
+choice p1 move psychup -2 ,  move 2 -1
+choice p2 pass, move 3 1
+choice p1 move 1, move powerwhip +2
+choice p2 pass, move 1
+choice p1 pass, move 1 2
+choice p2 pass, move 3 2
+choice p1 pass, move 2 2
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Gengar, L50, F|
+expect |poke|p1|Maushold, L50|
+expect |poke|p1|Cofagrigus, L50, F|
+expect |poke|p1|Gogoat, L50, F|
+expect |poke|p1|Alcremie, L50, F|
+expect |poke|p1|Steelix, L50, F|
+expect |poke|p2|Feraligatr, L50, F|
+expect |poke|p2|Seviper, L50, M, shiny|
+expect |poke|p2|Quaquaval, L50, M|
+expect |poke|p2|Annihilape, L50, F|
+expect |poke|p2|Krookodile, L50, M|
+expect |poke|p2|Swalot, L50, M, shiny|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Steelix|Steelix, L50, F|169/169
+expect |switch|p1a: Steelix|Steelix, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Maushold|Maushold, L50|153/153
+expect |switch|p1b: Maushold|Maushold, L50|100/100
+expect |split|p2
+expect |switch|p2a: Zoë|Quaquaval, L50, M|165/165
+expect |switch|p2a: Zoë|Quaquaval, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: X|Krookodile, L50, M|179/179
+expect |switch|p2b: X|Krookodile, L50, M|100/100
+expect |-ability|p2b: X|Intimidate|boost
+expect |-unboost|p1a: Steelix|atk|1
+expect |-unboost|p1b: Maushold|atk|1
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Pikachu|Seviper, L50, M, shiny|153/153
+expect |switch|p2a: Pikachu|Seviper, L50, M, shiny|100/100
+expect |move|p1b: Maushold|Mountain Gale|p2a: Pikachu
+expect |rng|100|1
+expect |rng|24|20
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2a: Pikachu|114/153
+expect |-damage|p2a: Pikachu|74/100
+expect |rng|100|70
+expect |move|p2b: X|Cross Poison|p1b: Maushold
+expect |rng|100|59
+expect |rng|8|2
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1b: Maushold|120/153
+expect |-damage|p1b: Maushold|78/100
+expect |rng|100|3
+expect |-status|p1b: Maushold|psn
+expect |move|p1a: Steelix|Psych Up|p1b: Maushold
+expect |-copyboost|p1a: Steelix|p1b: Maushold|[from] move: Psych Up
+expect |
+expect |split|p1
+expect |-damage|p1b: Maushold|101/153 psn|[from] psn
+expect |-damage|p1b: Maushold|66/100 psn|[from] psn
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Zoë|Quaquaval, L50, M|165/165
+expect |switch|p2b: Zoë|Quaquaval, L50, M|100/100
+expect |split|p1
+expect |switch|p1a: Gogoat|Gogoat, L50, F|200/200
+expect |switch|p1a: Gogoat|Gogoat, L50, F|100/100
+expect |move|p1b: Maushold|Psychic|p2a: Pikachu
+expect |rng|100|41
+expect |rng|24|17
+expect |rng|16|14
+expect |-supereffective|p2a: Pikachu|1
+expect |split|p2
+expect |-damage|p2a: Pikachu|44/153
+expect |-damage|p2a: Pikachu|28/100
+expect |rng|100|10
+expect |move|p2a: Pikachu|Shadow Punch|p2b: Zoë
+expect |rng|24|22
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2b: Zoë|141/165
+expect |-damage|p2b: Zoë|85/100
+expect |
+expect |split|p2
+expect |-heal|p2b: Zoë|151/165|[from] item: Leftovers
+expect |-heal|p2b: Zoë|91/100|[from] item: Leftovers
+expect |split|p1
+expect |-damage|p1b: Maushold|82/153 psn|[from] psn
+expect |-damage|p1b: Maushold|53/100 psn|[from] psn
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Steelix|Steelix, L50, F|169/169
+expect |switch|p1b: Steelix|Steelix, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: X|Krookodile, L50, M|179/179
+expect |switch|p2a: X|Krookodile, L50, M|100/100
+expect |-ability|p2a: X|Intimidate|boost
+expect |-unboost|p1a: Gogoat|atk|1
+expect |-unboost|p1b: Steelix|atk|1
+expect |move|p2b: Zoë|Slash|p1a: Gogoat
+expect |rng|100|97
+expect |rng|8|5
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Gogoat|134/200
+expect |-damage|p1a: Gogoat|67/100
+expect |move|p1a: Gogoat|Screech|p1b: Steelix
+expect |rng|100|34
+expect |-unboost|p1b: Steelix|def|2
+expect |
+expect |split|p2
+expect |-heal|p2b: Zoë|161/165|[from] item: Leftovers
+expect |-heal|p2b: Zoë|97/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Pikachu|Seviper, L50, M, shiny|44/153
+expect |switch|p2b: Pikachu|Seviper, L50, M, shiny|28/100
+expect |move|p2a: X|Cross Poison|p1a: Gogoat
+expect |rng|100|82
+expect |rng|8|3
+expect |rng|16|8
+expect |-supereffective|p1a: Gogoat|1
+expect |split|p1
+expect |-damage|p1a: Gogoat|36/200
+expect |-damage|p1a: Gogoat|18/100
+expect |rng|100|86
+expect |move|p1a: Gogoat|Stockpile|p1a: Gogoat
+expect |-start|p1a: Gogoat|stockpile1
+expect |-boost|p1a: Gogoat|def|1
+expect |-boost|p1a: Gogoat|spd|1
+expect |move|p1b: Steelix|Psych Up|p2b: Pikachu
+expect |-copyboost|p1b: Steelix|p2b: Pikachu|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|5
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Annihilape, L50, F|198/198
+expect |switch|p2a: Chomp|Annihilape, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Zoë|Quaquaval, L50, M|161/165
+expect |switch|p2b: Zoë|Quaquaval, L50, M|97/100
+expect |move|p1a: Gogoat|Stockpile|p1a: Gogoat
+expect |-start|p1a: Gogoat|stockpile2
+expect |-boost|p1a: Gogoat|def|1
+expect |-boost|p1a: Gogoat|spd|1
+expect |move|p1b: Steelix|Psych Up|p2b: Zoë
+expect |-copyboost|p1b: Steelix|p2b: Zoë|[from] move: Psych Up
+expect |
+expect |split|p2
+expect |-heal|p2b: Zoë|165/165|[from] item: Leftovers
+expect |-heal|p2b: Zoë|100/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Maushold|Maushold, L50|82/153 psn
+expect |switch|p1a: Maushold|Maushold, L50|53/100 psn
+expect |move|p2a: Chomp|Dragon Cheer|p2b: Zoë
+expect |-start|p2b: Zoë|move: Dragon Cheer
+expect |move|p2b: Zoë|Slash|p1b: Steelix
+expect |rng|100|17
+expect |rng|2|0
+expect |rng|16|15
+expect |-resisted|p1b: Steelix|1
+expect |-crit|p1b: Steelix
+expect |split|p1
+expect |-damage|p1b: Steelix|154/169
+expect |-damage|p1b: Steelix|91/100
+expect |move|p1b: Steelix|Psych Up|p2b: Zoë
+expect |-start|p1b: Steelix|move: Dragon Cheer|[silent]
+expect |-copyboost|p1b: Steelix|p2b: Zoë|[from] move: Psych Up
+expect |
+expect |split|p1
+expect |-damage|p1a: Maushold|63/153 psn|[from] psn
+expect |-damage|p1a: Maushold|41/100 psn|[from] psn
+expect |upkeep
+expect |turn|7
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |rng|2|0
+expect |move|p1a: Maushold|Tri Attack|p2a: Chomp
+expect |-immune|p2a: Chomp
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Zoë|Eruption|p1b: Steelix|[spread] p1a,p1b
+expect |rng|100|65
+expect |rng|100|27
+expect |rng|8|1
+expect |rng|16|0
+expect |rng|8|7
+expect |rng|16|3
+expect |-supereffective|p1b: Steelix|1
+expect |split|p1
+expect |-damage|p1a: Maushold|12/153 psn
+expect |-damage|p1a: Maushold|7/100 psn
+expect |split|p1
+expect |-damage|p1b: Steelix|42/169
+expect |-damage|p1b: Steelix|24/100
+expect |move|p1b: Steelix|Psych Up|p2a: Chomp
+expect |-copyboost|p1b: Steelix|p2a: Chomp|[from] move: Psych Up
+expect |
+expect |split|p1
+expect |-damage|p1a: Maushold|0 fnt|[from] psn
+expect |-damage|p1a: Maushold|0 fnt|[from] psn
+expect |faint|p1a: Maushold
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Alcremie|Alcremie, L50, F|169/169
+expect |switch|p1a: Alcremie|Alcremie, L50, F|100/100
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: Zoë|Slash|p1a: Alcremie
+expect |rng|100|17
+expect |rng|2|0
+expect |rng|16|1
+expect |-crit|p1a: Alcremie
+expect |split|p1
+expect |-damage|p1a: Alcremie|88/169
+expect |-damage|p1a: Alcremie|52/100
+expect |move|p1a: Alcremie|Psychic Noise|p2b: Zoë
+expect |rng|100|46
+expect |rng|24|2
+expect |rng|16|5
+expect |-supereffective|p2b: Zoë|1
+expect |split|p2
+expect |-damage|p2b: Zoë|87/165
+expect |-damage|p2b: Zoë|52/100
+expect |rng|100|3
+expect |-start|p2b: Zoë|move: Heal Block
+expect |move|p1b: Steelix|Psych Up|p2b: Zoë
+expect |-start|p1b: Steelix|move: Dragon Cheer|[silent]
+expect |-copyboost|p1b: Steelix|p2b: Zoë|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: Zoë|Slash|p2a: Chomp
+expect |-immune|p2a: Chomp
+expect |move|p1a: Alcremie|Power Whip|p2b: Zoë
+expect |rng|100|18
+expect |rng|24|12
+expect |rng|16|12
+expect |-supereffective|p2b: Zoë|1
+expect |split|p2
+expect |-damage|p2b: Zoë|23/165
+expect |-damage|p2b: Zoë|13/100
+expect |move|p1b: Steelix|Psych Up|p2b: Zoë
+expect |-start|p1b: Steelix|move: Dragon Cheer|[silent]
+expect |-copyboost|p1b: Steelix|p2b: Zoë|[from] move: Psych Up
+expect |
+expect |-end|p2b: Zoë|move: Heal Block
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Pikachu|Seviper, L50, M, shiny|44/153
+expect |switch|p2a: Pikachu|Seviper, L50, M, shiny|28/100
+expect |move|p2b: Zoë|Slash|p2a: Pikachu
+expect |rng|100|5
+expect |rng|2|0
+expect |rng|16|10
+expect |-crit|p2a: Pikachu
+expect |split|p2
+expect |-damage|p2a: Pikachu|0 fnt
+expect |-damage|p2a: Pikachu|0 fnt
+expect |faint|p2a: Pikachu
+expect |rng|1|0
+expect |move|p1a: Alcremie|Power Whip|p2b: Zoë
+expect |rng|100|82
+expect |rng|24|2
+expect |rng|16|2
+expect |-supereffective|p2b: Zoë|1
+expect |split|p2
+expect |-damage|p2b: Zoë|0 fnt
+expect |-damage|p2b: Zoë|0 fnt
+expect |faint|p2b: Zoë
+expect |move|p1b: Steelix|Psych Up|p2: Pikachu|[notarget]
+expect |-fail|p1b: Steelix
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: X|Krookodile, L50, M|179/179
+expect |switch|p2b: X|Krookodile, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Annihilape, L50, F|198/198
+expect |switch|p2a: Chomp|Annihilape, L50, F|100/100
+expect |-ability|p2b: X|Intimidate|boost
+expect |-unboost|p1a: Alcremie|atk|1
+expect |-unboost|p1b: Steelix|atk|1
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer|p2b: X
+expect |-start|p2b: X|move: Dragon Cheer
+expect |move|p2b: X|Shelter|p2b: X
+expect |-boost|p2b: X|def|2
+expect |move|p1a: Alcremie|Power Whip|p2a: Chomp
+expect |rng|100|82
+expect |rng|24|8
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Chomp|166/198
+expect |-damage|p2a: Chomp|83/100
+expect |move|p1b: Steelix|Psych Up|p1a: Alcremie
+expect |-copyboost|p1b: Steelix|p1a: Alcremie|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Gogoat|Gogoat, L50, F|36/200
+expect |switch|p1a: Gogoat|Gogoat, L50, F|18/100
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Cross Poison|p1b: Steelix
+expect |-immune|p1b: Steelix
+expect |move|p1b: Steelix|Psych Up|p2b: X
+expect |-start|p1b: Steelix|move: Dragon Cheer|[silent]
+expect |-copyboost|p1b: Steelix|p2b: X|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|13
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Alcremie|Alcremie, L50, F|88/169
+expect |switch|p1b: Alcremie|Alcremie, L50, F|52/100
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Cross Poison|p1b: Alcremie
+expect |rng|100|71
+expect |rng|2|1
+expect |rng|16|4
+expect |-supereffective|p1b: Alcremie|1
+expect |split|p1
+expect |-damage|p1b: Alcremie|8/169
+expect |-damage|p1b: Alcremie|4/100
+expect |rng|100|86
+expect |move|p1a: Gogoat|Screech|p2a: Chomp
+expect |rng|100|12
+expect |-unboost|p2a: Chomp|def|2
+expect |
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Shelter|p2b: X
+expect |-boost|p2b: X|def|2
+expect |move|p1a: Gogoat|Stockpile|p1a: Gogoat
+expect |-start|p1a: Gogoat|stockpile1
+expect |-boost|p1a: Gogoat|def|1
+expect |-boost|p1a: Gogoat|spd|1
+expect |move|p1b: Alcremie|Psychic Noise|p1a: Gogoat
+expect |rng|100|98
+expect |rng|24|23
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1a: Gogoat|13/200
+expect |-damage|p1a: Gogoat|6/100
+expect |rng|100|43
+expect |-block|p1a: Gogoat|ability: Aroma Veil|[of] p1b: Alcremie
+expect |
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Cross Poison|p2a: Chomp
+expect |rng|100|93
+expect |rng|2|0
+expect |rng|16|2
+expect |-resisted|p2a: Chomp|1
+expect |-crit|p2a: Chomp
+expect |split|p2
+expect |-damage|p2a: Chomp|100/198
+expect |-damage|p2a: Chomp|50/100g
+expect |rng|100|84
+expect |move|p1a: Gogoat|Screech|p2a: Chomp
+expect |rng|100|65
+expect |-unboost|p2a: Chomp|def|2
+expect |move|p1b: Alcremie|Psychic Noise|p2a: Chomp
+expect |rng|100|72
+expect |rng|24|13
+expect |rng|16|12
+expect |-supereffective|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|34/198
+expect |-damage|p2a: Chomp|17/100
+expect |rng|100|13
+expect |-start|p2a: Chomp|move: Heal Block
+expect |
+expect |upkeep
+expect |turn|16
+expect |rng|1|0
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Shelter|p2b: X
+expect |-boost|p2b: X|def|2
+expect |move|p1a: Gogoat|Stockpile|p1a: Gogoat
+expect |-start|p1a: Gogoat|stockpile2
+expect |-boost|p1a: Gogoat|def|1
+expect |-boost|p1a: Gogoat|spd|1
+expect |move|p1b: Alcremie|Power Whip|p1a: Gogoat
+expect |-ability|p1a: Gogoat|Sap Sipper|boost
+expect |-boost|p1a: Gogoat|atk|1
+expect |
+expect |-end|p2a: Chomp|move: Heal Block
+expect |upkeep
+expect |turn|17
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Cross Poison|p1a: Gogoat
+expect |rng|100|83
+expect |rng|2|1
+expect |rng|16|15
+expect |-supereffective|p1a: Gogoat|1
+expect |split|p1
+expect |-damage|p1a: Gogoat|0 fnt
+expect |-damage|p1a: Gogoat|0 fnt
+expect |rng|100|77
+expect |faint|p1a: Gogoat
+expect |move|p1b: Alcremie|Psychic Noise|p2b: X
+expect |-immune|p2b: X
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Steelix|Steelix, L50, F|42/169
+expect |switch|p1a: Steelix|Steelix, L50, F|24/100
+expect |turn|18
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Shelter|p2b: X
+expect |-boost|p2b: X|def|0
+expect |move|p1b: Alcremie|Power Whip|p1a: Steelix
+expect |rng|100|18
+expect |rng|24|21
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1a: Steelix|25/169
+expect |-damage|p1a: Steelix|14/100
+expect |move|p1a: Steelix|Psych Up|p2b: X
+expect |-start|p1a: Steelix|move: Dragon Cheer|[silent]
+expect |-copyboost|p1a: Steelix|p2b: X|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|19
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Dragon Cheer||[still]
+expect |-fail|p2a: Chomp
+expect |move|p2b: X|Cross Poison|p2a: Chomp
+expect |rng|100|53
+expect |rng|2|1
+expect |rng|16|11
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |rng|100|40
+expect |faint|p2a: Chomp
+expect |move|p1b: Alcremie|Power Whip|p1a: Steelix
+expect |rng|100|20
+expect |rng|24|12
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1a: Steelix|20/169
+expect |-damage|p1a: Steelix|11/100
+expect |move|p1a: Steelix|Psych Up|p1b: Alcremie
+expect |-copyboost|p1a: Steelix|p1b: Alcremie|[from] move: Psych Up
+expect |
+expect |upkeep
+expect |turn|20
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2b: X|Cross Poison|p1a: Steelix
+expect |-immune|p1a: Steelix
+expect |rng|1|0
+expect |move|p1b: Alcremie|Power Whip|p2b: X
+expect |rng|100|51
+expect |rng|24|13
+expect |rng|16|12
+expect |-supereffective|p2b: X|1
+expect |split|p2
+expect |-damage|p2b: X|159/179
+expect |-damage|p2b: X|88/100
+expect |rng|1|0
+expect |rng|1|0
+expect |-activate|p1a: Steelix|move: Struggle
+expect |move|p1a: Steelix|Struggle|p2b: X
+expect |rng|24|14
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2b: X|153/179
+expect |-damage|p2b: X|85/100
+expect |split|p1
+expect |-damage|p1a: Steelix|0 fnt|[from] recoil
+expect |-damage|p1a: Steelix|0 fnt|[from] recoil
+expect |faint|p1a: Steelix
+expect |
+expect |upkeep
+expect |turn|21
+expect |
+expect |t:|
+expect |move|p2b: X|Shelter|p2b: X
+expect |-boost|p2b: X|def|0
+expect |move|p1b: Alcremie|Psychic Noise|p2b: X
+expect |-immune|p2b: X
+expect |
+expect |upkeep
+expect |turn|22
+expect |
+expect |t:|
+expect |move|p2b: X|Cross Poison|p1b: Alcremie
+expect |rng|100|36
+expect |rng|2|1
+expect |rng|16|11
+expect |-supereffective|p1b: Alcremie|1
+expect |split|p1
+expect |-damage|p1b: Alcremie|0 fnt
+expect |-damage|p1b: Alcremie|0 fnt
+expect |rng|100|31
+expect |faint|p1b: Alcremie
+expect |
+expect |win|p2

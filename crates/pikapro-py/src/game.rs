@@ -14,12 +14,29 @@ use pikapro_view::{OwnOverlay, OwnTeam, PlayerView, PublicTracker, ViewConfig};
 
 use crate::space::ActionSpace;
 
-/// Looks a format up by id.
+/// Looks a format up by id ([`Format::by_id`]: a preset's, or a Champions
+/// regulation's Showdown VGC or BSS id). Reg M-B's ids are refused with the
+/// reason ([`pikapro_protocol::channel::unsupported_reason`]).
 pub fn format_by_id(id: &str) -> Result<Format, String> {
     Format::by_id(id).ok_or_else(|| {
+        if let Some(message) = pikapro_protocol::channel::unsupported_format(id) {
+            return message;
+        }
         let known: Vec<&str> = Format::presets().iter().map(|f| f.id).collect();
-        format!("unknown format {id:?} (known: {})", known.join(", "))
+        format!(
+            "unknown format {id:?} (known: {}, and the Champions regulations' Showdown ids: pikapro.regulations())",
+            known.join(", ")
+        )
     })
+}
+
+/// A format for messages: its id, and its Champions regulation
+/// (`championsvgc (Reg M-C)`).
+pub fn describe(format: &Format) -> String {
+    match format.regulation {
+        Some(r) => format!("{} (Reg {})", format.id, r.name()),
+        None => format.id.to_string(),
+    }
 }
 
 /// Parses a team in Showdown's export format or packed format.
@@ -352,7 +369,7 @@ impl Game {
         }
         let mut stream = BattleStream::new(StreamOptions::default());
         let mut start = Json::object();
-        start.set("formatid", Json::str(format.id));
+        start.set("formatid", Json::str(format.lookup_id()));
         start.set("seed", Json::str("gen5,0001000200030004"));
         let fail = |e: pikapro_server::StreamError| e.message;
         stream.write(&format!(">start {}", start.stringify())).map_err(fail)?;

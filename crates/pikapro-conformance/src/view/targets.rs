@@ -67,8 +67,9 @@ pub enum Target {
     /// Lucario with Lucarionite Z (Lucario-Mega-Z's Aura Guard), and
     /// contact moves.
     AuraGuard,
-    /// Reg M-C's new Mega Stones: Absolite Z, Baxcalibrite, Garchompite Z,
-    /// Golisopite, Lucarionite Z, Salamencite.
+    /// The Mega Stones Reg M-C and Reg M-D brought: Absolite Z,
+    /// Baxcalibrite, Garchompite Z, Golisopite, Lucarionite Z, Salamencite;
+    /// Heatranite, Latiasite, Latiosite, Tatsugirinite.
     NewMegas,
     /// Mega Sceptile and Manectric change Lightning Rod during the turn,
     /// alongside redirection and spread moves (Champions doubles).
@@ -1639,7 +1640,7 @@ const PIVOTS: &[MoveId] = &[moves::U_TURN, moves::VOLT_SWITCH, moves::FLIP_TURN]
 
 /// Trapping moves (those in the format's pool are forced).
 const TRAPS: &[MoveId] = &[moves::MEAN_LOOK, moves::SPIRIT_SHACKLE, moves::FIRE_SPIN];
-/// Reg M-C's new Mega Stones.
+/// The Mega Stones Reg M-C and Reg M-D brought.
 const NEW_STONES: &[ItemId] = &[
     items::ABSOLITE_Z,
     items::BAXCALIBRITE,
@@ -1647,6 +1648,11 @@ const NEW_STONES: &[ItemId] = &[
     items::GOLISOPITE,
     items::LUCARIONITE_Z,
     items::SALAMENCITE,
+    // Reg M-D.
+    items::HEATRANITE,
+    items::LATIASITE,
+    items::LATIOSITE,
+    items::TATSUGIRINITE,
 ];
 
 /// Arceus and its formes (a forme gets its own Plate, `requiredItems`).
@@ -1958,34 +1964,29 @@ mod tests {
             eprintln!("{:>16} {row:?}", t.name());
         }
         let champions = Format::champions_vgc();
-        // Champions has no Terastallization, no Ogerpon, Terapagos,
-        // Tatsugiri, Dondozo or Arceus, and
-        // Metronome and Eject Pack are Past (MetronomePast forces it).
-        // Nor any ability outside the species' (the primal weathers,
-        // Parental Bond), the Pledges, Mirror Herb, Neutralizing Gas or
+        // Champions has no Terastallization, no Ogerpon, Terapagos or
+        // Arceus, and Metronome and Eject Pack are Past (MetronomePast
+        // forces it). Nor any ability outside the species' (the primal
+        // weathers, Parental Bond), the Pledges, Neutralizing Gas or
         // Dancer, nor a species with Shadow Tag, Arena Trap or Magnet Pull
-        // (trapping's defining set), or the status orbs PsychoShift
-        // forces. And no Endless Battle Clause.
+        // (trapping's defining set). And no Endless Battle Clause. It has
+        // Tatsugiri and Dondozo, Mirror Herb and the status orbs: the
+        // Commander, Opportunist and Psycho Shift targets apply.
         let past = [
             Target::Endless,
             Target::SleepClause,
             Target::Tera,
             Target::Ogerpon,
-            Target::Commander,
             Target::Metronome,
             Target::EjectPack,
             Target::Arceus,
-            Target::CommanderRevival,
-            Target::CommanderNoGuard,
             Target::PrimalWeather,
             Target::Pledges,
-            Target::Opportunist,
             Target::NeutralizingGas,
             Target::ParentalBond,
             Target::Dancer,
             Target::DancerCopycat,
             Target::Trapping,
-            Target::PsychoShift,
         ];
         for t in Target::ALL.into_iter().chain(Target::EXTRA) {
             assert_eq!(t.applies(&champions), !past.contains(&t), "{} in championsvgc", t.name());

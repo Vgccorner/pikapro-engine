@@ -200,7 +200,7 @@ const TOKENS: &[&str] = &[
     "@@@",
     "sodium,",
     "gen5,",
-    "gen9championsvgc2026regmc",
+    "gen9championsvgc2026regmd",
     ">start ",
     ">player p1 ",
     ">p1 ",

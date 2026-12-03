@@ -7,7 +7,7 @@
 //! message ends with `\n\n`.
 //!
 //! ```sh
-//! printf '>start {"formatid":"gen9championsvgc2026regmc"}\n>player p1 {"team":"..."}\n...' | pikapro-simulate
+//! printf '>start {"formatid":"gen9championsvgc2026regmd"}\n>player p1 {"team":"..."}\n...' | pikapro-simulate
 //! ```
 //!
 //! Options (Showdown's): `-R` / `--replay` writes only the updates, as the

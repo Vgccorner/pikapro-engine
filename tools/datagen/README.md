@@ -3,11 +3,11 @@
 Generates `pikapro-data`'s tables from Pokémon Showdown's data, using the
 Showdown version pinned by `tools/showdown-oracle` (so the data and the
 conformance oracle always agree). The generated files' headers name it as
-the package version plus the pinned commit (`0.11.11+5b88c47`).
+the package version plus the pinned commit (`0.11.11+fa76963`).
 
 ```sh
 (cd tools/showdown-oracle && npm ci)       # once
-node tools/datagen/datagen.mjs             # regenerate crates/pikapro-data/src/{gen9,champions}.rs, legality/ and pikapro-teams' sets/
+node tools/datagen/datagen.mjs             # regenerate crates/pikapro-data/src/{gen9,champions}.rs, legality/, regulation/ and pikapro-teams' sets/
 node tools/datagen/datagen.mjs --check     # fail if the files are out of date
 ```
 
@@ -26,10 +26,26 @@ node tools/datagen/datagen.mjs --check     # fail if the files are out of date
   species, move and item. The generator fails on fields the validator
   port doesn't model. Learnset entries of moves outside the ID space are
   left out.
+- `regulation/data.rs`: Pokémon Champions' regulations (`Regulation`)
+  from Showdown's `config/formats.ts`: each one's VGC, best-of-3 and BSS
+  format ids, their rulesets and its banlist (the types are hand-written
+  in `regulation.rs`). The list is pinned in `REGULATIONS` (and
+  `CURRENT_REGULATION`, the one the `championsvgc` and `championsbss`
+  presets follow). Regulations on another mod (Reg M-B's
+  `championsregmb`) are left out; a regulation Showdown adds or drops,
+  or a ruleset other than Flat Rules, stops the generator.
 - `crates/pikapro-teams/src/sets/{gen9,gen9doubles,champions}.rs`: sets
   for `pikapro-teams`, drawn from Showdown's own random-battle generators
   from a fixed seed and kept if Showdown's validator accepts them in the
   target format.
+
+IDs are append-only. The ledgers in `crates/pikapro-data/src/ids/` (one
+Showdown ID per line, the line's index is the ID) fix the order of every
+ID given out; the generator appends entries new to the ID space at the
+end, in Showdown's data order, and fails without a ledger. An entry that
+leaves the ID space keeps its ID and is marked `Past`. `pikapro-data`'s
+`tests/id_ledger.rs` checks the tables against the ledgers and that the
+IDs of a release never move.
 
 Both dexes share one ID space: an entry is included if it is standard,
 `Past`, `Future` or `Unobtainable` in either dex. CAP, LGPE and Custom entries,

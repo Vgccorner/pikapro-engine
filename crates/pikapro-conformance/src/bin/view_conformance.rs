@@ -199,7 +199,7 @@ fn main() -> ExitCode {
         let Some(f) = &o.failure else {
             pass += 1;
             if let (Some(dir), Some(text)) = (&args.record, &o.fixture) {
-                let name = format!("{}-{}.txt", args.common.format.id, o.seed);
+                let name = format!("{}-{}.txt", args.common.format.lookup_id(), o.seed);
                 let recorded = pikapro_conformance::fixture::record(dir, &name, text)
                     .unwrap_or_else(|e| panic!("{}: {e}", dir.join(&name).display()));
                 if !recorded {
@@ -211,16 +211,17 @@ fn main() -> ExitCode {
         fail += 1;
         let entry = by_fact.entry(format!("{}/{}", f.check, f.fact)).or_insert((0, o.seed));
         entry.0 += 1;
-        let path = out_dir.join(format!("{}-{}.txt", args.common.format.id, o.seed));
+        let path = out_dir.join(format!("{}-{}.txt", args.common.format.lookup_id(), o.seed));
         let saved = o.fixture.as_ref().is_some_and(|text| save(&path, text));
         if fail <= args.common.show {
             let at = if saved { path.display().to_string() } else { "not saved".into() };
-            println!("FAIL {} seed {} [{}] ({at})\n{f}\n", args.common.format.id, o.seed, o.source);
+            println!("FAIL {} seed {} [{}] ({at})\n{f}\n", args.common.format.lookup_id(), o.seed, o.source);
         }
     }
     println!(
         "{}: {pass} passed, {fail} failed ({} updates, {events} events, {changes} changed the view, {exempt} rows exempt as disguises)",
-        args.common.format.id, updates
+        args.common.format.lookup_id(),
+        updates
     );
     for (fact, (n, seed)) in &by_fact {
         println!("  {fact}: {n} (first seed {seed})");
@@ -436,7 +437,7 @@ fn rerecord_one(path: &Path, allow_loss: bool) -> Result<usize, String> {
 /// Check 3: poke-env's tracker on our decision records, diffed against our
 /// projected view.
 fn poke_env(args: &Args, out_dir: &Path, decisions: &str, states: &str) -> bool {
-    let stem = out_dir.join(format!("{}-{}-{}", args.common.format.id, args.common.seed, args.common.battles));
+    let stem = out_dir.join(format!("{}-{}-{}", args.common.format.lookup_id(), args.common.seed, args.common.battles));
     let with = |ext: &str| PathBuf::from(format!("{}.{ext}", stem.display()));
     let (d, v, p) = (with("decisions.jsonl"), with("view.jsonl"), with("poke-env.jsonl"));
     std::fs::write(&d, decisions).expect("writable decisions");

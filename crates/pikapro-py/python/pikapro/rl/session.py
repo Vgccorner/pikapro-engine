@@ -31,7 +31,7 @@ class ChannelSeries:
     same two teams on the same sides every game, with open sheets.
 
     ``format_id`` is the series' Showdown format
-    (``"gen9championsvgc2026regmcbo3"``) or its preset; ``best_of`` the
+    (``"gen9championsvgc2026regmdbo3"``) or its preset; ``best_of`` the
     games (default: the format's, else 3). Each game's session is made with
     ``series=`` this object, which gives it the score, the game number and
     the earlier games' public records (what the environment's
@@ -42,9 +42,9 @@ class ChannelSeries:
 
     ::
 
-        series = ChannelSeries("gen9championsvgc2026regmcbo3")
+        series = ChannelSeries("gen9championsvgc2026regmdbo3")
         while not series.over:
-            session = ChannelSession("gen9championsvgc2026regmcbo3", username=me, series=series)
+            session = ChannelSession("gen9championsvgc2026regmdbo3", username=me, series=series)
             ...  # feed the game's battle room, choose
             series.record(session)
         series.result  # "p1", "p2" or "tie"
@@ -56,6 +56,12 @@ class ChannelSeries:
     def __init__(self, format_id: str, best_of: Optional[int] = None):
         self._s = _pikapro._ChannelSeries(format_id, best_of)
         self.format_id = format_id
+
+    @property
+    def regulation(self) -> Optional[str]:
+        """The Champions regulation of the series' format (``"M-D"``),
+        ``None`` outside Champions."""
+        return self._s.regulation
 
     @property
     def best_of(self) -> int:
@@ -121,7 +127,7 @@ class ChannelSeries:
 class ChannelSession:
     """One battle, as one player sees it, read from Showdown's text.
 
-    ``format_id`` is the Showdown format (``"gen9championsvgc2026regmc"``,
+    ``format_id`` is the Showdown format (``"gen9championsvgc2026regmd"``,
     ``"gen9vgc2025regi"``, ``"gen9randombattle"``, ...; a custom game's
     rules after ``@@@``) or a pikapro preset id (``"championsvgc"``, ...);
     ``ValueError`` for one it can't read exactly. ``observation``,
@@ -222,8 +228,18 @@ class ChannelSession:
 
     @property
     def format(self) -> str:
-        """The pikapro format the battle is read as (``"championsvgc"``, ...)."""
+        """The pikapro format the battle is read as, as a format id
+        :class:`pikapro.Battle` reads back as it (``"championsvgc"``,
+        ...): ``"championsvgc"`` and ``"championsbss"`` in the current
+        Champions regulation, the regulation's Showdown id in another
+        (``"gen9championsvgc2026regmc"``). :attr:`regulation` names it."""
         return self._s.format
+
+    @property
+    def regulation(self) -> Optional[str]:
+        """The Champions regulation the battle's format is in (``"M-D"``),
+        ``None`` outside Champions (see :func:`pikapro.regulations`)."""
+        return self._s.regulation
 
     @property
     def series_row(self) -> Optional[np.ndarray]:

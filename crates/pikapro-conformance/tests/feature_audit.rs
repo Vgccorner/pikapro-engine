@@ -85,8 +85,7 @@ fn fixed_findings_stay_fixed() {
     let one = |format: &Format, source: Source, seed: u64| audit(format, source, seed..seed + 1);
     let fixed: [(&str, FeatureAudit); 20] = [
         // Confused after it moved: 1 turn and 0 checks, then 2 turns and 1
-        // check. (The Champions `Sets` repros' seeds were redrawn when the
-        // set pools changed with Showdown 5b88c47: each checks its rule.)
+        // check.
         ("confusion_checks", one(&champions, Source::Sets, 9_100_057)),
         // Frozen, attempts counted (Champions thaws at the third).
         ("status_turns freeze", one(&champions, Source::Sets, 9_100_018)),
@@ -98,9 +97,10 @@ fn fixed_findings_stay_fixed() {
         ("pp_spent (foe has Pressure)", one(&champions, Source::Sets, 9_100_313)),
         // Dragon Darts at a foe hits its ally too (`smartTarget`).
         ("pp_spent (foe has Pressure)", one(&doubles, cycled(&Target::ALL, &doubles, 9_101_187), 9_101_187)),
-        // Turn 3: a Sky Attack charged at a Pressure foe that switched out
-        // before the release; Pressure took its PP at the charge.
-        ("pp_spent (foe has Pressure)", one(&champions, cycled(&Target::COMBOS, &champions, 9_101_938), 9_101_938)),
+        // Turn 4: Kommo-o's Electro Shot charged at a Pressure Spiritomb,
+        // which switched out before the release (turn 5): Pressure takes
+        // its PP at the charge.
+        ("pp_spent (foe has Pressure)", one(&champions, cycled(&Target::COMBOS, &champions, 79_003_573), 79_003_573)),
         // Turn 12: a Leppa Berry gave Darkest Lariat 10 PP back.
         ("pp_spent", one(&champions, Source::Target(Target::RevivalBlessing), 9_100_154)),
         // Turn 9: Oricorio's Dancer copy of Teeter Dance hit itself in
@@ -110,16 +110,19 @@ fn fixed_findings_stay_fixed() {
         // A replacement after the residuals: the volatiles' durations had
         // counted `|turn|` lines, a turn behind the field's.
         ("durations after the residuals", one(&champions, Source::Sets, 9_100_076)),
-        // Rest's sleep (3 turns; 2 or 3 otherwise in Champions) wasn't
-        // encoded.
-        ("sleep_from_rest", one(&champions, Source::Target(Target::SleepTalk), 9_100_003)),
+        // Turns 3 and 6: Rest's sleep (3 turns; 2 or 3 otherwise in
+        // Champions) wasn't encoded.
+        ("sleep_from_rest", one(&champions, Source::Target(Target::SleepTalk), 75_080_000)),
         // A charge's Pressure when the release may name another foe: Follow
         // Me drew the charge (turn 4), Storm Drain the release (turn 8),
         // Ally Switch turned a charge at the ally into one at its user
         // (turn 9).
         ("pp_spent (foe has Pressure)", one(&doubles, Source::Fuzz, 9_101_750)),
         ("pp_spent (foe has Pressure)", one(&doubles, Source::Uniform, 9_108_912)),
-        ("pp_spent (foe has Pressure)", one(&champions, Source::Uniform, 9_101_676)),
+        // Turn 5: Flygon charged Solar Beam with a Pressure Spiritomb in
+        // front; Spiritomb switched out and the release (turn 6) hit
+        // Annihilape.
+        ("pp_spent (foe has Pressure)", one(&champions, Source::Uniform, 79_004_419)),
         // Turn 8: a Choice lock (into Metronome) failed the release of the
         // Meteor Beam it called: no `lastMove`.
         ("last_move", one(&vgc, cycled(&Target::COMBOS, &vgc, 9_102_259), 9_102_259)),

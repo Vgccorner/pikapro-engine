@@ -187,10 +187,10 @@ pub(crate) fn restart(battle: &mut Battle, target: Position, flag: u128) -> Opti
     }
 }
 
-/// `runStatusImmunity(id)` in `addVolatile`: Ghost types can't be trapped
-/// (the type chart's `trapped` immunity). Silent.
-pub(crate) fn status_immune(battle: &Battle, target: Position, flag: u128) -> bool {
-    flag == Volatiles::TRAPPED && has_type(mon(battle, target), Type::Ghost)
+/// Showdown's `pokemon.runTrappingImmunity()` (`sim/pokemon.ts`): Ghost
+/// types (including one added by Trick-or-Treat) can't be trapped. Silent.
+pub(crate) fn trapping_immune(mon: &PokemonState) -> bool {
+    has_type(mon, Type::Ghost)
 }
 
 /// The volatile's `durationCallback` / `duration` and `onStart`, once
@@ -651,9 +651,9 @@ pub(crate) fn try_immunity(battle: &mut Battle, target: Position, user: Position
     let immune = match move_id {
         ids::LEECH_SEED => has_type(mon(battle, target), Type::Grass),
         ids::ATTRACT | ids::CAPTIVATE => !opposite_genders(battle, target, user),
-        // Octolock's `onTryImmunity`: `dex.getImmunity('trapped', target)`,
-        // Ghost types.
-        ids::OCTOLOCK => has_type(mon(battle, target), Type::Ghost),
+        // Block's, Mean Look's, Spider Web's and Octolock's
+        // `onTryImmunity`: `target.runTrappingImmunity()`.
+        ids::BLOCK | ids::MEAN_LOOK | ids::SPIDER_WEB | ids::OCTOLOCK => trapping_immune(mon(battle, target)),
         _ => false,
     };
     if immune {
@@ -705,11 +705,7 @@ pub(crate) fn try_primary_hit(
         let infiltrates = move_id == ids::PRESENT && data.heal.is_some()
             || move_id == ids::POLLEN_PUFF && t.side == user.side
             || battle.move_state.infiltrates;
-        if t == user
-            || !has(battle, t, Volatiles::SUBSTITUTE)
-            || data.flags.contains(MoveFlags::BYPASS_SUB)
-            || infiltrates
-        {
+        if t == user || !has(battle, t, Volatiles::SUBSTITUTE) || battle.move_state.bypasses_sub(data) || infiltrates {
             out.hit.push(t);
             continue;
         }
@@ -794,6 +790,16 @@ pub(crate) fn on_hit(battle: &mut Battle, target: Position, user: Position, move
             return volatiles::add_volatile(battle, target, "trapped", Some(user), false) == Some(true);
         }
         ids::JAW_LOCK => {
+            // `jawlock.onHit`: nothing if either can't be trapped
+            // (`runTrappingImmunity`) or is trapped already.
+            let (u, t) = (mon(battle, user), mon(battle, target));
+            if trapping_immune(u)
+                || trapping_immune(t)
+                || u.volatiles.has(Volatiles::TRAPPED)
+                || t.volatiles.has(Volatiles::TRAPPED)
+            {
+                return false;
+            }
             volatiles::add_volatile(battle, user, "trapped", Some(target), false);
             volatiles::add_volatile(battle, target, "trapped", Some(user), false);
         }
@@ -848,7 +854,8 @@ pub(crate) fn on_hit(battle: &mut Battle, target: Position, user: Position, move
 /// after its other effects.
 pub(crate) fn secondary_on_hit(battle: &mut Battle, target: Position, user: Position) {
     match battle.active_move.map(|(_, m)| m) {
-        Some(ids::SPIRIT_SHACKLE) if battle.state.at(user).is_some() => {
+        // `if (source.isActive && target.runTrappingImmunity())`.
+        Some(ids::SPIRIT_SHACKLE) if battle.state.at(user).is_some() && !trapping_immune(mon(battle, target)) => {
             volatiles::add_volatile(battle, target, "trapped", Some(user), true);
         }
         Some(ids::THROAT_CHOP) => {
@@ -1125,9 +1132,9 @@ fn trapped(battle: &Battle, pos: Position, hidden: bool) -> bool {
     if m.volatiles.has(Volatiles::COMMANDING | Volatiles::COMMANDED) {
         return true;
     }
-    // `tryTrap` checks the `trapped` immunity: Ghost types (including one
+    // `tryTrap` checks `runTrappingImmunity`: Ghost types (including one
     // added by Trick-or-Treat) can't be trapped.
-    if super::manipulation::has_type(m, Type::Ghost) {
+    if trapping_immune(m) {
         return false;
     }
     let v = m.volatiles;
@@ -1636,29 +1643,12 @@ pub(crate) fn magnet_rise_immunity(
     None
 }
 
-/// The trapping conditions' `onTrapPokemon`: `pokemon.tryTrap()`, whose
-/// `runStatusImmunity('trapped')` runs the `Immunity` event (its sort can
-/// draw) unless the Pokémon is a Ghost; `partiallytrapped` only while its
-/// trapper is active. Whether it is trapped is read from the state later
-/// ([`is_trapped`]).
-fn try_trap_handler(battle: &mut Battle, h: &Handler) -> bool {
-    let pos = match h.holder {
-        Holder::Pokemon(p) | Holder::FieldOn(p) => p,
-        _ => return true,
-    };
-    let Some(m) = battle.state.at(pos) else { return true };
-    if h.volatile() == Volatiles::PARTIALLY_TRAPPED
-        && active_at(battle, m.volatile_counters.partially_trapped_by).is_none()
-    {
-        return true;
-    }
-    // Octolock's `onTrapPokemon`: `if (this.effectState.source?.isActive)`.
-    if h.volatile() == Volatiles::OCTOLOCK && active_at(battle, m.volatile_counters.octolock_by).is_none() {
-        return true;
-    }
-    if !has_type(m, Type::Ghost) {
-        super::events::immunity_event(battle, pos, "trapped");
-    }
+/// The trapping volatiles' `onTrapPokemon` (`pokemon.tryTrap()`, whose
+/// `runTrappingImmunity` runs no event and draws nothing): a no-op, kept
+/// so that the handlers are sorted as Showdown's are. Whether the Pokémon
+/// is trapped, `partiallytrapped` and Octolock only while their trapper is
+/// active, is read from the state ([`is_trapped`]).
+fn try_trap_handler(_battle: &mut Battle, _h: &Handler) -> bool {
     true
 }
 

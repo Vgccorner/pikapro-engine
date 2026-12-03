@@ -131,6 +131,7 @@ pub(crate) fn owner(id: AbilityId) -> Owner {
         | a::SHIELDS_DOWN
         | a::SLOW_START
         | a::SNOW_WARNING
+        | a::SPECIAL_ORDER
         | a::STANCE_CHANGE
         | a::SUPERSWEET_SYRUP
         | a::SUPREME_OVERLORD

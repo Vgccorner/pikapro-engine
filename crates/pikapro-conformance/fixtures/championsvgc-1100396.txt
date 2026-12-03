@@ -161,7 +161,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -343,7 +343,6 @@ expect |turn|5
 expect |
 expect |t:|
 expect |move|p2b: Garchomp|Blaze Kick|p1b: Armarouge
-expect |-start|p1b: Armarouge|ability: Flash Fire
 expect |move|p2a: Medicham|Head Smash|p2b: Garchomp|[miss]
 expect |rng|100|98
 expect |-miss|p2a: Medicham|p2b: Garchomp
@@ -374,7 +373,6 @@ expect |upkeep
 expect |turn|6
 expect |
 expect |t:|
-expect |-end|p1b: Armarouge|ability: Flash Fire|[silent]
 expect |split|p1
 expect |switch|p1b: Venusaur|Venusaur, L50, M|160/160
 expect |switch|p1b: Venusaur|Venusaur, L50, M|100/100

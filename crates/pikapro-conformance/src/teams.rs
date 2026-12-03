@@ -115,7 +115,7 @@ impl Coverage {
 /// `<preset>-<mode>-<seed>`, with Showdown's verdict as the expectation.
 pub fn golden_case(g: &TeamGenerator, out: &TeamOutcome) -> String {
     format_case(&Case {
-        name: format!("{}-{}-{}", g.format().id, g.mode().name(), out.seed),
+        name: format!("{}-{}-{}", g.format().lookup_id(), g.mode().name(), out.seed),
         format: g.validation_format().clone(),
         team: out.generated.team.clone(),
         info: team_info(&out.generated.team),

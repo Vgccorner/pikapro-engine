@@ -183,7 +183,7 @@ expect |rng|2|1
 expect |rng|2|1
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] BSS Reg M-C
+expect |tier|[Gen 9 Champions] BSS Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -247,13 +247,11 @@ expect |split|p2
 expect |switch|p2a: Typhlosion|Typhlosion, L50, F, shiny|185/185
 expect |switch|p2a: Typhlosion|Typhlosion, L50, F, shiny|100/100
 expect |move|p1a: Pikachu|Lava Plume|p2a: Typhlosion
-expect |-start|p2a: Typhlosion|ability: Flash Fire
 expect |
 expect |upkeep
 expect |turn|4
 expect |
 expect |t:|
-expect |-end|p2a: Typhlosion|ability: Flash Fire|[silent]
 expect |split|p2
 expect |switch|p2a: Salamence|Salamence, L50, F|181/181
 expect |switch|p2a: Salamence|Salamence, L50, F|100/100

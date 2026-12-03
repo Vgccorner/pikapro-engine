@@ -1019,7 +1019,6 @@ expect |rng|16|7
 expect |split|p2
 expect |-damage|p2b: Pikachu|41/144
 expect |-damage|p2b: Pikachu|41/144
-expect |-activate|p2b: Pikachu|trapped
 expect |move|p1b: Mr. Bubbles|Magic Powder|p2b: Pikachu
 expect |rng|100|50
 expect |-start|p2b: Pikachu|typechange|Psychic
@@ -1231,7 +1230,6 @@ expect |-supereffective|p1b: Houndstone
 expect |split|p1
 expect |-damage|p1b: Houndstone|114/147
 expect |-damage|p1b: Houndstone|114/147
-expect |-activate|p1a: Frogadier|trapped
 expect |move|p2a: Greninja|Population Bomb|p1a: Frogadier
 expect |rng|100|84
 expect |rng|24|2

@@ -222,7 +222,7 @@ pub(crate) fn view_dict<'py>(py: Python<'py>, view: &PlayerView<'_>, format: &Fo
     let mega = format.gimmicks.contains(Gimmick::MegaEvolve);
     let ctx = ViewCtx::new(view, &tables);
     let d = PyDict::new(py);
-    d.set_item("format", format.id)?;
+    d.set_item("format", format.lookup_id())?;
     let public = view.public;
     d.set_item("turn", public.turn)?;
     d.set_item(

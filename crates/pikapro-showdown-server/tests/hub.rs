@@ -132,7 +132,7 @@ fn connection_and_login() {
     let hello: Vec<&str> = frames[0].split('\n').collect();
     assert!(hello[0].starts_with("|updateuser| Guest 1|0|"), "{}", hello[0]);
     assert!(hello[1].starts_with("|customgroups|["));
-    assert!(hello[2].starts_with("|formats|,LL|,1|pikapro|[Gen 9 Champions] VGC 2026 Reg M-C,"));
+    assert!(hello[2].starts_with("|formats|,LL|,1|pikapro|[Gen 9 Champions] VGC 2026 Reg M-D,"));
     assert!(frames[1].starts_with("|challstr|4|") && frames[1].len() == 12 + 256);
 
     s.send(1, "|/trn Ash K,0,");

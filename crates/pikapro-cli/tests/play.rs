@@ -45,3 +45,15 @@ fn play_ends_quietly_when_the_reader_stops() {
     let stderr = String::from_utf8_lossy(&out.stderr);
     assert!(out.status.success() && stderr.is_empty(), "{:?}: {stderr}", out.status);
 }
+
+#[test]
+fn reg_mb_is_refused_with_the_reason() {
+    let out = Command::new(env!("CARGO_BIN_EXE_pikapro"))
+        .args(["play", "--format", "gen9championsvgc2026regmb", "--seed", "1"])
+        .output()
+        .unwrap();
+    assert!(!out.status.success());
+    let err = String::from_utf8_lossy(&out.stderr);
+    assert!(err.contains("unsupported format \"gen9championsvgc2026regmb\": Reg M-B runs on"), "{err}");
+    assert!(err.contains("championsregmb"), "{err}");
+}

@@ -13,7 +13,7 @@ pikapro-showdown-server), a server you run, and VGC Arena
 :data:`ARENA`). It needs the ``websockets`` package
 (``pip install 'pikapro[showdown]'``).
 
-Best-of series (``gen9championsvgc2026regmcbo3``) play through Showdown's
+Best-of series (``gen9championsvgc2026regmdbo3``) play through Showdown's
 series room: the client follows each game's battle room, answers the
 "ready for the next game" prompt, and returns one :class:`SeriesResult`
 per series; :class:`SessionHandler` plays each game with the series'
@@ -27,7 +27,7 @@ Quick start::
     async def main():
         handler = SessionHandler("simple_heuristics")
         async with ShowdownClient("my-bot", server="local", handler=handler) as client:
-            results = await client.ladder(5, "gen9championsvgc2026regmc", team=open("team.txt").read())
+            results = await client.ladder(5, "gen9championsvgc2026regmd", team=open("team.txt").read())
         print(sum(r.won is True for r in results), "wins")
 
     asyncio.run(main())

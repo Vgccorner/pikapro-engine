@@ -304,7 +304,7 @@ impl MoveFlags {
     pub const RECOIL: MoveFlags = MoveFlags(1 << 3);
     /// `drain`.
     pub const DRAIN: MoveFlags = MoveFlags(1 << 4);
-    /// `secondary || hasSheerForceBoost`.
+    /// `secondaries || hasSheerForceBoost`.
     pub const SECONDARY: MoveFlags = MoveFlags(1 << 5);
     /// `flags.bite`.
     pub const BITE: MoveFlags = MoveFlags(1 << 6);

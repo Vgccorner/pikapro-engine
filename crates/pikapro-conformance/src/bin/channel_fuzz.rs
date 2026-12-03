@@ -38,7 +38,7 @@ fn main() -> ExitCode {
     if !formats.is_empty() {
         opts.formats = formats;
     }
-    let stats = run(&opts, &mut |format, s| eprintln!("{}: done ({} channels so far)", format.id, s.games));
+    let stats = run(&opts, &mut |format, s| eprintln!("{}: done ({} channels so far)", format.lookup_id(), s.games));
     print!("{}", stats.report(show));
     if stats.clean() { ExitCode::SUCCESS } else { ExitCode::FAILURE }
 }

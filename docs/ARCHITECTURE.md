@@ -129,7 +129,10 @@ from the state, and the encoders in `pikapro-rl` read only that view.
 `tools/datagen` generates the tables from Pokémon Showdown, at the
 version the conformance oracle uses ([its README](../tools/datagen/README.md)).
 `pikapro_data::gen9` and `pikapro_data::champions` share one ID space, so
-the constants work with either; `Format::dex` selects one. `MoveData`
+the constants work with either; `Format::dex` selects one. IDs are
+append-only across Showdown versions: the ID ledgers
+(`crates/pikapro-data/src/ids/`) fix every ID given out, and new entries
+go at the end. `MoveData`
 represents Showdown's move fields structurally, and
 `MoveData::unmodelled` lists by name what it cannot represent, which the
 engine implements by hand. The generated files are never edited by hand.

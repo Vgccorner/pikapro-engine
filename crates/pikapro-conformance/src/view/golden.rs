@@ -76,7 +76,7 @@ pub fn write(f: &Fixture) -> String {
     let mut out = String::new();
     let s = &f.setup;
     let _ = writeln!(out, "# Recorded by view_conformance. Do not edit by hand.");
-    let _ = writeln!(out, "format {}", s.format.id);
+    let _ = writeln!(out, "format {}", s.format.lookup_id());
     let _ = writeln!(out, "seed {}", s.seed);
     let _ = writeln!(out, "source {}", f.source);
     let mut checks = Vec::new();

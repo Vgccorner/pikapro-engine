@@ -226,7 +226,7 @@ expect |rng|2|0
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -797,9 +797,14 @@ expect |move|p2b: Medicham|Defog|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|evasion|1
 expect |-activate|p1b: Arcanine|confusion
 expect |rng|100|77
-expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham|[miss]
+expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
 expect |rng|100|93
-expect |-miss|p1b: Arcanine|p2b: Medicham
+expect |rng|24|7
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2b: Medicham|92/136
+expect |-damage|p2b: Medicham|67/100
+expect |rng|100|83
 expect |
 expect |upkeep
 expect |turn|21
@@ -809,15 +814,19 @@ expect |
 expect |t:|
 expect |rng|1|0
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|11
-expect |rng|16|7
-expect |split|p1
-expect |-damage|p1b: Arcanine|181/195|[from] confusion
-expect |-damage|p1b: Arcanine|92/100|[from] confusion
+expect |rng|100|37
+expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
+expect |rng|100|43
+expect |rng|24|9
+expect |rng|16|9
+expect |-resisted|p2b: Medicham|1
+expect |split|p2
+expect |-damage|p2b: Medicham|85/136
+expect |-damage|p2b: Medicham|62/100
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Medicham|Teeter Dance||[still]
-expect |rng|100|43
+expect |rng|100|35
 expect |-fail|p2b: Medicham
 expect |
 expect |upkeep
@@ -827,7 +836,7 @@ expect |t:|
 expect |move|p2b: Medicham|Defog|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|evasion|1
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|39
+expect |rng|100|36
 expect |move|p1b: Arcanine|Synthesis|p1b: Arcanine
 expect |split|p1
 expect |-heal|p1b: Arcanine|195/195
@@ -852,13 +861,13 @@ expect |turn|24
 expect |
 expect |t:|
 expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
-expect |rng|100|60
-expect |rng|24|22
-expect |rng|16|12
+expect |rng|100|39
+expect |rng|24|19
+expect |rng|16|3
 expect |-resisted|p2b: Medicham|1
 expect |split|p2
-expect |-damage|p2b: Medicham|102/136
-expect |-damage|p2b: Medicham|75/100
+expect |-damage|p2b: Medicham|77/136
+expect |-damage|p2b: Medicham|56/100
 expect |move|p2b: Medicham|Defog|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|evasion|1
 expect |
@@ -867,7 +876,7 @@ expect |turn|25
 expect |
 expect |t:|
 expect |move|p2b: Medicham|Strength Sap|p1b: Arcanine
-expect |rng|100|35
+expect |rng|100|74
 expect |-unboost|p1b: Arcanine|atk|1
 expect |split|p2
 expect |-heal|p2b: Medicham|136/136
@@ -893,7 +902,7 @@ expect |turn|27
 expect |
 expect |t:|
 expect |move|p2b: Medicham|Strength Sap|p1b: Arcanine
-expect |rng|100|36
+expect |rng|100|68
 expect |-unboost|p1b: Arcanine|atk|1
 expect |move|p1b: Arcanine|Curse|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|spe|0
@@ -907,13 +916,13 @@ expect |t:|
 expect |move|p2b: Medicham|Defog|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|evasion|1
 expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
-expect |rng|100|39
-expect |rng|24|19
-expect |rng|16|3
+expect |rng|100|5
+expect |rng|24|9
+expect |rng|16|12
 expect |split|p2
-expect |-damage|p2b: Medicham|106/136
-expect |-damage|p2b: Medicham|77/100
-expect |rng|100|74
+expect |-damage|p2b: Medicham|109/136
+expect |-damage|p2b: Medicham|80/100
+expect |rng|100|17
 expect |
 expect |upkeep
 expect |turn|29
@@ -924,13 +933,13 @@ expect |-unboost|p2b: Medicham|spe|1
 expect |-boost|p2b: Medicham|atk|1
 expect |-boost|p2b: Medicham|def|1
 expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
-expect |rng|100|68
-expect |rng|24|1
-expect |rng|16|6
+expect |rng|100|28
+expect |rng|24|13
+expect |rng|16|9
 expect |split|p2
-expect |-damage|p2b: Medicham|82/136
-expect |-damage|p2b: Medicham|60/100
-expect |rng|100|77
+expect |-damage|p2b: Medicham|86/136
+expect |-damage|p2b: Medicham|63/100
+expect |rng|100|10
 expect |
 expect |upkeep
 expect |turn|30
@@ -941,12 +950,12 @@ expect |t:|
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Medicham|Teeter Dance|p1b: Arcanine
-expect |rng|100|10
+expect |rng|100|43
 expect |-start|p1b: Arcanine|confusion
-expect |rng|4|1
+expect |rng|4|0
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|19
-expect |rng|16|15
+expect |rng|100|29
+expect |rng|16|11
 expect |split|p1
 expect |-damage|p1b: Arcanine|184/195|[from] confusion
 expect |-damage|p1b: Arcanine|94/100|[from] confusion
@@ -960,14 +969,17 @@ expect |t:|
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Medicham|Teeter Dance||[still]
-expect |rng|100|72
+expect |rng|100|3
 expect |-fail|p2b: Medicham
-expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|22
-expect |rng|16|15
-expect |split|p1
-expect |-damage|p1b: Arcanine|173/195|[from] confusion
-expect |-damage|p1b: Arcanine|88/100|[from] confusion
+expect |-end|p1b: Arcanine|confusion
+expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
+expect |rng|100|52
+expect |rng|24|22
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2b: Medicham|61/136
+expect |-damage|p2b: Medicham|44/100
+expect |rng|100|50
 expect |
 expect |upkeep
 expect |turn|32
@@ -976,21 +988,20 @@ expect |rng|1|0
 expect |
 expect |t:|
 expect |rng|1|0
-expect |-end|p1b: Arcanine|confusion
 expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
-expect |rng|100|52
-expect |rng|24|22
-expect |rng|16|1
+expect |rng|100|47
+expect |rng|24|2
+expect |rng|16|13
 expect |-resisted|p2b: Medicham|1
 expect |split|p2
-expect |-damage|p2b: Medicham|74/136
-expect |-damage|p2b: Medicham|54/100
+expect |-damage|p2b: Medicham|54/136
+expect |-damage|p2b: Medicham|39/100
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Medicham|Teeter Dance|p1b: Arcanine
-expect |rng|100|37
+expect |rng|100|71
 expect |-start|p1b: Arcanine|confusion
-expect |rng|4|3
+expect |rng|4|2
 expect |
 expect |upkeep
 expect |turn|33
@@ -1001,43 +1012,14 @@ expect |-unboost|p2b: Medicham|spe|1
 expect |-boost|p2b: Medicham|atk|1
 expect |-boost|p2b: Medicham|def|1
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|47
-expect |move|p1b: Arcanine|Synthesis|p1b: Arcanine
-expect |split|p1
-expect |-heal|p1b: Arcanine|195/195
-expect |-heal|p1b: Arcanine|100/100
-expect |
-expect |upkeep
-expect |turn|34
-expect |rng|1|0
-expect |rng|1|0
-expect |
-expect |t:|
-expect |rng|1|0
-expect |rng|1|0
-expect |move|p2b: Medicham|Teeter Dance||[still]
-expect |rng|100|71
-expect |-fail|p2b: Medicham
-expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|58
-expect |move|p1b: Arcanine|Synthesis|p1b: Arcanine
-expect |-fail|p1b: Arcanine|heal
-expect |
-expect |upkeep
-expect |turn|35
-expect |
-expect |t:|
-expect |move|p2b: Medicham|Defog|p1b: Arcanine
-expect |-unboost|p1b: Arcanine|evasion|1
-expect |-activate|p1b: Arcanine|confusion
 expect |rng|100|14
 expect |rng|16|2
 expect |split|p1
-expect |-damage|p1b: Arcanine|183/195|[from] confusion
-expect |-damage|p1b: Arcanine|93/100|[from] confusion
+expect |-damage|p1b: Arcanine|172/195|[from] confusion
+expect |-damage|p1b: Arcanine|88/100|[from] confusion
 expect |
 expect |upkeep
-expect |turn|36
+expect |turn|34
 expect |rng|1|0
 expect |rng|1|0
 expect |
@@ -1055,13 +1037,42 @@ expect |-heal|p1b: Arcanine|195/195
 expect |-heal|p1b: Arcanine|100/100
 expect |
 expect |upkeep
+expect |turn|35
+expect |
+expect |t:|
+expect |move|p2b: Medicham|Defog|p1b: Arcanine
+expect |-unboost|p1b: Arcanine|evasion|1
+expect |-activate|p1b: Arcanine|confusion
+expect |rng|100|15
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Arcanine|184/195|[from] confusion
+expect |-damage|p1b: Arcanine|94/100|[from] confusion
+expect |
+expect |upkeep
+expect |turn|36
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2b: Medicham|Teeter Dance||[still]
+expect |rng|100|60
+expect |-fail|p2b: Medicham
+expect |-end|p1b: Arcanine|confusion
+expect |move|p1b: Arcanine|Synthesis|p1b: Arcanine
+expect |split|p1
+expect |-heal|p1b: Arcanine|195/195
+expect |-heal|p1b: Arcanine|100/100
+expect |
+expect |upkeep
 expect |turn|37
 expect |
 expect |t:|
 expect |move|p2b: Medicham|Defog||[still]
 expect |-unboost|p1b: Arcanine|evasion|0
 expect |-fail|p2b: Medicham
-expect |-end|p1b: Arcanine|confusion
 expect |move|p1b: Arcanine|Curse|p1b: Arcanine
 expect |-unboost|p1b: Arcanine|spe|0
 expect |-boost|p1b: Arcanine|atk|1
@@ -1109,13 +1120,13 @@ expect |turn|41
 expect |
 expect |t:|
 expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
-expect |rng|100|15
-expect |rng|24|22
-expect |rng|16|4
+expect |rng|100|26
+expect |rng|24|19
+expect |rng|16|6
 expect |-resisted|p2b: Medicham|1
 expect |split|p2
-expect |-damage|p2b: Medicham|66/136
-expect |-damage|p2b: Medicham|48/100
+expect |-damage|p2b: Medicham|47/136
+expect |-damage|p2b: Medicham|34/100
 expect |move|p2b: Medicham|Curse||[still]
 expect |-unboost|p2b: Medicham|spe|0
 expect |-boost|p2b: Medicham|atk|0
@@ -1131,34 +1142,34 @@ expect |t:|
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Medicham|Teeter Dance|p1b: Arcanine
-expect |rng|100|26
+expect |rng|100|37
 expect |-start|p1b: Arcanine|confusion
 expect |rng|4|3
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|43
+expect |rng|100|44
 expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
-expect |rng|100|41
-expect |rng|24|4
-expect |rng|16|14
+expect |rng|100|53
+expect |rng|24|14
+expect |rng|16|12
 expect |split|p2
-expect |-damage|p2b: Medicham|37/136
-expect |-damage|p2b: Medicham|27/100
-expect |rng|100|26
+expect |-damage|p2b: Medicham|18/136
+expect |-damage|p2b: Medicham|13/100
+expect |rng|100|28
 expect |
 expect |upkeep
 expect |turn|43
 expect |
 expect |t:|
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|37
+expect |rng|100|94
 expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
-expect |rng|100|84
-expect |rng|24|10
-expect |rng|16|8
+expect |rng|100|87
+expect |rng|24|19
+expect |rng|16|13
 expect |-resisted|p2b: Medicham|1
 expect |split|p2
-expect |-damage|p2b: Medicham|30/136
-expect |-damage|p2b: Medicham|22/100
+expect |-damage|p2b: Medicham|11/136
+expect |-damage|p2b: Medicham|8/100
 expect |move|p2b: Medicham|Defog||[still]
 expect |-unboost|p1b: Arcanine|evasion|0
 expect |-fail|p2b: Medicham
@@ -1171,7 +1182,7 @@ expect |move|p2b: Medicham|Defog||[still]
 expect |-unboost|p1b: Arcanine|evasion|0
 expect |-fail|p2b: Medicham
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|59
+expect |rng|100|89
 expect |move|p1b: Arcanine|Synthesis|p1b: Arcanine
 expect |-fail|p1b: Arcanine|heal
 expect |
@@ -1180,15 +1191,15 @@ expect |turn|45
 expect |
 expect |t:|
 expect |-activate|p1b: Arcanine|confusion
-expect |rng|100|80
+expect |rng|100|64
 expect |move|p1b: Arcanine|Vacuum Wave|p2b: Medicham
-expect |rng|100|28
-expect |rng|24|22
-expect |rng|16|14
+expect |rng|100|88
+expect |rng|24|21
+expect |rng|16|4
 expect |-resisted|p2b: Medicham|1
 expect |split|p2
-expect |-damage|p2b: Medicham|23/136
-expect |-damage|p2b: Medicham|16/100
+expect |-damage|p2b: Medicham|3/136
+expect |-damage|p2b: Medicham|2/100
 expect |move|p2b: Medicham|Curse||[still]
 expect |-unboost|p2b: Medicham|spe|0
 expect |-boost|p2b: Medicham|atk|0
@@ -1206,13 +1217,13 @@ expect |-boost|p2b: Medicham|def|0
 expect |-fail|p2b: Medicham
 expect |-end|p1b: Arcanine|confusion
 expect |move|p1b: Arcanine|Steel Wing|p2b: Medicham
-expect |rng|100|80
-expect |rng|24|20
-expect |rng|16|14
+expect |rng|100|89
+expect |rng|24|4
+expect |rng|16|8
 expect |split|p2
 expect |-damage|p2b: Medicham|0 fnt
 expect |-damage|p2b: Medicham|0 fnt
-expect |rng|100|64
+expect |rng|100|79
 expect |faint|p2b: Medicham
 expect |
 expect |win|p1

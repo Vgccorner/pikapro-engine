@@ -168,7 +168,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -537,9 +537,9 @@ expect |-heal|p2b: Quaquaval|23/100|[from] item: Oran Berry
 expect |split|p1
 expect |-damage|p1a: Staraptor|49/189|[from] Recoil
 expect |-damage|p1a: Staraptor|25/100|[from] Recoil
-expect |move|p2a: Basculegion|Screech|p1b: Kingambit|[miss]
+expect |move|p2a: Basculegion|Screech|p1b: Kingambit
 expect |rng|100|89
-expect |-miss|p2a: Basculegion|p1b: Kingambit
+expect |-unboost|p1b: Kingambit|def|2
 expect |
 expect |upkeep
 expect |turn|12
@@ -627,7 +627,7 @@ expect |move|p2a: Quaquaval|Rapid Spin|p2b: Basculegion
 expect |-immune|p2b: Basculegion
 expect |move|p2b: Basculegion|Screech|p1b: Kingambit
 expect |rng|100|56
-expect |-unboost|p1b: Kingambit|def|2
+expect |-unboost|p1b: Kingambit|def|1
 expect |move|p1b: Kingambit|Psyshield Bash|p2b: Basculegion
 expect |rng|100|71
 expect |rng|24|1
@@ -646,7 +646,7 @@ expect |move|p2a: Quaquaval|Rapid Spin|p2b: Basculegion
 expect |-immune|p2b: Basculegion
 expect |move|p2b: Basculegion|Screech|p1b: Kingambit
 expect |rng|100|56
-expect |-unboost|p1b: Kingambit|def|2
+expect |-unboost|p1b: Kingambit|def|1
 expect |move|p1b: Kingambit|Psyshield Bash|p2a: Quaquaval
 expect |rng|100|38
 expect |rng|24|7

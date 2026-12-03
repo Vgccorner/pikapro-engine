@@ -21,7 +21,10 @@ USAGE:
                [--team1 FILE] [--team2 FILE]
     pikapro validate [--format ID] FILE
 
-The format defaults to championsvgc. Both players choose uniformly random
+--format takes a preset id (pikapro formats) or a Champions regulation's
+Showdown VGC or BSS id (gen9championsvgc2026regmc); championsvgc and
+championsbss are the current regulation. The format defaults to
+championsvgc. Both players choose uniformly random
 legal actions. Teams default to the built-in sample team; FILE is Showdown
 export format. `play` prints the log of the chosen perspective
 (omniscient by default) and each choice its viewer may see as
@@ -29,8 +32,8 @@ export format. `play` prints the log of the chosen perspective
 or p2, none for spectator. `--requests` also prints those players'
 requests, as `|request|<side>|<JSON>`.
 `validate` checks a team with Showdown's team validator (pikapro-validate)
-and the engine's rules. gen9vgc and championsvgc validate as their VGC
-regulations, championsbss as Champions BSS Reg M-C, gen9ou as [Gen 9] OU;
+and the engine's rules. gen9vgc validates as VGC 2025 Reg I, the Champions
+formats as their regulation's VGC or BSS format, gen9ou as [Gen 9] OU;
 gen9singles, gen9doubles (custom games) and the random battles as Anything
 Goes with Species Clause.
 ";
@@ -102,7 +105,10 @@ impl Opts {
             match flag.as_str() {
                 "--format" => {
                     let id = value()?;
-                    o.format = Format::by_id(id).ok_or_else(|| format!("unknown format {id:?}"))?;
+                    o.format = Format::by_id(id).ok_or_else(|| {
+                        pikapro_protocol::channel::unsupported_format(id)
+                            .unwrap_or_else(|| format!("unknown format {id:?}"))
+                    })?;
                 }
                 "--seed" => o.seed = num(value()?)?,
                 "--battles" => o.battles = num(value()?)?,

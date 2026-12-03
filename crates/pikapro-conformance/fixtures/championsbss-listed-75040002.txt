@@ -1,0 +1,414 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsbss
+seed bc49 c1f9 67c3 e780
+genders drawn
+validate gen9championsbssregmd
+team p1
+Floette-Eternal (F) @ Floettite
+Ability: Flower Veil
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Calm Mind
+- Psychic
+- Moonblast
+- Synthesis
+
+Abomasnow-Mega (M) @ Abomasite
+Ability: Snow Warning
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Blizzard
+- Ice Shard
+- Aurora Veil
+- Giga Drain
+
+Primarina (F) @ Choice Scarf
+Ability: Torrent
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Moonblast
+- Psychic
+- Flip Turn
+- Hydro Pump
+
+Nibbles (Emboar-Mega) (M) @ Emboarite
+Ability: Reckless
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Bulk Up
+- Drain Punch
+- Flare Blitz
+- Sucker Punch
+
+Garchomp-Mega (M) @ Garchompite
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Earthquake
+- Outrage
+- Scale Shot
+
+Zoë (Lycanroc-Midnight) (M) @ Life Orb
+Ability: No Guard
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Stone Edge
+- Stealth Rock
+- Sucker Punch
+- Close Combat
+end
+team p2
+Inteleon (M) @ Mystic Water
+Ability: Torrent
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Mild Nature
+- Flip Turn
+- Hydro Pump
+- Ice Beam
+- Scald
+
+Toxicroak (F) @ Life Orb
+Ability: Dry Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Close Combat
+- Gunk Shot
+- Knock Off
+
+Glaceon (F) @ Leftovers
+Ability: Ice Body
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Protect
+- Wish
+- Mud Shot
+- Freeze-Dry
+
+Zoë (Pyroar-Mega) (F) @ Pyroarite
+Ability: Unnerve
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Hyper Voice
+- Taunt
+- Fire Blast
+- Will-O-Wisp
+
+Big Tony's Pal (Kangaskhan) (F) @ Kangaskhanite
+Ability: Scrappy
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Body Slam
+- Earthquake
+- Crunch
+- Sucker Punch
+
+Sharpedo (M) @ Sharpedonite
+Ability: Speed Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Waterfall
+- Protect
+- Close Combat
+- Crunch
+end
+choice p1 team 613
+choice p2 team 361
+choice p1 move 4
+choice p2 default
+choice p1 switch 3
+choice p2 move 4
+choice p1 move 4
+choice p2 move 4
+choice p1 switch 2
+choice p2 default
+choice p1 move moonblast mega
+choice p2 move 4
+choice p1 move Moonblast
+choice p2 switch Sharpedo
+choice p1 switch 3
+choice p2 move Waterfall mega
+choice p1 default
+choice p2 switch 3
+choice p1 move 4
+choice p2 move icebeam
+choice p1 move psychic
+choice p2 move 3
+choice p1 move 3
+choice p2 switch 3
+choice p1 move 2
+choice p2 move 3
+choice p1 move 2
+choice p2 move Close Combat
+choice p1 move 1
+choice p2 move 1
+expect |t:|
+expect |gametype|singles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Floette-Eternal, L50, F|
+expect |poke|p1|Abomasnow, L50, M|
+expect |poke|p1|Primarina, L50, F|
+expect |poke|p1|Emboar, L50, M|
+expect |poke|p1|Garchomp, L50, M|
+expect |poke|p1|Lycanroc-Midnight, L50, M|
+expect |poke|p2|Inteleon, L50, M|
+expect |poke|p2|Toxicroak, L50, F|
+expect |poke|p2|Glaceon, L50, F, shiny|
+expect |poke|p2|Pyroar, L50, F|
+expect |poke|p2|Kangaskhan, L50, F|
+expect |poke|p2|Sharpedo, L50, M|
+expect |teampreview|3
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Zoë|Lycanroc-Midnight, L50, M|162/162
+expect |switch|p1a: Zoë|Lycanroc-Midnight, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Glaceon|Glaceon, L50, F, shiny|172/172
+expect |switch|p2a: Glaceon|Glaceon, L50, F, shiny|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p2a: Glaceon|Protect|p2a: Glaceon
+expect |-singleturn|p2a: Glaceon|Protect
+expect |move|p1a: Zoë|Close Combat|p2a: Glaceon
+expect |-activate|p2a: Glaceon|move: Protect
+expect |
+expect |rng|2|1
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Primarina|Primarina, L50, F|157/157
+expect |switch|p1a: Primarina|Primarina, L50, F|100/100
+expect |move|p2a: Glaceon|Freeze-Dry|p1a: Primarina
+expect |rng|100|75
+expect |rng|24|1
+expect |rng|16|0
+expect |-supereffective|p1a: Primarina|1
+expect |split|p1
+expect |-damage|p1a: Primarina|53/157
+expect |-damage|p1a: Primarina|33/100
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1a: Primarina|Hydro Pump|p2a: Glaceon
+expect |rng|100|29
+expect |rng|24|8
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Glaceon|85/172
+expect |-damage|p2a: Glaceon|49/100
+expect |move|p2a: Glaceon|Freeze-Dry|p1a: Primarina
+expect |rng|100|92
+expect |rng|24|20
+expect |rng|16|8
+expect |-supereffective|p1a: Primarina|1
+expect |split|p1
+expect |-damage|p1a: Primarina|0 fnt
+expect |-damage|p1a: Primarina|0 fnt
+expect |faint|p1a: Primarina
+expect |
+expect |split|p2
+expect |-heal|p2a: Glaceon|95/172|[from] item: Leftovers
+expect |-heal|p2a: Glaceon|55/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+expect |switch|p1a: Floette|Floette-Eternal, L50, F|100/100
+expect |turn|4
+expect |
+expect |t:|
+expect |detailschange|p1a: Floette|Floette-Mega, L50, F
+expect |-mega|p1a: Floette|Floette|Floettite
+expect |-ability|p1a: Floette|Fairy Aura
+expect |move|p2a: Glaceon|Protect|p2a: Glaceon
+expect |-singleturn|p2a: Glaceon|Protect
+expect |move|p1a: Floette|Moonblast|p2a: Glaceon
+expect |-activate|p2a: Glaceon|move: Protect
+expect |
+expect |rng|2|0
+expect |split|p2
+expect |-heal|p2a: Glaceon|105/172|[from] item: Leftovers
+expect |-heal|p2a: Glaceon|61/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Floette|Moonblast|p2a: Glaceon
+expect |rng|100|33
+expect |rng|24|19
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Glaceon|0 fnt
+expect |-damage|p2a: Glaceon|0 fnt
+expect |rng|100|66
+expect |faint|p2a: Glaceon
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sharpedo|Sharpedo, L50, M|147/147
+expect |switch|p2a: Sharpedo|Sharpedo, L50, M|100/100
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Zoë|Lycanroc-Midnight, L50, M|162/162
+expect |switch|p1a: Zoë|Lycanroc-Midnight, L50, M|100/100
+expect |detailschange|p2a: Sharpedo|Sharpedo-Mega, L50, M
+expect |-mega|p2a: Sharpedo|Sharpedo|Sharpedonite
+expect |move|p2a: Sharpedo|Waterfall|p1a: Zoë
+expect |rng|24|8
+expect |rng|16|0
+expect |-supereffective|p1a: Zoë|1
+expect |split|p1
+expect |-damage|p1a: Zoë|0 fnt
+expect |-damage|p1a: Zoë|0 fnt
+expect |rng|100|54
+expect |faint|p1a: Zoë
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Floette|Floette-Mega, L50, F|181/181
+expect |switch|p1a: Floette|Floette-Mega, L50, F|100/100
+expect |-ability|p1a: Floette|Fairy Aura
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Inteleon|Inteleon, L50, M|147/147
+expect |switch|p2a: Inteleon|Inteleon, L50, M|100/100
+expect |move|p1a: Floette|Synthesis|p1a: Floette
+expect |-fail|p1a: Floette|heal
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2a: Inteleon|Ice Beam|p1a: Floette
+expect |rng|100|57
+expect |rng|24|17
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1a: Floette|139/181
+expect |-damage|p1a: Floette|76/100
+expect |rng|100|88
+expect |move|p1a: Floette|Psychic|p2a: Inteleon
+expect |rng|100|4
+expect |rng|24|13
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Inteleon|55/147
+expect |-damage|p2a: Inteleon|37/100
+expect |rng|100|37
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p2a: Inteleon|Ice Beam|p1a: Floette
+expect |rng|100|45
+expect |rng|24|9
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1a: Floette|96/181
+expect |-damage|p1a: Floette|53/100
+expect |rng|100|68
+expect |move|p1a: Floette|Moonblast|p2a: Inteleon
+expect |rng|100|95
+expect |rng|24|17
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Inteleon|0 fnt
+expect |-damage|p2a: Inteleon|0 fnt
+expect |rng|100|91
+expect |faint|p2a: Inteleon
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sharpedo|Sharpedo-Mega, L50, M|147/147
+expect |switch|p2a: Sharpedo|Sharpedo-Mega, L50, M|100/100
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p2a: Sharpedo|Close Combat|p1a: Floette
+expect |rng|100|78
+expect |rng|24|20
+expect |rng|16|10
+expect |-resisted|p1a: Floette|1
+expect |split|p1
+expect |-damage|p1a: Floette|54/181
+expect |-damage|p1a: Floette|29/100
+expect |rng|100|13
+expect |-unboost|p2a: Sharpedo|def|1
+expect |-unboost|p2a: Sharpedo|spd|1
+expect |move|p1a: Floette|Psychic|p2a: Sharpedo
+expect |-immune|p2a: Sharpedo
+expect |
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Sharpedo|Close Combat|p1a: Floette
+expect |rng|100|1
+expect |rng|24|7
+expect |rng|16|4
+expect |-resisted|p1a: Floette|1
+expect |split|p1
+expect |-damage|p1a: Floette|9/181
+expect |-damage|p1a: Floette|4/100
+expect |rng|100|89
+expect |-unboost|p2a: Sharpedo|def|1
+expect |-unboost|p2a: Sharpedo|spd|1
+expect |move|p1a: Floette|Psychic|p2a: Sharpedo
+expect |-immune|p2a: Sharpedo
+expect |
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2a: Sharpedo|Waterfall|p1a: Floette
+expect |rng|100|41
+expect |rng|24|5
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Floette|0 fnt
+expect |-damage|p1a: Floette|0 fnt
+expect |rng|100|56
+expect |faint|p1a: Floette
+expect |
+expect |win|p2

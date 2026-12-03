@@ -1,0 +1,792 @@
+# championsvgc-sodium-75900100-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@option keep-alive
+@option replay spectator
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,8a01247c192a695d3ce3120c8b935292"}
+>player p1 {"name":"Alice","team":"Slowbro||Slowbronite|OwnTempo|Flatter,HeadSmash,Pound,DrainPunch|Jolly|1,23,25,3,1,13|||S|50|,,UltraBall,,,Rock]Froslass||Froslassite|SnowCloak|Soak|Naive|8,28,,,28,2|||S|50|,,,,,Bug]Sparky|VivillonGarden|KebiaBerry|CompoundEyes|Uproar,PsychUp,PartingShot,TriAttack|Naive|1,15,29,4,,9|M|||50|,,,,,Steel]Chomp|Mawile||HyperCutter|Recover,GigaDrain|Naive|2,11,32,3,2,1|F|||50|,,,,,Ice]Ampharos||Ampharosite|Static|MakeItRain,ShadowClaw|Careful|16,14,1,11,23,1|F|||50|,,,,,Bug]Big Tony's Pal|Conkeldurr|AspearBerry|Guts|HealBell,LightScreen|Impish|11,6,,20,25,1||||50|,,,,,Rock"}
+>reseed sodium,9c1c742257621fe8c115c62c351eed19
+>player p2 {"name":"Bob","team":"Klefki||BrightPowder|Magician|IceHammer,TerrainPulse|Relaxed|2,22,26,,6,10|F|||50|,,PremierBall,,,Ground]Chomp|Hippowdon|PechaBerry|SandStream|Lunge,MetalBurst|Lonely|9,3,,26,27,1|F|||50|,,,,,Dragon]Staraptor||OccaBerry|Intimidate|PoisonFang,SludgeBomb,QuickGuard|Lax|2,8,31,21,4,|F|||50|,,FastBall,,,Stellar]Charizard||ChoiceBand|Blaze|DoubleTeam|Bold|5,3,11,2,29,9||||50|,,LevelBall,,,Fighting]Big Tony's Pal|Blastoise||RainDish|MagicRoom,Hurricane,ThunderCage,MudSlap|Modest|1,16,7,7,10,17||||50|,,,,,Stellar]Meowscarada|||Protean|Surf,LeafBlade,BanefulBunker,CrushGrip|Lonely|12,13,9,26,5,1|F|||50|,,HeavyBall,,,Flying"}
+>p1 team 2156
+>p1 switch 3
+>p1 team [ ]
+>p1 team 4263
+>p2 team 6431
+>p2 move 3, move 1
+>p2 switch 3
+>p2 move 2 -2, move 1
+>p1 switch Big Tony's Pal,move 1 1
+>p2 move 4 1, move 1
+>p1 move lightscreen,move Soak mega -1
+>p2 move crushgrip 1 terastal
+>p1 move 1, move 1 1
+>p2 move 1　1
+>p2 move 4 2, switch 3
+>p1 move 1, move 1 -1
+>p1 move 1, move 1 3 terastal
+>p2 switch 4, move 1 2
+>p1 move 2, move 1 -1
+>p2 move 2 -2, move 2 2
+>p1 undo
+>p1 switch MAWILE
+>p1 switch 3
+>p1 switch -0
+>p1 switch 3, move 1 2
+>p2 move 2 -2, switch 3
+>p1 move 2 1, switch 3
+>p2 move 1 -2, move 1
+>p2 move 1 -2, move 1
+>p1 switch Froslass,switch 4
+>p1 switch ﻿3
+>p1 switch 3, move 3 -1
+>p2 switch 4, move 1
+>p1 pass, switch 3
+>p2 move
+>p2 switch 4, switch 3
+>p1 switch 4, move 1 -1
+>p1 move 2, move 1 1
+>p2 move Ice Hammer 2,move 2 -1
+>p1 switch Vivillon
+>p2 move 2 2, move 2 1
+>p1 dance
+>p1 move 1, move 1 1
+>p2 move Ice Hammer 2, move poisonfang +1
+>p2 switch 3
+>p2 move 2 -2, move 2 2
+>p1 switch vivillongarden
+>p1 switch 4, move 1 1
+>p1 move 1, move 1 -1
+>p2 move 2 -2, switch 3
+>p1 switch 3
+>p2 undo
+>p2 move 2 2, switch 4
+>p1 move Giga Drain 2, move 1 -1
+>p1 switch 4, move 1 1
+>p2 move 2 1, switch 4
+>p2 move Terrain Pulse 1 ,  switch staraptor
+>p1 switch froslassmega
+>p1 switch 4, move 1 1
+>p2 switch 3, move 2 -1
+>p2 undo
+>p2 move 2 1, move 1 -1
+>p1 switch 3, switch 4
+>p2 move 1 1, switch 3
+>p1 move 3 -2, move 1
+>p1 switch 4, pass
+>p1 switch 3, pass
+>p1 move healbell +1 terastallize
+>p1 move 1, switch 4
+>p2 move 2 1, switch 3
+>p1 move 2 1, move 4 -1
+>p2 move 2 +2,move sludgebomb +2
+>p2 switch 4, pass
+>p2 move 4 2, move 1 2
+>p1 move 2 +2, move 2 -1
+>p1 pass, switch 4
+>p2 move 4 1, move 1 1
+>p1 move 1, move 1
+>p2 switch charizard
+>p2 undo
+>p2 move 4 2, switch 3
+>p1 move 2 1, move 2
+>p1 move 2 1, move 1
+>p2 switch -0
+>p2 move 4 2,switch Staraptor
+>p1 move 1, move 2
+>p1 move lightscreen 3
+>p1 move Giga Drain 3 terastallize
+>p1 move 2, move 2 -2
+>p1 move healbell 2 dynamax
+>p2 switch 3, move 2 1
+>p1 move 2 -2, move 2
+>p2 move 1, move 2 1
+>p1 undo
+>p1 move 2 -2, move 1
+>p2 switch CHARIZARD
+>p1 move 2 2, pass
+>p2 switch 3, move 2 1
+>p2 move 2 -2, move 1 1
+>p2 undo
+>p1 move gigadrain 1
+>p2 move 2 -2, move 1 -1
+>p1 undo
+>p2 switch 3, pass
+>p2 move 1 mega
+>p2 move 1, move 1 -1
+>p1 move 2 2, pass
+>p1 move Giga Drain 1 ,  pass
+>p2 move 1,move quickguard
+>p2 move 1, move 1 -1
+>p1 move 1, pass
+>p1 move 1 ,  skip
+>p2 switch MEOWSCARADA
+>p2 move 1, move 1 -1
+>p2 pass, move 3
+>p1 move 1, pass
+>p2 skip, move sludgebomb 1
+>p1 move 1, pass
+>requestteam p2
+>p1 move recover ,  skip
+>p1 undo
+>p1 move 1, pass
+>p2 undo
+>p2 pass, move 2 1
+>p2 switch
+>p1 move 1,skip
+>p2 pass, move 1 1
+>p1 move 1
+>p1 move 1
+>chat after the end
+>forcewin p1
+>tiebreak
+>requestlog
+>p2 undo
+@message
+|t:|
+|gametype|doubles
+|player|p1|Alice||
+|message|The battle's RNG was reset.
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Slowbro, L50, F, shiny|
+|poke|p1|Froslass, L50, F, shiny|
+|poke|p1|Vivillon-Garden, L50, M|
+|poke|p1|Mawile, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Conkeldurr, L50, M|
+|poke|p2|Klefki, L50, F|
+|poke|p2|Hippowdon, L50, F|
+|poke|p2|Staraptor, L50, F|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Blastoise, L50, F|
+|poke|p2|Meowscarada, L50, F|
+|teampreview|4
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|switch|p1a: Chomp|Mawile, L50, F|100/100
+|switch|p1b: Froslass|Froslass, L50, F, shiny|100/100
+|switch|p2a: Meowscarada|Meowscarada, L50, F|100/100
+|switch|p2b: Charizard|Charizard, L50, M|100/100
+|turn|1
+|
+|t:|
+|switch|p1a: Big Tony's Pal|Conkeldurr, L50, M|100/100
+|move|p1b: Froslass|Soak|p2a: Meowscarada
+|-start|p2a: Meowscarada|typechange|Water
+|move|p2a: Meowscarada|Leaf Blade|p2b: Charizard
+|-start|p2a: Meowscarada|typechange|Grass|[from] ability: Protean
+|-resisted|p2b: Charizard|2
+|-damage|p2b: Charizard|87/100
+|move|p2b: Charizard|Double Team|p2b: Charizard
+|-boost|p2b: Charizard|evasion|1
+|
+|upkeep
+|turn|2
+|
+|t:|
+|detailschange|p1b: Froslass|Froslass-Mega, L50, F, shiny
+|-mega|p1b: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1b: Froslass
+|move|p1b: Froslass|Soak|p1a: Big Tony's Pal
+|-start|p1a: Big Tony's Pal|typechange|Water
+|move|p2a: Meowscarada|Crush Grip|p1a: Big Tony's Pal
+|-damage|p1a: Big Tony's Pal|70/100
+|move|p2b: Charizard|Double Team|p2b: Charizard
+|-boost|p2b: Charizard|evasion|1
+|move|p1a: Big Tony's Pal|Light Screen|p1a: Big Tony's Pal
+|-sidestart|p1: Alice|move: Light Screen
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|3
+|
+|t:|
+|switch|p2b: Staraptor|Staraptor, L50, F|100/100
+|-ability|p2b: Staraptor|Intimidate|boost
+|-unboost|p1a: Big Tony's Pal|atk|1
+|-unboost|p1b: Froslass|atk|1
+|move|p1b: Froslass|Soak|p2a: Meowscarada
+|-start|p2a: Meowscarada|typechange|Water
+|move|p2a: Meowscarada|Crush Grip|p1b: Froslass
+|-immune|p1b: Froslass
+|move|p1a: Big Tony's Pal|Heal Bell||[still]
+|-activate|p1a: Big Tony's Pal|move: Heal Bell
+|-fail|p1a: Big Tony's Pal
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|4
+|
+|t:|
+|switch|p2a: Klefki|Klefki, L50, F|100/100
+|move|p1b: Froslass|Soak|p1a: Big Tony's Pal
+|-fail|p1a: Big Tony's Pal
+|move|p2b: Staraptor|Poison Fang|p1b: Froslass
+|-resisted|p1b: Froslass|1
+|-damage|p1b: Froslass|92/100
+|-status|p1b: Froslass|tox
+|move|p1a: Big Tony's Pal|Light Screen||[still]
+|-fail|p1a: Big Tony's Pal
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1b: Froslass|86/100 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|
+|switch|p1a: Chomp|Mawile, L50, F|100/100
+|move|p1b: Froslass|Soak|p2b: Staraptor
+|-start|p2b: Staraptor|typechange|Water
+|move|p2b: Staraptor|Sludge Bomb|p1b: Froslass
+|-resisted|p1b: Froslass|1
+|-damage|p1b: Froslass|81/100 tox
+|move|p2a: Klefki|Terrain Pulse|p2b: Staraptor
+|-damage|p2b: Staraptor|82/100
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1b: Froslass|69/100 tox|[from] psn
+|upkeep
+|turn|6
+|
+|t:|
+|switch|p1b: Big Tony's Pal|Conkeldurr, L50, M|70/100
+|switch|p2b: Charizard|Charizard, L50, M|87/100
+|move|p2a: Klefki|Terrain Pulse|p2b: Charizard
+|-damage|p2b: Charizard|78/100
+|move|p1a: Chomp|Giga Drain|p2a: Klefki
+|-resisted|p2a: Klefki|1
+|-damage|p2a: Klefki|91/100
+|
+|-weather|none
+|-sideend|p1: Alice|move: Light Screen
+|upkeep
+|turn|7
+|
+|t:|
+|switch|p1a: Froslass|Froslass-Mega, L50, F, shiny|69/100 tox
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|switch|p1b: Sparky|Vivillon-Garden, L50, M|100/100
+|move|p2b: Charizard|Double Team|p2b: Charizard
+|-boost|p2b: Charizard|evasion|1
+|move|p2a: Klefki|Ice Hammer|p2b: Charizard
+|-damage|p2b: Charizard|51/100
+|-unboost|p2a: Klefki|spe|1
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1a: Froslass|63/100 tox|[from] psn
+|upkeep
+|turn|8
+|
+|t:|
+|switch|p1a: Chomp|Mawile, L50, F|100/100
+|switch|p2a: Meowscarada|Meowscarada, L50, F|100/100
+|move|p2b: Charizard|Double Team|p2b: Charizard
+|-boost|p2b: Charizard|evasion|1
+|move|p1b: Sparky|Parting Shot|p1a: Chomp
+|-fail|p1a: Chomp|unboost|atk|[from] ability: Hyper Cutter|[of] p1a: Chomp
+|-unboost|p1a: Chomp|spa|1
+|
+|t:|
+|switch|p1b: Froslass|Froslass-Mega, L50, F, shiny|63/100 tox|[from] Parting Shot
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1b: Froslass|57/100 tox|[from] psn
+|upkeep
+|turn|9
+|
+|t:|
+|switch|p2a: Klefki|Klefki, L50, F|91/100
+|switch|p2b: Staraptor|Staraptor, L50, F|82/100
+|-ability|p2b: Staraptor|Intimidate|boost
+|-fail|p1a: Chomp|unboost|atk|[from] ability: Hyper Cutter|[of] p1a: Chomp
+|-unboost|p1b: Froslass|atk|1
+|switch|p1a: Big Tony's Pal|Conkeldurr, L50, M|70/100
+|move|p1b: Froslass|Soak|p1a: Big Tony's Pal
+|-start|p1a: Big Tony's Pal|typechange|Water
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1b: Froslass|45/100 tox|[from] psn
+|upkeep
+|turn|10
+|
+|t:|
+|move|p1b: Froslass|Soak|p2a: Klefki
+|-start|p2a: Klefki|typechange|Water
+|move|p2b: Staraptor|Sludge Bomb|p2a: Klefki
+|-damage|p2a: Klefki|69/100
+|move|p2a: Klefki|Ice Hammer|p1b: Froslass
+|-resisted|p1b: Froslass|1
+|-damage|p1b: Froslass|32/100 tox
+|-unboost|p2a: Klefki|spe|1
+|move|p1a: Big Tony's Pal|Light Screen|p1a: Big Tony's Pal
+|-sidestart|p1: Alice|move: Light Screen
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p1b: Froslass|15/100 tox|[from] psn
+|upkeep
+|turn|11
+|
+|t:|
+|move|p1b: Froslass|Soak|p2a: Klefki|[miss]
+|-miss|p1b: Froslass|p2a: Klefki
+|move|p2b: Staraptor|Sludge Bomb|p1a: Big Tony's Pal
+|-damage|p1a: Big Tony's Pal|60/100
+|move|p1a: Big Tony's Pal|Heal Bell|p1a: Big Tony's Pal
+|-activate|p1a: Big Tony's Pal|move: Heal Bell
+|-curestatus|p1b: Froslass|tox|[msg]
+|move|p2a: Klefki|Terrain Pulse|p1b: Froslass
+|-immune|p1b: Froslass
+|
+|-weather|none
+|upkeep
+|turn|12
+|
+|t:|
+|switch|p1a: Chomp|Mawile, L50, F|100/100
+|move|p1b: Froslass|Soak|p2a: Klefki|[miss]
+|-miss|p1b: Froslass|p2a: Klefki
+|move|p2b: Staraptor|Sludge Bomb|p1b: Froslass
+|-resisted|p1b: Froslass|1
+|-damage|p1b: Froslass|9/100
+|move|p2a: Klefki|Terrain Pulse|p2b: Staraptor
+|-damage|p2b: Staraptor|65/100
+|
+|upkeep
+|turn|13
+|
+|t:|
+|switch|p2b: Charizard|Charizard, L50, M|51/100
+|move|p1b: Froslass|Soak|p1a: Chomp
+|-start|p1a: Chomp|typechange|Water
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|move|p2a: Klefki|Terrain Pulse|p2b: Charizard
+|-damage|p2b: Charizard|41/100
+|
+|upkeep
+|turn|14
+|
+|t:|
+|switch|p2b: Meowscarada|Meowscarada, L50, F|100/100
+|move|p1b: Froslass|Soak|p1a: Chomp
+|-fail|p1a: Chomp
+|move|p1a: Chomp|Giga Drain|p2b: Meowscarada
+|-resisted|p2b: Meowscarada|1
+|-damage|p2b: Meowscarada|91/100
+|move|p2a: Klefki|Terrain Pulse|p1b: Froslass
+|-immune|p1b: Froslass
+|
+|-sideend|p1: Alice|move: Light Screen
+|upkeep
+|turn|15
+|
+|t:|
+|switch|p2b: Charizard|Charizard, L50, M|41/100
+|switch|p1a: Big Tony's Pal|Conkeldurr, L50, M|60/100
+|move|p1b: Froslass|Soak|p2a: Klefki
+|-fail|p2a: Klefki
+|move|p2a: Klefki|Terrain Pulse|p1a: Big Tony's Pal
+|-damage|p1a: Big Tony's Pal|49/100
+|
+|upkeep
+|turn|16
+|
+|t:|
+|switch|p2b: Staraptor|Staraptor, L50, F|65/100
+|-ability|p2b: Staraptor|Intimidate|boost
+|-unboost|p1a: Big Tony's Pal|atk|1
+|-unboost|p1b: Froslass|atk|1
+|switch|p1a: Chomp|Mawile, L50, F|100/100
+|move|p1b: Froslass|Soak|p2a: Klefki
+|-fail|p2a: Klefki
+|move|p2a: Klefki|Terrain Pulse|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-crit|p1a: Chomp
+|-damage|p1a: Chomp|83/100
+|
+|upkeep
+|turn|17
+|
+|t:|
+|switch|p1b: Big Tony's Pal|Conkeldurr, L50, M|49/100
+|switch|p1a: Sparky|Vivillon-Garden, L50, M|100/100
+|move|p2b: Staraptor|Poison Fang|p2a: Klefki
+|-damage|p2a: Klefki|53/100
+|-status|p2a: Klefki|tox
+|move|p2a: Klefki|Terrain Pulse|p1a: Sparky
+|-damage|p1a: Sparky|80/100
+|
+|-damage|p2a: Klefki|47/100 tox|[from] psn
+|upkeep
+|turn|18
+|
+|t:|
+|switch|p2b: Charizard|Charizard, L50, M|41/100
+|move|p1a: Sparky|Parting Shot|p1b: Big Tony's Pal
+|-unboost|p1b: Big Tony's Pal|atk|1
+|-unboost|p1b: Big Tony's Pal|spa|1
+|
+|t:|
+|switch|p1a: Froslass|Froslass-Mega, L50, F, shiny|9/100|[from] Parting Shot
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p1b: Big Tony's Pal|Heal Bell||[still]
+|-activate|p1b: Big Tony's Pal|move: Heal Bell
+|-fail|p1b: Big Tony's Pal
+|move|p2a: Klefki|Ice Hammer|p1a: Froslass
+|-resisted|p1a: Froslass|1
+|-damage|p1a: Froslass|0 fnt
+|-unboost|p2a: Klefki|spe|1
+|faint|p1a: Froslass
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p2a: Klefki|35/100 tox|[from] psn
+|upkeep
+|
+|t:|
+|switch|p1a: Chomp|Mawile, L50, F|83/100
+|turn|19
+|
+|t:|
+|switch|p2b: Staraptor|Staraptor, L50, F|65/100
+|-ability|p2b: Staraptor|Intimidate|boost
+|-fail|p1a: Chomp|unboost|atk|[from] ability: Hyper Cutter|[of] p1a: Chomp
+|-unboost|p1b: Big Tony's Pal|atk|1
+|switch|p1b: Sparky|Vivillon-Garden, L50, M|80/100
+|move|p1a: Chomp|Recover|p1a: Chomp
+|-heal|p1a: Chomp|100/100
+|move|p2a: Klefki|Terrain Pulse|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|88/100
+|
+|-weather|Snowscape|[upkeep]
+|-damage|p2a: Klefki|17/100 tox|[from] psn
+|upkeep
+|turn|20
+|
+|t:|
+|move|p1b: Sparky|Tri Attack|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|68/100
+|move|p2b: Staraptor|Sludge Bomb|p1b: Sparky
+|-damage|p1b: Sparky|44/100
+|move|p1a: Chomp|Giga Drain|p2a: Klefki
+|-supereffective|p2a: Klefki|1
+|-damage|p2a: Klefki|0 fnt
+|-heal|p1a: Chomp|77/100|[from] drain|[of] p2a: Klefki
+|faint|p2a: Klefki
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|
+|switch|p2a: Meowscarada|Meowscarada, L50, F|91/100
+|turn|21
+|
+|t:|
+|move|p2a: Meowscarada|Crush Grip|p1b: Sparky
+|-start|p2a: Meowscarada|typechange|Normal|[from] ability: Protean
+|-damage|p1b: Sparky|10/100
+|move|p1b: Sparky|Psych Up|p1a: Chomp
+|-copyboost|p1b: Sparky|p1a: Chomp|[from] move: Psych Up
+|move|p2b: Staraptor|Poison Fang|p1b: Sparky
+|-damage|p1b: Sparky|0 fnt
+|faint|p1b: Sparky
+|move|p1a: Chomp|Giga Drain|p2b: Staraptor
+|-resisted|p2b: Staraptor|1
+|-damage|p2b: Staraptor|55/100
+|-heal|p1a: Chomp|84/100|[from] drain|[of] p2b: Staraptor
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+@message
+requesteddata
+Klefki||BrightPowder|Magician|IceHammer,TerrainPulse|Relaxed|2,22,26,,6,10|F|||50|,,PremierBall,,,Ground]Chomp|Hippowdon|PechaBerry|SandStream|Lunge,MetalBurst|Lonely|9,3,,26,27,1|F|||50|,,,,,Dragon]Staraptor||OccaBerry|Intimidate|PoisonFang,SludgeBomb,QuickGuard|Lax|2,8,31,21,4,|F|||50|,,FastBall,,,Stellar]Charizard||ChoiceBand|Blaze|DoubleTeam|Bold|5,3,11,2,29,9||||50|,,LevelBall,,,Fighting]Big Tony's Pal|Blastoise||RainDish|MagicRoom,Hurricane,ThunderCage,MudSlap|Modest|1,16,7,7,10,17||||50|,,,,,Stellar]Meowscarada|||Protean|Surf,LeafBlade,BanefulBunker,CrushGrip|Lonely|12,13,9,26,5,1|F|||50|,,HeavyBall,,,Flying
+@message
+requesteddata
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,8a01247c192a695d3ce3120c8b935292"}
+>player p1 {"name":"Alice","team":"Slowbro||Slowbronite|OwnTempo|Flatter,HeadSmash,Pound,DrainPunch|Jolly|1,23,25,3,1,13|||S|50|,,UltraBall,,,Rock]Froslass||Froslassite|SnowCloak|Soak|Naive|8,28,,,28,2|||S|50|,,,,,Bug]Sparky|VivillonGarden|KebiaBerry|CompoundEyes|Uproar,PsychUp,PartingShot,TriAttack|Naive|1,15,29,4,,9|M|||50|,,,,,Steel]Chomp|Mawile||HyperCutter|Recover,GigaDrain|Naive|2,11,32,3,2,1|F|||50|,,,,,Ice]Ampharos||Ampharosite|Static|MakeItRain,ShadowClaw|Careful|16,14,1,11,23,1|F|||50|,,,,,Bug]Big Tony's Pal|Conkeldurr|AspearBerry|Guts|HealBell,LightScreen|Impish|11,6,,20,25,1||||50|,,,,,Rock"}
+>reseed sodium,9c1c742257621fe8c115c62c351eed1900000000000000000000000000000000
+>player p2 {"name":"Bob","team":"Klefki||BrightPowder|Magician|IceHammer,TerrainPulse|Relaxed|2,22,26,,6,10|F|||50|,,PremierBall,,,Ground]Chomp|Hippowdon|PechaBerry|SandStream|Lunge,MetalBurst|Lonely|9,3,,26,27,1|F|||50|,,,,,Dragon]Staraptor||OccaBerry|Intimidate|PoisonFang,SludgeBomb,QuickGuard|Lax|2,8,31,21,4,|F|||50|,,FastBall,,,Stellar]Charizard||ChoiceBand|Blaze|DoubleTeam|Bold|5,3,11,2,29,9||||50|,,LevelBall,,,Fighting]Big Tony's Pal|Blastoise||RainDish|MagicRoom,Hurricane,ThunderCage,MudSlap|Modest|1,16,7,7,10,17||||50|,,,,,Stellar]Meowscarada|||Protean|Surf,LeafBlade,BanefulBunker,CrushGrip|Lonely|12,13,9,26,5,1|F|||50|,,HeavyBall,,,Flying"}
+>p1 team 4, 2, 6, 3
+>p2 team 6, 4, 3, 1
+>p1 switch 3, move soak +1
+>p2 move leafblade -2, move doubleteam
+>p1 move lightscreen, move soak -1 mega
+>p2 move crushgrip +1, move doubleteam
+>p1 move healbell, move soak +1
+>p2 move crushgrip +2, switch 3
+>p1 move lightscreen, move soak -1
+>p2 switch 4, move poisonfang +2
+>p1 switch 3, move soak +2
+>p2 move terrainpulse -2, move sludgebomb +2
+>p1 move gigadrain +1, switch 3
+>p2 move terrainpulse -2, switch 3
+>p1 switch 3, switch 4
+>p2 move icehammer -2, move doubleteam
+>p1 switch 3, move partingshot -1
+>p2 switch 4, move doubleteam
+>p1 pass, switch 3
+>p1 switch 4, move soak -1
+>p2 switch 4, switch 3
+>p1 move lightscreen, move soak +1
+>p2 move icehammer +2, move sludgebomb -1
+>p1 move healbell, move soak +1
+>p2 move terrainpulse +2, move sludgebomb +1
+>p1 switch 4, move soak +1
+>p2 move terrainpulse -2, move sludgebomb +2
+>p1 move recover, move soak -1
+>p2 move terrainpulse -2, switch 3
+>p1 move gigadrain +2, move soak -1
+>p2 move terrainpulse +2, switch 4
+>p1 switch 4, move soak +1
+>p2 move terrainpulse +1, switch 4
+>p1 switch 4, move soak +1
+>p2 move terrainpulse +1, switch 3
+>p1 switch 3, switch 4
+>p2 move terrainpulse +1, move poisonfang -1
+>p1 move partingshot -2, move healbell
+>p2 move icehammer +1, switch 3
+>p1 switch 4, pass
+>p1 switch 3, pass
+>p1 move recover, switch 4
+>p2 move terrainpulse +1, switch 3
+>p1 move gigadrain +1, move triattack -1
+>p2 move terrainpulse +2, move sludgebomb +2
+>p2 switch 4, pass
+>p1 move gigadrain +2, move psychup -1
+>p2 move crushgrip +2, move poisonfang +2
+>p1 pass, switch 4
+>p1 move recover, move healbell
+>p2 move crushgrip +1, move poisonfang +1
+>p1 move gigadrain +1, move lightscreen
+>p2 move crushgrip +2, switch 3
+>p1 move gigadrain +1, move healbell
+>p2 move crushgrip +2, switch 3
+>p1 move gigadrain -2, move lightscreen
+>p2 switch 3, move sludgebomb +1
+>p1 move gigadrain -2, move healbell
+>p2 move doubleteam, move sludgebomb +1
+>p1 move gigadrain +2, pass
+>p2 switch 3, move sludgebomb +1
+>p1 move gigadrain +1, pass
+>p2 move leafblade -2, move poisonfang -1
+>p2 switch 3, pass
+>p1 move gigadrain +2, pass
+>p2 move doubleteam, move poisonfang -1
+>p1 move gigadrain +1, pass
+>p2 move doubleteam, move quickguard
+>p1 move recover, pass
+>p2 move doubleteam, move poisonfang -1
+>p1 move recover, pass
+>p2 move doubleteam, move poisonfang -1
+>p1 move recover, pass
+>p2 pass, move quickguard
+>p1 move recover, pass
+>p2 pass, move sludgebomb +1
+>p1 move recover, pass
+>p2 pass, move sludgebomb +1
+>p1 move struggle, pass
+>p2 pass, move poisonfang +1
+>chat after the end
+>forcewin p1
+@message
+|
+|t:|
+|switch|p1b: Big Tony's Pal|Conkeldurr, L50, M|49/100
+|turn|22
+|
+|t:|
+|move|p2a: Meowscarada|Crush Grip|p1a: Chomp
+|-resisted|p1a: Chomp|1
+|-damage|p1a: Chomp|58/100
+|move|p2b: Staraptor|Poison Fang|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Recover|p1a: Chomp
+|-heal|p1a: Chomp|100/100
+|move|p1b: Big Tony's Pal|Heal Bell||[still]
+|-activate|p1b: Big Tony's Pal|move: Heal Bell
+|-fail|p1b: Big Tony's Pal
+|
+|-weather|none
+|upkeep
+|turn|23
+|
+|t:|
+|switch|p2b: Charizard|Charizard, L50, M|41/100
+|move|p2a: Meowscarada|Crush Grip|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|25/100
+|move|p1a: Chomp|Giga Drain|p2a: Meowscarada
+|-damage|p2a: Meowscarada|74/100
+|move|p1b: Big Tony's Pal|Light Screen|p1b: Big Tony's Pal
+|-sidestart|p1: Alice|move: Light Screen
+|
+|upkeep
+|turn|24
+|
+|t:|
+|switch|p2b: Staraptor|Staraptor, L50, F|55/100
+|-ability|p2b: Staraptor|Intimidate|boost
+|-fail|p1a: Chomp|unboost|atk|[from] ability: Hyper Cutter|[of] p1a: Chomp
+|-unboost|p1b: Big Tony's Pal|atk|1
+|move|p2a: Meowscarada|Crush Grip|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|12/100
+|move|p1a: Chomp|Giga Drain|p2a: Meowscarada
+|-crit|p2a: Meowscarada
+|-damage|p2a: Meowscarada|47/100
+|move|p1b: Big Tony's Pal|Heal Bell||[still]
+|-activate|p1b: Big Tony's Pal|move: Heal Bell
+|-fail|p1b: Big Tony's Pal
+|
+|upkeep
+|turn|25
+|
+|t:|
+|switch|p2a: Charizard|Charizard, L50, M|41/100
+|move|p2b: Staraptor|Sludge Bomb|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Giga Drain|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|4/100
+|move|p1b: Big Tony's Pal|Light Screen||[still]
+|-fail|p1b: Big Tony's Pal
+|
+|upkeep
+|turn|26
+|
+|t:|
+|move|p2a: Charizard|Double Team|p2a: Charizard
+|-boost|p2a: Charizard|evasion|1
+|move|p2b: Staraptor|Sludge Bomb|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Giga Drain|p1b: Big Tony's Pal
+|-damage|p1b: Big Tony's Pal|0 fnt
+|faint|p1b: Big Tony's Pal
+|
+|upkeep
+|turn|27
+|
+|t:|
+|switch|p2a: Meowscarada|Meowscarada, L50, F|47/100
+|move|p2b: Staraptor|Sludge Bomb|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Giga Drain|p2b: Staraptor
+|-resisted|p2b: Staraptor|1
+|-damage|p2b: Staraptor|45/100
+|
+|-sideend|p1: Alice|move: Light Screen
+|upkeep
+|turn|28
+|
+|t:|
+|move|p2a: Meowscarada|Leaf Blade|p2b: Staraptor
+|-start|p2a: Meowscarada|typechange|Grass|[from] ability: Protean
+|-resisted|p2b: Staraptor|1
+|-damage|p2b: Staraptor|25/100
+|move|p2b: Staraptor|Poison Fang|p2a: Meowscarada
+|-supereffective|p2a: Meowscarada|1
+|-crit|p2a: Meowscarada
+|-damage|p2a: Meowscarada|0 fnt
+|faint|p2a: Meowscarada
+|move|p1a: Chomp|Giga Drain|p2b: Staraptor
+|-resisted|p2b: Staraptor|1
+|-damage|p2b: Staraptor|15/100
+|
+|upkeep
+|
+|t:|
+|switch|p2a: Charizard|Charizard, L50, M|41/100
+|turn|29
+|
+|t:|
+|move|p2a: Charizard|Double Team|p2a: Charizard
+|-boost|p2a: Charizard|evasion|1
+|move|p2b: Staraptor|Poison Fang|p2a: Charizard
+|-damage|p2a: Charizard|24/100
+|move|p1a: Chomp|Giga Drain|p2b: Staraptor
+|-resisted|p2b: Staraptor|1
+|-damage|p2b: Staraptor|4/100
+|
+|upkeep
+|turn|30
+|
+|t:|
+|move|p2b: Staraptor|Quick Guard|p2b: Staraptor
+|-singleturn|p2b: Staraptor|Quick Guard
+|move|p2a: Charizard|Double Team|p2a: Charizard
+|-boost|p2a: Charizard|evasion|1
+|move|p1a: Chomp|Giga Drain|p2a: Charizard|[miss]
+|-miss|p1a: Chomp|p2a: Charizard
+|
+|upkeep
+|turn|31
+|
+|t:|
+|move|p2a: Charizard|Double Team|p2a: Charizard
+|-boost|p2a: Charizard|evasion|1
+|move|p2b: Staraptor|Poison Fang|p2a: Charizard
+|-damage|p2a: Charizard|6/100
+|-status|p2a: Charizard|tox
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|
+|-damage|p2a: Charizard|1/100 tox|[from] psn
+|upkeep
+|turn|32
+|
+|t:|
+|move|p2a: Charizard|Double Team|p2a: Charizard
+|-boost|p2a: Charizard|evasion|1
+|move|p2b: Staraptor|Poison Fang|p2a: Charizard|[miss]
+|-miss|p2b: Staraptor|p2a: Charizard
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|
+|-damage|p2a: Charizard|0 fnt|[from] psn
+|faint|p2a: Charizard
+|upkeep
+|turn|33
+|
+|t:|
+|move|p2b: Staraptor|Quick Guard|p2b: Staraptor
+|-singleturn|p2b: Staraptor|Quick Guard
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|
+|upkeep
+|turn|34
+|
+|t:|
+|move|p2b: Staraptor|Sludge Bomb|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|
+|upkeep
+|turn|35
+|
+|t:|
+|move|p2b: Staraptor|Sludge Bomb|p1a: Chomp
+|-immune|p1a: Chomp
+|move|p1a: Chomp|Recover||[still]
+|-fail|p1a: Chomp|heal
+|
+|upkeep
+|turn|36
+|
+|t:|
+|move|p2b: Staraptor|Poison Fang|p1a: Chomp
+|-immune|p1a: Chomp
+|-activate|p1a: Chomp|move: Struggle
+|move|p1a: Chomp|Struggle|p2b: Staraptor
+|-crit|p2b: Staraptor
+|-damage|p2b: Staraptor|0 fnt
+|faint|p2b: Staraptor
+|-damage|p1a: Chomp|74/100|[from] recoil
+|
+|win|Alice
+|chat|after the end

@@ -170,14 +170,14 @@ fn main() -> ExitCode {
                 let e = by_fact.entry(format!("{}/{}", f.check, f.fact)).or_insert((0, *s));
                 e.0 += 1;
                 if fail <= show as u64 {
-                    println!("FAIL {} seed {s} [{src}]\n{f}\n", format.id);
+                    println!("FAIL {} seed {s} [{src}]\n{f}\n", format.lookup_id());
                 }
             }
         }
     }
     println!(
         "{}: {pass} passed, {fail} failed, {skipped} skipped as indistinguishable ({} games, {} decisions, {} views, {} lines, {} unavailable choices, {} turns, {} rejoins, {} rejoins where the lines fit two orders)",
-        format.id,
+        format.lookup_id(),
         total.games,
         total.decisions,
         total.views,
@@ -205,7 +205,7 @@ fn save(dir: &std::path::Path, format: &Format, source: &str, seed: u64, options
         logs,
     )
     .unwrap_or_else(|f| panic!("recording seed {seed}: {f}"));
-    let name = format!("{}-{source}-{seed}.txt", format.id);
+    let name = format!("{}-{source}-{seed}.txt", format.lookup_id());
     let recorded = pikapro_conformance::fixture::record(dir, &name, &text)
         .unwrap_or_else(|e| panic!("{}: {e}", dir.join(&name).display()));
     if !recorded {
@@ -238,7 +238,7 @@ impl Scenarios {
             name => {
                 let t = Target::from_name(name).ok_or_else(|| format!("--source: unknown {name:?}"))?;
                 if !t.applies(format) {
-                    return Err(format!("--source {name}: {} can't express it", format.id));
+                    return Err(format!("--source {name}: {} can't express it", format.lookup_id()));
                 }
                 Scenarios::Targets(vec![t])
             }
@@ -331,7 +331,7 @@ fn showdown_run(
                 // `PIKAPRO_CHANNEL_DUMP=DIR`: each player's stream to a file.
                 if let Some(dir) = std::env::var_os("PIKAPRO_CHANNEL_DUMP") {
                     for (side, lines) in ["p1", "p2"].iter().zip(&streams) {
-                        let path = std::path::Path::new(&dir).join(format!("{}-{s}-{side}.txt", format.id));
+                        let path = std::path::Path::new(&dir).join(format!("{}-{s}-{side}.txt", format.lookup_id()));
                         cli::save(&path, lines.join("\n"));
                     }
                 }
@@ -366,7 +366,8 @@ fn showdown_run(
                 if fail <= show as u64 {
                     println!(
                         "FAIL {} seed {s} (Showdown)\n{} names the dex didn't resolve\n",
-                        format.id, st.unknown_names
+                        format.lookup_id(),
+                        st.unknown_names
                     );
                 }
             }
@@ -382,14 +383,14 @@ fn showdown_run(
             Err(e) => {
                 fail += 1;
                 if fail <= show as u64 {
-                    println!("FAIL {} seed {s} (Showdown)\n{e}\n", format.id);
+                    println!("FAIL {} seed {s} (Showdown)\n{e}\n", format.lookup_id());
                 }
             }
         }
     }
     println!(
         "{} (Showdown): {pass} passed, {fail} failed, {skipped} skipped as indistinguishable, {} where pikapro's log differs from Showdown's ({} decisions, {} lines, {} unknown lines, {} unknown names, {} rejoins, {} where the lines fit two orders)",
-        format.id,
+        format.lookup_id(),
         engine.len(),
         total.decisions,
         total.lines,

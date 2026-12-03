@@ -149,7 +149,7 @@ expect |rng|2|0
 expect |rng|2|1
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -209,7 +209,6 @@ expect |rng|16|6
 expect |split|p1
 expect |-damage|p1a: Flapple|142/171
 expect |-damage|p1a: Flapple|83/100
-expect |-activate|p1a: Flapple|trapped
 expect |move|p1a: Flapple|Shift Gear|p1a: Flapple
 expect |-boost|p1a: Flapple|spe|2
 expect |-boost|p1a: Flapple|atk|1

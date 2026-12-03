@@ -208,6 +208,12 @@ pub enum ProblemKind {
         id: u16,
     },
 
+    /// Not one of Showdown's: the format's banlist has a ban this validator
+    /// doesn't check ([`Target::Unported`](crate::rules::Target::Unported)), so no
+    /// team passes. `This format has a ban pikapro-validate doesn't check
+    /// (<ban>): update pikapro-validate.`
+    UnportedBan(pikapro_data::Ban),
+
     // ---- team size
     /// `You must bring at least <min> Pokémon (your team has <len>).`
     TeamTooSmall {
@@ -649,6 +655,9 @@ impl ProblemKind {
                     _ => "move",
                 };
                 one(format!("The {what} with ID {id} does not exist in this format's dex."))
+            }
+            ProblemKind::UnportedBan(ban) => {
+                one(format!("This format has a ban pikapro-validate doesn't check ({ban:?}): update pikapro-validate."))
             }
             ProblemKind::TeamTooSmall { min, len } => {
                 one(format!("You must bring at least {min} Pokémon (your team has {len})."))

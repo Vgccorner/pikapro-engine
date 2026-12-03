@@ -1,0 +1,382 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed aa55 0627 9134 6e92
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Arbok (F) @ Leftovers
+Ability: Intimidate
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Trailblaze
+- Gunk Shot
+- Coil
+- Earthquake
+
+Swampert-Mega (M) @ Swampertite
+Ability: Damp
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Poison Jab
+- Rain Dance
+- Wave Crash
+- Earthquake
+
+Primarina (M) @ Choice Scarf
+Ability: Torrent
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Moonblast
+- Psychic
+- Flip Turn
+- Hydro Pump
+
+Espeon (M) @ Life Orb
+Ability: Magic Bounce
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Shadow Ball
+- Calm Mind
+- Psychic
+- Alluring Voice
+
+Banette-Mega (M) @ Banettite
+Ability: Frisk
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Poltergeist
+- Encore
+- Destiny Bond
+- Will-O-Wisp
+
+Chomp (Greninja-Mega) (M) @ Greninjite
+Ability: Protean
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Mild Nature
+- Gunk Shot
+- Spikes
+- Hydro Pump
+- Toxic Spikes
+end
+team p2
+Aerodactyl (M) @ Focus Sash
+Ability: Unnerve
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Taunt
+- Stone Edge
+- Stealth Rock
+- Earthquake
+
+Big Tony's Pal (Noivern) (F) @ Leftovers
+Ability: Infiltrator
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Defog
+- Draco Meteor
+- Hurricane
+- Roost
+
+Chesnaught (F) @ Rocky Helmet
+Ability: Bulletproof
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Body Press
+- Wood Hammer
+- Synthesis
+- Spikes
+
+Manectric-Mega (F) @ Manectite
+Ability: Lightning Rod
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Thunder Wave
+- Thunderbolt
+- Volt Switch
+- Overheat
+
+Simisage (M) @ Life Orb
+Ability: Overgrow
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Lonely Nature
+- Superpower
+- Gunk Shot
+- Leaf Storm
+- Rock Slide
+
+X (Starmie-Mega) @ Starminite
+Ability: Natural Cure
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Bulk Up
+- Recover
+- Zen Headbutt
+- Liquidation
+end
+choice p1 team 4, 3, 1, 2
+choice p2 team 3614
+choice p1 move 1 -2, move 4 1
+choice p2 move 1 2, move 2
+choice p1 move 3 -2, switch 4
+choice p2 move 2 1, move 2 mega
+choice p1 switch arbok,skip
+choice p2 switch 4, move 3 -1
+choice p1 move 2 2, move 4 mega
+choice p2 switch 4, pass
+choice p1 switch 4, pass
+choice p2 move woodhammer -2, move Bulk Up
+choice p1 move 2 -2, move 3 1
+choice p2 pass,switch aerodactyl
+choice p1 move 2 1, pass
+choice p2 move 3 ,  move stoneedge +1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Arbok, L50, F|
+expect |poke|p1|Swampert, L50, M|
+expect |poke|p1|Primarina, L50, M|
+expect |poke|p1|Espeon, L50, M|
+expect |poke|p1|Banette, L50, M|
+expect |poke|p1|Greninja, L50, M|
+expect |poke|p2|Aerodactyl, L50, M|
+expect |poke|p2|Noivern, L50, F|
+expect |poke|p2|Chesnaught, L50, F|
+expect |poke|p2|Manectric, L50, F|
+expect |poke|p2|Simisage, L50, M|
+expect |poke|p2|Starmie, L50|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Espeon|Espeon, L50, M|142/142
+expect |switch|p1a: Espeon|Espeon, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Primarina|Primarina, L50, M|157/157
+expect |switch|p1b: Primarina|Primarina, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Chesnaught|Chesnaught, L50, F|195/195
+expect |switch|p2a: Chesnaught|Chesnaught, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: X|Starmie, L50|137/137
+expect |switch|p2b: X|Starmie, L50|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p1b: Primarina|Hydro Pump|p2a: Chesnaught
+expect |rng|100|36
+expect |rng|24|21
+expect |rng|16|0
+expect |-resisted|p2a: Chesnaught|1
+expect |split|p2
+expect |-damage|p2a: Chesnaught|137/195
+expect |-damage|p2a: Chesnaught|70/100
+expect |move|p1a: Espeon|Shadow Ball|p1b: Primarina
+expect |rng|100|76
+expect |rng|24|13
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1b: Primarina|97/157
+expect |-damage|p1b: Primarina|61/100
+expect |rng|100|65
+expect |split|p1
+expect |-damage|p1a: Espeon|128/142|[from] item: Life Orb
+expect |-damage|p1a: Espeon|90/100|[from] item: Life Orb
+expect |move|p2b: X|Recover||[still]
+expect |-fail|p2b: X|heal
+expect |move|p2a: Chesnaught|Body Press|p1b: Primarina
+expect |rng|100|73
+expect |rng|24|5
+expect |rng|16|7
+expect |-resisted|p1b: Primarina|1
+expect |split|p1
+expect |-damage|p1b: Primarina|46/157
+expect |-damage|p1b: Primarina|29/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Swampert|Swampert, L50, M|177/177
+expect |switch|p1b: Swampert|Swampert, L50, M|100/100
+expect |detailschange|p2b: X|Starmie-Mega, L50
+expect |-mega|p2b: X|Starmie|Starminite
+expect |move|p1a: Espeon|Psychic|p1b: Swampert
+expect |rng|100|33
+expect |rng|24|14
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Swampert|67/177
+expect |-damage|p1b: Swampert|37/100
+expect |rng|100|64
+expect |split|p1
+expect |-damage|p1a: Espeon|114/142|[from] item: Life Orb
+expect |-damage|p1a: Espeon|80/100|[from] item: Life Orb
+expect |move|p2b: X|Recover||[still]
+expect |-fail|p2b: X|heal
+expect |move|p2a: Chesnaught|Wood Hammer|p1a: Espeon
+expect |rng|100|65
+expect |rng|24|6
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1a: Espeon|0 fnt
+expect |-damage|p1a: Espeon|0 fnt
+expect |faint|p1a: Espeon
+expect |split|p2
+expect |-damage|p2a: Chesnaught|99/195|[from] Recoil
+expect |-damage|p2a: Chesnaught|50/100g|[from] Recoil
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Arbok|Arbok, L50, F|167/167
+expect |switch|p1a: Arbok|Arbok, L50, F|100/100
+expect |-ability|p1a: Arbok|Intimidate|boost
+expect |-unboost|p2a: Chesnaught|atk|1
+expect |-unboost|p2b: X|atk|1
+expect |turn|3
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Manectric|Manectric, L50, F|147/147
+expect |switch|p2a: Manectric|Manectric, L50, F|100/100
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |detailschange|p1b: Swampert|Swampert-Mega, L50, M
+expect |-mega|p1b: Swampert|Swampert|Swampertite
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: X|Zen Headbutt|p2a: Manectric
+expect |rng|100|21
+expect |rng|24|0
+expect |rng|16|8
+expect |-crit|p2a: Manectric
+expect |split|p2
+expect |-damage|p2a: Manectric|0 fnt
+expect |-damage|p2a: Manectric|0 fnt
+expect |rng|100|23
+expect |rng|2|1
+expect |faint|p2a: Manectric
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Swampert|Earthquake|p2b: X|[spread] p1a,p2b
+expect |rng|100|1
+expect |rng|100|57
+expect |rng|24|21
+expect |rng|16|5
+expect |-supereffective|p1a: Arbok|1
+expect |rng|24|20
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1a: Arbok|0 fnt
+expect |-damage|p1a: Arbok|0 fnt
+expect |split|p2
+expect |-damage|p2b: X|59/137
+expect |-damage|p2b: X|43/100
+expect |faint|p1a: Arbok
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chesnaught|Chesnaught, L50, F|99/195
+expect |switch|p2a: Chesnaught|Chesnaught, L50, F|50/100g
+expect |split|p1
+expect |switch|p1a: Primarina|Primarina, L50, M|46/157
+expect |switch|p1a: Primarina|Primarina, L50, M|29/100
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Primarina|Psychic|p1b: Swampert
+expect |rng|100|62
+expect |rng|24|10
+expect |rng|16|8
+expect |split|p1
+expect |-damage|p1b: Swampert|16/177
+expect |-damage|p1b: Swampert|9/100
+expect |rng|100|87
+expect |move|p2b: X|Bulk Up|p2b: X
+expect |-boost|p2b: X|atk|1
+expect |-boost|p2b: X|def|1
+expect |move|p1b: Swampert|Wave Crash|p2a: Chesnaught
+expect |rng|100|72
+expect |rng|24|14
+expect |rng|16|2
+expect |-resisted|p2a: Chesnaught|1
+expect |split|p2
+expect |-damage|p2a: Chesnaught|49/195
+expect |-damage|p2a: Chesnaught|25/100
+expect |split|p1
+expect |-damage|p1b: Swampert|0 fnt|[from] item: Rocky Helmet|[of] p2a: Chesnaught
+expect |-damage|p1b: Swampert|0 fnt|[from] item: Rocky Helmet|[of] p2a: Chesnaught
+expect |faint|p1b: Swampert
+expect |move|p2a: Chesnaught|Wood Hammer|p2b: X
+expect |rng|100|1
+expect |rng|24|15
+expect |rng|16|0
+expect |-supereffective|p2b: X|1
+expect |split|p2
+expect |-damage|p2b: X|0 fnt
+expect |-damage|p2b: X|0 fnt
+expect |faint|p2b: X
+expect |split|p2
+expect |-damage|p2a: Chesnaught|30/195|[from] Recoil
+expect |-damage|p2a: Chesnaught|15/100|[from] Recoil
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Aerodactyl|Aerodactyl, L50, M|187/187
+expect |switch|p2b: Aerodactyl|Aerodactyl, L50, M|100/100
+expect |-ability|p2b: Aerodactyl|Unnerve
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2b: Aerodactyl|Stone Edge|p1a: Primarina
+expect |rng|100|64
+expect |rng|8|7
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Primarina|0 fnt
+expect |-damage|p1a: Primarina|0 fnt
+expect |faint|p1a: Primarina
+expect |
+expect |win|p2

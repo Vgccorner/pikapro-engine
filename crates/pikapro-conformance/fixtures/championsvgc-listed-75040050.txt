@@ -1,0 +1,416 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 8a2e 6b0d f2b3 6d92
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Ceruledge (M) @ Life Orb
+Ability: Weak Armor
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Poltergeist
+- Swords Dance
+- Bitter Blade
+- Close Combat
+
+Heracross (F) @ Choice Scarf
+Ability: Moxie
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Stone Edge
+- Knock Off
+- Megahorn
+- Close Combat
+
+Feraligatr-Mega (M) @ Feraligite
+Ability: Sheer Force
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Double-Edge
+- Liquidation
+- Facade
+- Dragon Dance
+
+Polteageist @ White Herb
+Ability: Cursed Body
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shadow Ball
+- Shell Smash
+- Strength Sap
+- Stored Power
+
+Big Tony's Pal (Toucannon) (M) @ Leftovers
+Ability: Sheer Force
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Heat Wave
+- Beak Blast
+- Boomburst
+- Roost
+
+Pikachu (M) @ Light Ball
+Ability: Lightning Rod
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Hasty Nature
+- Surf
+- Knock Off
+- Play Rough
+- Volt Tackle
+end
+team p2
+Mr. Rime (M) @ Leftovers
+Ability: Screen Cleaner
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Freeze-Dry
+- Psychic
+- Rapid Spin
+- Slack Off
+
+Big Tony's Pal (Serperior) (M) @ Miracle Seed
+Ability: Contrary
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Synthesis
+- Leaf Storm
+- Dragon Pulse
+- Glare
+
+Pikachu (F) @ Light Ball
+Ability: Lightning Rod
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Hasty Nature
+- Surf
+- Knock Off
+- Play Rough
+- Volt Tackle
+
+Diggersby (M) @ Choice Scarf
+Ability: Huge Power
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- U-turn
+- Foul Play
+- Body Slam
+
+Sir Hops-a-Lot (Blaziken) (M) @ Life Orb
+Ability: Speed Boost
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Knock Off
+- Close Combat
+- Flare Blitz
+
+Meganium-Mega (M) @ Meganiumite
+Ability: Leaf Guard
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Dazzling Gleam
+- Synthesis
+- Solar Beam
+- Weather Ball
+end
+choice p1 team 3125
+choice p2 team 4215
+choice p1 move 2 2 mega, move 2
+choice p2 move 2 -2, switch 4
+choice p2 switch 4, pass
+choice p2 pass, switch 3
+choice p1 switch 3, move 1 -1
+choice p2 move 4 -2, move 1 2
+choice p1 switch Big Tony's Pal, pass
+choice p2 move 1, move 1 1
+choice p1 move 2 2, move 3 -1
+choice p1 switch 3 ,  skip
+choice p2 move glare -2 ,  move Psychic -1
+choice p1 move 2 1, move 4 1
+choice p2 switch diggersby, skip
+choice p1 move 4, move 3 -1
+choice p2 move 3 2, move 3 -1
+choice p1 move 2 1, pass
+choice p2 move 3 -2, move 2 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Ceruledge, L50, M|
+expect |poke|p1|Heracross, L50, F|
+expect |poke|p1|Feraligatr, L50, M, shiny|
+expect |poke|p1|Polteageist, L50|
+expect |poke|p1|Toucannon, L50, M|
+expect |poke|p1|Pikachu, L50, M|
+expect |poke|p2|Mr. Rime, L50, M|
+expect |poke|p2|Serperior, L50, M|
+expect |poke|p2|Pikachu, L50, F, shiny|
+expect |poke|p2|Diggersby, L50, M, shiny|
+expect |poke|p2|Blaziken, L50, M, shiny|
+expect |poke|p2|Meganium, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Feraligatr|Feraligatr, L50, M, shiny|192/192
+expect |switch|p1a: Feraligatr|Feraligatr, L50, M, shiny|100/100
+expect |split|p1
+expect |switch|p1b: Ceruledge|Ceruledge, L50, M|152/152
+expect |switch|p1b: Ceruledge|Ceruledge, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Diggersby|Diggersby, L50, M, shiny|162/162
+expect |switch|p2a: Diggersby|Diggersby, L50, M, shiny|100/100
+expect |split|p2
+expect |switch|p2b: Big Tony's Pal|Serperior, L50, M|152/152
+expect |switch|p2b: Big Tony's Pal|Serperior, L50, M|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Sir Hops-a-Lot|Blaziken, L50, M, shiny|157/157
+expect |switch|p2b: Sir Hops-a-Lot|Blaziken, L50, M, shiny|100/100
+expect |detailschange|p1a: Feraligatr|Feraligatr-Mega, L50, M, shiny
+expect |-mega|p1a: Feraligatr|Feraligatr|Feraligite
+expect |move|p2a: Diggersby|U-turn|p2b: Sir Hops-a-Lot
+expect |rng|100|5
+expect |rng|24|21
+expect |rng|16|14
+expect |-resisted|p2b: Sir Hops-a-Lot|2
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|141/157
+expect |-damage|p2b: Sir Hops-a-Lot|89/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Big Tony's Pal|Serperior, L50, M|152/152|[from] U-turn
+expect |switch|p2a: Big Tony's Pal|Serperior, L50, M|100/100|[from] U-turn
+expect |move|p1b: Ceruledge|Swords Dance|p1b: Ceruledge
+expect |-boost|p1b: Ceruledge|atk|2
+expect |move|p1a: Feraligatr|Liquidation|p2b: Sir Hops-a-Lot
+expect |rng|100|33
+expect |rng|24|9
+expect |rng|16|3
+expect |-supereffective|p2b: Sir Hops-a-Lot|1
+expect |split|p2
+expect |-damage|p2b: Sir Hops-a-Lot|0 fnt
+expect |-damage|p2b: Sir Hops-a-Lot|0 fnt
+expect |rng|100|25
+expect |faint|p2b: Sir Hops-a-Lot
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Mr. Rime|Mr. Rime, L50, M|187/187
+expect |switch|p2b: Mr. Rime|Mr. Rime, L50, M|100/100
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Heracross|Heracross, L50, F|157/157
+expect |switch|p1a: Heracross|Heracross, L50, F|100/100
+expect |move|p2a: Big Tony's Pal|Glare|p2b: Mr. Rime
+expect |rng|100|13
+expect |-status|p2b: Mr. Rime|par
+expect |move|p1b: Ceruledge|Poltergeist|p1a: Heracross
+expect |rng|100|45
+expect |-activate|p1a: Heracross|move: Poltergeist|Choice Scarf
+expect |rng|24|9
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Heracross|0 fnt
+expect |-damage|p1a: Heracross|0 fnt
+expect |faint|p1a: Heracross
+expect |split|p1
+expect |-damage|p1b: Ceruledge|137/152|[from] item: Life Orb
+expect |-damage|p1b: Ceruledge|90/100|[from] item: Life Orb
+expect |rng|8|4
+expect |move|p2b: Mr. Rime|Freeze-Dry|p1b: Ceruledge
+expect |rng|100|90
+expect |rng|24|15
+expect |rng|16|13
+expect |-resisted|p1b: Ceruledge|1
+expect |split|p1
+expect |-damage|p1b: Ceruledge|115/152
+expect |-damage|p1b: Ceruledge|75/100
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Toucannon, L50, M|187/187
+expect |switch|p1a: Big Tony's Pal|Toucannon, L50, M|100/100
+expect |turn|3
+expect |rng|2|0
+expect |
+expect |t:|
+expect |-singleturn|p1a: Big Tony's Pal|move: Beak Blast
+expect |move|p2a: Big Tony's Pal|Synthesis|p2a: Big Tony's Pal
+expect |-fail|p2a: Big Tony's Pal|heal
+expect |move|p1b: Ceruledge|Bitter Blade|p1a: Big Tony's Pal
+expect |rng|100|44
+expect |rng|24|16
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|0 fnt
+expect |-damage|p1a: Big Tony's Pal|0 fnt
+expect |split|p1
+expect |-heal|p1b: Ceruledge|152/152|[from] drain|[of] p1a: Big Tony's Pal
+expect |-heal|p1b: Ceruledge|100/100|[from] drain|[of] p1a: Big Tony's Pal
+expect |faint|p1a: Big Tony's Pal
+expect |split|p1
+expect |-damage|p1b: Ceruledge|137/152|[from] item: Life Orb
+expect |-damage|p1b: Ceruledge|90/100|[from] item: Life Orb
+expect |rng|1|0
+expect |rng|1|0
+expect |rng|8|6
+expect |move|p2b: Mr. Rime|Freeze-Dry|p1b: Ceruledge
+expect |rng|100|87
+expect |rng|24|0
+expect |rng|16|10
+expect |-resisted|p1b: Ceruledge|1
+expect |-crit|p1b: Ceruledge
+expect |split|p1
+expect |-damage|p1b: Ceruledge|103/152
+expect |-damage|p1b: Ceruledge|67/100
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Feraligatr|Feraligatr-Mega, L50, M, shiny|192/192
+expect |switch|p1a: Feraligatr|Feraligatr-Mega, L50, M, shiny|100/100
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p2a: Big Tony's Pal|Glare|p2b: Mr. Rime
+expect |rng|100|90
+expect |-fail|p2b: Mr. Rime|par
+expect |move|p1b: Ceruledge|Close Combat|p2a: Big Tony's Pal
+expect |rng|100|35
+expect |rng|24|7
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|0 fnt
+expect |-damage|p2a: Big Tony's Pal|0 fnt
+expect |rng|100|62
+expect |-unboost|p1b: Ceruledge|def|1
+expect |-unboost|p1b: Ceruledge|spd|1
+expect |faint|p2a: Big Tony's Pal
+expect |split|p1
+expect |-damage|p1b: Ceruledge|88/152|[from] item: Life Orb
+expect |-damage|p1b: Ceruledge|57/100|[from] item: Life Orb
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: Feraligatr|Liquidation|p2b: Mr. Rime
+expect |rng|100|74
+expect |rng|24|5
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2b: Mr. Rime|94/187 par
+expect |-damage|p2b: Mr. Rime|50/100g par
+expect |rng|100|8
+expect |-unboost|p2b: Mr. Rime|def|1
+expect |rng|8|7
+expect |move|p2b: Mr. Rime|Psychic|p2: Big Tony's Pal|[notarget]
+expect |-fail|p2b: Mr. Rime
+expect |
+expect |split|p2
+expect |-heal|p2b: Mr. Rime|105/187 par|[from] item: Leftovers
+expect |-heal|p2b: Mr. Rime|56/100 par|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Diggersby|Diggersby, L50, M, shiny|162/162
+expect |switch|p2a: Diggersby|Diggersby, L50, M, shiny|100/100
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2a: Diggersby|Foul Play|p1b: Ceruledge
+expect |rng|100|73
+expect |rng|24|17
+expect |rng|16|11
+expect |-supereffective|p1b: Ceruledge|1
+expect |split|p1
+expect |-damage|p1b: Ceruledge|0 fnt
+expect |-damage|p1b: Ceruledge|0 fnt
+expect |faint|p1b: Ceruledge
+expect |move|p1a: Feraligatr|Dragon Dance|p1a: Feraligatr
+expect |-boost|p1a: Feraligatr|atk|1
+expect |-boost|p1a: Feraligatr|spe|1
+expect |rng|8|3
+expect |move|p2b: Mr. Rime|Rapid Spin|p2a: Diggersby
+expect |rng|100|40
+expect |rng|24|1
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2a: Diggersby|141/162
+expect |-damage|p2a: Diggersby|87/100
+expect |rng|100|40
+expect |-boost|p2b: Mr. Rime|spe|1
+expect |
+expect |split|p2
+expect |-heal|p2b: Mr. Rime|116/187 par|[from] item: Leftovers
+expect |-heal|p2b: Mr. Rime|62/100 par|[from] item: Leftovers
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: Diggersby|Foul Play|p2b: Mr. Rime
+expect |rng|100|60
+expect |rng|24|18
+expect |rng|16|7
+expect |-supereffective|p2b: Mr. Rime|1
+expect |split|p2
+expect |-damage|p2b: Mr. Rime|0 fnt
+expect |-damage|p2b: Mr. Rime|0 fnt
+expect |faint|p2b: Mr. Rime
+expect |move|p1a: Feraligatr|Liquidation|p2a: Diggersby
+expect |rng|100|3
+expect |rng|24|3
+expect |rng|16|10
+expect |-supereffective|p2a: Diggersby|1
+expect |split|p2
+expect |-damage|p2a: Diggersby|0 fnt
+expect |-damage|p2a: Diggersby|0 fnt
+expect |rng|100|60
+expect |faint|p2a: Diggersby
+expect |
+expect |win|p1

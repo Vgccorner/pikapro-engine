@@ -18,6 +18,7 @@ use super::{
 };
 use crate::battle::Battle;
 use crate::event::{BattleEvent, MoveAttr, MoveFrom};
+use crate::format::Mechanics;
 use crate::state::{MoveResult, Position, Status, Volatiles};
 use crate::stats::modify;
 
@@ -906,9 +907,7 @@ fn move_hit_loop(
     faint_messages(battle, user_fainted);
     // The Champions mod doesn't announce a Parental Bond move's hits when
     // it stopped after the first (`move.hit === 1`).
-    let bond_once = battle.move_state.parental_bond
-        && started == 1
-        && battle.format.mechanics == crate::format::Mechanics::Champions;
+    let bond_once = battle.move_state.parental_bond && started == 1 && battle.format.mechanics == Mechanics::Champions;
     // The move's data without its hit count, copied only then.
     let single;
     let counted = if bond_once {
@@ -942,7 +941,7 @@ fn move_hit_loop(
     // Eject Button, ...), then Emergency Exit, unless Sheer Force dropped
     // the secondaries (`suppressingSecondaries()`). Champions' own
     // `hitStepMoveHitLoop` runs them under Sheer Force too.
-    let suppressed = battle.format.mechanics != crate::format::Mechanics::Champions && suppressing_secondaries(battle);
+    let suppressed = battle.format.mechanics != Mechanics::Champions && suppressing_secondaries(battle);
     if !suppressed {
         // The last hit's targets (`hitStepMoveHitLoop`:
         // `targetsCopy.filter(val => !!val)`): not those whose substitute
@@ -1332,7 +1331,7 @@ fn spread_move_hit(
         // The move's `onAfterHit`, on each damaged target, while the user
         // has HP (the Champions mod's `spreadMoveHit` runs it even after the
         // user fainted: Rough Skin during Mortal Spin).
-        let champions = battle.format.mechanics == crate::format::Mechanics::Champions;
+        let champions = battle.format.mechanics == Mechanics::Champions;
         let user_mon = battle.state.side(user.side).team.get(user.slot as usize);
         if user_mon.is_some_and(|m| m.hp > 0 || champions) {
             for &t in damaged.iter() {

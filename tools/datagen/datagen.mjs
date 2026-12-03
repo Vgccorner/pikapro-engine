@@ -4,13 +4,15 @@
 //   node tools/datagen/datagen.mjs          write the generated files
 //   node tools/datagen/datagen.mjs --check  exit 1 if any is out of date
 //
-// It writes crates/pikapro-data/src/{gen9,champions}.rs (the dexes),
+// It writes crates/pikapro-data/src/{gen9,champions,regulation}.rs (the dexes and
+// the Champions regulations),
 // crates/pikapro-data/src/legality/{gen9,champions}.rs (the legality
 // tables) and crates/pikapro-teams/src/sets/*.rs (the random sets).
 //
 // Uses the Showdown version pinned by tools/showdown-oracle (run `npm ci`
 // there first), so the data and the conformance oracle always agree.
 //
+// IDs are append-only (crates/pikapro-data/src/ids/, see `stableIds`).
 // Both dexes share one ID space: an entry is included if it is standard,
 // Past, Future or Unobtainable in either dex (CAP, LGPE and Custom entries,
 // Gigantamax formes, Z-Moves and Max Moves are left out). gen9.rs holds the
@@ -157,12 +159,69 @@ function drawnCosmeticFormes(ids) {
 
 const SPECIES_IDS = idSpace('species', 'Pokedex');
 const ADDED_COSMETIC_FORMES = drawnCosmeticFormes(SPECIES_IDS);
-const IDS = {
-  species: [...SPECIES_IDS, ...ADDED_COSMETIC_FORMES],
-  moves: idSpace('moves', 'Moves'),
-  abilities: idSpace('abilities', 'Abilities'),
-  items: idSpace('items', 'Items'),
+
+// IDs are append-only across Showdown versions. The ledger
+// (crates/pikapro-data/src/ids/<kind>.txt, one Showdown ID per line) holds
+// the order of every ID given out so far; entries new to the ID space are
+// appended to it in Showdown's data order, and no entry ever moves. An entry
+// that leaves the ID space keeps its slot (retired) and is marked Past.
+const LEDGER_DIR = join(root, 'crates', 'pikapro-data', 'src', 'ids');
+const ID_TYPE = { species: 'SpeciesId', moves: 'MoveId', abilities: 'AbilityId', items: 'ItemId' };
+function ledgerPath(kind) {
+  return join(LEDGER_DIR, `${kind}.txt`);
+}
+function readLedger(kind) {
+  let text;
+  try {
+    text = readFileSync(ledgerPath(kind), 'utf8');
+  } catch {
+    fail(`${ledgerPath(kind)} is missing: the ${kind} ID ledger fixes every existing ID and is never rebuilt`);
+  }
+  const ids = text.split('\n').filter((line) => line && !line.startsWith('#'));
+  if (!ids.length) fail(`${ledgerPath(kind)} is empty`);
+  const seen = new Set();
+  for (const id of ids) {
+    if (id !== toID(id)) fail(`${ledgerPath(kind)}: "${id}" is not a Showdown ID`);
+    if (seen.has(id)) fail(`${ledgerPath(kind)}: ${id} is listed twice`);
+    seen.add(id);
+  }
+  return ids;
+}
+function ledgerText(kind, ids) {
+  return `# The ${kind} ID ledger: the n-th Showdown ID below is ${ID_TYPE[kind]}(n).\n`
+    + '# Append-only: tools/datagen/datagen.mjs adds new entries at the end and never\n'
+    + '# moves or removes one, so an ID keeps its meaning across Showdown versions.\n'
+    + `${ids.join('\n')}\n`;
+}
+/** The IDs of a kind in ID order (`ids`), and the ledger's entries no
+ * longer in the ID space (`retired`). */
+function stableIds(kind, current) {
+  const ledger = readLedger(kind);
+  const retired = new Set();
+  const known = new Set(ledger);
+  const inSpace = new Set(current);
+  for (const id of ledger) {
+    if (inSpace.has(id)) continue;
+    // Its row still comes from Showdown's data; an entry gone from it
+    // entirely would need a stub row, which the generator doesn't make yet.
+    if (!Object.values(DEXES).some((d) => d[kind].get(id)?.exists)) {
+      fail(`${kind} ${id} is gone from Showdown's data: its ID slot must stay, so give it a stub row`);
+    }
+    retired.add(id);
+  }
+  return { ids: [...ledger, ...current.filter((id) => !known.has(id))], retired };
+}
+const STABLE = {
+  species: stableIds('species', [...SPECIES_IDS, ...ADDED_COSMETIC_FORMES]),
+  moves: stableIds('moves', idSpace('moves', 'Moves')),
+  abilities: stableIds('abilities', idSpace('abilities', 'Abilities')),
+  items: stableIds('items', idSpace('items', 'Items')),
 };
+const IDS = Object.fromEntries(Object.entries(STABLE).map(([kind, s]) => [kind, s.ids]));
+/** A row's `nonstandard`: a retired entry's is Past. */
+function nonstandard(kind, entry) {
+  return STABLE[kind].retired.has(entry.id) ? 'Some(Past)' : (NONSTANDARD[entry.isNonstandard] ?? 'None');
+}
 if (IDS.abilities[0] !== 'noability') fail('"No Ability" must be ability 0');
 const INDEX = Object.fromEntries(
   Object.entries(IDS).map(([kind, ids]) => [kind, new Map(ids.map((id, i) => [id, i]))]),
@@ -243,7 +302,7 @@ function speciesRow(dex, id) {
     ['max_hp', opt(s.maxHP)],
     ['nfe', String(!!s.nfe)],
     ['paradox', String((s.tags || []).includes('Paradox'))],
-    ['nonstandard', NONSTANDARD[s.isNonstandard] ?? 'None'],
+    ['nonstandard', nonstandard('species', s)],
   ];
 }
 
@@ -316,7 +375,7 @@ function moveRow(dex, id) {
     ['weather', opt(m.weather, str)],
     ['terrain', opt(m.terrain, str)],
     ['pseudo_weather', opt(m.pseudoWeather, str)],
-    ['nonstandard', NONSTANDARD[m.isNonstandard] ?? 'None'],
+    ['nonstandard', nonstandard('moves', m)],
     ['unmodelled', strs(unmodelled)],
   ];
 }
@@ -391,7 +450,7 @@ function abilityRow(dex, id) {
     ['name', str(a.name)],
     ['num', a.num],
     ['flags', flags.length ? `AbilityFlags(${flags.join(' | ')})` : 'AbilityFlags(0)'],
-    ['nonstandard', NONSTANDARD[a.isNonstandard] ?? 'None'],
+    ['nonstandard', nonstandard('abilities', a)],
     ...eventHandlers(a, `ability ${a.name}`),
     ['suppress_weather', String(!!a.suppressWeather)],
   ];
@@ -410,7 +469,7 @@ function itemRow(dex, id) {
     ['is_gem', String(!!it.isGem)],
     ['is_choice', String(!!it.isChoice)],
     ['mega', mega.length ? `&[${mega.join(', ')}]` : '&[]'],
-    ['nonstandard', NONSTANDARD[it.isNonstandard] ?? 'None'],
+    ['nonstandard', nonstandard('items', it)],
     ...eventHandlers(it, ctx),
     ['ignore_klutz', String(!!it.ignoreKlutz)],
     ['is_primal_orb', String(!!it.isPrimalOrb)],
@@ -978,7 +1037,7 @@ const { Teams, TeamValidator } = require('pokemon-showdown');
 const RANDOM_SET_SOURCES = [
   { file: 'gen9', format: 'gen9randombattle', doubles: false, validate: 'gen9anythinggoes@@@Species Clause', level: 100, dex: 'gen9' },
   { file: 'gen9doubles', format: 'gen9randomdoublesbattle', doubles: true, validate: 'gen9anythinggoes@@@Species Clause', level: 100, dex: 'gen9' },
-  { file: 'champions', format: 'gen9championsrandombattle', doubles: false, validate: 'gen9championsvgc2026regmc', level: 50, dex: 'champions' },
+  { file: 'champions', format: 'gen9championsrandombattle', doubles: false, validate: 'gen9championsvgc2026regmd', level: 50, dex: 'champions' },
 ];
 const RANDOM_SET_DRAWS = 32;
 const RANDOM_SET_SEED = [0x2300, 0x0000, 0x5e75, 0x7eab];
@@ -1110,7 +1169,7 @@ const RB_MOVE_FLAGS = [
   ['MULTIHIT_TO_5', (m) => Array.isArray(m.multihit) && m.multihit[1] === 5],
   ['RECOIL', (m) => !!(m.recoil || m.hasCrashDamage)],
   ['DRAIN', (m) => !!m.drain],
-  ['SECONDARY', (m) => !!(m.secondary || m.hasSheerForceBoost)],
+  ['SECONDARY', (m) => !!(m.secondaries || m.hasSheerForceBoost)],
   ['BITE', (m) => !!m.flags.bite],
   ['PUNCH', (m) => !!m.flags.punch],
   ['SOUND', (m) => !!m.flags.sound],
@@ -1240,6 +1299,131 @@ ${numbers(statusMoves, '    ')}
   return out;
 }
 
+// ------------------------------------------------------------- regulations
+// Pokémon Champions' regulations, read from Showdown's formats
+// (`config/formats.ts`): each regulation's VGC, VGC best-of-3 and BSS
+// formats, their rulesets and their banlist. A regulation is a
+// `gen9championsvgc2026reg<x>` format on the `champions` mod; one on a mod
+// of its own (Reg M-B's frozen `championsregmb`) plays with other data and
+// is left out. The list is pinned: a regulation Showdown adds or drops
+// stops the generator, so a re-pin decides which one is current.
+
+const REGULATIONS = ['M-C', 'M-D'];
+const CURRENT_REGULATION = 'M-D';
+// A regulation's formats, in the order of `RegulationFormatKind::ALL`
+// (`regulation.rs`: Vgc, VgcBestOf3, Bss), with the rulesets
+// pikapro-validate ports (Flat Rules and what only the battle or the
+// client reads).
+const REGULATION_FORMATS = [
+  { id: (x) => `gen9championsvgc2026reg${x}`, gameType: 'doubles', ruleset: ['Flat Rules', 'VGC Timer', 'Open Team Sheets'] },
+  { id: (x) => `gen9championsvgc2026reg${x}bo3`, gameType: 'doubles', ruleset: ['Flat Rules', 'VGC Timer', 'Force Open Team Sheets', 'Best of = 3'] },
+  { id: (x) => `gen9championsbssreg${x}`, gameType: 'singles', ruleset: ['Flat Rules', 'VGC Timer'] },
+];
+
+function regulations() {
+  const found = [];
+  for (const format of Dex.formats.all()) {
+    const m = /^gen9championsvgc2026reg([a-z]+)$/.exec(format.id);
+    if (!m) continue;
+    if (format.mod !== 'champions') continue; // Reg M-B: `championsregmb`
+    const name = /Reg (M-[A-Z])$/.exec(format.name)?.[1];
+    if (!name || toID(name) !== m[1]) fail(`regulation format ${format.id}: unexpected name ${format.name}`);
+    found.push({ code: m[1], name });
+  }
+  found.sort((a, b) => (a.code < b.code ? -1 : 1));
+  const names = found.map((r) => r.name);
+  if (names.join() !== REGULATIONS.join()) {
+    fail(`Showdown's Champions regulations are ${names.join(', ')}, datagen knows ${REGULATIONS.join(', ')}: update REGULATIONS (and CURRENT_REGULATION)`);
+  }
+  if (!REGULATIONS.includes(CURRENT_REGULATION)) fail(`CURRENT_REGULATION ${CURRENT_REGULATION} isn't a regulation`);
+  return found.map(({ code, name }) => {
+    const formats = REGULATION_FORMATS.map((k) => {
+      const f = Dex.formats.get(k.id(code));
+      if (!f.exists) fail(`regulation ${name}: no format ${k.id(code)}`);
+      if (f.mod !== 'champions') fail(`${f.id}: mod ${f.mod}, not champions`);
+      if ((f.gameType ?? 'singles') !== k.gameType) fail(`${f.id}: game type ${f.gameType}`);
+      if (JSON.stringify(f.ruleset) !== JSON.stringify(k.ruleset)) {
+        fail(`${f.id}: ruleset ${JSON.stringify(f.ruleset)}, which pikapro-validate doesn't port (expected ${JSON.stringify(k.ruleset)})`);
+      }
+      if ((f.unbanlist ?? []).length || (f.restricted ?? []).length) fail(`${f.id}: an unbanlist or restricted list`);
+      return { id: f.id, name: f.name, ruleset: f.ruleset, banlist: f.banlist ?? [] };
+    });
+    const banlist = formats[0].banlist;
+    for (const f of formats) {
+      if (JSON.stringify(f.banlist) !== JSON.stringify(banlist)) fail(`${f.id}: a banlist other than ${formats[0].id}'s`);
+    }
+    // Each entry as Showdown's rule table reads it (`validateRule` of
+    // `-<entry>`): a ban of one species, move, ability or item is a `Ban`
+    // variant pikapro-validate checks; any other kind (a tag, a type, a
+    // nature, `item:noitem`, a numeric rule, a complex ban `A + B`) stops
+    // the generator, so a new kind is ported (a `Ban` variant and its
+    // check) before it is generated.
+    const bans = banlist.map((entry) => {
+      const ctx = `${formats[0].id} ban ${entry}`;
+      const validated = Dex.formats.validateRule(`-${entry}`);
+      if (typeof validated !== 'string' || !validated.startsWith('-')) {
+        fail(`${ctx}: ${JSON.stringify(validated)} isn't a single ban; pikapro-validate ports no complex bans`);
+      }
+      const rule = validated.slice(1);
+      const parts = rule.split(':');
+      if (parts.length !== 2) fail(`${ctx}: ${rule} isn't a species, move, ability or item ban`);
+      const [kind, id] = parts;
+      if (rule === 'item:noitem') fail(`${ctx}: ${rule} isn't an item ban pikapro-validate ports`);
+      switch (kind) {
+        case 'item': return `Ban::Item(crate::ItemId(${ref('items', id, ctx)}))`;
+        case 'move': return `Ban::Move(crate::MoveId(${ref('moves', id, ctx)}))`;
+        case 'ability': return `Ban::Ability(crate::AbilityId(${ref('abilities', id, ctx)}))`;
+        case 'pokemon': return `Ban::Pokemon(crate::SpeciesId(${ref('species', id, ctx)}))`;
+        case 'basepokemon': return `Ban::BasePokemon(crate::SpeciesId(${ref('species', id, ctx)}))`;
+        default: return fail(`${ctx}: ${rule} isn't a species, move, ability or item ban`);
+      }
+    });
+    return { name, variant: toID(name).toUpperCase(), formats, bans };
+  });
+}
+
+function genRegulations() {
+  const regs = regulations();
+  const current = regs.find((r) => r.name === CURRENT_REGULATION);
+  const strs = (list) => `&[${list.map(str).join(', ')}]`;
+  return `${HEADER("Pokémon Champions' regulations, from Showdown's formats (`config/formats.ts`).\n// The types and methods are in `regulation.rs`.")}
+use super::{Ban, RegulationInfo, RegulationShowdownFormat};
+
+/// A Pokémon Champions regulation Showdown plays on the \`champions\` mod.
+/// [\`Regulation::CURRENT\`] is the one the \`championsvgc\` and
+/// \`championsbss\` presets follow.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
+#[non_exhaustive]
+pub enum Regulation {
+${regs.map((r) => `    /// Regulation ${r.name} (\`${r.formats[0].name}\`).\n    ${r.variant},`).join('\n')}
+}
+
+${regs.map((r) => `const ${r.variant}: RegulationInfo = RegulationInfo {
+    name: ${str(r.name)},
+    formats: [
+${r.formats.map((f) => `        RegulationShowdownFormat { id: ${str(f.id)}, name: ${str(f.name)}, ruleset: ${strs(f.ruleset)} },`).join('\n')}
+    ],
+    bans: &[${r.bans.join(', ')}],
+};`).join('\n\n')}
+
+impl Regulation {
+    /// Every regulation, oldest first.
+    pub const ALL: &'static [Regulation] = &[${regs.map((r) => `Regulation::${r.variant}`).join(', ')}];
+
+    /// The current regulation, which \`championsvgc\` and \`championsbss\`
+    /// follow (${current.name} as of this release).
+    pub const CURRENT: Regulation = Regulation::${current.variant};
+
+    /// What the regulation is.
+    pub const fn info(self) -> &'static RegulationInfo {
+        match self {
+${regs.map((r) => `            Regulation::${r.variant} => &${r.variant},`).join('\n')}
+        }
+    }
+}
+`;
+}
+
 const outputs = {
   ...Object.fromEntries(RANDOM_SETS.map((h) => [
     join(root, `crates/pikapro-teams/src/sets/${h.src.file}.rs`), rustfmt(genRandomSets(h)),
@@ -1247,8 +1431,10 @@ const outputs = {
   [join(root, 'crates/pikapro-teams/src/random_battle/data.rs')]: rustfmt(genRandomBattle()),
   [join(root, 'crates/pikapro-data/src/gen9.rs')]: rustfmt(genGen9()),
   [join(root, 'crates/pikapro-data/src/champions.rs')]: rustfmt(genChampions()),
+  [join(root, 'crates/pikapro-data/src/regulation/data.rs')]: rustfmt(genRegulations()),
   [join(root, 'crates/pikapro-data/src/legality/gen9.rs')]: rustfmt(genLegalityGen9(LEGALITY.gen9)),
   [join(root, 'crates/pikapro-data/src/legality/champions.rs')]: rustfmt(genLegalityChampions(LEGALITY.champions, LEGALITY.gen9)),
+  ...Object.fromEntries(Object.entries(IDS).map(([kind, ids]) => [ledgerPath(kind), ledgerText(kind, ids)])),
 };
 
 const check = process.argv.includes('--check');

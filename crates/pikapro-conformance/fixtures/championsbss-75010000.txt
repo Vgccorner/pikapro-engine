@@ -1,0 +1,688 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsbss
+seed d405 9642 8dfe 5191
+genders drawn
+team p1
+Heracross @ Heracronite
+Ability: Moxie
+Level: 50
+Tera Type: Ground
+EVs: 4 HP / 10 Atk / 4 Def / 1 SpA / 18 SpD / 29 Spe
+Impish Nature
+- Instruct
+
+Tinkaton @ Icy Rock
+Ability: Pickpocket
+Level: 50
+Tera Type: Dark
+EVs: 1 Atk / 31 Def / 4 SpA / 28 SpD / 2 Spe
+Rash Nature
+- X-Scissor
+- Icicle Spear
+- Liquidation
+
+Big Tony's Pal (Meowstic-F) @ Meowsticite
+Ability: Infiltrator
+Level: 50
+Tera Type: Electric
+EVs: 5 HP / 8 Atk / 10 Def / 22 SpA / 5 SpD / 12 Spe
+Gentle Nature
+- Salt Cure
+
+X (Alcremie-Rainbow-Swirl) @ Leftovers
+Ability: Sweet Veil
+Level: 50
+Tera Type: Electric
+EVs: 8 HP / 27 Atk / 1 Def / 3 SpA / 5 SpD / 11 Spe
+Sassy Nature
+- Fire Fang
+- Recycle
+
+Excadrill @ Excadrite
+Ability: Sand Force
+Level: 50
+Tera Type: Ground
+EVs: 3 HP / 5 Atk / 18 Def / 5 SpA / 13 SpD / 20 Spe
+Rash Nature
+- Sludge Wave
+- Breaking Swipe
+- Magma Storm
+- Ice Punch
+
+Chomp (Gengar) (F) @ Gengarite
+Ability: Cursed Body
+Level: 50
+Tera Type: Ghost
+EVs: 9 HP / 12 Atk / 31 Def / 6 SpA / 6 SpD
+Sassy Nature
+- Luster Purge
+- Bone Rush
+- Dire Claw
+end
+team p2
+Falinks @ Falinksite
+Ability: Defiant
+Level: 50
+Tera Type: Fairy
+EVs: 25 HP / 2 Def / 19 SpA / 10 SpD / 9 Spe
+Lax Nature
+- X-Scissor
+
+Mr. Bubbles (Mimikyu) @ Heat Rock
+Ability: Disguise
+Level: 50
+Tera Type: Normal
+EVs: 2 HP / 22 Atk / 6 Def / 3 SpD / 29 Spe
+Lonely Nature
+- Topsy-Turvy
+
+Sir Hops-a-Lot (Beedrill) (F) @ Beedrillite
+Ability: Sniper
+Level: 50
+Tera Type: Flying
+EVs: 3 Atk / 24 Def / 1 SpA / 11 SpD / 24 Spe
+Serious Nature
+- Scald
+
+Jolteon (F)
+Ability: Volt Absorb
+Level: 50
+Shiny: Yes
+Tera Type: Ice
+EVs: 6 HP / 24 Atk / 10 Def / 1 SpA / 21 SpD / 3 Spe
+Hardy Nature
+- Dark Pulse
+- Fling
+- Double Shock
+
+Chomp (Pangoro) (M)
+Ability: Mold Breaker
+Level: 50
+Tera Type: Poison
+EVs: 6 HP / 30 Def / 13 SpA / 16 SpD / 1 Spe
+Brave Nature
+- Bulk Up
+
+Gourgeist-Small (F)
+Ability: Pickup
+Level: 50
+Tera Type: Dark
+EVs: 3 Atk / 18 Def / 12 SpA / 25 SpD / 7 Spe
+Lax Nature
+- Aqua Ring
+- Hyper Beam
+end
+choice p1 team 2,6,3
+choice p2 team 564
+choice p1 switch 2
+choice p2 switch 3
+choice p1 move 3 mega
+choice p2 move 2
+choice p1 move 2
+choice p2 move Dark Pulse
+choice p2 switch 3
+choice p1 default
+choice p2 move 1
+choice p1 move 1
+choice p2 move 1
+choice p1 switch meowstic-f
+choice p2 move 1
+choice p1 switch 3
+choice p2 switch 2
+choice p1 move 1
+choice p2 move aquaring
+choice p1 move 3
+choice p2 move Hyper Beam
+choice p1 move 1
+choice p2 move 2
+choice p2 switch 2
+choice p1 move 2
+choice p2 move 1
+choice p1 switch tinkaton
+choice p2 move bulkup
+choice p1 move 2
+choice p2 move 1
+choice p1 move 1
+choice p2 move 1
+choice p1 move Icicle Spear
+choice p2 move 1
+choice p1 switch 3
+choice p2 move 1
+choice p1 switch 2
+choice p2 move 1
+choice p1 switch 3
+choice p2 move 1
+choice p1 switch 3
+choice p2 move 1
+choice p1 switch 3
+choice p2 move 1
+choice p1 move 3
+choice p2 default
+choice p1 move 1
+choice p2 move 1
+choice p1 move iciclespear
+choice p2 move 1
+choice p1 switch Big Tony's Pal
+choice p2 move 1
+choice p1 default
+choice p2 move 1
+choice p1 switch 3
+choice p2 move 1
+choice p1 move bonerush
+choice p2 move 1
+choice p1 switch 2
+choice p2 move 1
+expect |t:|
+expect |gametype|singles
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|1
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] BSS Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Heracross, L50, F|
+expect |poke|p1|Tinkaton, L50, F|
+expect |poke|p1|Meowstic-F, L50, F|
+expect |poke|p1|Alcremie-Rainbow-Swirl, L50, F|
+expect |poke|p1|Excadrill, L50, F|
+expect |poke|p1|Gengar, L50, F|
+expect |poke|p2|Falinks, L50|
+expect |poke|p2|Mimikyu, L50, F|
+expect |poke|p2|Beedrill, L50, F|
+expect |poke|p2|Jolteon, L50, F, shiny|
+expect |poke|p2|Pangoro, L50, M|
+expect |poke|p2|Gourgeist-Small, L50, F|
+expect |teampreview|3
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|160/160
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Pangoro, L50, M|176/176
+expect |switch|p2a: Chomp|Pangoro, L50, M|100/100
+expect |-ability|p2a: Chomp|Mold Breaker
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Gengar, L50, F|144/144
+expect |switch|p1a: Chomp|Gengar, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Jolteon|Jolteon, L50, F, shiny|146/146
+expect |switch|p2a: Jolteon|Jolteon, L50, F, shiny|100/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |detailschange|p1a: Chomp|Gengar-Mega, L50, F
+expect |-mega|p1a: Chomp|Gengar|Gengarite
+expect |move|p2a: Jolteon|Fling||[still]
+expect |-fail|p2a: Jolteon
+expect |move|p1a: Chomp|Dire Claw|p2a: Jolteon
+expect |rng|100|3
+expect |rng|24|14
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Jolteon|95/146
+expect |-damage|p2a: Jolteon|65/100
+expect |rng|100|3
+expect |rng|3|1
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2a: Jolteon|Dark Pulse|p1a: Chomp
+expect |rng|100|72
+expect |rng|24|13
+expect |rng|16|13
+expect |-supereffective|p1a: Chomp|1
+expect |split|p1
+expect |-damage|p1a: Chomp|82/144
+expect |-damage|p1a: Chomp|56/100
+expect |rng|100|48
+expect |move|p1a: Chomp|Bone Rush|p2a: Jolteon
+expect |rng|100|3
+expect |rng|20|19
+expect |rng|24|21
+expect |rng|16|8
+expect |-supereffective|p2a: Jolteon|1
+expect |split|p2
+expect |-damage|p2a: Jolteon|67/146
+expect |-damage|p2a: Jolteon|45/100
+expect |rng|24|21
+expect |rng|16|14
+expect |-supereffective|p2a: Jolteon|1
+expect |split|p2
+expect |-damage|p2a: Jolteon|41/146
+expect |-damage|p2a: Jolteon|28/100
+expect |rng|24|10
+expect |rng|16|12
+expect |-supereffective|p2a: Jolteon|1
+expect |split|p2
+expect |-damage|p2a: Jolteon|13/146
+expect |-damage|p2a: Jolteon|8/100
+expect |rng|24|18
+expect |rng|16|14
+expect |-supereffective|p2a: Jolteon|1
+expect |split|p2
+expect |-damage|p2a: Jolteon|0 fnt
+expect |-damage|p2a: Jolteon|0 fnt
+expect |faint|p2a: Jolteon
+expect |-hitcount|p2: Jolteon|4
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Pangoro, L50, M|176/176
+expect |switch|p2a: Chomp|Pangoro, L50, M|100/100
+expect |-ability|p2a: Chomp|Mold Breaker
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Luster Purge|p2a: Chomp
+expect |-immune|p2a: Chomp
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Luster Purge|p2a: Chomp
+expect |-immune|p2a: Chomp
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|154/154
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|82/144
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|56/100
+expect |split|p2
+expect |switch|p2a: Gourgeist|Gourgeist-Small, L50, F|130/130
+expect |switch|p2a: Gourgeist|Gourgeist-Small, L50, F|100/100
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Luster Purge|p2a: Gourgeist
+expect |rng|100|87
+expect |rng|24|19
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2a: Gourgeist|60/130
+expect |-damage|p2a: Gourgeist|46/100
+expect |rng|100|7
+expect |-unboost|p2a: Gourgeist|spd|1
+expect |move|p2a: Gourgeist|Aqua Ring|p2a: Gourgeist
+expect |-start|p2a: Gourgeist|Aqua Ring
+expect |
+expect |split|p2
+expect |-heal|p2a: Gourgeist|68/130|[from] Aqua Ring
+expect |-heal|p2a: Gourgeist|52/100|[from] Aqua Ring
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Dire Claw|p2a: Gourgeist
+expect |rng|100|13
+expect |rng|24|17
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Gourgeist|38/130
+expect |-damage|p2a: Gourgeist|29/100
+expect |rng|100|58
+expect |move|p2a: Gourgeist|Hyper Beam|p1a: Chomp
+expect |-immune|p1a: Chomp
+expect |
+expect |split|p2
+expect |-heal|p2a: Gourgeist|46/130|[from] Aqua Ring
+expect |-heal|p2a: Gourgeist|35/100|[from] Aqua Ring
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Luster Purge|p2a: Gourgeist
+expect |rng|100|76
+expect |rng|24|0
+expect |rng|16|7
+expect |-crit|p2a: Gourgeist
+expect |split|p2
+expect |-damage|p2a: Gourgeist|0 fnt
+expect |-damage|p2a: Gourgeist|0 fnt
+expect |rng|100|64
+expect |faint|p2a: Gourgeist
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Pangoro, L50, M|176/176
+expect |switch|p2a: Chomp|Pangoro, L50, M|100/100
+expect |-ability|p2a: Chomp|Mold Breaker
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Bone Rush|p2a: Chomp
+expect |rng|100|40
+expect |rng|20|10
+expect |rng|24|19
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Chomp|165/176
+expect |-damage|p2a: Chomp|93/100
+expect |rng|24|14
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Chomp|155/176
+expect |-damage|p2a: Chomp|88/100
+expect |rng|24|2
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Chomp|144/176
+expect |-damage|p2a: Chomp|81/100
+expect |-hitcount|p2a: Chomp|3
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|160/160
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|13
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|Icicle Spear|p2a: Chomp
+expect |rng|100|45
+expect |rng|20|12
+expect |rng|24|18
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Chomp|139/176
+expect |-damage|p2a: Chomp|78/100
+expect |rng|24|8
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Chomp|134/176
+expect |-damage|p2a: Chomp|76/100
+expect |rng|24|22
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Chomp|129/176
+expect |-damage|p2a: Chomp|73/100
+expect |-hitcount|p2a: Chomp|3
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|14
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|X-Scissor|p2a: Chomp
+expect |rng|100|91
+expect |rng|24|20
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Chomp|119/176
+expect |-damage|p2a: Chomp|67/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|Icicle Spear|p2a: Chomp
+expect |rng|100|22
+expect |rng|20|7
+expect |rng|24|3
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Chomp|116/176
+expect |-damage|p2a: Chomp|65/100
+expect |rng|24|13
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2a: Chomp|112/176
+expect |-damage|p2a: Chomp|63/100
+expect |rng|24|4
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Chomp|109/176
+expect |-damage|p2a: Chomp|61/100
+expect |-hitcount|p2a: Chomp|3
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|16
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|154/154
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|1
+expect |-boost|p2a: Chomp|def|1
+expect |
+expect |upkeep
+expect |turn|17
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|82/144
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|56/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|18
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|160/160
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|19
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|82/144
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|56/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|20
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|160/160
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|21
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|Liquidation|p2a: Chomp
+expect |rng|100|51
+expect |rng|24|18
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Chomp|101/176
+expect |-damage|p2a: Chomp|57/100
+expect |rng|100|55
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|22
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|X-Scissor|p2a: Chomp
+expect |rng|100|56
+expect |rng|24|17
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Chomp|95/176
+expect |-damage|p2a: Chomp|53/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|23
+expect |
+expect |t:|
+expect |move|p1a: Tinkaton|Icicle Spear|p2a: Chomp
+expect |rng|100|81
+expect |rng|20|5
+expect |rng|24|7
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Chomp|92/176
+expect |-damage|p2a: Chomp|52/100
+expect |rng|24|0
+expect |rng|16|13
+expect |-crit|p2a: Chomp
+expect |split|p2
+expect |-damage|p2a: Chomp|79/176
+expect |-damage|p2a: Chomp|44/100
+expect |-hitcount|p2a: Chomp|2
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|24
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|154/154
+expect |switch|p1a: Big Tony's Pal|Meowstic-F, L50, F|100/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |upkeep
+expect |turn|25
+expect |
+expect |t:|
+expect |move|p1a: Big Tony's Pal|Salt Cure|p2a: Chomp
+expect |rng|100|5
+expect |rng|24|11
+expect |rng|16|15
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|78/176
+expect |-damage|p2a: Chomp|44/100
+expect |rng|100|38
+expect |-start|p2a: Chomp|Salt Cure
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |split|p2
+expect |-damage|p2a: Chomp|67/176|[from] Salt Cure
+expect |-damage|p2a: Chomp|38/100|[from] Salt Cure
+expect |upkeep
+expect |turn|26
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|82/144
+expect |switch|p1a: Chomp|Gengar-Mega, L50, F|56/100
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |split|p2
+expect |-damage|p2a: Chomp|56/176|[from] Salt Cure
+expect |-damage|p2a: Chomp|31/100|[from] Salt Cure
+expect |upkeep
+expect |turn|27
+expect |
+expect |t:|
+expect |move|p1a: Chomp|Bone Rush|p2a: Chomp|[miss]
+expect |rng|100|97
+expect |-miss|p1a: Chomp|p2a: Chomp
+expect |move|p2a: Chomp|Bulk Up|p2a: Chomp
+expect |-boost|p2a: Chomp|atk|0
+expect |-boost|p2a: Chomp|def|0
+expect |
+expect |split|p2
+expect |-damage|p2a: Chomp|45/176|[from] Salt Cure
+expect |-damage|p2a: Chomp|25/100|[from] Salt Cure
+expect |upkeep
+expect |turn|28
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|160/160
+expect |switch|p1a: Tinkaton|Tinkaton, L50, F|100/100
+expect |-activate|p2a: Chomp|move: Struggle
+expect |move|p2a: Chomp|Struggle|p1a: Tinkaton
+expect |rng|24|10
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Tinkaton|50/160
+expect |-damage|p1a: Tinkaton|31/100
+expect |split|p2
+expect |-damage|p2a: Chomp|1/176|[from] recoil
+expect |-damage|p2a: Chomp|1/100|[from] recoil
+expect |
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt|[from] Salt Cure
+expect |-damage|p2a: Chomp|0 fnt|[from] Salt Cure
+expect |faint|p2a: Chomp
+expect |
+expect |win|p1

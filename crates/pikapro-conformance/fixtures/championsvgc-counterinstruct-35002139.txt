@@ -184,7 +184,7 @@ expect |rng|2|0
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -240,8 +240,8 @@ expect |
 expect |t:|
 expect |detailschange|p2a: Aggron|Aggron-Mega, L50, M
 expect |-mega|p2a: Aggron|Aggron|Aggronite
-expect |move|p2b: Arcanine|Block||[still]
-expect |-fail|p2b: Arcanine
+expect |move|p2b: Arcanine|Block|p1a: X
+expect |-immune|p1a: X
 expect |move|p2a: Aggron|Low Sweep|p1b: Sir Hops-a-Lot
 expect |-immune|p1b: Sir Hops-a-Lot
 expect |move|p1b: Sir Hops-a-Lot|Counter||[still]
@@ -256,8 +256,8 @@ expect |rng|2|1
 expect |rng|2|0
 expect |
 expect |t:|
-expect |move|p2b: Arcanine|Block||[still]
-expect |-fail|p2b: Arcanine
+expect |move|p2b: Arcanine|Block|p1a: X
+expect |-immune|p1a: X
 expect |move|p1b: Sir Hops-a-Lot|Comeuppance||[still]
 expect |-fail|p1b: Sir Hops-a-Lot
 expect |move|p2a: Aggron|Psychic|p1b: Sir Hops-a-Lot
@@ -492,7 +492,6 @@ expect |rng|16|8
 expect |split|p2
 expect |-damage|p2a: Zoë|110/147
 expect |-damage|p2a: Zoë|74/100
-expect |-activate|p2a: Zoë|trapped
 expect |move|p2b: Aggron|Power Whip|p1b: Typhlosion
 expect |rng|100|33
 expect |rng|24|23
@@ -587,7 +586,6 @@ expect |rng|16|9
 expect |split|p2
 expect |-damage|p2a: Arcanine|126/166
 expect |-damage|p2a: Arcanine|75/100
-expect |-activate|p2a: Arcanine|trapped
 expect |-ability|p2a: Arcanine|Justified|boost
 expect |-boost|p2a: Arcanine|atk|1
 expect |move|p2b: Aggron|Pounce|p2a: Arcanine

@@ -218,7 +218,10 @@ impl ChannelSession {
     /// A session for the Showdown format `format_id`
     /// ([`pikapro_protocol::channel::showdown_format`] lists them).
     pub fn new(format_id: &str, mut options: SessionOptions) -> Result<ChannelSession, String> {
-        let f = showdown_format(format_id).ok_or_else(|| format!("unsupported Showdown format {format_id:?}"))?;
+        let f = showdown_format(format_id).ok_or_else(|| {
+            pikapro_protocol::channel::unsupported_format(format_id)
+                .unwrap_or_else(|| format!("unsupported Showdown format {format_id:?}"))
+        })?;
         if f.validated {
             options.team = options.team.map(|t| crate::teams::played(&t, &f.format));
         }

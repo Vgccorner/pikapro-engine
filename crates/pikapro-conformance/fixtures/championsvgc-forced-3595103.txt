@@ -135,7 +135,7 @@ expect |rng|2|1
 expect |rng|2|0
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -194,8 +194,8 @@ expect |-item|p2b: Sir Hops-a-Lot|Charti Berry|[from] ability: Frisk|[of] p1b: G
 expect |detailschange|p2a: Camerupt|Camerupt-Mega, L50, M
 expect |-mega|p2a: Camerupt|Camerupt|Cameruptite
 expect |rng|2|0
-expect |move|p2b: Sir Hops-a-Lot|Mean Look||[still]
-expect |-fail|p2b: Sir Hops-a-Lot
+expect |move|p2b: Sir Hops-a-Lot|Mean Look|p1b: Gourgeist
+expect |-immune|p1b: Gourgeist
 expect |rng|2|0
 expect |move|p1a: Vileplume|Psyshock|p1b: Gourgeist
 expect |rng|100|33

@@ -1,0 +1,407 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed c697 a2d4 79ee 8d50
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Mr. Bubbles (Dragapult) (M) @ Leftovers
+Ability: Infiltrator
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Dragon Darts
+- Will-O-Wisp
+- Hex
+- U-turn
+
+Basculegion (M) @ Mystic Water
+Ability: Adaptability
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Hasty Nature
+- Aqua Jet
+- Shadow Ball
+- Flip Turn
+- Wave Crash
+
+Heracross (F) @ Choice Scarf
+Ability: Moxie
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Stone Edge
+- Knock Off
+- Megahorn
+- Close Combat
+
+X (Glimmora) (F) @ Focus Sash
+Ability: Toxic Debris
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Power Gem
+- Sludge Wave
+- Mortal Spin
+- Earth Power
+
+Aerodactyl (M) @ Life Orb
+Ability: Pressure
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Dragon Dance
+- Dual Wingbeat
+- Stone Edge
+- Earthquake
+
+Trevenant (F) @ Sitrus Berry
+Ability: Harvest
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Horn Leech
+- Toxic
+- Poltergeist
+- Protect
+end
+team p2
+Tyrantrum (M) @ Lum Berry
+Ability: Rock Head
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Head Smash
+- Dragon Dance
+- Outrage
+
+Araquanid (M) @ Leftovers
+Ability: Water Bubble
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Mirror Coat
+- Leech Life
+- Sticky Web
+- Liquidation
+
+Zoë (Alakazam) (M) @ Life Orb
+Ability: Magic Guard
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Encore
+- Focus Blast
+- Psyshock
+- Nasty Plot
+
+Medicham-Mega (F) @ Medichamite
+Ability: Pure Power
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Fake Out
+- Poison Jab
+- Close Combat
+- Zen Headbutt
+
+Machamp (M) @ Choice Scarf
+Ability: No Guard
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Dynamic Punch
+- Earthquake
+- Knock Off
+- Stone Edge
+
+Big Tony's Pal (Meowscarada) (M) @ Focus Sash
+Ability: Protean
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Knock Off
+- Toxic Spikes
+- U-turn
+- Flower Trick
+end
+choice p1 team 5142
+choice p2 team 6543
+choice p1 switch X ,  move Will-O-Wisp +1
+choice p2 move 1 2, switch 3
+choice p1 skip, switch 3
+choice p2 move 3 -2, move 2 -1 mega
+choice p1 move 2, move 1
+choice p2 switch 4, pass
+choice p2 switch 3, pass
+choice p1 move 2, move 3 2
+choice p2 move dynamicpunch 2,move 3 -1
+choice p1 default
+choice p2 switch 4, pass
+choice p1 move 3, move 2 -1
+choice p2 move Knock Off 1
+choice p1 move Power Gem +1, move Wave Crash 1
+choice p2 move 2, pass
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Dragapult, L50, M|
+expect |poke|p1|Basculegion, L50, M|
+expect |poke|p1|Heracross, L50, F|
+expect |poke|p1|Glimmora, L50, F, shiny|
+expect |poke|p1|Aerodactyl, L50, M, shiny|
+expect |poke|p1|Trevenant, L50, F|
+expect |poke|p2|Tyrantrum, L50, M|
+expect |poke|p2|Araquanid, L50, M, shiny|
+expect |poke|p2|Alakazam, L50, M|
+expect |poke|p2|Medicham, L50, F|
+expect |poke|p2|Machamp, L50, M|
+expect |poke|p2|Meowscarada, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Aerodactyl|Aerodactyl, L50, M, shiny|157/157
+expect |switch|p1a: Aerodactyl|Aerodactyl, L50, M, shiny|100/100
+expect |split|p1
+expect |switch|p1b: Mr. Bubbles|Dragapult, L50, M|195/195
+expect |switch|p1b: Mr. Bubbles|Dragapult, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Big Tony's Pal|Meowscarada, L50, M|183/183
+expect |switch|p2a: Big Tony's Pal|Meowscarada, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Machamp|Machamp, L50, M|167/167
+expect |switch|p2b: Machamp|Machamp, L50, M|100/100
+expect |-ability|p1a: Aerodactyl|Pressure
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: X|Glimmora, L50, F, shiny|190/190
+expect |switch|p1a: X|Glimmora, L50, F, shiny|100/100
+expect |split|p2
+expect |switch|p2b: Medicham|Medicham, L50, F|137/137
+expect |switch|p2b: Medicham|Medicham, L50, F|100/100
+expect |move|p2a: Big Tony's Pal|Knock Off|p1b: Mr. Bubbles
+expect |-start|p2a: Big Tony's Pal|typechange|Dark|[from] ability: Protean
+expect |rng|100|86
+expect |rng|24|0
+expect |rng|16|1
+expect |-supereffective|p1b: Mr. Bubbles|1
+expect |-crit|p1b: Mr. Bubbles
+expect |split|p1
+expect |-damage|p1b: Mr. Bubbles|0 fnt
+expect |-damage|p1b: Mr. Bubbles|0 fnt
+expect |-enditem|p1b: Mr. Bubbles|Leftovers|[from] move: Knock Off|[of] p2a: Big Tony's Pal
+expect |faint|p1b: Mr. Bubbles
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Aerodactyl|Aerodactyl, L50, M, shiny|157/157
+expect |switch|p1b: Aerodactyl|Aerodactyl, L50, M, shiny|100/100
+expect |-ability|p1b: Aerodactyl|Pressure
+expect |turn|2
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |detailschange|p2b: Medicham|Medicham-Mega, L50, F
+expect |-mega|p2b: Medicham|Medicham|Medichamite
+expect |rng|2|1
+expect |move|p2a: Big Tony's Pal|U-turn|p2b: Medicham
+expect |rng|100|35
+expect |rng|24|2
+expect |rng|16|8
+expect |split|p2
+expect |-damage|p2b: Medicham|101/137
+expect |-damage|p2b: Medicham|73/100
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Zoë|Alakazam, L50, M|132/132|[from] U-turn
+expect |switch|p2a: Zoë|Alakazam, L50, M|100/100|[from] U-turn
+expect |rng|2|1
+expect |move|p1b: Aerodactyl|Dragon Dance|p1b: Aerodactyl
+expect |-boost|p1b: Aerodactyl|atk|1
+expect |-boost|p1b: Aerodactyl|spe|1
+expect |rng|2|1
+expect |move|p2b: Medicham|Poison Jab|p2a: Zoë
+expect |rng|100|72
+expect |rng|24|21
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2a: Zoë|0 fnt
+expect |-damage|p2a: Zoë|0 fnt
+expect |rng|100|12
+expect |faint|p2a: Zoë
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: X|Sludge Wave|p2b: Medicham|[spread] p1b,p2b
+expect |rng|100|44
+expect |rng|100|54
+expect |rng|24|16
+expect |rng|16|14
+expect |-resisted|p1b: Aerodactyl|1
+expect |rng|24|10
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Aerodactyl|125/157
+expect |-damage|p1b: Aerodactyl|79/100
+expect |split|p2
+expect |-damage|p2b: Medicham|35/137
+expect |-damage|p2b: Medicham|25/100
+expect |rng|100|35
+expect |rng|100|66
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Machamp|Machamp, L50, M|167/167
+expect |switch|p2a: Machamp|Machamp, L50, M|100/100
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p1b: Aerodactyl|Stone Edge|p2b: Medicham|[miss]
+expect |rng|100|86
+expect |-miss|p1b: Aerodactyl|p2b: Medicham
+expect |rng|2|1
+expect |move|p2a: Machamp|Dynamic Punch|p1b: Aerodactyl
+expect |rng|24|15
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: Aerodactyl|0 fnt
+expect |-damage|p1b: Aerodactyl|0 fnt
+expect |rng|100|64
+expect |faint|p1b: Aerodactyl
+expect |rng|2|0
+expect |move|p2b: Medicham|Close Combat|p2a: Machamp
+expect |rng|24|1
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Machamp|0 fnt
+expect |-damage|p2a: Machamp|0 fnt
+expect |rng|100|8
+expect |-unboost|p2b: Medicham|def|1
+expect |-unboost|p2b: Medicham|spd|1
+expect |faint|p2a: Machamp
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: X|Sludge Wave|p2b: Medicham
+expect |rng|100|75
+expect |rng|24|15
+expect |rng|16|0
+expect |split|p2
+expect |-damage|p2b: Medicham|0 fnt
+expect |-damage|p2b: Medicham|0 fnt
+expect |rng|100|60
+expect |faint|p2b: Medicham
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Basculegion|Basculegion, L50, M|197/197
+expect |switch|p1b: Basculegion|Basculegion, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Big Tony's Pal|Meowscarada, L50, M|183/183
+expect |switch|p2a: Big Tony's Pal|Meowscarada, L50, M|100/100
+expect |turn|4
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |move|p2a: Big Tony's Pal|Knock Off|p1a: X
+expect |-start|p2a: Big Tony's Pal|typechange|Dark|[from] ability: Protean
+expect |rng|100|18
+expect |rng|24|1
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: X|114/190
+expect |-damage|p1a: X|60/100
+expect |-activate|p1a: X|ability: Toxic Debris
+expect |-sidestart|p2: p2|move: Toxic Spikes
+expect |-enditem|p1a: X|Focus Sash|[from] move: Knock Off|[of] p2a: Big Tony's Pal
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1a: X|Mortal Spin|p2a: Big Tony's Pal
+expect |rng|100|53
+expect |rng|24|15
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|168/183
+expect |-damage|p2a: Big Tony's Pal|91/100
+expect |rng|100|8
+expect |-status|p2a: Big Tony's Pal|psn
+expect |move|p1b: Basculegion|Shadow Ball|p1a: X
+expect |rng|100|49
+expect |rng|24|20
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: X|48/190
+expect |-damage|p1a: X|25/100
+expect |rng|100|76
+expect |
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|146/183 psn|[from] psn
+expect |-damage|p2a: Big Tony's Pal|79/100 psn|[from] psn
+expect |upkeep
+expect |turn|5
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2a: Big Tony's Pal|Toxic Spikes|p1b: Basculegion
+expect |-sidestart|p1: p1|move: Toxic Spikes
+expect |move|p1a: X|Power Gem|p2a: Big Tony's Pal
+expect |rng|100|57
+expect |rng|24|7
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|67/183 psn
+expect |-damage|p2a: Big Tony's Pal|36/100 psn
+expect |move|p1b: Basculegion|Wave Crash|p2a: Big Tony's Pal
+expect |rng|100|72
+expect |rng|24|23
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|0 fnt
+expect |-damage|p2a: Big Tony's Pal|0 fnt
+expect |faint|p2a: Big Tony's Pal
+expect |split|p1
+expect |-damage|p1b: Basculegion|175/197|[from] Recoil
+expect |-damage|p1b: Basculegion|88/100|[from] Recoil
+expect |
+expect |win|p1

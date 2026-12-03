@@ -1,0 +1,193 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format gen9doubles
+seed 7500 0000 7500 0007
+genders drawn
+team p1
+Snorlax
+Ability: Immunity
+Level: 50
+Hardy Nature
+- Mean Look
+- Block
+- Jaw Lock
+- Splash
+
+Gengar
+Ability: Cursed Body
+Level: 50
+Hardy Nature
+- No Retreat
+- Splash
+
+Eevee
+Ability: Run Away
+Level: 50
+Hardy Nature
+- Splash
+end
+team p2
+Dusknoir
+Ability: Pressure
+Level: 50
+Hardy Nature
+- Splash
+- Mean Look
+
+Machamp
+Ability: No Guard
+Level: 50
+Hardy Nature
+- Splash
+- Jaw Lock
+
+Pikachu
+Ability: Static
+Level: 50
+Hardy Nature
+- Splash
+end
+choice p1 move 1 1, move 1
+choice p2 move 1, move 1
+choice p1 move 2 1, move 2
+choice p2 move 2 1, move 2 1
+choice p1 move 3 1, switch 3
+choice p2 move 1, move 2 2
+choice p1 move 4, move 1
+choice p2 move 1, move 1
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |player|p1|p1||
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9] Doubles Custom Game
+expect |raw|<div class="infobox"><details class="readmore" open><summary><strong>1 custom rule:</strong></summary> !Team Preview</details></div>
+expect |
+expect |t:|
+expect |teamsize|p1|3
+expect |teamsize|p2|3
+expect |start
+expect |split|p1
+expect |switch|p1a: Snorlax|Snorlax, L50, M|235/235
+expect |switch|p1a: Snorlax|Snorlax, L50, M|235/235
+expect |split|p1
+expect |switch|p1b: Gengar|Gengar, L50, M|135/135
+expect |switch|p1b: Gengar|Gengar, L50, M|135/135
+expect |split|p2
+expect |switch|p2a: Dusknoir|Dusknoir, L50, F|120/120
+expect |switch|p2a: Dusknoir|Dusknoir, L50, F|120/120
+expect |split|p2
+expect |switch|p2b: Machamp|Machamp, L50, M|165/165
+expect |switch|p2b: Machamp|Machamp, L50, M|165/165
+expect |-ability|p2a: Dusknoir|Pressure
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p1b: Gengar|No Retreat|p1b: Gengar
+expect |-boost|p1b: Gengar|atk|1
+expect |-boost|p1b: Gengar|def|1
+expect |-boost|p1b: Gengar|spa|1
+expect |-boost|p1b: Gengar|spd|1
+expect |-boost|p1b: Gengar|spe|1
+expect |-activate|p1b: Gengar|trapped
+expect |-start|p1b: Gengar|move: No Retreat
+expect |move|p2b: Machamp|Splash|p2b: Machamp
+expect |-nothing
+expect |move|p2a: Dusknoir|Splash|p2a: Dusknoir
+expect |-nothing
+expect |move|p1a: Snorlax|Mean Look|p2a: Dusknoir
+expect |-immune|p2a: Dusknoir
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1b: Gengar|Splash|p1b: Gengar
+expect |-nothing
+expect |move|p2b: Machamp|Jaw Lock|p1a: Snorlax
+expect |rng|24|19
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1a: Snorlax|174/235
+expect |-damage|p1a: Snorlax|174/235
+expect |-activate|p2b: Machamp|trapped
+expect |-activate|p1a: Snorlax|trapped
+expect |move|p2a: Dusknoir|Mean Look||[still]
+expect |-fail|p2a: Dusknoir
+expect |move|p1a: Snorlax|Block|p2a: Dusknoir
+expect |-immune|p2a: Dusknoir
+expect |
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Eevee|Eevee, L50, M|130/130
+expect |switch|p1b: Eevee|Eevee, L50, M|130/130
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Machamp|Jaw Lock|p1b: Eevee
+expect |rng|24|3
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1b: Eevee|59/130
+expect |-damage|p1b: Eevee|59/130
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Dusknoir|Splash|p2a: Dusknoir
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Snorlax|Jaw Lock|p2a: Dusknoir
+expect |rng|100|90
+expect |rng|24|23
+expect |rng|16|12
+expect |-supereffective|p2a: Dusknoir
+expect |split|p2
+expect |-damage|p2a: Dusknoir|66/120
+expect |-damage|p2a: Dusknoir|66/120
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|1
+expect |turn|4
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Machamp|Splash|p2b: Machamp
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1b: Eevee|Splash|p1b: Eevee
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Dusknoir|Splash|p2a: Dusknoir
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Snorlax|Splash|p1a: Snorlax
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |upkeep
+expect |rng|2|0
+expect |turn|5

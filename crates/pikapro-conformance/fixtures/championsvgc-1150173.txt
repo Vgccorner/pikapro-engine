@@ -183,7 +183,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -1015,14 +1015,19 @@ expect |-heal|p2b: Meganium|116/165
 expect |-heal|p2b: Meganium|70/100
 expect |rng|1|0
 expect |rng|1|0
-expect |move|p1b: Tyranitar|Rock Slide|p2b: Meganium|[miss]
+expect |move|p1b: Tyranitar|Rock Slide|p2b: Meganium
 expect |rng|100|92
-expect |-miss|p1b: Tyranitar|p2b: Meganium
+expect |rng|24|9
+expect |rng|16|8
+expect |split|p2
+expect |-damage|p2b: Meganium|64/165
+expect |-damage|p2b: Meganium|38/100
+expect |rng|100|91
 expect |
 expect |-weather|Sandstorm|[upkeep]
 expect |split|p2
-expect |-damage|p2b: Meganium|106/165|[from] Sandstorm
-expect |-damage|p2b: Meganium|64/100|[from] Sandstorm
+expect |-damage|p2b: Meganium|54/165|[from] Sandstorm
+expect |-damage|p2b: Meganium|32/100|[from] Sandstorm
 expect |upkeep
 expect |turn|23
 expect |
@@ -1030,22 +1035,22 @@ expect |t:|
 expect |move|p2b: Meganium|Morning Sun|p2b: Meganium
 expect |-activate|p2b: Meganium|ability: Mega Sol
 expect |split|p2
-expect |-heal|p2b: Meganium|165/165
-expect |-heal|p2b: Meganium|100/100
+expect |-heal|p2b: Meganium|164/165
+expect |-heal|p2b: Meganium|99/100
 expect |move|p1b: Tyranitar|Thunder|p2b: Meganium
-expect |rng|100|38
-expect |rng|24|12
-expect |rng|16|14
+expect |rng|100|63
+expect |rng|24|8
+expect |rng|16|2
 expect |-resisted|p2b: Meganium|1
 expect |split|p2
-expect |-damage|p2b: Meganium|148/165
-expect |-damage|p2b: Meganium|89/100
-expect |rng|100|63
+expect |-damage|p2b: Meganium|145/165
+expect |-damage|p2b: Meganium|87/100
+expect |rng|100|92
 expect |
 expect |-weather|Sandstorm|[upkeep]
 expect |split|p2
-expect |-damage|p2b: Meganium|138/165|[from] Sandstorm
-expect |-damage|p2b: Meganium|83/100|[from] Sandstorm
+expect |-damage|p2b: Meganium|135/165|[from] Sandstorm
+expect |-damage|p2b: Meganium|81/100|[from] Sandstorm
 expect |upkeep
 expect |turn|24
 expect |rng|1|0
@@ -1058,13 +1063,13 @@ expect |-fail|p2b: Meganium
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p1b: Tyranitar|Rock Slide|p2b: Meganium
-expect |rng|100|3
-expect |rng|24|20
-expect |rng|16|2
+expect |rng|100|38
+expect |rng|24|5
+expect |rng|16|6
 expect |split|p2
 expect |-damage|p2b: Meganium|81/165
 expect |-damage|p2b: Meganium|49/100
-expect |rng|100|38
+expect |rng|100|29
 expect |
 expect |-weather|none
 expect |upkeep
@@ -1074,14 +1079,14 @@ expect |t:|
 expect |move|p2b: Meganium|Sandstorm|p2b: Meganium
 expect |-weather|Sandstorm
 expect |move|p1b: Tyranitar|Thunder|p2b: Meganium
-expect |rng|100|22
-expect |rng|24|9
-expect |rng|16|4
+expect |rng|100|40
+expect |rng|24|19
+expect |rng|16|5
 expect |-resisted|p2b: Meganium|1
 expect |split|p2
 expect |-damage|p2b: Meganium|62/165
 expect |-damage|p2b: Meganium|37/100
-expect |rng|100|40
+expect |rng|100|52
 expect |
 expect |-weather|Sandstorm|[upkeep]
 expect |split|p2
@@ -1096,13 +1101,13 @@ expect |t:|
 expect |rng|1|0
 expect |rng|1|0
 expect |move|p2b: Meganium|Blizzard|p1b: Tyranitar
-expect |rng|100|0
-expect |rng|24|16
+expect |rng|100|10
+expect |rng|24|17
 expect |rng|16|13
 expect |split|p1
 expect |-damage|p1b: Tyranitar|0 fnt
 expect |-damage|p1b: Tyranitar|0 fnt
-expect |rng|100|10
+expect |rng|100|71
 expect |faint|p1b: Tyranitar
 expect |
 expect |win|p2

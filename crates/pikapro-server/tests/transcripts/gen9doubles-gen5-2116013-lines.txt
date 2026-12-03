@@ -1,4 +1,4 @@
-# gen9doubles-gen5-2116013-lines: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master 5b88c47
+# gen9doubles-gen5-2116013-lines: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
 # debug true
 @option replay spectator
 @write
@@ -158,7 +158,6 @@
 |-damage|p1b: Mr. Bubbles|166/198
 |move|p2b: Sparky|Jaw Lock|p1b: Mr. Bubbles
 |-damage|p1b: Mr. Bubbles|120/198
-|-activate|p1b: Mr. Bubbles|trapped
 |move|p1b: Mr. Bubbles|Power Whip|p2a: Dudunsparce
 |-damage|p2a: Dudunsparce|48/230
 |

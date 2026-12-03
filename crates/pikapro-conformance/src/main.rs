@@ -188,14 +188,14 @@ fn main() -> ExitCode {
             continue;
         };
         fail += 1;
-        let path = out_dir.join(format!("{}-{seed}.json", format.id));
+        let path = out_dir.join(format!("{}-{seed}.json", format.lookup_id()));
         let saved = !json.is_empty() && save(&path, json);
         if fail <= show {
             let at = if saved { path.display().to_string() } else { "not saved".into() };
             println!("FAIL seed {seed} ({at})\n{failure}\n");
         }
     }
-    println!("{}: {pass} passed, {fail} failed", format.id);
+    println!("{}: {pass} passed, {fail} failed", format.lookup_id());
     if let Some(t) = target {
         println!(
             "--target {}: {} of {battles} battles have it (the others weren't recorded)",
@@ -261,15 +261,16 @@ fn check(
             // A targeted battle without its target isn't recorded: its
             // name would promise a mechanic it doesn't have.
             if let Some(dir) = record.filter(|_| landed) {
+                let id = s.format.lookup_id();
                 let name = match target {
-                    Some(t) if mirror => format!("{}-{}-mirror-{seed}.txt", format.id, t.name()),
-                    None if mirror => format!("{}-mirror-{seed}.txt", format.id),
-                    Some(t) => format!("{}-{}-{seed}.txt", format.id, t.name()),
-                    None if listed => format!("{}-listed-{seed}.txt", format.id),
+                    Some(t) if mirror => format!("{id}-{}-mirror-{seed}.txt", t.name()),
+                    None if mirror => format!("{id}-mirror-{seed}.txt"),
+                    Some(t) => format!("{id}-{}-{seed}.txt", t.name()),
+                    None if listed => format!("{id}-listed-{seed}.txt"),
                     None if generator.is_some_and(|g| g.random_battle().is_some()) => {
-                        format!("{}-generated-{seed}.txt", format.id)
+                        format!("{id}-generated-{seed}.txt")
                     }
-                    None => format!("{}-{seed}.txt", format.id),
+                    None => format!("{id}-{seed}.txt"),
                 };
                 let mut text = pikapro_conformance::fixture::write(&s, &expected);
                 if record_requests {
@@ -387,6 +388,6 @@ fn check_choices(format: &Format, seed: u64, battles: u64, jobs: u64, per_decisi
             }
         }
     }
-    println!("{}: choices: {pass} passed ({probes} probes), {fail} failed", format.id);
+    println!("{}: choices: {pass} passed ({probes} probes), {fail} failed", format.lookup_id());
     if fail == 0 { ExitCode::SUCCESS } else { ExitCode::FAILURE }
 }

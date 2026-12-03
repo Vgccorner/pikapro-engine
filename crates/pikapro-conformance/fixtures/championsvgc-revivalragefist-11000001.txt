@@ -196,7 +196,7 @@ expect |player|p1|p1||
 expect |rng|2|1
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -753,9 +753,9 @@ expect |-damage|p2b: Ninetales|55/100
 expect |rng|100|80
 expect |move|p2b: Ninetales|Rage Fist|p1a: Arboliva
 expect |-immune|p1a: Arboliva
-expect |move|p1a: Arboliva|Metal Sound|p2a: Corviknight|[miss]
+expect |move|p1a: Arboliva|Metal Sound|p2a: Corviknight
 expect |rng|100|85
-expect |-miss|p1a: Arboliva|p2a: Corviknight
+expect |-unboost|p2a: Corviknight|spd|2
 expect |move|p2a: Corviknight|Endeavor|p2b: Ninetales
 expect |rng|100|20
 expect |split|p2

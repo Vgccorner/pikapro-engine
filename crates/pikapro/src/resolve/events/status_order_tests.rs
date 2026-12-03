@@ -237,8 +237,8 @@ fn status_handler_lists_and_tie_draws_match_showdown() {
                                 }
                             }
                             let formatid = match preset.id {
-                                "championsvgc" => "gen9championsvgc2026regmc",
-                                "championsbss" => "gen9championsbssregmc",
+                                "championsvgc" => "gen9championsvgc2026regmd",
+                                "championsbss" => "gen9championsbssregmd",
                                 "gen9doubles" => "gen9doublescustomgame@@@!Team Preview",
                                 "gen9vgc" => "gen9doublescustomgame@@@Picked Team Size = 4,Adjust Level Down = 50",
                                 "gen9ou" => "gen9ou",

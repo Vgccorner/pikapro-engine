@@ -26,7 +26,7 @@ pip install pikapro        # CPython 3.10+ on Linux, macOS and Windows
 
 ```toml
 [dependencies]
-pikapro = "0.2"
+pikapro = "0.3"
 ```
 
 ## Usage
@@ -68,14 +68,17 @@ policy on a server, see [playing on a server](docs/python/showdown.md).
 
 | preset | game |
 |---|---|
-| `championsvgc` | Pokémon Champions VGC (Reg M-C), Mega Evolution |
-| `championsbss` | Pokémon Champions Battle Spot Singles (Reg M-C), Mega Evolution |
+| `championsvgc` | Pokémon Champions VGC in the current regulation (Reg M-D), Mega Evolution |
+| `championsbss` | Pokémon Champions Battle Stadium Singles in the current regulation (Reg M-D), Mega Evolution |
 | `gen9vgc` | Scarlet/Violet VGC (Reg I), Terastallization |
 | `gen9ou` | Smogon's Scarlet/Violet OverUsed (Showdown's `[Gen 9] OU`): singles, up to six Pokémon (level 100 by default), team preview, Terastallization |
 | `gen9randombattle` | Showdown's `[Gen 9] Random Battle`: singles, six Pokémon at their random-battle levels, Sleep Clause Mod, Illusion Level Mod, Terastallization |
 | `gen9randomdoublesbattle` | Showdown's `[Gen 9] Random Doubles Battle`: the same in doubles |
 | `gen9singles` | a singles custom game: six Pokémon, no team preview, no bans, Terastallization |
 | `gen9doubles` | a doubles custom game: six Pokémon, no team preview, no bans, Terastallization |
+
+Reg M-C is played by its Showdown ids (`gen9championsvgc2026regmc`); see
+[formats](docs/FORMATS.md).
 
 Gen 9 OU is the only Smogon tier with a preset. The mechanics are the same
 in every Gen 9 tier, so adding another is mostly a matter of its validation
@@ -91,7 +94,7 @@ random battles on both simulators and compares their logs line by line,
 along with every random draw, and over 1,300 matching battles replay as
 fixtures in `cargo test`. No divergence is known in these formats, against
 Showdown's commit
-[`5b88c47`](https://github.com/smogon/pokemon-showdown/commit/5b88c476113d51a939bddbcd00b5cd182a5d8058)
+[`fa76963`](https://github.com/smogon/pokemon-showdown/commit/fa76963dc18f29769c412915476caec2864aff5a)
 ([conformance](docs/CONFORMANCE.md)). The Champions and VGC formats have
 been tested the longest. OU and the random battles are newer and less
 thoroughly tested, so rare divergences are more likely there, though they

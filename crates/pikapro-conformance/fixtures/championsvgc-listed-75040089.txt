@@ -1,0 +1,612 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 9a67 6517 9025 5832
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Gogoat (F) @ Leftovers
+Ability: Sap Sipper
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Horn Leech
+- Milk Drink
+- Rock Slide
+- Bulk Up
+
+Clawitzer (F) @ Life Orb
+Ability: Mega Launcher
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Dragon Pulse
+- Aura Sphere
+- Dark Pulse
+- Water Pulse
+
+Ampharos (F) @ Ampharosite
+Ability: Static
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Volt Switch
+- Discharge
+- Dragon Pulse
+- Dragon Tail
+
+Serperior (M) @ Miracle Seed
+Ability: Contrary
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Synthesis
+- Leaf Storm
+- Dragon Pulse
+- Glare
+
+Mr. Mime (M) @ Choice Scarf
+Ability: Filter
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Focus Blast
+- Psychic
+- Dazzling Gleam
+- Mystical Fire
+
+Lucario (M) @ Lucarionite Z
+Ability: Inner Focus
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Vacuum Wave
+- Flash Cannon
+- Nasty Plot
+- Aura Sphere
+end
+team p2
+Pincurchin (M) @ Leftovers
+Ability: Electric Surge
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Scald
+- Rising Voltage
+- Recover
+- Toxic Spikes
+
+Chomp (Chandelure-Mega) (F) @ Chandelurite
+Ability: Flash Fire
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shadow Ball
+- Fire Blast
+- Pain Split
+- Calm Mind
+
+Palafin-Hero (F) @ Mystic Water
+Ability: Zero to Hero
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Flip Turn
+- Jet Punch
+- Close Combat
+- Wave Crash
+
+Absol-Mega-Z (M) @ Absolite Z
+Ability: Justified
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Will-O-Wisp
+- Swords Dance
+- Shadow Claw
+- Close Combat
+
+Machamp (F) @ Choice Scarf
+Ability: No Guard
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Knock Off
+- Dynamic Punch
+- Heavy Slam
+- Stone Edge
+
+Audino (M) @ Rocky Helmet
+Ability: Regenerator
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Protect
+- Double-Edge
+- Thunder Wave
+- Wish
+end
+choice p1 team 6215
+choice p2 team 2315
+choice p1 move vacuumwave -2, move 2 +1
+choice p2 move painsplit -2 ,  move 2 1
+choice p1 move 4 -2, move 2 -1
+choice p2 move 1 1 mega, move 3 1
+choice p1 switch 4, switch 3
+choice p2 move 3 -2, move 2 -1
+choice p1 move 4 2, move 3
+choice p2 move Calm Mind,move 1 -1
+choice p1 move mysticalfire -2, move Rock Slide
+choice p2 pass, switch 4
+choice p2 switch 4,skip
+choice p1 move 4 2, move 2 -2
+choice p2 move 3 1, move 4 2
+choice p1 default
+choice p2 move 4 1,move 4 +2
+choice p2 switch 3, pass
+choice p1 pass, move Bulk Up
+choice p2 move Rising Voltage 2, skip
+choice p1 default
+choice p2 move recover, skip
+choice p1 pass, move 2 -2
+choice p2 move 2 2, pass
+choice p1 pass, move 4
+choice p2 move 3, pass
+choice p1 pass, move 3
+choice p2 move 2 2, pass
+choice p1 skip ,  move 1 1
+choice p2 move 1 2, pass
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Gogoat, L50, F|
+expect |poke|p1|Clawitzer, L50, F|
+expect |poke|p1|Ampharos, L50, F|
+expect |poke|p1|Serperior, L50, M|
+expect |poke|p1|Mr. Mime, L50, M|
+expect |poke|p1|Lucario, L50, M|
+expect |poke|p2|Pincurchin, L50, M|
+expect |poke|p2|Chandelure, L50, F|
+expect |poke|p2|Palafin, L50, F|
+expect |poke|p2|Absol, L50, M, shiny|
+expect |poke|p2|Machamp, L50, F|
+expect |poke|p2|Audino, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Lucario|Lucario, L50, M|147/147
+expect |switch|p1a: Lucario|Lucario, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|148/148
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Chandelure, L50, F|137/137
+expect |switch|p2a: Chomp|Chandelure, L50, F|100/100
+expect |split|p2
+expect |switch|p2b: Palafin|Palafin, L50, F|177/177
+expect |switch|p2b: Palafin|Palafin, L50, F|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |move|p2b: Palafin|Jet Punch|p1a: Lucario
+expect |rng|100|58
+expect |rng|24|7
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1a: Lucario|83/147
+expect |-damage|p1a: Lucario|56/100
+expect |move|p1a: Lucario|Vacuum Wave|p1b: Clawitzer
+expect |rng|100|73
+expect |rng|24|3
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Clawitzer|102/148
+expect |-damage|p1b: Clawitzer|68/100
+expect |move|p2a: Chomp|Pain Split|p2b: Palafin
+expect |split|p2
+expect |-sethp|p2b: Palafin|157/177|[from] move: Pain Split|[silent]
+expect |-sethp|p2b: Palafin|88/100|[from] move: Pain Split|[silent]
+expect |split|p2
+expect |-sethp|p2a: Chomp|137/137|[from] move: Pain Split
+expect |-sethp|p2a: Chomp|100/100|[from] move: Pain Split
+expect |move|p1b: Clawitzer|Aura Sphere|p2a: Chomp
+expect |-immune|p2a: Chomp
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |detailschange|p2a: Chomp|Chandelure-Mega, L50, F
+expect |-mega|p2a: Chomp|Chandelure|Chandelurite
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Palafin|Close Combat|p1a: Lucario
+expect |rng|100|85
+expect |rng|24|9
+expect |rng|16|10
+expect |-supereffective|p1a: Lucario|1
+expect |split|p1
+expect |-damage|p1a: Lucario|0 fnt
+expect |-damage|p1a: Lucario|0 fnt
+expect |rng|100|66
+expect |-unboost|p2b: Palafin|def|1
+expect |-unboost|p2b: Palafin|spd|1
+expect |rng|2|1
+expect |faint|p1a: Lucario
+expect |rng|1|0
+expect |rng|2|1
+expect |rng|1|0
+expect |move|p2a: Chomp|Shadow Ball|p1b: Clawitzer
+expect |rng|100|16
+expect |rng|24|19
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1b: Clawitzer|0 fnt
+expect |-damage|p1b: Clawitzer|0 fnt
+expect |rng|100|35
+expect |faint|p1b: Clawitzer
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Mr. Mime|Mr. Mime, L50, M|117/117
+expect |switch|p1a: Mr. Mime|Mr. Mime, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Gogoat|Gogoat, L50, F|230/230
+expect |switch|p1b: Gogoat|Gogoat, L50, F|100/100
+expect |turn|3
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2b: Palafin|Jet Punch|p2a: Chomp
+expect |rng|100|83
+expect |rng|24|16
+expect |rng|16|12
+expect |-supereffective|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|57/137
+expect |-damage|p2a: Chomp|41/100
+expect |rng|2|0
+expect |move|p1a: Mr. Mime|Mystical Fire|p2b: Palafin
+expect |rng|100|63
+expect |rng|24|19
+expect |rng|16|11
+expect |-resisted|p2b: Palafin|1
+expect |split|p2
+expect |-damage|p2b: Palafin|116/177
+expect |-damage|p2b: Palafin|65/100
+expect |rng|100|9
+expect |-unboost|p2b: Palafin|spa|1
+expect |rng|2|1
+expect |move|p2a: Chomp|Pain Split|p2b: Palafin
+expect |split|p2
+expect |-sethp|p2b: Palafin|86/177|[from] move: Pain Split|[silent]
+expect |-sethp|p2b: Palafin|48/100|[from] move: Pain Split|[silent]
+expect |split|p2
+expect |-sethp|p2a: Chomp|86/137|[from] move: Pain Split
+expect |-sethp|p2a: Chomp|62/100|[from] move: Pain Split
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1b: Gogoat|Rock Slide|p2a: Chomp|[spread] p2b
+expect |rng|100|96
+expect |-miss|p1b: Gogoat|p2a: Chomp
+expect |rng|100|88
+expect |rng|24|5
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2b: Palafin|28/177
+expect |-damage|p2b: Palafin|15/100
+expect |rng|100|43
+expect |
+expect |upkeep
+expect |turn|4
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p1a: Mr. Mime|Mystical Fire|p1b: Gogoat
+expect |rng|100|44
+expect |rng|24|10
+expect |rng|16|5
+expect |-supereffective|p1b: Gogoat|1
+expect |split|p1
+expect |-damage|p1b: Gogoat|134/230
+expect |-damage|p1b: Gogoat|58/100
+expect |rng|100|17
+expect |-unboost|p1b: Gogoat|spa|1
+expect |rng|2|1
+expect |move|p2b: Palafin|Flip Turn|p2a: Chomp
+expect |rng|100|47
+expect |rng|24|15
+expect |rng|16|12
+expect |-supereffective|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|6/137
+expect |-damage|p2a: Chomp|4/100
+expect |
+expect |t:|
+expect |detailschange|p2b: Palafin|Palafin-Hero, L50, F
+expect |split|p2
+expect |switch|p2b: Machamp|Machamp, L50, F|167/167|[from] Flip Turn
+expect |switch|p2b: Machamp|Machamp, L50, F|100/100|[from] Flip Turn
+expect |rng|2|0
+expect |move|p2a: Chomp|Calm Mind|p2a: Chomp
+expect |-boost|p2a: Chomp|spa|1
+expect |-boost|p2a: Chomp|spd|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p1b: Gogoat|Rock Slide|p2b: Machamp|[spread] p2a,p2b
+expect |rng|100|44
+expect |rng|24|10
+expect |rng|16|1
+expect |-supereffective|p2a: Chomp|1
+expect |rng|24|1
+expect |rng|16|2
+expect |-resisted|p2b: Machamp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |split|p2
+expect |-damage|p2b: Machamp|146/167
+expect |-damage|p2b: Machamp|87/100
+expect |rng|100|15
+expect |rng|100|80
+expect |faint|p2a: Chomp
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|148/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|64/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Palafin|Palafin-Hero, L50, F|28/177
+expect |switch|p2a: Palafin|Palafin-Hero, L50, F|15/100
+expect |-activate|p2a: Palafin|ability: Zero to Hero
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1a: Mr. Mime|Mystical Fire|p2b: Machamp
+expect |rng|24|2
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2b: Machamp|103/167
+expect |-damage|p2b: Machamp|61/100
+expect |rng|100|37
+expect |-unboost|p2b: Machamp|spa|1
+expect |move|p2b: Machamp|Stone Edge|p1b: Gogoat
+expect |rng|8|4
+expect |rng|16|13
+expect |split|p1
+expect |-damage|p1b: Gogoat|64/230
+expect |-damage|p1b: Gogoat|27/100
+expect |move|p2a: Palafin|Close Combat|p1a: Mr. Mime
+expect |rng|100|87
+expect |rng|24|9
+expect |rng|16|2
+expect |-resisted|p1a: Mr. Mime|2
+expect |split|p1
+expect |-damage|p1a: Mr. Mime|85/117
+expect |-damage|p1a: Mr. Mime|72/100
+expect |rng|100|42
+expect |-unboost|p2a: Palafin|def|1
+expect |-unboost|p2a: Palafin|spd|1
+expect |move|p1b: Gogoat|Milk Drink|p1b: Gogoat
+expect |split|p1
+expect |-heal|p1b: Gogoat|179/230
+expect |-heal|p1b: Gogoat|77/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|193/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|83/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|6
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |move|p1a: Mr. Mime|Mystical Fire|p2b: Machamp
+expect |rng|24|17
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2b: Machamp|60/167
+expect |-damage|p2b: Machamp|35/100
+expect |rng|100|17
+expect |-unboost|p2b: Machamp|spa|1
+expect |move|p2b: Machamp|Stone Edge|p1b: Gogoat
+expect |rng|8|3
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1b: Gogoat|107/230
+expect |-damage|p1b: Gogoat|46/100
+expect |move|p2a: Palafin|Wave Crash|p1a: Mr. Mime
+expect |rng|100|61
+expect |rng|24|8
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Mr. Mime|0 fnt
+expect |-damage|p1a: Mr. Mime|0 fnt
+expect |faint|p1a: Mr. Mime
+expect |split|p2
+expect |-damage|p2a: Palafin|0 fnt|[from] Recoil
+expect |-damage|p2a: Palafin|0 fnt|[from] Recoil
+expect |faint|p2a: Palafin
+expect |move|p1b: Gogoat|Horn Leech|p2b: Machamp
+expect |rng|24|22
+expect |rng|16|7
+expect |split|p2
+expect |-damage|p2b: Machamp|0 fnt
+expect |-damage|p2b: Machamp|0 fnt
+expect |split|p1
+expect |-heal|p1b: Gogoat|137/230|[from] drain|[of] p2b: Machamp
+expect |-heal|p1b: Gogoat|59/100|[from] drain|[of] p2b: Machamp
+expect |faint|p2b: Machamp
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|151/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|65/100|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Pincurchin|Pincurchin, L50, M|155/155
+expect |switch|p2a: Pincurchin|Pincurchin, L50, M|100/100
+expect |-fieldstart|move: Electric Terrain|[from] ability: Electric Surge|[of] p2a: Pincurchin
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p1b: Gogoat|Bulk Up|p1b: Gogoat
+expect |-boost|p1b: Gogoat|atk|1
+expect |-boost|p1b: Gogoat|def|1
+expect |move|p2a: Pincurchin|Rising Voltage|p1b: Gogoat
+expect |rng|100|64
+expect |-hint|Rising Voltage's BP doubled on grounded target.
+expect |rng|24|18
+expect |rng|16|8
+expect |-resisted|p1b: Gogoat|1
+expect |split|p1
+expect |-damage|p1b: Gogoat|65/230
+expect |-damage|p1b: Gogoat|28/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|79/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|34/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|8
+expect |rng|1|0
+expect |
+expect |t:|
+expect |move|p1b: Gogoat|Horn Leech|p2a: Pincurchin
+expect |rng|100|22
+expect |rng|24|11
+expect |rng|16|13
+expect |split|p2
+expect |-damage|p2a: Pincurchin|62/155
+expect |-damage|p2a: Pincurchin|40/100
+expect |split|p1
+expect |-heal|p1b: Gogoat|126/230|[from] drain|[of] p2a: Pincurchin
+expect |-heal|p1b: Gogoat|54/100|[from] drain|[of] p2a: Pincurchin
+expect |move|p2a: Pincurchin|Recover|p2a: Pincurchin
+expect |split|p2
+expect |-heal|p2a: Pincurchin|140/155
+expect |-heal|p2a: Pincurchin|90/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|140/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|60/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2a: Pincurchin|149/155|[from] item: Leftovers
+expect |-heal|p2a: Pincurchin|96/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |move|p1b: Gogoat|Milk Drink|p1b: Gogoat
+expect |split|p1
+expect |-heal|p1b: Gogoat|230/230
+expect |-heal|p1b: Gogoat|100/100
+expect |move|p2a: Pincurchin|Rising Voltage|p1b: Gogoat
+expect |rng|100|65
+expect |-hint|Rising Voltage's BP doubled on grounded target.
+expect |rng|24|21
+expect |rng|16|8
+expect |-resisted|p1b: Gogoat|1
+expect |split|p1
+expect |-damage|p1b: Gogoat|144/230
+expect |-damage|p1b: Gogoat|62/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|158/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|68/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2a: Pincurchin|155/155|[from] item: Leftovers
+expect |-heal|p2a: Pincurchin|100/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p1b: Gogoat|Bulk Up|p1b: Gogoat
+expect |-boost|p1b: Gogoat|atk|1
+expect |-boost|p1b: Gogoat|def|1
+expect |move|p2a: Pincurchin|Recover||[still]
+expect |-fail|p2a: Pincurchin|heal
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|172/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|74/100|[from] item: Leftovers
+expect |upkeep
+expect |turn|11
+expect |rng|1|0
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Gogoat|Rock Slide|p2a: Pincurchin
+expect |rng|100|90
+expect |rng|24|18
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2a: Pincurchin|65/155
+expect |-damage|p2a: Pincurchin|41/100
+expect |rng|100|43
+expect |move|p2a: Pincurchin|Rising Voltage|p1b: Gogoat
+expect |rng|100|94
+expect |-hint|Rising Voltage's BP doubled on grounded target.
+expect |rng|24|16
+expect |rng|16|2
+expect |-resisted|p1b: Gogoat|1
+expect |split|p1
+expect |-damage|p1b: Gogoat|80/230
+expect |-damage|p1b: Gogoat|34/100
+expect |
+expect |split|p1
+expect |-heal|p1b: Gogoat|94/230|[from] item: Leftovers
+expect |-heal|p1b: Gogoat|40/100|[from] item: Leftovers
+expect |split|p2
+expect |-heal|p2a: Pincurchin|74/155|[from] item: Leftovers
+expect |-heal|p2a: Pincurchin|47/100|[from] item: Leftovers
+expect |-fieldend|move: Electric Terrain
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p1b: Gogoat|Horn Leech|p2a: Pincurchin
+expect |rng|100|71
+expect |rng|24|13
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2a: Pincurchin|0 fnt
+expect |-damage|p2a: Pincurchin|0 fnt
+expect |split|p1
+expect |-heal|p1b: Gogoat|131/230|[from] drain|[of] p2a: Pincurchin
+expect |-heal|p1b: Gogoat|56/100|[from] drain|[of] p2a: Pincurchin
+expect |faint|p2a: Pincurchin
+expect |
+expect |win|p1

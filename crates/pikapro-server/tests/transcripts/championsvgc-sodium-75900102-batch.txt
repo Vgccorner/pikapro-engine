@@ -1,0 +1,189 @@
+# championsvgc-sodium-75900102-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,dfec9a3de8567d377bc404cf08c198285ad258a244ee4ef675ce24628c4072b9"}
+>player p1 {"name":"Alice","team":[{"name":"Big Tony's Pal","species":"Pelipper","item":"Payapa Berry","ability":"Drizzle","moves":["Population Bomb","Mean Look","Body Slam"],"nature":"Quiet","evs":{"hp":9,"atk":17,"def":29,"spa":7,"spd":1,"spe":3},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy"},{"name":"Scolipede","species":"Scolipede","item":"","ability":"Speed Boost","moves":["Double Team"],"nature":"Gentle","evs":{"hp":9,"atk":0,"def":32,"spa":3,"spd":6,"spe":16},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"},{"name":"Flamigo","species":"Flamigo","item":"","ability":"Tangled Feet","moves":["Smack Down","Cosmic Power"],"nature":"Lax","evs":{"hp":1,"atk":0,"def":14,"spa":19,"spd":12,"spe":15},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"Dusk Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic"},{"name":"Swalot","species":"Swalot","item":"","ability":"Gluttony","moves":["Mud-Slap"],"nature":"Hardy","evs":{"hp":5,"atk":27,"def":16,"spa":0,"spd":8,"spe":6},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fighting"},{"name":"Pikachu","species":"Swampert","item":"Swampertite","ability":"Damp","moves":["Bone Rush","Dire Claw","Snarl"],"nature":"Bold","evs":{"hp":20,"atk":0,"def":10,"spa":3,"spd":1,"spe":30},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass"},{"name":"Meowscarada","species":"Meowscarada","item":"","ability":"Protean","moves":["Whirlwind"],"nature":"Jolly","evs":{"hp":3,"atk":1,"def":9,"spa":21,"spd":2,"spe":30},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Net Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire"}]}
+>player p2 {"name":"Bob","team":"Glaceon||ShedShell|SnowCloak|DrainPunch,JetPunch,BugBuzz|Naive|16,2,12,,27,2||||50|,,StrangeBall,,,Psychic]Sparky|Drampa|Drampanite|CloudNine|PsychoCut,Defog,IceHammer|Adamant|23,14,8,,3,15||||50|,,LoveBall,,,Fairy]Trevenant||ZoomLens|Frisk|BrutalSwing,ShadowSneak,Thrash,SleepTalk|Serious|,,31,7,28,|F|||50|,,,,,Rock]Swampert||Swampertite|Torrent|TopsyTurvy|Adamant|16,7,27,3,3,5||||50|,,,,,Ground]Nibbles|Mimikyu||Disguise|RagePowder,DragonTail,PetalDance|Quirky|2,20,,28,8,8|M|||50|,,,,,Bug]Lycanroc|||SandRush|ExpandingForce,Swagger,PainSplit,BanefulBunker|Quirky|2,3,20,22,1,18||||50|,,,,,Grass"}
+>p1 team 5324
+>p2 team 1465
+>p1 move 3 mega, move 1 2
+>p2 pass
+>p2 move Topsy-Turvy -2
+>p2 move 1 2, switch 4
+>p2 move 1 -2, move 2 2
+>p1 move bonerush +2 ,  move Cosmic Power
+>p1 move 1 -2, move 1 2
+>p2 move 2 2, move 2 -1
+>forcetie
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't pass: Your Glaceon must make a move (or switch)
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Your Glaceon doesn't have a move matching topsyturvy
+@message
+update
+|t:|
+|gametype|doubles
+|player|p1|Alice||
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Scolipede, L50, M|
+|poke|p1|Flamigo, L50, M|
+|poke|p1|Swalot, L50, M|
+|poke|p1|Swampert, L50, F|
+|poke|p1|Meowscarada, L50, F|
+|poke|p2|Glaceon, L50, M|
+|poke|p2|Drampa, L50, F|
+|poke|p2|Trevenant, L50, F|
+|poke|p2|Swampert, L50, F|
+|poke|p2|Mimikyu, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Pikachu|Swampert, L50, F|195/195
+|switch|p1a: Pikachu|Swampert, L50, F|100/100
+|split|p1
+|switch|p1b: Flamigo|Flamigo, L50, M|158/158
+|switch|p1b: Flamigo|Flamigo, L50, M|100/100
+|split|p2
+|switch|p2a: Glaceon|Glaceon, L50, M|156/156
+|switch|p2a: Glaceon|Glaceon, L50, M|100/100
+|split|p2
+|switch|p2b: Swampert|Swampert, L50, F|191/191
+|switch|p2b: Swampert|Swampert, L50, F|100/100
+|turn|1
+|
+|t:|
+|split|p2
+|switch|p2b: Nibbles|Mimikyu, L50, M|132/132
+|switch|p2b: Nibbles|Mimikyu, L50, M|100/100
+|detailschange|p1a: Pikachu|Swampert-Mega, L50, F
+|-mega|p1a: Pikachu|Swampert|Swampertite
+|move|p1b: Flamigo|Smack Down|p2b: Nibbles
+|-activate|p2b: Nibbles|ability: Disguise
+|split|p2
+|-damage|p2b: Nibbles|132/132
+|-damage|p2b: Nibbles|100/100
+|detailschange|p2b: Nibbles|Mimikyu-Busted, L50, M
+|split|p2
+|-damage|p2b: Nibbles|116/132|[from] pokemon: Mimikyu-Busted
+|-damage|p2b: Nibbles|87/100|[from] pokemon: Mimikyu-Busted
+|move|p1a: Pikachu|Snarl|p2b: Nibbles|[spread] p2a,p2b
+|split|p2
+|-damage|p2a: Glaceon|140/156
+|-damage|p2a: Glaceon|89/100
+|split|p2
+|-damage|p2b: Nibbles|102/132
+|-damage|p2b: Nibbles|77/100
+|-unboost|p2a: Glaceon|spa|1
+|-unboost|p2b: Nibbles|spa|1
+|move|p2a: Glaceon|Drain Punch|p1b: Flamigo
+|-resisted|p1b: Flamigo|1
+|split|p1
+|-damage|p1b: Flamigo|148/158
+|-damage|p1b: Flamigo|93/100
+|split|p2
+|-heal|p2a: Glaceon|145/156|[from] drain|[of] p1b: Flamigo
+|-heal|p2a: Glaceon|92/100|[from] drain|[of] p1b: Flamigo
+|
+|upkeep
+|turn|2
+|
+|t:|
+|move|p1b: Flamigo|Cosmic Power|p1b: Flamigo
+|-boost|p1b: Flamigo|def|1
+|-boost|p1b: Flamigo|spd|1
+|move|p1a: Pikachu|Bone Rush|p2b: Nibbles
+|split|p2
+|-damage|p2b: Nibbles|74/132
+|-damage|p2b: Nibbles|56/100
+|split|p2
+|-damage|p2b: Nibbles|43/132
+|-damage|p2b: Nibbles|32/100
+|split|p2
+|-damage|p2b: Nibbles|15/132
+|-damage|p2b: Nibbles|11/100
+|-hitcount|p2b: Nibbles|3
+|move|p2a: Glaceon|Drain Punch|p2b: Nibbles
+|-immune|p2b: Nibbles
+|move|p2b: Nibbles|Dragon Tail|p1b: Flamigo
+|split|p1
+|-damage|p1b: Flamigo|130/158
+|-damage|p1b: Flamigo|82/100
+|split|p1
+|drag|p1b: Swalot|Swalot, L50, M|180/180
+|drag|p1b: Swalot|Swalot, L50, M|100/100
+|
+|upkeep
+|turn|3
+|
+|t:|
+|move|p2a: Glaceon|Jet Punch|p1b: Swalot
+|split|p1
+|-damage|p1b: Swalot|162/180
+|-damage|p1b: Swalot|90/100
+|move|p1a: Pikachu|Bone Rush|p1b: Swalot
+|-supereffective|p1b: Swalot|1
+|split|p1
+|-damage|p1b: Swalot|114/180
+|-damage|p1b: Swalot|63/100
+|-supereffective|p1b: Swalot|1
+|split|p1
+|-damage|p1b: Swalot|66/180
+|-damage|p1b: Swalot|36/100
+|-supereffective|p1b: Swalot|1
+|split|p1
+|-damage|p1b: Swalot|16/180
+|-damage|p1b: Swalot|8/100
+|-supereffective|p1b: Swalot|1
+|split|p1
+|-damage|p1b: Swalot|0 fnt
+|-damage|p1b: Swalot|0 fnt
+|faint|p1b: Swalot
+|-hitcount|p1: Swalot|4
+|move|p2b: Nibbles|Dragon Tail|p2a: Glaceon
+|split|p2
+|-damage|p2a: Glaceon|123/156
+|-damage|p2a: Glaceon|78/100
+|split|p2
+|drag|p2a: Swampert|Swampert, L50, F|191/191
+|drag|p2a: Swampert|Swampert, L50, F|100/100
+|
+|upkeep
+|
+|tie
+@message
+sideupdate
+p1
+|request|null
+@message
+sideupdate
+p2
+|request|null
+@message
+end
+{"winner":"","seed":"sodium,dfec9a3de8567d377bc404cf08c198285ad258a244ee4ef675ce24628c4072b9","turns":3,"p1":"Alice","p2":"Bob","p1team":[{"name":"Big Tony's Pal","species":"Pelipper","item":"Payapa Berry","ability":"Drizzle","moves":["Population Bomb","Mean Look","Body Slam"],"nature":"Quiet","evs":{"hp":9,"atk":17,"def":29,"spa":7,"spd":1,"spe":3},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Scolipede","species":"Scolipede","item":"","ability":"Speed Boost","moves":["Double Team"],"nature":"Gentle","evs":{"hp":9,"atk":0,"def":32,"spa":3,"spd":6,"spe":16},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Flamigo","species":"Flamigo","item":"","ability":"Tangled Feet","moves":["Smack Down","Cosmic Power"],"nature":"Lax","evs":{"hp":1,"atk":0,"def":14,"spa":19,"spd":12,"spe":15},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"Dusk Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Swalot","species":"Swalot","item":"","ability":"Gluttony","moves":["Mud-Slap"],"nature":"Hardy","evs":{"hp":5,"atk":27,"def":16,"spa":0,"spd":8,"spe":6},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fighting","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Pikachu","species":"Swampert","item":"Swampertite","ability":"Damp","moves":["Bone Rush","Dire Claw","Snarl"],"nature":"Bold","evs":{"hp":20,"atk":0,"def":10,"spa":3,"spd":1,"spe":30},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Meowscarada","species":"Meowscarada","item":"","ability":"Protean","moves":["Whirlwind"],"nature":"Jolly","evs":{"hp":3,"atk":1,"def":9,"spa":21,"spd":2,"spe":30},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Net Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Glaceon","species":"Glaceon","item":"Shed Shell","ability":"Snow Cloak","moves":["Drain Punch","Jet Punch","Bug Buzz"],"nature":"Naive","evs":{"hp":16,"atk":2,"def":12,"spa":0,"spd":27,"spe":2},"level":50,"happiness":255,"hpType":"","pokeball":"Strange Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sparky","species":"Drampa","item":"Drampanite","ability":"Cloud Nine","moves":["Psycho Cut","Defog","Ice Hammer"],"nature":"Adamant","evs":{"hp":23,"atk":14,"def":8,"spa":0,"spd":3,"spe":15},"level":50,"happiness":255,"hpType":"","pokeball":"Love Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Trevenant","species":"Trevenant","item":"Zoom Lens","ability":"Frisk","moves":["Brutal Swing","Shadow Sneak","Thrash","Sleep Talk"],"nature":"Serious","evs":{"hp":0,"atk":0,"def":31,"spa":7,"spd":28,"spe":0},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Rock","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Swampert","species":"Swampert","item":"Swampertite","ability":"Torrent","moves":["Topsy-Turvy"],"nature":"Adamant","evs":{"hp":16,"atk":7,"def":27,"spa":3,"spd":3,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Nibbles","species":"Mimikyu","item":"","ability":"Disguise","moves":["Rage Powder","Dragon Tail","Petal Dance"],"nature":"Quirky","evs":{"hp":2,"atk":20,"def":0,"spa":28,"spd":8,"spe":8},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Bug","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Lycanroc","species":"Lycanroc","item":"","ability":"Sand Rush","moves":["Expanding Force","Swagger","Pain Split","Baneful Bunker"],"nature":"Quirky","evs":{"hp":2,"atk":3,"def":20,"spa":22,"spd":1,"spe":18},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Grass","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[3,4],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmd\",\"seed\":\"sodium,dfec9a3de8567d377bc404cf08c198285ad258a244ee4ef675ce24628c4072b9\"}",">player p1 {\"name\":\"Alice\",\"team\":\"Big Tony's Pal|Pelipper|PayapaBerry|Drizzle|PopulationBomb,MeanLook,BodySlam|Quiet|9,17,29,7,1,3|M|||50|,,,,,Fairy]Scolipede|||SpeedBoost|DoubleTeam|Gentle|9,,32,3,6,16|M|||50|,,,,,Psychic]Flamigo|||TangledFeet|SmackDown,CosmicPower|Lax|1,,14,19,12,15|M|||50|,,DuskBall,,,Psychic]Swalot|||Gluttony|MudSlap|Hardy|5,27,16,,8,6||||50|,,,,,Fighting]Pikachu|Swampert|Swampertite|Damp|BoneRush,DireClaw,Snarl|Bold|20,,10,3,1,30|F|||50|,,,,,Grass]Meowscarada|||Protean|Whirlwind|Jolly|3,1,9,21,2,30|F|||50|,,NetBall,,,Fire\"}",">player p2 {\"name\":\"Bob\",\"team\":\"Glaceon||ShedShell|SnowCloak|DrainPunch,JetPunch,BugBuzz|Naive|16,2,12,,27,2||||50|,,StrangeBall,,,Psychic]Sparky|Drampa|Drampanite|CloudNine|PsychoCut,Defog,IceHammer|Adamant|23,14,8,,3,15||||50|,,LoveBall,,,Fairy]Trevenant||ZoomLens|Frisk|BrutalSwing,ShadowSneak,Thrash,SleepTalk|Serious|,,31,7,28,|F|||50|,,,,,Rock]Swampert||Swampertite|Torrent|TopsyTurvy|Adamant|16,7,27,3,3,5||||50|,,,,,Ground]Nibbles|Mimikyu||Disguise|RagePowder,DragonTail,PetalDance|Quirky|2,20,,28,8,8|M|||50|,,,,,Bug]Lycanroc|||SandRush|ExpandingForce,Swagger,PainSplit,BanefulBunker|Quirky|2,3,20,22,1,18||||50|,,,,,Grass\"}",">p1 team 5, 3, 2, 4",">p2 team 1, 4, 6, 5",">p1 move snarl mega, move smackdown +2",">p2 move drainpunch +2, switch 4",">p1 move bonerush +2, move cosmicpower",">p2 move drainpunch -2, move dragontail +2",">p1 move bonerush -2, move mudslap +2",">p2 move jetpunch +2, move dragontail -1",">forcetie"]}

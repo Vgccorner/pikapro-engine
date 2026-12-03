@@ -973,7 +973,6 @@ expect |-resisted|p1a: Muk
 expect |split|p1
 expect |-damage|p1a: Muk|138/183
 expect |-damage|p1a: Muk|138/183
-expect |-activate|p1a: Muk|trapped
 expect |
 expect |upkeep
 expect |turn|47
@@ -1176,7 +1175,6 @@ expect |rng|16|9
 expect |split|p1
 expect |-damage|p1a: Charjabug|44/158
 expect |-damage|p1a: Charjabug|44/158
-expect |-activate|p1a: Charjabug|trapped
 expect |
 expect |upkeep
 expect |turn|63
@@ -1585,7 +1583,6 @@ expect |-resisted|p1a: Muk
 expect |split|p1
 expect |-damage|p1a: Muk|137/183
 expect |-damage|p1a: Muk|137/183
-expect |-activate|p1a: Muk|trapped
 expect |move|p1a: Muk|Flower Trick|p2a: Zorua
 expect |rng|16|8
 expect |-crit|p2a: Zorua

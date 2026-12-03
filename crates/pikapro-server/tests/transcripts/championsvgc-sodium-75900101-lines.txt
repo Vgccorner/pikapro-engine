@@ -1,0 +1,767 @@
+# championsvgc-sodium-75900101-lines: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,ce6efe8bc1bbc185e6c8c69840f012d80c341d5e0cc2a4768b627e717fd1e619"}
+@write
+>player p1 {"name":"Alice","team":"Tatsugiri-Stretchy|||StormDrain|FirstImpression|Relaxed|17,,3,17,5,23||||50|,,,,,Ground]Sparky|Kingambit||SupremeOverlord|Protect|Naive|12,,2,4,6,22|M|||50|,,,,,Poison]Clawitzer||ExpertBelt|MegaLauncher|JawLock,NobleRoar,SweetScent,Belch|Mild|11,,32,3,5,13|||S|50|,,,,,Ice]Rotom-Heat|||Levitate|XScissor,AerialAce|Bashful|31,17,18,,,||||50|,,,,,Rock]Dondozo||SoftSand|WaterVeil|Recover|Bashful|5,12,,2,23,24||||50|,,,,,Water]Chandelure||Chandelurite|FlashFire|PerishSong,ShadowClaw,FoulPlay|Hasty|,32,2,15,17,|F|||50|,,,,,Bug"}
+@write
+>player p2 {"name":"Bob","team":[{"name":"Appletun","species":"Appletun","item":"Terrain Extender","ability":"Gluttony","moves":["Torch Song","Acrobatics","Fell Stinger","Volt Tackle"],"nature":"Relaxed","evs":{"hp":1,"atk":20,"def":11,"spa":0,"spd":31,"spe":3},"gender":"F","shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel"},{"name":"Sparky","species":"Liepard","item":"White Herb","ability":"Prankster","moves":["Mist Ball"],"nature":"Impish","evs":{"hp":30,"atk":0,"def":21,"spa":15,"spd":0,"spe":0},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Great Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ice"},{"name":"Mr. Bubbles","species":"Garbodor","item":"Leftovers","ability":"Aftermath","moves":["Earth Power","Entrainment","Agility","Giga Impact"],"nature":"Impish","evs":{"hp":25,"atk":15,"def":1,"spa":18,"spd":1,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire"},{"name":"Virizion","species":"Virizion","item":"Big Root","ability":"Justified","moves":["Frost Breath"],"nature":"Lonely","evs":{"hp":27,"atk":20,"def":10,"spa":9,"spd":0,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel"},{"name":"Nibbles","species":"Slowking-Galar","item":"Shuca Berry","ability":"Regenerator","moves":["Self-Destruct","Mountain Gale"],"nature":"Docile","evs":{"hp":0,"atk":12,"def":1,"spa":24,"spd":2,"spe":23},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water"},{"name":"Polteageist-Antique","species":"Polteageist-Antique","item":"Metal Coat","ability":"Cursed Body","moves":["Sandstorm","Thunder Punch","Soft-Boiled","Magic Room"],"nature":"Careful","evs":{"hp":15,"atk":0,"def":1,"spa":23,"spd":26,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying"}]}
+@write
+>p1 auto
+@write
+>p2 team 6125
+@write
+>p1 switch rotom-heat, switch clawitzer
+@write
+>p2 move 3, switch 4
+@write
+>p1 move 2 -2, switch 4
+@write
+>p1 undo
+@write
+>p2 move 1, move 2 -1
+@write
+>p1 dance
+@write
+>p1 move 01
+@write
+>p1 move 2 -2, switch 4
+@write
+>p2 switch ﻿3
+@write
+>p1 move Aerial Ace -2, switch clawitzer
+@write
+>p2 move 1, switch 4
+@write
+>p2 move 1, move 4 2
+@write
+>p1 default
+@write
+>p2 switch 3, pass
+@write
+>p2 switch 3
+@write
+>p2 switch 4, move 2 +1
+@write
+>p1 default
+@write
+>p2 move 2 1, move 3 2
+@write
+>p1 move X-Scissor -2 ,  move Noble Roar +2
+@write
+>p1 pass ,  switch Sparky
+@write
+>p1 move 1 2, switch 4
+@write
+>p2 undo
+@write
+>reseed sodium,22ab87012703b0a0cb5a46f3a4129f98
+@write
+>p2 move 2 1, move 4 2
+@write
+>p2 skip ,  switch 4
+@write
+>p2 move 2 2, move 1 -1
+@write
+>p1 move 1 1, move 1 2
+@write
+>p1 move 2 1, move 1
+@write
+>p2 move Self-Destruct ,  move Mist Ball -1
+@write
+>p1 pass, switch 4
+@write
+>p1 move 2 2, move protect -2
+@write
+>p2 switch 1, switch 1
+@write
+>p1 move 2 2, move 1
+@write
+>p2 pass
+@write
+>p2 skip,move mistball 2
+@write
+>p2 pass, move 1 1
+@write
+>p1 move 2 +2,move 1
+@write
+>p1 move x-scissor 2 ,  move 1
+@write
+>p2 pass, move 1 1
+@write
+>p2 pass, move 1 2
+@write
+>p1 undo
+@write
+>p1 pass, move 1
+@write
+>p2 undo
+@write
+>p2 pass, move Mist Ball 2
+@write
+>p1 skip ,  move protect
+@write
+>p2 pass, move 1 +2
+@write
+>p1 move 1　1
+@write
+>p1 default
+@write
+>p1 skip ,  move Protect
+@write
+>p2 pass ,  move 1
+@message
+update
+|t:|
+|gametype|doubles
+@message
+update
+|player|p1|Alice||
+@message
+update
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Tatsugiri-Stretchy, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Clawitzer, L50, M, shiny|
+|poke|p1|Rotom-Heat, L50|
+|poke|p1|Dondozo, L50, F|
+|poke|p1|Chandelure, L50, F|
+|poke|p2|Appletun, L50, F, shiny|
+|poke|p2|Liepard, L50, F|
+|poke|p2|Garbodor, L50, M|
+|poke|p2|Virizion, L50|
+|poke|p2|Slowking-Galar, L50, F|
+|poke|p2|Polteageist-Antique, L50|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+@message
+sideupdate
+p1
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"160/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"157/157","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"156/156","active":false,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Dondozo","details":"Dondozo, L50, F","condition":"230/230","active":false,"stats":{"atk":132,"def":135,"spa":87,"spd":108,"spe":79},"moves":["recover"],"baseAbility":"waterveil","item":"softsand","pokeball":"pokeball","ability":"waterveil","commanding":false,"reviving":false},{"ident":"p1: Chandelure","details":"Chandelure, L50, F","condition":"135/135","active":false,"stats":{"atk":107,"def":100,"spa":180,"spd":127,"spe":110},"moves":["perishsong","shadowclaw","foulplay"],"baseAbility":"flashfire","item":"chandelurite","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"186/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Mr. Bubbles","details":"Garbodor, L50, M","condition":"180/180","active":false,"stats":{"atk":130,"def":113,"spa":88,"spd":103,"spe":100},"moves":["earthpower","entrainment","agility","gigaimpact"],"baseAbility":"aftermath","item":"leftovers","pokeball":"pokeball","ability":"aftermath","commanding":false,"reviving":false},{"ident":"p2: Virizion","details":"Virizion, L50","condition":"193/193","active":false,"stats":{"atk":143,"def":91,"spa":119,"spd":149,"spe":128},"moves":["frostbreath"],"baseAbility":"justified","item":"bigroot","pokeball":"pokeball","ability":"justified","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":false,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"150/150","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Tatsugiri|Tatsugiri-Stretchy, L50, M|160/160
+|switch|p1a: Tatsugiri|Tatsugiri-Stretchy, L50, M|100/100
+|split|p1
+|switch|p1b: Sparky|Kingambit, L50, M|187/187
+|switch|p1b: Sparky|Kingambit, L50, M|100/100
+|split|p2
+|switch|p2a: Polteageist|Polteageist-Antique, L50|150/150
+|switch|p2a: Polteageist|Polteageist-Antique, L50|100/100
+|split|p2
+|switch|p2b: Appletun|Appletun, L50, F, shiny|186/186
+|switch|p2b: Appletun|Appletun, L50, F, shiny|100/100
+|turn|1
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"First Impression","id":"firstimpression","pp":12,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"160/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"157/157","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"156/156","active":false,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Sandstorm","id":"sandstorm","pp":8,"maxpp":8,"target":"all","disabled":false},{"move":"Thunder Punch","id":"thunderpunch","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Soft-Boiled","id":"softboiled","pp":8,"maxpp":8,"target":"self","disabled":false},{"move":"Magic Room","id":"magicroom","pp":12,"maxpp":12,"target":"all","disabled":false}]},{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Acrobatics","id":"acrobatics","pp":16,"maxpp":16,"target":"any","disabled":false},{"move":"Fell Stinger","id":"fellstinger","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Volt Tackle","id":"volttackle","pp":16,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"150/150","active":true,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"186/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":false,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Rotom|Rotom-Heat, L50|156/156
+|switch|p1a: Rotom|Rotom-Heat, L50|100/100
+|split|p1
+|switch|p1b: Clawitzer|Clawitzer, L50, M, shiny|157/157
+|switch|p1b: Clawitzer|Clawitzer, L50, M, shiny|100/100
+|split|p2
+|switch|p2b: Nibbles|Slowking-Galar, L50, F|170/170
+|switch|p2b: Nibbles|Slowking-Galar, L50, F|100/100
+|move|p2a: Polteageist|Soft-Boiled||[still]
+|-fail|p2a: Polteageist|heal
+|
+|upkeep
+|turn|2
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":20,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Noble Roar","id":"nobleroar","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Sweet Scent","id":"sweetscent","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false},{"move":"Belch","id":"belch","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"156/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"157/157","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"160/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Sandstorm","id":"sandstorm","pp":8,"maxpp":8,"target":"all","disabled":false},{"move":"Thunder Punch","id":"thunderpunch","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Soft-Boiled","id":"softboiled","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Magic Room","id":"magicroom","pp":12,"maxpp":12,"target":"all","disabled":false}]},{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"150/150","active":true,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"186/186","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Unrecognized choice: dance
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: X-Scissor needs a target
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Tatsugiri|Tatsugiri-Stretchy, L50, M|160/160
+|switch|p1b: Tatsugiri|Tatsugiri-Stretchy, L50, M|100/100
+|move|p1a: Rotom|Aerial Ace|p1b: Tatsugiri
+|split|p1
+|-damage|p1b: Tatsugiri|133/160
+|-damage|p1b: Tatsugiri|83/100
+|move|p2a: Polteageist|Sandstorm|p2a: Polteageist
+|-weather|Sandstorm
+|move|p2b: Nibbles|Mountain Gale|p2a: Polteageist
+|split|p2
+|-damage|p2a: Polteageist|93/150
+|-damage|p2a: Polteageist|62/100
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Tatsugiri|123/160|[from] Sandstorm
+|-damage|p1b: Tatsugiri|76/100|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rotom|147/156|[from] Sandstorm
+|-damage|p1a: Rotom|94/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Polteageist|84/150|[from] Sandstorm
+|-damage|p2a: Polteageist|56/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Nibbles|160/170|[from] Sandstorm
+|-damage|p2b: Nibbles|94/100|[from] Sandstorm
+|upkeep
+|turn|3
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":19,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"First Impression","id":"firstimpression","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"147/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"157/157","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Sandstorm","id":"sandstorm","pp":7,"maxpp":8,"target":"all","disabled":false},{"move":"Thunder Punch","id":"thunderpunch","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Soft-Boiled","id":"softboiled","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Magic Room","id":"magicroom","pp":12,"maxpp":12,"target":"all","disabled":false}]},{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":11,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"84/150","active":true,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"160/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"186/186","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Incomplete choice: switch ﻿3 - missing other pokemon
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Clawitzer|Clawitzer, L50, M, shiny|157/157
+|switch|p1b: Clawitzer|Clawitzer, L50, M, shiny|100/100
+|split|p2
+|-heal|p2b: Nibbles|170/170|[from] ability: Regenerator|[silent]
+|-heal|p2b: Nibbles|100/100|[from] ability: Regenerator|[silent]
+|split|p2
+|switch|p2b: Appletun|Appletun, L50, F, shiny|186/186
+|switch|p2b: Appletun|Appletun, L50, F, shiny|100/100
+|move|p1a: Rotom|Aerial Ace|p1b: Clawitzer
+|split|p1
+|-damage|p1b: Clawitzer|137/157
+|-damage|p1b: Clawitzer|87/100
+|move|p2a: Polteageist|Sandstorm||[still]
+|-fail|p2a: Polteageist
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Rotom|138/156|[from] Sandstorm
+|-damage|p1a: Rotom|88/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: Clawitzer|128/157|[from] Sandstorm
+|-damage|p1b: Clawitzer|81/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Polteageist|75/150|[from] Sandstorm
+|-damage|p2a: Polteageist|50/100y|[from] Sandstorm
+|split|p2
+|-damage|p2b: Appletun|175/186|[from] Sandstorm
+|-damage|p2b: Appletun|94/100|[from] Sandstorm
+|upkeep
+|turn|4
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Noble Roar","id":"nobleroar","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Sweet Scent","id":"sweetscent","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false},{"move":"Belch","id":"belch","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"138/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"128/157","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Sandstorm","id":"sandstorm","pp":6,"maxpp":8,"target":"all","disabled":false},{"move":"Thunder Punch","id":"thunderpunch","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Soft-Boiled","id":"softboiled","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Magic Room","id":"magicroom","pp":12,"maxpp":12,"target":"all","disabled":false}]},{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Acrobatics","id":"acrobatics","pp":16,"maxpp":16,"target":"any","disabled":false},{"move":"Fell Stinger","id":"fellstinger","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Volt Tackle","id":"volttackle","pp":16,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"75/150","active":true,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"175/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":false,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1a: Rotom|X-Scissor|p2a: Polteageist
+|-resisted|p2a: Polteageist|1
+|split|p2
+|-damage|p2a: Polteageist|54/150
+|-damage|p2a: Polteageist|36/100
+|move|p1b: Clawitzer|Jaw Lock|p2a: Polteageist
+|-supereffective|p2a: Polteageist|1
+|split|p2
+|-damage|p2a: Polteageist|0 fnt
+|-damage|p2a: Polteageist|0 fnt
+|faint|p2a: Polteageist
+|move|p2b: Appletun|Volt Tackle|p1b: Clawitzer
+|-supereffective|p1b: Clawitzer|1
+|split|p1
+|-damage|p1b: Clawitzer|24/157
+|-damage|p1b: Clawitzer|15/100
+|split|p2
+|-damage|p2b: Appletun|141/186|[from] Recoil
+|-damage|p2b: Appletun|75/100|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Rotom|129/156|[from] Sandstorm
+|-damage|p1a: Rotom|82/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: Clawitzer|15/157|[from] Sandstorm
+|-damage|p1b: Clawitzer|9/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Appletun|130/186|[from] Sandstorm
+|-damage|p2b: Appletun|69/100|[from] Sandstorm
+|upkeep
+@message
+sideupdate
+p1
+|request|{"wait":true,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"129/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"15/157","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"forceSwitch":[true,false],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":true,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"130/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":false,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false}]},"noCancel":true}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: Sparky|Liepard, L50, F|169/169
+|switch|p2a: Sparky|Liepard, L50, F|100/100
+|turn|5
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Noble Roar","id":"nobleroar","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Sweet Scent","id":"sweetscent","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false},{"move":"Belch","id":"belch","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"129/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"15/157","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Mist Ball","id":"mistball","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Acrobatics","id":"acrobatics","pp":16,"maxpp":16,"target":"any","disabled":false},{"move":"Fell Stinger","id":"fellstinger","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Volt Tackle","id":"volttackle","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"130/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"170/170","active":false,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to a fainted Pokémon
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: Nibbles|Slowking-Galar, L50, F|170/170
+|switch|p2a: Nibbles|Slowking-Galar, L50, F|100/100
+|move|p1a: Rotom|X-Scissor|p2b: Appletun
+|-supereffective|p2b: Appletun|1
+|split|p2
+|-damage|p2b: Appletun|74/186
+|-damage|p2b: Appletun|39/100
+|move|p1b: Clawitzer|Jaw Lock|p2a: Nibbles
+|-supereffective|p2a: Nibbles|1
+|split|p2
+|-damage|p2a: Nibbles|88/170
+|-damage|p2a: Nibbles|51/100
+|-activate|p1b: Clawitzer|trapped
+|-activate|p2a: Nibbles|trapped
+|move|p2b: Appletun|Acrobatics|p1a: Rotom
+|-resisted|p1a: Rotom|1
+|split|p1
+|-damage|p1a: Rotom|119/156
+|-damage|p1a: Rotom|76/100
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Rotom|110/156|[from] Sandstorm
+|-damage|p1a: Rotom|70/100|[from] Sandstorm
+|split|p1
+|-damage|p1b: Clawitzer|6/157|[from] Sandstorm
+|-damage|p1b: Clawitzer|3/100|[from] Sandstorm
+|split|p2
+|-damage|p2a: Nibbles|78/170|[from] Sandstorm
+|-damage|p2a: Nibbles|45/100|[from] Sandstorm
+|split|p2
+|-damage|p2b: Appletun|63/186|[from] Sandstorm
+|-damage|p2b: Appletun|33/100|[from] Sandstorm
+|upkeep
+|turn|6
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":14,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Jaw Lock","id":"jawlock","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Noble Roar","id":"nobleroar","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Sweet Scent","id":"sweetscent","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false},{"move":"Belch","id":"belch","pp":12,"maxpp":12,"target":"normal","disabled":false}],"trapped":true}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"110/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"6/157","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":11,"maxpp":12,"target":"normal","disabled":false}],"trapped":true},{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Acrobatics","id":"acrobatics","pp":15,"maxpp":16,"target":"any","disabled":false},{"move":"Fell Stinger","id":"fellstinger","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Volt Tackle","id":"volttackle","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"78/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"63/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1a: Rotom|X-Scissor|p1b: Clawitzer
+|split|p1
+|-damage|p1b: Clawitzer|0 fnt
+|-damage|p1b: Clawitzer|0 fnt
+|faint|p1b: Clawitzer
+|move|p2a: Nibbles|Mountain Gale|p1a: Rotom
+|-resisted|p1a: Rotom|1
+|split|p1
+|-damage|p1a: Rotom|93/156
+|-damage|p1a: Rotom|59/100
+|move|p2b: Appletun|Fell Stinger|p1a: Rotom
+|-resisted|p1a: Rotom|1
+|split|p1
+|-damage|p1a: Rotom|85/156
+|-damage|p1a: Rotom|54/100
+|
+|-weather|none
+|upkeep
+@message
+sideupdate
+p1
+|request|{"forceSwitch":[false,true],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"85/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":true,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]},"noCancel":true}
+@message
+sideupdate
+p2
+|request|{"wait":true,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"78/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"63/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Sparky|Kingambit, L50, M|187/187
+|switch|p1b: Sparky|Kingambit, L50, M|100/100
+|-activate|p1b: Sparky|ability: Supreme Overlord
+|-start|p1b: Sparky|fallen1|[silent]
+|turn|7
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":13,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"85/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"123/160","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":10,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Torch Song","id":"torchsong","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Acrobatics","id":"acrobatics","pp":15,"maxpp":16,"target":"any","disabled":false},{"move":"Fell Stinger","id":"fellstinger","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Volt Tackle","id":"volttackle","pp":15,"maxpp":16,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"78/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"63/186","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false}]}}
+@message
+update
+|message|The battle's RNG was reset.
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Tatsugiri|Tatsugiri-Stretchy, L50, M|123/160
+|switch|p1b: Tatsugiri|Tatsugiri-Stretchy, L50, M|76/100
+|move|p1a: Rotom|X-Scissor|p2b: Appletun
+|-supereffective|p2b: Appletun|1
+|split|p2
+|-damage|p2b: Appletun|11/186
+|-damage|p2b: Appletun|5/100
+|move|p2a: Nibbles|Mountain Gale|p1a: Rotom
+|-resisted|p1a: Rotom|1
+|split|p1
+|-damage|p1a: Rotom|69/156
+|-damage|p1a: Rotom|44/100
+|move|p2b: Appletun|Volt Tackle|p1b: Tatsugiri
+|split|p1
+|-damage|p1b: Tatsugiri|58/160
+|-damage|p1b: Tatsugiri|36/100
+|split|p2
+|-damage|p2b: Appletun|0 fnt|[from] Recoil
+|-damage|p2b: Appletun|0 fnt|[from] Recoil
+|faint|p2b: Appletun
+|
+|upkeep
+@message
+sideupdate
+p1
+|request|{"wait":true,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"58/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"forceSwitch":[false,true],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"78/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":true,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":false,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false}]},"noCancel":true}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: Sparky|Liepard, L50, F|169/169
+|switch|p2b: Sparky|Liepard, L50, F|100/100
+|turn|8
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":12,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"First Impression","id":"firstimpression","pp":12,"maxpp":12,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"58/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":9,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":8,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"78/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"169/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Tatsugiri|First Impression|p2b: Sparky
+|-supereffective|p2b: Sparky|1
+|split|p2
+|-damage|p2b: Sparky|109/169
+|-damage|p2b: Sparky|64/100
+|move|p2b: Sparky|Mist Ball|p2a: Nibbles
+|split|p2
+|-damage|p2a: Nibbles|45/170
+|-damage|p2a: Nibbles|26/100
+|move|p1a: Rotom|X-Scissor|p2a: Nibbles
+|split|p2
+|-damage|p2a: Nibbles|12/170
+|-damage|p2a: Nibbles|7/100
+|move|p2a: Nibbles|Mountain Gale|p1b: Tatsugiri
+|split|p1
+|-damage|p1b: Tatsugiri|5/160
+|-damage|p1b: Tatsugiri|3/100
+|
+|upkeep
+|turn|9
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":18,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Struggle","id":"struggle","target":"randomNormal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"5/160","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":7,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"12/170","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"109/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2b: Sparky|Mist Ball|p2a: Nibbles
+|split|p2
+|-damage|p2a: Nibbles|0 fnt
+|-damage|p2a: Nibbles|0 fnt
+|faint|p2a: Nibbles
+|-activate|p1b: Tatsugiri|move: Struggle
+|move|p1b: Tatsugiri|Struggle|p2b: Sparky
+|split|p2
+|-damage|p2b: Sparky|95/169
+|-damage|p2b: Sparky|56/100
+|split|p1
+|-damage|p1b: Tatsugiri|0 fnt|[from] recoil
+|-damage|p1b: Tatsugiri|0 fnt|[from] recoil
+|faint|p1b: Tatsugiri
+|move|p1a: Rotom|Aerial Ace|p2b: Sparky
+|split|p2
+|-damage|p2b: Sparky|68/169
+|-damage|p2b: Sparky|40/100
+|
+|upkeep
+@message
+sideupdate
+p1
+|request|{"forceSwitch":[false,true],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":true,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":false,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false}]},"noCancel":true}
+@message
+sideupdate
+p2
+|request|{"wait":true,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"68/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Sparky|Kingambit, L50, M|187/187
+|switch|p1b: Sparky|Kingambit, L50, M|100/100
+|-activate|p1b: Sparky|ability: Supreme Overlord
+|-start|p1b: Sparky|fallen2|[silent]
+|turn|10
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":17,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":6,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"68/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: You can't choose a target for Protect
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+sideupdate
+p2
+|error|[Invalid choice] Incomplete choice: pass - missing other pokemon
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect|p1b: Sparky
+|-singleturn|p1b: Sparky|Protect
+|move|p2b: Sparky|Mist Ball|p1b: Sparky
+|-activate|p1b: Sparky|move: Protect
+|move|p1a: Rotom|Aerial Ace|p2b: Sparky
+|split|p2
+|-damage|p2b: Sparky|41/169
+|-damage|p2b: Sparky|24/100
+|
+|upkeep
+|turn|11
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":16,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":7,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"69/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":5,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"41/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect|p1b: Sparky
+|-singleturn|p1b: Sparky|Protect
+|move|p2b: Sparky|Mist Ball|p1a: Rotom
+|split|p1
+|-damage|p1a: Rotom|31/156
+|-damage|p1a: Rotom|19/100
+|move|p1a: Rotom|Aerial Ace|p2b: Sparky
+|split|p2
+|-damage|p2b: Sparky|13/169
+|-damage|p2b: Sparky|7/100
+|
+|upkeep
+|turn|12
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":15,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":6,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"31/156","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":4,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"13/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect||[still]
+|-fail|p1b: Sparky
+|move|p2b: Sparky|Mist Ball|p1a: Rotom
+|split|p1
+|-damage|p1a: Rotom|0 fnt
+|-damage|p1a: Rotom|0 fnt
+|faint|p1a: Rotom
+|
+|upkeep
+|turn|13
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":15,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":5,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"0 fnt","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":3,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"13/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect|p1b: Sparky
+|-singleturn|p1b: Sparky|Protect
+|move|p2b: Sparky|Mist Ball|p1b: Sparky
+|-activate|p1b: Sparky|move: Protect
+|
+|upkeep
+|turn|14
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":15,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":4,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"0 fnt","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":2,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"13/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect||[still]
+|-fail|p1b: Sparky
+|move|p2b: Sparky|Mist Ball|p1b: Sparky
+|-immune|p1b: Sparky
+|
+|upkeep
+|turn|15
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":15,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":3,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"0 fnt","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Mist Ball","id":"mistball","pp":1,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"13/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: You can't choose a target for Protect
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect|p1b: Sparky
+|-singleturn|p1b: Sparky|Protect
+|move|p2b: Sparky|Mist Ball|p1b: Sparky
+|-activate|p1b: Sparky|move: Protect
+|
+|upkeep
+|turn|16
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"X-Scissor","id":"xscissor","pp":11,"maxpp":16,"target":"normal","disabled":false},{"move":"Aerial Ace","id":"aerialace","pp":15,"maxpp":20,"target":"any","disabled":false}]},{"moves":[{"move":"Protect","id":"protect","pp":2,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Rotom","details":"Rotom-Heat, L50","condition":"0 fnt","active":true,"stats":{"atk":102,"def":145,"spa":125,"spd":127,"spe":106},"moves":["xscissor","aerialace"],"baseAbility":"levitate","item":"","pokeball":"pokeball","ability":"levitate","commanding":false,"reviving":false},{"ident":"p1: Sparky","details":"Kingambit, L50, M","condition":"187/187","active":true,"stats":{"atk":155,"def":142,"spa":84,"spd":99,"spe":101},"moves":["protect"],"baseAbility":"supremeoverlord","item":"","pokeball":"pokeball","ability":"supremeoverlord","commanding":false,"reviving":false},{"ident":"p1: Clawitzer","details":"Clawitzer, L50, M, shiny","condition":"0 fnt","active":false,"stats":{"atk":93,"def":126,"spa":157,"spd":114,"spe":92},"moves":["jawlock","nobleroar","sweetscent","belch"],"baseAbility":"megalauncher","item":"expertbelt","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Tatsugiri","details":"Tatsugiri-Stretchy, L50, M","condition":"0 fnt","active":false,"stats":{"atk":70,"def":91,"spa":157,"spd":120,"spe":112},"moves":["firstimpression"],"baseAbility":"stormdrain","item":"","pokeball":"pokeball","ability":"stormdrain","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Self-Destruct","id":"selfdestruct","pp":8,"maxpp":8,"target":"allAdjacent","disabled":false},{"move":"Mountain Gale","id":"mountaingale","pp":8,"maxpp":12,"target":"normal","disabled":false}]},{"moves":[{"move":"Struggle","id":"struggle","target":"randomNormal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Nibbles","details":"Slowking-Galar, L50, F","condition":"0 fnt","active":true,"stats":{"atk":97,"def":101,"spa":154,"spd":132,"spe":73},"moves":["selfdestruct","mountaingale"],"baseAbility":"regenerator","item":"shucaberry","pokeball":"pokeball","ability":"regenerator","commanding":false,"reviving":false},{"ident":"p2: Sparky","details":"Liepard, L50, F","condition":"13/169","active":true,"stats":{"atk":108,"def":100,"spa":110,"spd":70,"spe":126},"moves":["mistball"],"baseAbility":"prankster","item":"whiteherb","pokeball":"greatball","ability":"prankster","commanding":false,"reviving":false},{"ident":"p2: Polteageist","details":"Polteageist-Antique, L50","condition":"0 fnt","active":false,"stats":{"atk":85,"def":86,"spa":159,"spd":176,"spe":90},"moves":["sandstorm","thunderpunch","softboiled","magicroom"],"baseAbility":"cursedbody","item":"metalcoat","pokeball":"pokeball","ability":"cursedbody","commanding":false,"reviving":false},{"ident":"p2: Appletun","details":"Appletun, L50, F, shiny","condition":"0 fnt","active":false,"stats":{"atk":125,"def":122,"spa":120,"spd":131,"spe":47},"moves":["torchsong","acrobatics","fellstinger","volttackle"],"baseAbility":"gluttony","item":"terrainextender","pokeball":"pokeball","ability":"gluttony","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p1b: Sparky|Protect||[still]
+|-fail|p1b: Sparky
+|-activate|p2b: Sparky|move: Struggle
+|move|p2b: Sparky|Struggle|p1b: Sparky
+|split|p1
+|-damage|p1b: Sparky|172/187
+|-damage|p1b: Sparky|91/100
+|split|p2
+|-damage|p2b: Sparky|0 fnt|[from] recoil
+|-damage|p2b: Sparky|0 fnt|[from] recoil
+|faint|p2b: Sparky
+|
+|win|Alice
+@message
+end
+{"winner":"Alice","seed":"sodium,ce6efe8bc1bbc185e6c8c69840f012d80c341d5e0cc2a4768b627e717fd1e619","turns":16,"p1":"Alice","p2":"Bob","p1team":[{"name":"Tatsugiri","species":"Tatsugiri-Stretchy","item":"","ability":"Storm Drain","moves":["First Impression"],"nature":"Relaxed","evs":{"hp":17,"atk":0,"def":3,"spa":17,"spd":5,"spe":23},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sparky","species":"Kingambit","item":"","ability":"Supreme Overlord","moves":["Protect"],"nature":"Naive","evs":{"hp":12,"atk":0,"def":2,"spa":4,"spd":6,"spe":22},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Clawitzer","species":"Clawitzer","item":"Expert Belt","ability":"Mega Launcher","moves":["Jaw Lock","Noble Roar","Sweet Scent","Belch"],"nature":"Mild","evs":{"hp":11,"atk":0,"def":32,"spa":3,"spd":5,"spe":13},"shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Ice","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Rotom","species":"Rotom-Heat","item":"","ability":"Levitate","moves":["X-Scissor","Aerial Ace"],"nature":"Bashful","evs":{"hp":31,"atk":17,"def":18,"spa":0,"spd":0,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Rock","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Dondozo","species":"Dondozo","item":"Soft Sand","ability":"Water Veil","moves":["Recover"],"nature":"Bashful","evs":{"hp":5,"atk":12,"def":0,"spa":2,"spd":23,"spe":24},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Chandelure","species":"Chandelure","item":"Chandelurite","ability":"Flash Fire","moves":["Perish Song","Shadow Claw","Foul Play"],"nature":"Hasty","evs":{"hp":0,"atk":32,"def":2,"spa":15,"spd":17,"spe":0},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Bug","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Appletun","species":"Appletun","item":"Terrain Extender","ability":"Gluttony","moves":["Torch Song","Acrobatics","Fell Stinger","Volt Tackle"],"nature":"Relaxed","evs":{"hp":1,"atk":20,"def":11,"spa":0,"spd":31,"spe":3},"gender":"F","shiny":true,"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sparky","species":"Liepard","item":"White Herb","ability":"Prankster","moves":["Mist Ball"],"nature":"Impish","evs":{"hp":30,"atk":0,"def":21,"spa":15,"spd":0,"spe":0},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Great Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ice","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Mr. Bubbles","species":"Garbodor","item":"Leftovers","ability":"Aftermath","moves":["Earth Power","Entrainment","Agility","Giga Impact"],"nature":"Impish","evs":{"hp":25,"atk":15,"def":1,"spa":18,"spd":1,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fire","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Virizion","species":"Virizion","item":"Big Root","ability":"Justified","moves":["Frost Breath"],"nature":"Lonely","evs":{"hp":27,"atk":20,"def":10,"spa":9,"spd":0,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Nibbles","species":"Slowking-Galar","item":"Shuca Berry","ability":"Regenerator","moves":["Self-Destruct","Mountain Gale"],"nature":"Docile","evs":{"hp":0,"atk":12,"def":1,"spa":24,"spd":2,"spe":23},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Polteageist","species":"Polteageist-Antique","item":"Metal Coat","ability":"Cursed Body","moves":["Sandstorm","Thunder Punch","Soft-Boiled","Magic Room"],"nature":"Careful","evs":{"hp":15,"atk":0,"def":1,"spa":23,"spd":26,"spe":0},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[1,0],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmd\",\"seed\":\"sodium,ce6efe8bc1bbc185e6c8c69840f012d80c341d5e0cc2a4768b627e717fd1e619\"}",">player p1 {\"name\":\"Alice\",\"team\":\"Tatsugiri-Stretchy|||StormDrain|FirstImpression|Relaxed|17,,3,17,5,23||||50|,,,,,Ground]Sparky|Kingambit||SupremeOverlord|Protect|Naive|12,,2,4,6,22|M|||50|,,,,,Poison]Clawitzer||ExpertBelt|MegaLauncher|JawLock,NobleRoar,SweetScent,Belch|Mild|11,,32,3,5,13|||S|50|,,,,,Ice]Rotom-Heat|||Levitate|XScissor,AerialAce|Bashful|31,17,18,,,||||50|,,,,,Rock]Dondozo||SoftSand|WaterVeil|Recover|Bashful|5,12,,2,23,24||||50|,,,,,Water]Chandelure||Chandelurite|FlashFire|PerishSong,ShadowClaw,FoulPlay|Hasty|,32,2,15,17,|F|||50|,,,,,Bug\"}",">player p2 {\"name\":\"Bob\",\"team\":\"Appletun||TerrainExtender|Gluttony|TorchSong,Acrobatics,FellStinger,VoltTackle|Relaxed|1,20,11,,31,3|F||S|50|,,,,,Steel]Sparky|Liepard|WhiteHerb|Prankster|MistBall|Impish|30,,21,15,,|F|||50|,,GreatBall,,,Ice]Mr. Bubbles|Garbodor|Leftovers|Aftermath|EarthPower,Entrainment,Agility,GigaImpact|Impish|25,15,1,18,1,5||||50|,,,,,Fire]Virizion||BigRoot|Justified|FrostBreath|Lonely|27,20,10,9,,||||50|,,,,,Steel]Nibbles|SlowkingGalar|ShucaBerry|Regenerator|SelfDestruct,MountainGale|Docile|,12,1,24,2,23|F|||50|,,,,,Water]Polteageist|PolteageistAntique|MetalCoat|CursedBody|Sandstorm,ThunderPunch,SoftBoiled,MagicRoom|Careful|15,,1,23,26,||||50|,,,,,Flying\"}",">p1 team 1, 2, 3, 4",">p2 team 6, 1, 2, 5",">p1 switch 4, switch 3",">p2 move softboiled, switch 4",">p1 move aerialace -2, switch 4",">p2 move sandstorm, move mountaingale -1",">p1 move aerialace -2, switch 4",">p2 move sandstorm, switch 4",">p1 move xscissor, move jawlock",">p2 move sandstorm, move volttackle +2",">p2 switch 3, pass",">p1 move xscissor, move jawlock",">p2 switch 4, move acrobatics +1",">p1 move xscissor -2, move nobleroar +2",">p2 move mountaingale +1, move fellstinger +2",">p1 pass, switch 3",">reseed sodium,22ab87012703b0a0cb5a46f3a4129f9800000000000000000000000000000000",">p1 move xscissor +2, switch 4",">p2 move mountaingale +1, move volttackle +2",">p2 pass, switch 4",">p1 move xscissor +1, move firstimpression +2",">p2 move mountaingale +2, move mistball -1",">p1 move aerialace +1, move struggle",">p2 move selfdestruct, move mistball -1",">p1 pass, switch 4",">p1 move aerialace +2, move protect",">p2 pass, move mistball +2",">p1 move aerialace +2, move protect",">p2 pass, move mistball +1",">p1 move xscissor +2, move protect",">p2 pass, move mistball +1",">p1 pass, move protect",">p2 pass, move mistball +2",">p1 pass, move protect",">p2 pass, move mistball +2",">p1 pass, move protect",">p2 pass, move mistball +2",">p1 pass, move protect",">p2 pass, move struggle"]}

@@ -1414,3 +1414,422 @@ played Aromatisse||Aroma Veil|Flail||50|
 played Flapple|Skarmorite|Hustle|Grav Apple,Solar Beam||50|
 played Tauros-Paldea-Aqua|Dragon Fang|Intimidate|Wave Crash,Zen Headbutt,Iron Tail,Rock Slide|M|50|
 end
+
+# Recorded on Showdown fa76963 (seeds 75,000,000-75,002,999):
+#   validate_fuzz --format F --teams 3000 --seed 75000000 --record crates/pikapro-validate/tests/cases.txt --record-max 12
+# for championsvgc (Reg M-D) and gen9championsvgc2026regmc (Reg M-C).
+case championsvgc-75000000
+format gen9championsvgc2026regmd
+set Malamar|Baxcalibrite|Contrary|Naive|50|24,22,9,3,6,2|31,31,31,31,31,31|Skill Swap,Switcheroo||A Very Long Nickname Indeed||0|sp
+set Vanilluxe||Weak Armor|Lonely|50|26,1,27,4,5,1|31,31,31,31,31,31|Magnet Rise||||0|sp
+set Gourgeist-Small|Terrain Extender|Pickup|Mild|50|18,11,11,1,7,1|31,31,31,31,31,31|Disable,Foul Play,Trick-or-Treat,Explosion||||0|sp
+set Avalugg-Hisui|Wide Lens|Ice Body|Impish|50|31,12,1,8,8,6|31,31,31,31,31,31|Snowscape,Avalanche||||0|sp
+set Rhyperior||Lightning Rod|Hardy|50|9,12,2,13,5,13|31,31,31,31,31,31|Dragon Pulse,Ice Beam||||0|sp
+set Squawkabilly-Yellow||Intimidate|Quiet|50|28,11,7,16,2,1|31,31,31,31,31,31|Hurricane||||0|sp
+expect Malamar's nickname "A Very Long Nickname Indeed" is too long.
+expect (It's 27 characters long, but should be 18 or less. Some characters, like emojis, may count as more than one.)
+played Malamar|Baxcalibrite|Contrary|Skill Swap,Switcheroo||100|
+played Vanilluxe||Weak Armor|Magnet Rise||50|
+played Gourgeist-Small|Terrain Extender|Pickup|Disable,Foul Play,Trick-or-Treat,Explosion||50|
+played Avalugg-Hisui|Wide Lens|Ice Body|Snowscape,Avalanche||50|
+played Rhyperior||Lightning Rod|Dragon Pulse,Ice Beam||50|
+played Squawkabilly-Yellow||Intimidate|Hurricane||50|
+end
+case championsvgc-75000001
+format gen9championsvgc2026regmd
+set Archaludon|Pinsirite|Stamina|Calm|50|32,6,14,12,2,0|31,31,31,31,31,31|Heavy Slam||||0|sp
+set Alcremie-Rainbow-Swirl||Sweet Veil|Lonely|50|8,9,12,29,4,0|31,31,31,31,31,31|Mystical Fire,Energy Ball,Decorate||||0|sp
+set Barbaracle||Tough Claws|Impish|50|11,19,14,16,1,2|31,31,31,31,31,31|Beat Up||||0|sp
+set Excadrill||Sand Force|Modest|50|17,30,8,4,2,5|31,31,31,31,31,31|Fissure,Dig,Giga Impact,Substitute||||0|sp
+set Hydreigon|Pecha Berry|Levitate|Rash|50|27,10,6,11,8,4|31,31,31,31,31,31|Dragon Dance||||0|sp
+set Gholdengo|Psychic Seed|Good as Gold|Gentle|50|31,11,10,14,0,0|31,31,31,31,31,31|Confuse Ray||||0|sp
+played Archaludon|Pinsirite|Stamina|Heavy Slam||50|
+played Alcremie-Rainbow-Swirl||Sweet Veil|Mystical Fire,Energy Ball,Decorate|F|50|
+played Barbaracle||Tough Claws|Beat Up||50|
+played Excadrill||Sand Force|Fissure,Dig,Giga Impact,Substitute||50|
+played Hydreigon|Pecha Berry|Levitate|Dragon Dance||50|
+played Gholdengo|Psychic Seed|Good as Gold|Confuse Ray|N|50|
+end
+case championsvgc-75000002
+format gen9championsvgc2026regmd
+set Vivillon-Tundra|Scope Lens|Shield Dust|Bashful|50|28,19,2,13,2,2|31,31,31,31,31,31|Sunny Day,Hyper Beam,Calm Mind||||0|sp
+set Rotom-Wash|Absolite Z|Levitate|Naughty|50|5,31,6,11,7,0|31,31,31,31,31,31|Hex,Shadow Ball,Dark Pulse,Snore||||0|sp
+set Sirfetch’d||Scrappy|Lax|50|19,25,19,1,0,2|31,31,31,31,31,31|Meteor Assault,Slash,Coaching,Round||||0|sp
+set Sandaconda|Ampharosite|Sand Veil|Jolly|50|7,25,10,2,7,15|31,31,31,31,31,31|Thunder Fang,Rock Blast||||0|sp
+set Medicham||Telepathy|Careful|50|13,22,28,2,0,1|31,31,31,31,31,31|Psycho Cut,Substitute||||0|sp
+set Scizor|Payapa Berry|Technician|Mild|50|17,30,15,0,0,1|31,31,31,31,31,31|Quick Guard||||0|sp
+played Vivillon-Tundra|Scope Lens|Shield Dust|Sunny Day,Hyper Beam,Calm Mind||50|
+played Rotom-Wash|Absolite Z|Levitate|Hex,Shadow Ball,Dark Pulse,Snore|N|50|
+played Sirfetch’d||Scrappy|Meteor Assault,Slash,Coaching,Round||50|
+played Sandaconda|Ampharosite|Sand Veil|Thunder Fang,Rock Blast||50|
+played Medicham||Telepathy|Psycho Cut,Substitute||50|
+played Scizor|Payapa Berry|Technician|Quick Guard||50|
+end
+case championsvgc-75000003
+format gen9championsvgc2026regmd
+set Vivillon-Icy Snow|Icy Rock|Friend Guard|Docile|50|31,8,9,10,2,6|31,31,31,31,31,31|Struggle Bug||||0|sp
+set Slowbro|Kasib Berry|No Ability|Gentle|50|20,14,30,1,1,0|31,31,31,31,31,31|Skill Swap,Sunny Day,Wonder Room||||0|sp
+set Avalugg-Hisui|Life Orb|Ice Body|Adamant|50|24,21,1,18,2,0|31,31,31,31,31,31|Snowscape,Dig,Avalanche||||0|sp
+set Altaria-Mega|Altarianite|Pixilate|Gentle|50|9,20,30,1,1,3|31,31,31,31,31,31|Hurricane,Tailwind,Bulldoze||||0|sp
+set Ninetales|Alakazite|Drought|Serious|50|7,31,7,12,6,1|31,31,31,31,31,31|Flame Charge||||0|sp
+set Tyranitar|Manectite|Unnerve|Jolly|50|9,29,13,5,10,0|31,31,31,31,31,31|Dragon Claw||||0|sp
+expect Slowbro needs to have an ability.
+expect Slowbro's ability No Ability does not exist in Gen 9.
+played Vivillon-Icy Snow|Icy Rock|Friend Guard|Struggle Bug||50|
+played Slowbro|Kasib Berry|No Ability|Skill Swap,Sunny Day,Wonder Room||100|
+played Avalugg-Hisui|Life Orb|Ice Body|Snowscape,Dig,Avalanche||50|
+played Altaria|Altarianite|Natural Cure|Hurricane,Tailwind,Bulldoze||50|
+played Ninetales|Alakazite|Drought|Flame Charge||50|
+played Tyranitar|Manectite|Unnerve|Dragon Claw||50|
+end
+case championsvgc-75000004
+format gen9championsvgc2026regmd
+set Mawile|Twisted Spoon|Sheer Force|Hardy|50|5,3,22,14,14,8|31,31,31,31,31,31|Sweet Scent,Hyper Beam||||0|sp
+set Victreebel|Kangaskhanite|Gluttony|Serious|50|0,0,0,0,0,0|31,31,31,31,31,31|Growth,Bullet Seed,Sludge Wave,Thief||||1|sp
+set Excadrill|Charti Berry|Sand Rush|Careful|50|20,18,6,11,9,2|31,31,31,31,31,31|Body Slam||||0|sp
+set Vivillon-High Plains|Heracronite|Compound Eyes|Adamant|50|31,29,2,0,1,1|31,31,31,31,31,31|Pounce,Substitute||||0|sp
+set Serperior|Blastoisinite|Contrary|Lax|32|14,9,9,20,0,2|31,31,31,31,31,31|Dragon Tail,Synthesis,Substitute,Leaf Blade||||0|sp
+set Hydrapple||Regenerator|Mild|50|27,31,3,5,0,0|31,31,31,31,31,31|Double-Edge||||0|sp
+expect Victreebel has exactly 0 Stat Points - did you forget to invest it? (If this was intentional, change your Nature to a different neutral Nature, which won't change its stats but will tell us that it wasn't a mistake).
+played Mawile|Twisted Spoon|Sheer Force|Sweet Scent,Hyper Beam||50|
+played Victreebel|Kangaskhanite|Gluttony|Growth,Bullet Seed,Sludge Wave,Thief||100|
+played Excadrill|Charti Berry|Sand Rush|Body Slam||50|
+played Vivillon-High Plains|Heracronite|Compound Eyes|Pounce,Substitute||50|
+played Serperior|Blastoisinite|Contrary|Dragon Tail,Synthesis,Substitute,Leaf Blade||50|
+played Hydrapple||Regenerator|Double-Edge||50|
+end
+case championsvgc-75000006
+format gen9championsvgc2026regmd
+set Klefki|Skarmorite|Magician|Calm|50|12,24,1,13,5,4|31,31,31,31,31,31|Protect,Endure,Trick Room,Fairy Lock||||0|sp
+set Sylveon|Glalitite|Cute Charm|Rash|50|18,8,28,4,8,0|31,31,16,31,25,1|Focus Energy,Fake Tears,Play Rough,Flail||||0|ev
+set Kangaskhan||Inner Focus|Jolly|50|0,12,17,17,12,3|31,31,31,31,31,31|Rain Dance,Hammer Arm||||0|sp
+set Meowstic-F|Leftovers|Competitive|Calm|50|14,18,29,3,2,0|31,31,31,31,31,31|Psychic,Substitute,Trick,Sucker Punch||||0|sp
+set Oranguru|Froslassite|Inner Focus|Hardy|50|31,25,3,7,0,0|31,31,31,31,31,31|Psychic Noise,Magic Room,Endeavor||||0|sp
+set Kleavor|Scolipite|Swarm|Naive|50|20,3,24,14,5,0|31,31,31,31,31,31|Sunny Day,Double Team,Trailblaze,Aerial Ace||||0|sp
+expect Sylveon's IVs are not maxed out, but this format requires all IVs to be 31.
+played Klefki|Skarmorite|Magician|Protect,Endure,Trick Room,Fairy Lock||50|
+played Sylveon|Glalitite|Cute Charm|Focus Energy,Fake Tears,Play Rough,Flail||100|
+played Kangaskhan||Inner Focus|Rain Dance,Hammer Arm|F|50|
+played Meowstic-F|Leftovers|Competitive|Psychic,Substitute,Trick,Sucker Punch|F|50|
+played Oranguru|Froslassite|Inner Focus|Psychic Noise,Magic Room,Endeavor||50|
+played Kleavor|Scolipite|Swarm|Sunny Day,Double Team,Trailblaze,Aerial Ace||50|
+end
+case championsvgc-75000007
+format gen9championsvgc2026regmd
+set Chesnaught|Heatranite|Overgrow|Lonely|50|8,10,31,17,0,0|31,31,31,31,31,31|Synthesis,Sleep Talk,Bulk Up,Rest||||0|sp
+set Electrode-Hisui|Metronome|Soundproof|Gentle|50|31,3,14,17,0,0|31,31,31,31,31,31|Volt Switch,Giga Drain,Thunder Wave,Wild Charge||||0|sp
+set Flapple||Gluttony|Naughty|50|8,18,30,5,1,3|31,31,31,31,31,31|Snore,Air Slash,Outrage||||0|sp
+set Farigiraf|Skarmorite|Sap Sipper|Mild|50|3,25,9,2,5,0|31,31,31,31,31,31|Expanding Force,Confuse Ray,Power Swap,Thief||||0|sp
+set Azumarill|Heracronite|Sap Sipper|Gentle|50|4,23,8,17,3,11|31,31,31,31,31,31|Giga Impact,Knock Off,Snore,Soak||||0|sp
+set Rotom-Mow||Levitate|Docile|50|29,2,7,27,0,0|31,31,31,31,31,31|Charge Beam,Rest||||0|sp
+expect Electrode (Electrode-Hisui) does not exist in Gen 9.
+played Chesnaught|Heatranite|Overgrow|Synthesis,Sleep Talk,Bulk Up,Rest||50|
+played Electrode-Hisui|Metronome|Soundproof|Volt Switch,Giga Drain,Thunder Wave,Wild Charge|N|100|
+played Flapple||Gluttony|Snore,Air Slash,Outrage||50|
+played Farigiraf|Skarmorite|Sap Sipper|Expanding Force,Confuse Ray,Power Swap,Thief||50|
+played Azumarill|Heracronite|Sap Sipper|Giga Impact,Knock Off,Snore,Soak||50|
+played Rotom-Mow||Levitate|Charge Beam,Rest|N|50|
+end
+case championsvgc-75000008
+format gen9championsvgc2026regmd
+set Tauros-Paldea-Aqua||Cud Chew|Sassy|50|29,25,3,7,1,0|31,31,31,31,31,31|Raging Bull,Rain Dance,Giga Impact,Raging Bull||||0|sp
+set Arboliva|Zoom Lens|Seed Sower|Bold|50|16,5,32,13,0,0|31,31,31,31,31,31|Facade,Energy Ball,Giga Drain,Sunny Day||||0|sp
+set Camerupt||Magma Armor|Rash|50|18,18,11,15,0,2|31,31,31,31,31,31|Swallow,Burning Jealousy,Dig,Body Slam||||0|sp
+set Seviper|Bright Powder|Infiltrator|Gentle|50|13,12,13,16,0,1|31,31,31,31,31,31|Double-Edge||||0|sp
+set Meganium|Raichunite Y|Leaf Guard|Bashful|50|28,3,10,3,0,9|31,31,31,31,31,31|Frenzy Plant,Petal Dance,Earthquake||||0|sp
+set Quaquaval|Miracle Seed|Moxie|Serious|50|0,0,0,0,0,0|31,31,31,31,31,31|Low Kick,Baton Pass,Aqua Cutter||||0|sp
+expect Tauros has multiple copies of Raging Bull.
+expect Quaquaval has exactly 0 Stat Points - did you forget to invest it? (If this was intentional, change your Nature to a different neutral Nature, which won't change its stats but will tell us that it wasn't a mistake).
+played Tauros-Paldea-Aqua||Cud Chew|Raging Bull,Rain Dance,Giga Impact,Raging Bull|M|100|
+played Arboliva|Zoom Lens|Seed Sower|Facade,Energy Ball,Giga Drain,Sunny Day||50|
+played Camerupt||Magma Armor|Swallow,Burning Jealousy,Dig,Body Slam||50|
+played Seviper|Bright Powder|Infiltrator|Double-Edge||50|
+played Meganium|Raichunite Y|Leaf Guard|Frenzy Plant,Petal Dance,Earthquake||50|
+played Quaquaval|Miracle Seed|Moxie|Low Kick,Baton Pass,Aqua Cutter||100|
+end
+case championsvgc-75000014
+format gen9championsvgc2026regmd
+set Grapploct||Limber|Naive|50|10,24,6,4,1,13|31,31,31,31,31,31|Coaching,Sucker Punch||||0|sp
+set Froslass|Oran Berry|Cursed Body|Lonely|50|23,8,25,8,0,2|31,31,31,31,31,31|Sleep Talk,Taunt,Bite,Endure||||0|sp
+set Noivern|Tyranitarite|Infiltrator|Naughty|50|13,8,28,13,4,0|31,31,31,31,31,31|Dragon Dance,Double-Edge,Outrage,Shadow Ball||||0|sp
+set Goodra-Hisui||Sap Sipper|Lax|50|11,20,20,9,3,3|31,31,31,31,31,31|Scary Face,Ice Beam||||0|sp
+set Audino|Skarmorite|Healer|Timid|50|25,21,6,11,1,2|31,31,31,31,31,31|Psyshock,Draining Kiss,Thunder Wave,Last Resort||||0|sp
+set Silvally-Fairy|Fairy Memory|RKS System|Impish|50|32,11,9,0,13,0|31,31,31,31,31,31|||||0|sp
+expect Silvally (Silvally-Fairy) does not exist in Gen 9.
+expect Silvally's item Fairy Memory does not exist in Gen 9.
+expect Silvally-Fairy has no moves (it must have at least one to be usable).
+played Grapploct||Limber|Coaching,Sucker Punch||50|
+played Froslass|Oran Berry|Cursed Body|Sleep Talk,Taunt,Bite,Endure|F|50|
+played Noivern|Tyranitarite|Infiltrator|Dragon Dance,Double-Edge,Outrage,Shadow Ball||50|
+played Goodra-Hisui||Sap Sipper|Scary Face,Ice Beam||50|
+played Audino|Skarmorite|Healer|Psyshock,Draining Kiss,Thunder Wave,Last Resort||50|
+played Silvally-Fairy|Fairy Memory|RKS System||N|100|
+end
+case championsvgc-75000015
+format gen9championsvgc2026regmd
+set Vanilluxe||Weak Armor|Quirky|50|8,21,21,11,0,3|31,31,31,31,31,31|Protect,Frost Breath,Rain Dance,Blizzard||||0|sp
+set Thievul|Chandelurite|Stakeout|Modest|50|12,7,29,6,5,1|31,31,31,31,31,31|Fire Fang,Sucker Punch,Snarl,Hyper Beam||||0|sp
+set Glalie||Moody|Sassy|50|14,0,17,4,13,4|31,31,31,31,31,31|Fake Tears,Sheer Cold,Disable,Bulldoze||||0|sp
+set Florges|Absolite|Flower Veil|Hasty|50|1,9,14,11,15,1|31,31,31,31,31,31|Psychic||||0|sp
+set Scolipede||Swarm|Calm|50|29,24,11,1,1,0|31,31,31,31,31,31|Iron Defense,Protect,Toxic Spikes||||0|sp
+set Umbreon|Chesnaughtite|Inner Focus|Modest|50|7,28,11,6,5,3|31,31,31,31,31,31|Wonder Room||||0|sp
+set Metagross|Psychic Seed|Light Metal|Quirky|50|13,24,0,24,1,3|31,31,31,31,31,31|Hyper Beam,Iron Defense,Cosmic Power,Hammer Arm||||0|sp
+set Archaludon|Heat Rock|Sturdy|Docile|50|20,27,14,5,0,0|31,31,31,31,31,31|Rest,Thunderbolt,Dragon Claw,Electro Shot||||0|sp
+expect You may only bring up to 6 Pokémon (your team has 8).
+played Vanilluxe||Weak Armor|Protect,Frost Breath,Rain Dance,Blizzard||50|
+played Thievul|Chandelurite|Stakeout|Fire Fang,Sucker Punch,Snarl,Hyper Beam||50|
+played Glalie||Moody|Fake Tears,Sheer Cold,Disable,Bulldoze||50|
+played Florges|Absolite|Flower Veil|Psychic|F|50|
+played Scolipede||Swarm|Iron Defense,Protect,Toxic Spikes||50|
+played Umbreon|Chesnaughtite|Inner Focus|Wonder Room||50|
+played Metagross|Psychic Seed|Light Metal|Hyper Beam,Iron Defense,Cosmic Power,Hammer Arm|N|50|
+played Archaludon|Heat Rock|Sturdy|Rest,Thunderbolt,Dragon Claw,Electro Shot||50|
+end
+case championsvgc-75000016
+format gen9championsvgc2026regmd
+set Appletun|Focus Band|Thick Fat|Lonely|50|24,24,12,5,1,0|31,31,31,31,31,31|Body Press||||0|sp
+set Meltan|Starminite|Magnet Pull|Calm|50|21,7,22,2,10,4|31,31,31,31,31,31|||||0|sp
+set Farfetch’d|Chople Berry|Inner Focus|Brave|50|6,5,10,5,20,13|31,31,31,31,31,31|Dual Wingbeat||||0|sp
+set Audino||Regenerator|Careful|50|9,31,25,0,1,0|31,31,31,31,31,31|Substitute,Hyper Voice||||0|sp
+set Typhlosion||Blaze|Sassy|50|8,15,3,24,7,0|31,31,31,31,31,31|Sleep Talk,Flamethrower,Rock Tomb,Venoshock||||0|sp
+set Sinistcha-Masterpiece|Salamencite|Heatproof|Brave|50|22,8,27,0,6,1|31,31,31,31,31,31|Hex,Foul Play,Hyper Beam||||0|sp
+expect Meltan is tagged Mythical, which is banned by Flat Rules.
+expect Meltan has no moves (it must have at least one to be usable).
+expect Typhlosion can't learn Venoshock.
+played Appletun|Focus Band|Thick Fat|Body Press||50|
+played Meltan|Starminite|Magnet Pull||N|100|
+played Farfetch’d|Chople Berry|Inner Focus|Dual Wingbeat||50|
+played Audino||Regenerator|Substitute,Hyper Voice||50|
+played Typhlosion||Blaze|Sleep Talk,Flamethrower,Rock Tomb,Venoshock||100|
+played Sinistcha-Masterpiece|Salamencite|Heatproof|Hex,Foul Play,Hyper Beam|N|50|
+end
+case championsvgc-75000019
+format gen9championsvgc2026regmd
+set Inteleon|Lopunnite|Torrent|Relaxed|50|12,3,6,8,4,11|31,31,31,31,31,31|Rain Dance||||0|sp
+set Golurk||No Guard|Gentle|50|17,18,29,14,14,23|31,31,31,31,31,31|Body Slam,Smack Down,Iron Defense,Giga Impact||||0|sp
+set Delphox|Tatsugirinite|Special Order|Impish|50|31,28,4,3,0,0|31,31,31,31,31,31|Rain Dance,Foul Play,Grass Knot||||0|sp
+set Rotom-Heat|Metronome|Levitate|Mild|50|13,6,22,2,1,20|31,31,31,31,31,31|Volt Switch||||0|sp
+set Vivillon-Modern|Sharp Beak|Compound Eyes|Naughty|50|4,32,22,1,6,1|31,31,31,31,31,31|Struggle Bug,Snore,Rage Powder,Acrobatics||||0|sp
+set Leafeon||Chlorophyll|Naive|50|2,26,18,1,9,10|31,31,31,31,31,31|Focus Energy,Grassy Glide||||0|sp
+expect Golurk has 115 total Stat Points, which is more than this format's limit of 66.
+expect Delphox can't have Special Order.
+expect Delphox's ability Special Order does not exist in Gen 9.
+played Inteleon|Lopunnite|Torrent|Rain Dance||50|
+played Golurk||No Guard|Body Slam,Smack Down,Iron Defense,Giga Impact|N|100|
+played Delphox|Tatsugirinite|Special Order|Rain Dance,Foul Play,Grass Knot||100|
+played Rotom-Heat|Metronome|Levitate|Volt Switch|N|50|
+played Vivillon-Modern|Sharp Beak|Compound Eyes|Struggle Bug,Snore,Rage Powder,Acrobatics||50|
+played Leafeon||Chlorophyll|Focus Energy,Grassy Glide||50|
+end
+case gen9championsvgc2026regmc-75000000
+format gen9championsvgc2026regmc
+set Malamar|Baxcalibrite|Contrary|Naive|50|24,22,9,3,6,2|31,31,31,31,31,31|Skill Swap,Switcheroo||||0|sp
+set Vanilluxe||Weak Armor|Lonely|50|26,1,27,4,5,1|31,31,31,31,31,31|Magnet Rise||||0|sp
+set Gourgeist-Small|Terrain Extender|Pickup|Mild|50|18,11,11,1,7,1|31,31,31,31,31,31|Disable,Foul Play,Trick-or-Treat,Explosion||||0|sp
+set Floette-Eternal||Symbiosis|Quirky|50|27,4,5,13,9,19|31,31,31,31,31,31|Moonblast,Grass Knot,Trailblaze,Wish||||1|sp
+set Rhyperior||Lightning Rod|Hardy|50|9,12,2,13,5,13|31,31,31,31,31,31|Dragon Pulse,Ice Beam||||0|sp
+set Squawkabilly-Yellow||Intimidate|Quiet|50|28,11,7,16,2,1|31,31,31,31,31,31|Hurricane||||0|sp
+expect Floette has 77 total Stat Points, which is more than this format's limit of 66.
+expect Floette-Eternal is only obtainable from an event - it needs to match its event:
+expect Floette-Eternal must not be shiny to be from its event.
+played Malamar|Baxcalibrite|Contrary|Skill Swap,Switcheroo||50|
+played Vanilluxe||Weak Armor|Magnet Rise||50|
+played Gourgeist-Small|Terrain Extender|Pickup|Disable,Foul Play,Trick-or-Treat,Explosion||50|
+played Floette-Eternal||Symbiosis|Moonblast,Grass Knot,Trailblaze,Wish|F|100|
+played Rhyperior||Lightning Rod|Dragon Pulse,Ice Beam||50|
+played Squawkabilly-Yellow||Intimidate|Hurricane||50|
+end
+case gen9championsvgc2026regmc-75000001
+format gen9championsvgc2026regmc
+set Archaludon|Pinsirite|Stamina|Calm|50|32,6,14,12,2,0|31,31,31,31,31,31|Heavy Slam||||0|sp
+set Alcremie-Rainbow-Swirl||Sweet Veil|Lonely|50|8,9,12,29,4,0|31,31,31,31,31,31|Mystical Fire,Energy Ball,Decorate||||0|sp
+set Barbaracle||Tough Claws|Impish|50|11,19,14,16,1,2|31,31,31,31,31,31|Beat Up||||0|sp
+set Excadrill||Sand Force|Modest|50|17,30,8,4,2,5|31,31,31,31,31,31|Fissure,Dig,Giga Impact,Substitute||||0|sp
+set Hydreigon|Pecha Berry|Levitate|Rash|50|27,10,6,11,8,4|31,31,31,31,31,31|Dragon Dance||||0|sp
+set Gholdengo|Psychic Seed|Good as Gold|Gentle|50|31,11,10,14,0,0|31,31,31,31,31,31|Confuse Ray||||0|sp
+played Archaludon|Pinsirite|Stamina|Heavy Slam||50|
+played Alcremie-Rainbow-Swirl||Sweet Veil|Mystical Fire,Energy Ball,Decorate|F|50|
+played Barbaracle||Tough Claws|Beat Up||50|
+played Excadrill||Sand Force|Fissure,Dig,Giga Impact,Substitute||50|
+played Hydreigon|Pecha Berry|Levitate|Dragon Dance||50|
+played Gholdengo|Psychic Seed|Good as Gold|Confuse Ray|N|50|
+end
+case gen9championsvgc2026regmc-75000002
+format gen9championsvgc2026regmc
+set Vivillon-Tundra|Scope Lens|Shield Dust|Bashful|50|28,19,2,13,2,2|31,31,31,31,31,31|Sunny Day,Hyper Beam,Calm Mind||||0|sp
+set Rotom-Wash|Absolite Z|Levitate|Naughty|50|5,31,6,11,7,0|31,31,31,31,31,31|Hex,Shadow Ball,Dark Pulse,Snore||||0|sp
+set Sirfetch’d||Scrappy|Lax|50|19,25,19,1,0,2|31,31,31,31,31,31|Meteor Assault,Slash,Coaching,Round||||0|sp
+set Sandaconda|Ampharosite|Sand Veil|Jolly|50|7,25,10,2,7,15|31,31,31,31,31,31|Thunder Fang,Rock Blast||||0|sp
+set Medicham||Telepathy|Careful|50|13,22,28,2,0,1|31,31,31,31,31,31|Psycho Cut,Substitute||||0|sp
+set Scizor|Payapa Berry|Technician|Mild|50|17,30,15,0,0,1|31,31,31,31,31,31|Quick Guard||||0|sp
+played Vivillon-Tundra|Scope Lens|Shield Dust|Sunny Day,Hyper Beam,Calm Mind||50|
+played Rotom-Wash|Absolite Z|Levitate|Hex,Shadow Ball,Dark Pulse,Snore|N|50|
+played Sirfetch’d||Scrappy|Meteor Assault,Slash,Coaching,Round||50|
+played Sandaconda|Ampharosite|Sand Veil|Thunder Fang,Rock Blast||50|
+played Medicham||Telepathy|Psycho Cut,Substitute||50|
+played Scizor|Payapa Berry|Technician|Quick Guard||50|
+end
+case gen9championsvgc2026regmc-75000003
+format gen9championsvgc2026regmc
+set Vivillon-Icy Snow|Icy Rock|Friend Guard|Docile|50|31,8,9,10,2,6|31,31,31,31,31,31|Struggle Bug||||0|sp
+set Slowbro|Kasib Berry|Oblivious|Gentle|50|255,253,2,0,0,0|31,31,31,31,31,31|Skill Swap,Sunny Day,Wonder Room||||0|sp
+set Avalugg-Hisui|Life Orb|Ice Body|Adamant|50|24,21,1,18,2,0|31,31,31,31,31,31|Snowscape,Dig,Avalanche||||0|sp
+set Rotom-Mow|Mental Herb|Levitate|Lonely|50|13,10,11,10,18,0|31,31,31,31,31,31|Hex,Poltergeist,Sleep Talk,Double Team||||0|sp
+set Ninetales|Alakazite|Drought|Serious|50|7,31,7,12,6,1|31,31,31,31,31,31|Flame Charge||||0|sp
+set Tyranitar|Manectite|Unnerve|Jolly|50|9,29,13,5,10,0|31,31,31,31,31,31|Dragon Claw||||0|sp
+expect Slowbro has more than 32 Stat Points in HP.
+expect Slowbro has more than 32 Stat Points in Attack.
+expect Slowbro has exactly 510 EVs, but this format does not restrict you to 510 EVs (If this was intentional, add exactly 1 to one of your EVs, which won't change its stats but will tell us that it wasn't a mistake).
+expect Slowbro has 510 total Stat Points, which is more than this format's limit of 66.
+played Vivillon-Icy Snow|Icy Rock|Friend Guard|Struggle Bug||50|
+played Slowbro|Kasib Berry|Oblivious|Skill Swap,Sunny Day,Wonder Room||100|
+played Avalugg-Hisui|Life Orb|Ice Body|Snowscape,Dig,Avalanche||50|
+played Rotom-Mow|Mental Herb|Levitate|Hex,Poltergeist,Sleep Talk,Double Team|N|50|
+played Ninetales|Alakazite|Drought|Flame Charge||50|
+played Tyranitar|Manectite|Unnerve|Dragon Claw||50|
+end
+case gen9championsvgc2026regmc-75000004
+format gen9championsvgc2026regmc
+set Mawile|Twisted Spoon|Sheer Force|Hardy|50|5,3,22,14,14,8|31,31,31,31,31,31|Sweet Scent,Hyper Beam||||0|sp
+set Eelektross-Mega|Medichamite|Eelevate|Bashful|50|4,32,19,1,0,8|31,31,31,31,31,31|Bulk Up,Super Fang,Acrobatics,Protect||||0|sp
+set Excadrill|Charti Berry|Sand Rush|Careful|50|20,18,6,11,9,2|31,31,31,31,31,31|Body Slam||||0|sp
+set Vivillon-High Plains|Heracronite|Compound Eyes|Adamant|50|0,0,0,0,0,0|31,31,31,31,31,31|Pounce,Substitute||||0|sp
+set Serperior|Blastoisinite|Contrary|Lax|50|14,9,9,20,0,2|31,31,31,31,31,31|Dragon Tail,Synthesis,Substitute,Leaf Blade||||0|sp
+set Arceus|Psychium Z|Multitype|Serious|50|24,20,14,0,4,1|31,31,31,31,31,31|Bullet Seed,Psyshock||||0|sp
+expect Eelektross-Mega transforms in-battle with Eelektrossite, please fix its item.
+expect Eelektross-Mega can't have Eelevate.
+expect Arceus (Arceus-Psychic) is tagged Mythical, which is banned by Flat Rules.
+expect Arceus's item Psychium Z does not exist in Gen 9.
+played Mawile|Twisted Spoon|Sheer Force|Sweet Scent,Hyper Beam||50|
+played Eelektross|Medichamite|Eelevate|Bulk Up,Super Fang,Acrobatics,Protect||100|
+played Excadrill|Charti Berry|Sand Rush|Body Slam||50|
+played Vivillon-High Plains|Heracronite|Compound Eyes|Pounce,Substitute||50|
+played Serperior|Blastoisinite|Contrary|Dragon Tail,Synthesis,Substitute,Leaf Blade||50|
+played Arceus-Psychic|Psychium Z|Multitype|Bullet Seed,Psyshock|N|100|
+end
+case gen9championsvgc2026regmc-75000005
+format gen9championsvgc2026regmc
+set Dedenne|Normal Gem|Cheek Pouch|Brave|50|0,1,31,15,11,5|31,31,31,31,31,31|Helping Hand||||0|sp
+set Rotom|Absolite|Levitate|Timid|50|23,6,9,28,0,0|31,31,31,31,31,31|Endure,Light Screen||||0|sp
+set Florges-White||Symbiosis|Naughty|50|22,15,20,8,0,1|15,31,0,13,31,31|Dazzling Gleam,Calm Mind||||0|ev
+set Dragapult|Quick Claw|Infiltrator|Docile|50|11,9,11,3,0,3|31,31,31,31,31,31|Psychic Fangs,Body Slam||||0|sp
+set Sneasler|Scizorite|Poison Touch|Hardy|50|5,26,28,7,0,0|31,31,31,31,31,31|Sludge Bomb,Counter||||0|sp
+set Alcremie-Lemon-Cream|Sitrus Berry|Sweet Veil|Serious|50|9,14,26,2,12,1|31,31,31,31,31,31|Round,Hyper Beam,Wonder Room,Magic Room|Flying|||0|sp
+expect Florges's IVs are not maxed out, but this format requires all IVs to be 31.
+played Dedenne|Normal Gem|Cheek Pouch|Helping Hand||50|
+played Rotom|Absolite|Levitate|Endure,Light Screen|N|50|
+played Florges-White||Symbiosis|Dazzling Gleam,Calm Mind|F|100|
+played Dragapult|Quick Claw|Infiltrator|Psychic Fangs,Body Slam||50|
+played Sneasler|Scizorite|Poison Touch|Sludge Bomb,Counter||50|
+played Alcremie-Lemon-Cream|Sitrus Berry|Sweet Veil|Round,Hyper Beam,Wonder Room,Magic Room|F|50|
+end
+case gen9championsvgc2026regmc-75000006
+format gen9championsvgc2026regmc
+set Klefki|Skarmorite|Magician|Calm|50|12,24,1,13,5,4|31,31,31,31,31,31|Protect,Endure,Trick Room,Fairy Lock||||0|sp
+set Sylveon|Glalitite|Cute Charm|Serious|50|0,0,0,0,0,0|31,31,31,31,31,31|Focus Energy,Fake Tears,Play Rough,Flail||||0|sp
+set Kangaskhan||Inner Focus|Jolly|50|0,12,17,17,12,3|31,31,31,31,31,31|Rain Dance,Hammer Arm||||0|sp
+set Meowstic-F|Leftovers|Competitive|Calm|50|14,18,29,3,2,0|31,31,31,31,31,31|Psychic,Substitute,Trick,Sucker Punch||||0|sp
+set Oranguru|Froslassite|Inner Focus|Hardy|50|31,25,3,7,0,0|31,31,31,31,31,31|Psychic Noise,Magic Room,Endeavor||||0|sp
+set Kleavor|Scolipite|Swarm|Naive|50|20,3,24,14,5,0|31,31,31,31,31,31|Sunny Day,Double Team,Trailblaze,Aerial Ace||||0|sp
+expect Sylveon has exactly 0 Stat Points - did you forget to invest it? (If this was intentional, change your Nature to a different neutral Nature, which won't change its stats but will tell us that it wasn't a mistake).
+played Klefki|Skarmorite|Magician|Protect,Endure,Trick Room,Fairy Lock||50|
+played Sylveon|Glalitite|Cute Charm|Focus Energy,Fake Tears,Play Rough,Flail||100|
+played Kangaskhan||Inner Focus|Rain Dance,Hammer Arm|F|50|
+played Meowstic-F|Leftovers|Competitive|Psychic,Substitute,Trick,Sucker Punch|F|50|
+played Oranguru|Froslassite|Inner Focus|Psychic Noise,Magic Room,Endeavor||50|
+played Kleavor|Scolipite|Swarm|Sunny Day,Double Team,Trailblaze,Aerial Ace||50|
+end
+case gen9championsvgc2026regmc-75000007
+format gen9championsvgc2026regmc
+set Chesnaught|Heatranite|Overgrow|Lonely|50|8,10,31,17,0,0|31,31,31,31,31,31|Synthesis,Sleep Talk,Bulk Up,Rest||||0|sp
+set Decidueye||Overgrow|Docile|50|16,2,23,11,11,2|31,31,31,31,31,31|Brave Bird,Air Slash,Pluck,Hidden Power Water||||0|sp
+set Flapple||Gluttony|Naughty|50|8,18,30,5,1,3|31,31,31,31,31,31|Snore,Air Slash,Outrage||||0|sp
+set Ditto|Chesnaughtite|Limber|Impish|50|20,9,31,3,1,1|31,31,31,31,31,31|Transform||||0|sp
+set Azumarill|Heracronite|Sap Sipper|Gentle|50|4,23,8,17,3,11|31,31,31,31,31,31|Giga Impact,Knock Off,Snore,Soak||||0|sp
+set Rotom-Mow||Levitate|Docile|50|29,2,7,27,0,0|31,31,31,31,31,31|Charge Beam,Rest||||0|sp
+expect Chesnaught's item Heatranite is banned.
+expect Decidueye's move Hidden Power Water does not exist in Gen 9.
+expect Decidueye can't learn Hidden Power Water.
+played Chesnaught|Heatranite|Overgrow|Synthesis,Sleep Talk,Bulk Up,Rest||100|
+played Decidueye||Overgrow|Brave Bird,Air Slash,Pluck,Hidden Power Water||100|
+played Flapple||Gluttony|Snore,Air Slash,Outrage||50|
+played Ditto|Chesnaughtite|Limber|Transform|N|50|
+played Azumarill|Heracronite|Sap Sipper|Giga Impact,Knock Off,Snore,Soak||50|
+played Rotom-Mow||Levitate|Charge Beam,Rest|N|50|
+end
+case gen9championsvgc2026regmc-75000019
+format gen9championsvgc2026regmc
+set Inteleon|Lopunnite|Torrent|Relaxed|50|12,3,6,8,4,11|31,31,31,31,31,31|Rain Dance||||0|sp
+set Golurk||No Guard|Gentle|50|5,32,26,0,2,0|31,31,31,31,31,31|Body Slam,Smack Down,Iron Defense,Giga Impact||||0|sp
+set Delphox|Tatsugirinite|Special Order|Impish|50|31,28,4,3,0,0|31,31,31,31,31,31|Rain Dance,Foul Play,Grass Knot,Wildbolt Storm||||0|sp
+set Rotom-Heat|Metronome|Levitate|Mild|50|13,6,22,2,1,20|31,31,31,31,31,31|Volt Switch||||0|sp
+set Vivillon-Modern|Sharp Beak|Compound Eyes|Naughty|50|4,32,22,1,6,1|31,31,31,31,31,31|Struggle Bug,Snore,Rage Powder,Acrobatics||||0|sp
+set Leafeon||Chlorophyll|Naive|50|2,26,18,1,9,10|31,31,31,31,31,31|Focus Energy,Grassy Glide||||0|sp
+expect Delphox's item Tatsugirinite is banned.
+expect Delphox can't have Special Order.
+expect Delphox's ability Special Order does not exist in Gen 9.
+expect Delphox's move Wildbolt Storm does not exist in Gen 9.
+expect Delphox can't learn Wildbolt Storm.
+played Inteleon|Lopunnite|Torrent|Rain Dance||50|
+played Golurk||No Guard|Body Slam,Smack Down,Iron Defense,Giga Impact|N|50|
+played Delphox|Tatsugirinite|Special Order|Rain Dance,Foul Play,Grass Knot,Wildbolt Storm||100|
+played Rotom-Heat|Metronome|Levitate|Volt Switch|N|50|
+played Vivillon-Modern|Sharp Beak|Compound Eyes|Struggle Bug,Snore,Rage Powder,Acrobatics||50|
+played Leafeon||Chlorophyll|Focus Energy,Grassy Glide||50|
+end
+case gen9championsvgc2026regmc-75000020
+format gen9championsvgc2026regmc
+set Gyarados||Intimidate|Lonely|50|16,20,30,0,0,0|31,31,31,31,31,31|Brutal Swing,Scald,Dragon Tail,Water Pulse||||0|sp
+set Greninja-Bond||Battle Bond|Brave|93|5,27,12,7,6,4|31,31,31,31,31,31|Bounce,Double Team,Night Slash|||M|1|sp
+set Rhyperior|Greninjite|Solid Rock|Careful|50|14,18,5,22,6,1|31,31,31,31,31,31|Drill Run,Swords Dance||||0|sp
+set Gourgeist-Large||Pickup|Brave|50|31,24,1,7,3,0|31,31,31,31,31,31|Explosion,Snore||||0|sp
+set Scolipede||Speed Boost|Lax|50|25,9,31,0,1,0|31,31,31,31,31,31|Swords Dance,Bulldoze,Double Hit,Steel Roller||||0|sp
+set Sneasler|Manectite|Poison Touch|Rash|50|28,12,0,20,2,2|31,31,31,31,31,31|Focus Blast,Sunny Day,Trailblaze||||0|sp
+expect Greninja-Bond's move Bounce can't be transferred from Gen 7 to 9.
+expect Greninja-Bond is only obtainable from an event - it needs to match its event:
+expect Greninja-Bond must not be shiny to be from its event.
+played Gyarados||Intimidate|Brutal Swing,Scald,Dragon Tail,Water Pulse||50|
+played Greninja-Bond||Battle Bond|Bounce,Double Team,Night Slash|M|93|
+played Rhyperior|Greninjite|Solid Rock|Drill Run,Swords Dance||50|
+played Gourgeist-Large||Pickup|Explosion,Snore||50|
+played Scolipede||Speed Boost|Swords Dance,Bulldoze,Double Hit,Steel Roller||50|
+played Sneasler|Manectite|Poison Touch|Focus Blast,Sunny Day,Trailblaze||50|
+end
+case gen9championsvgc2026regmc-75000023
+format gen9championsvgc2026regmc
+set Cryogonal||Levitate|Hasty|50|31,4,24,0,1,2|31,31,31,31,31,31|Round,Triple Axel,Facade,Ice Shard||||0|sp
+set Mr. Rime||Tangled Feet|Sassy|50|30,11,11,5,5,0|31,31,31,31,31,31|Power Swap,Skill Swap,Triple Axel,Block||||0|sp
+set Alcremie-Rainbow-Swirl|Kasib Berry|Sweet Veil|Lonely|50|1,4,19,24,18,0|31,31,31,31,31,31|Endure||||0|sp
+set Houndoom-Mega|Houndoominite|Solar Power|Impish|50|15,11,26,8,2,4|31,31,31,31,31,31|Payback,Round,Scorching Sands,Heat Wave||||0|sp
+set Polteageist||Cursed Body|Sassy|50|9,19,7,27,1,0|31,31,31,31,31,31|Disable||||0|sp
+set Palpitoad|Pecha Berry|Hydration|Bashful|50|25,4,20,13,0,4|31,31,31,31,31,31|||||0|sp
+expect Polteageist can't learn Disable.
+expect Palpitoad does not exist in Gen 9.
+expect Palpitoad has no moves (it must have at least one to be usable).
+played Cryogonal||Levitate|Round,Triple Axel,Facade,Ice Shard|N|50|
+played Mr. Rime||Tangled Feet|Power Swap,Skill Swap,Triple Axel,Block||50|
+played Alcremie-Rainbow-Swirl|Kasib Berry|Sweet Veil|Endure|F|50|
+played Houndoom|Houndoominite|Early Bird|Payback,Round,Scorching Sands,Heat Wave||50|
+played Polteageist||Cursed Body|Disable|N|100|
+played Palpitoad|Pecha Berry|Hydration|||100|
+end
+case gen9championsvgc2026regmc-75000025
+format gen9championsvgc2026regmc
+set Lycanroc-Dusk|Hawluchanite|Tough Claws|Lax|50|10,16,31,4,5,0|31,31,31,31,31,31|Quick Guard||||0|sp
+set Greninja||Battle Bond|Modest|50|12,16,20,0,12,1|31,31,31,31,31,31|Night Slash,Rock Tomb,U-turn,Blizzard||||0|sp
+set Arcanine|Audinite|Justified|Serious|50|29,5,27,5,0,0|31,31,31,31,31,31|Covet,Sleep Talk,Overheat,Heat Crash||||0|sp
+set Vivillon-Archipelago||Shield Dust|Gentle|50|27,8,21,9,0,0|31,31,31,31,31,31|Quiver Dance,Giga Impact,Sleep Talk||||0|sp
+set Latias|Raichunite X|Levitate|Relaxed|50|16,20,25,2,0,2|31,31,31,31,31,31|Rain Dance,Facade,Energy Ball,Thunder||||0|sp
+set Manectric|Gengarite|Minus|Brave|50|23,10,19,11,1,2|31,31,31,31,31,31|Electro Ball,Rain Dance,Charge,Attract||||0|sp
+set Diggersby||Pickup|Serious|50|12,31,22,0,0,0|31,31,31,31,31,31|Brick Break,Attract,High Horsepower,Bulldoze||||0|sp
+set Audino|Yache Berry|Klutz|Hardy|50|2,26,3,1,24,0|31,31,31,31,31,31|Rain Dance||||0|sp
+expect You may only bring up to 6 Pokémon (your team has 8).
+played Lycanroc-Dusk|Hawluchanite|Tough Claws|Quick Guard||50|
+played Greninja||Battle Bond|Night Slash,Rock Tomb,U-turn,Blizzard||50|
+played Arcanine|Audinite|Justified|Covet,Sleep Talk,Overheat,Heat Crash||50|
+played Vivillon-Archipelago||Shield Dust|Quiver Dance,Giga Impact,Sleep Talk||50|
+played Latias|Raichunite X|Levitate|Rain Dance,Facade,Energy Ball,Thunder|F|50|
+played Manectric|Gengarite|Minus|Electro Ball,Rain Dance,Charge,Attract||50|
+played Diggersby||Pickup|Brick Break,Attract,High Horsepower,Bulldoze||50|
+played Audino|Yache Berry|Klutz|Rain Dance||50|
+end

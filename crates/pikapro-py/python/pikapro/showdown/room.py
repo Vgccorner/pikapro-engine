@@ -78,7 +78,7 @@ MAX_LINES = 200_000
 class BattleResult:
     """How one battle ended, from the client's player's side."""
 
-    #: The battle room id (``battle-gen9championsvgc2026regmc-42``).
+    #: The battle room id (``battle-gen9championsvgc2026regmd-42``).
     room: str
     #: The format id.
     format: str
@@ -129,7 +129,7 @@ class SeriesResult:
     :meth:`ShowdownClient.ladder` and the others return in a series
     format: one per series, with each game's :class:`BattleResult`)."""
 
-    #: The series room id (``game-bestof3-gen9championsvgc2026regmcbo3-7``).
+    #: The series room id (``game-bestof3-gen9championsvgc2026regmdbo3-7``).
     room: str
     #: The format id.
     format: str

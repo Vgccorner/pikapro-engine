@@ -33,8 +33,10 @@ covers it and building from a checkout.
 
 ## Formats
 
-`championsvgc` and `championsbss` (Pokémon Champions VGC and Battle Spot
-Singles), `gen9vgc` (Scarlet/Violet VGC), `gen9ou` (Smogon's Gen 9
+`championsvgc` and `championsbss` (Pokémon Champions VGC and Battle
+Stadium Singles, Reg M-D; `pikapro.regulations()` lists the others,
+played by their Showdown ids such as `gen9championsvgc2026regmc`),
+`gen9vgc` (Scarlet/Violet VGC), `gen9ou` (Smogon's Gen 9
 OverUsed), `gen9randombattle` and `gen9randomdoublesbattle` (Showdown's
 random battles, with its random-battle team generator), and the Gen 9 custom games
 `gen9singles` and `gen9doubles`. See
@@ -75,7 +77,7 @@ for _ in range(100):
 On a local server (`pip install 'pikapro[showdown]'`):
 
 ```sh
-python -m pikapro.showdown ladder --format gen9championsvgc2026regmc \
+python -m pikapro.showdown ladder --format gen9championsvgc2026regmd \
     --team team.txt --policy simple_heuristics --games 3
 ```
 

@@ -178,7 +178,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -456,8 +456,8 @@ expect |split|p2
 expect |-damage|p2a: Gourgeist|98/155
 expect |-damage|p2a: Gourgeist|63/100
 expect |rng|100|14
-expect |move|p2b: Aurorus|Mean Look||[still]
-expect |-fail|p2b: Aurorus
+expect |move|p2b: Aurorus|Mean Look|p2a: Gourgeist
+expect |-immune|p2a: Gourgeist
 expect |
 expect |split|p1
 expect |-heal|p1b: Wyrdeer|170/194 tox|[from] item: Leftovers

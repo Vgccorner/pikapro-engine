@@ -335,3 +335,117 @@ played Garchomp|Garchompite|Rough Skin|Earthquake||50|
 played Sinistcha|Leftovers|Hospitality|Matcha Gotcha|N|100|
 played Kingambit||Defiant|Kowtow Cleave,Spore||100|
 end
+case deep-champions-md-no-banlist-a
+format gen9championsvgc2026regmd
+set Heatran|Heatranite|Flash Fire|Modest|50|2,0,0,32,0,32|31,31,31,31,31,31|Heat Wave,Earth Power,Protect||||0|sp
+set Latias|Latiasite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Garchomp|Choice Band|Rough Skin|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Earthquake,Dragon Claw||||0|sp
+set Incineroar|Assault Vest|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Fake Out,Flare Blitz||||0|sp
+set Tatsugiri|Tatsugirinite|Commander|Modest|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Muddy Water,Protect||||0|sp
+set Sylveon|Weakness Policy|Pixilate|Modest|50|32,0,0,32,2,0|31,31,31,31,31,31|Hyper Voice,Protect||||0|sp
+played Heatran|Heatranite|Flash Fire|Heat Wave,Earth Power,Protect||50|
+played Latias|Latiasite|Levitate|Draco Meteor,Psychic,Protect|F|50|
+played Garchomp|Choice Band|Rough Skin|Earthquake,Dragon Claw||50|
+played Incineroar|Assault Vest|Intimidate|Fake Out,Flare Blitz||50|
+played Tatsugiri|Tatsugirinite|Commander|Draco Meteor,Muddy Water,Protect||50|
+played Sylveon|Weakness Policy|Pixilate|Hyper Voice,Protect||50|
+end
+case deep-champions-mc-banlist-a
+format gen9championsvgc2026regmc
+set Heatran|Heatranite|Flash Fire|Modest|50|2,0,0,32,0,32|31,31,31,31,31,31|Heat Wave,Earth Power,Protect||||0|sp
+set Latias|Latiasite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Garchomp|Choice Band|Rough Skin|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Earthquake,Dragon Claw||||0|sp
+set Incineroar|Assault Vest|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Fake Out,Flare Blitz||||0|sp
+set Tatsugiri|Tatsugirinite|Commander|Modest|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Muddy Water,Protect||||0|sp
+set Sylveon|Weakness Policy|Pixilate|Modest|50|32,0,0,32,2,0|31,31,31,31,31,31|Hyper Voice,Protect||||0|sp
+expect Heatran's item Heatranite is banned.
+expect Latias's item Latiasite is banned.
+expect Garchomp's item Choice Band is banned.
+expect Incineroar's item Assault Vest is banned.
+expect Tatsugiri's item Tatsugirinite is banned.
+expect Sylveon's item Weakness Policy is banned.
+played Heatran|Heatranite|Flash Fire|Heat Wave,Earth Power,Protect||100|
+played Latias|Latiasite|Levitate|Draco Meteor,Psychic,Protect|F|100|
+played Garchomp|Choice Band|Rough Skin|Earthquake,Dragon Claw||100|
+played Incineroar|Assault Vest|Intimidate|Fake Out,Flare Blitz||100|
+played Tatsugiri|Tatsugirinite|Commander|Draco Meteor,Muddy Water,Protect||100|
+played Sylveon|Weakness Policy|Pixilate|Hyper Voice,Protect||100|
+end
+case deep-champions-md-no-banlist-b
+format gen9championsvgc2026regmd
+set Latios|Latiosite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Gengar|Choice Specs|Cursed Body|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Shadow Ball,Sludge Bomb||||0|sp
+set Zangoose|Toxic Orb|Toxic Boost|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Facade,Close Combat,Protect||||0|sp
+set Arcanine|Adrenaline Orb|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Flare Blitz,Protect||||0|sp
+set Farigiraf|Mirror Herb|Armor Tail|Quiet|50|32,0,0,32,2,0|31,31,31,31,31,31|Psychic,Trick Room||||0|sp
+set Kingambit|Flame Orb|Defiant|Adamant|50|32,32,0,0,2,0|31,31,31,31,31,31|Kowtow Cleave,Protect||||0|sp
+played Latios|Latiosite|Levitate|Draco Meteor,Psychic,Protect|M|50|
+played Gengar|Choice Specs|Cursed Body|Shadow Ball,Sludge Bomb||50|
+played Zangoose|Toxic Orb|Toxic Boost|Facade,Close Combat,Protect||50|
+played Arcanine|Adrenaline Orb|Intimidate|Flare Blitz,Protect||50|
+played Farigiraf|Mirror Herb|Armor Tail|Psychic,Trick Room||50|
+played Kingambit|Flame Orb|Defiant|Kowtow Cleave,Protect||50|
+end
+case deep-champions-mc-banlist-b
+format gen9championsvgc2026regmc
+set Latios|Latiosite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Gengar|Choice Specs|Cursed Body|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Shadow Ball,Sludge Bomb||||0|sp
+set Zangoose|Toxic Orb|Toxic Boost|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Facade,Close Combat,Protect||||0|sp
+set Arcanine|Adrenaline Orb|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Flare Blitz,Protect||||0|sp
+set Farigiraf|Mirror Herb|Armor Tail|Quiet|50|32,0,0,32,2,0|31,31,31,31,31,31|Psychic,Trick Room||||0|sp
+set Kingambit|Flame Orb|Defiant|Adamant|50|32,32,0,0,2,0|31,31,31,31,31,31|Kowtow Cleave,Protect||||0|sp
+expect Latios's item Latiosite is banned.
+expect Gengar's item Choice Specs is banned.
+expect Zangoose's item Toxic Orb is banned.
+expect Arcanine's item Adrenaline Orb is banned.
+expect Farigiraf's item Mirror Herb is banned.
+expect Kingambit's item Flame Orb is banned.
+played Latios|Latiosite|Levitate|Draco Meteor,Psychic,Protect|M|100|
+played Gengar|Choice Specs|Cursed Body|Shadow Ball,Sludge Bomb||100|
+played Zangoose|Toxic Orb|Toxic Boost|Facade,Close Combat,Protect||100|
+played Arcanine|Adrenaline Orb|Intimidate|Flare Blitz,Protect||100|
+played Farigiraf|Mirror Herb|Armor Tail|Psychic,Trick Room||100|
+played Kingambit|Flame Orb|Defiant|Kowtow Cleave,Protect||100|
+end
+case deep-champions-bss-md-no-banlist
+format gen9championsbssregmd
+set Latios|Latiosite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Gengar|Choice Specs|Cursed Body|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Shadow Ball,Sludge Bomb||||0|sp
+set Zangoose|Toxic Orb|Toxic Boost|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Facade,Close Combat,Protect||||0|sp
+set Arcanine|Adrenaline Orb|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Flare Blitz,Protect||||0|sp
+set Farigiraf|Mirror Herb|Armor Tail|Quiet|50|32,0,0,32,2,0|31,31,31,31,31,31|Psychic,Trick Room||||0|sp
+set Kingambit|Flame Orb|Defiant|Adamant|50|32,32,0,0,2,0|31,31,31,31,31,31|Kowtow Cleave,Protect||||0|sp
+played Latios|Latiosite|Levitate|Draco Meteor,Psychic,Protect|M|50|
+played Gengar|Choice Specs|Cursed Body|Shadow Ball,Sludge Bomb||50|
+played Zangoose|Toxic Orb|Toxic Boost|Facade,Close Combat,Protect||50|
+played Arcanine|Adrenaline Orb|Intimidate|Flare Blitz,Protect||50|
+played Farigiraf|Mirror Herb|Armor Tail|Psychic,Trick Room||50|
+played Kingambit|Flame Orb|Defiant|Kowtow Cleave,Protect||50|
+end
+case deep-champions-bss-mc-banlist
+format gen9championsbssregmc
+set Latios|Latiosite|Levitate|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Draco Meteor,Psychic,Protect||||0|sp
+set Gengar|Choice Specs|Cursed Body|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Shadow Ball,Sludge Bomb||||0|sp
+set Zangoose|Toxic Orb|Toxic Boost|Jolly|50|2,32,0,0,0,32|31,31,31,31,31,31|Facade,Close Combat,Protect||||0|sp
+set Arcanine|Adrenaline Orb|Intimidate|Adamant|50|32,32,0,0,0,2|31,31,31,31,31,31|Flare Blitz,Protect||||0|sp
+set Farigiraf|Mirror Herb|Armor Tail|Quiet|50|32,0,0,32,2,0|31,31,31,31,31,31|Psychic,Trick Room||||0|sp
+set Kingambit|Flame Orb|Defiant|Adamant|50|32,32,0,0,2,0|31,31,31,31,31,31|Kowtow Cleave,Protect||||0|sp
+expect Latios's item Latiosite is banned.
+expect Gengar's item Choice Specs is banned.
+expect Zangoose's item Toxic Orb is banned.
+expect Arcanine's item Adrenaline Orb is banned.
+expect Farigiraf's item Mirror Herb is banned.
+expect Kingambit's item Flame Orb is banned.
+played Latios|Latiosite|Levitate|Draco Meteor,Psychic,Protect|M|100|
+played Gengar|Choice Specs|Cursed Body|Shadow Ball,Sludge Bomb||100|
+played Zangoose|Toxic Orb|Toxic Boost|Facade,Close Combat,Protect||100|
+played Arcanine|Adrenaline Orb|Intimidate|Flare Blitz,Protect||100|
+played Farigiraf|Mirror Herb|Armor Tail|Psychic,Trick Room||100|
+played Kingambit|Flame Orb|Defiant|Kowtow Cleave,Protect||100|
+end
+case deep-champions-md-greninja-bond-mega
+format gen9championsvgc2026regmd
+set Greninja-Bond|Greninjite|Battle Bond|Timid|50|2,0,0,32,0,32|31,31,31,31,31,31|Water Shuriken,Dark Pulse,Protect||||0|sp
+expect You must bring at least 6 Pokémon (your team has 1).
+played Greninja-Bond|Greninjite|Battle Bond|Water Shuriken,Dark Pulse,Protect|M|50|
+end

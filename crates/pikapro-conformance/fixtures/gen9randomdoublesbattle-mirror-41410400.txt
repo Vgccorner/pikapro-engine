@@ -649,7 +649,6 @@ expect |rng|16|9
 expect |split|p2
 expect |-damage|p2a: ThisNameIsFarTooLong|35/196
 expect |-damage|p2a: ThisNameIsFarTooLong|18/100
-expect |-activate|p2a: ThisNameIsFarTooLong|trapped
 expect |rng|2|1
 expect |rng|2|0
 expect |rng|2|1
@@ -717,7 +716,6 @@ expect |rng|16|9
 expect |split|p1
 expect |-damage|p1a: Zoë|18/196
 expect |-damage|p1a: Zoë|10/100
-expect |-activate|p1b: Doduo|trapped
 expect |rng|2|0
 expect |rng|2|1
 expect |rng|2|0

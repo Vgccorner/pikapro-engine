@@ -10,7 +10,7 @@
 //! |---|---|---|---|
 //! | [`GEN9`] | `gen9randombattle` (singles sets) | `gen9anythinggoes@@@Species Clause`, level 100 | `gen9singles`, `gen9ou` (whose own validator then drops the sets its tier bans) |
 //! | [`GEN9_DOUBLES`] | `gen9randomdoublesbattle` | `gen9anythinggoes@@@Species Clause`, level 100 | `gen9vgc`, `gen9doubles` |
-//! | [`CHAMPIONS`] | `gen9championsrandombattle` | `gen9championsvgc2026regmc`, level 50 | `championsvgc`, `championsbss` |
+//! | [`CHAMPIONS`] | `gen9championsrandombattle` | `gen9championsvgc2026regmd`, level 50 | `championsvgc`, `championsbss` |
 //!
 //! Levels, EVs, IVs, natures and genders are not kept: [`crate`] sets them
 //! for the format it builds teams for. The random battles' own teams are

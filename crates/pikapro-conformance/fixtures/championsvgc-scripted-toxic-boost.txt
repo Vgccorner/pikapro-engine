@@ -1,0 +1,168 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+team-size 1 6
+seed 7500 0000 7500 0006
+genders drawn
+team p1
+Zangoose @ Toxic Orb
+Ability: Toxic Boost
+Level: 50
+Hardy Nature
+- Crush Claw
+- Splash
+
+Blissey
+Ability: Natural Cure
+Level: 50
+Hardy Nature
+- Splash
+end
+team p2
+Snorlax
+Ability: Immunity
+Level: 50
+Hardy Nature
+- Splash
+
+Slowbro
+Ability: Oblivious
+Level: 50
+Hardy Nature
+- Splash
+end
+choice p1 team 12
+choice p2 team 12
+choice p1 move 1 1, move 1
+choice p2 move 1, move 1
+choice p1 move 1 2, move 1
+choice p2 move 1, move 1
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|0
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Zangoose, L50, F|
+expect |poke|p1|Blissey, L50, F|
+expect |poke|p2|Snorlax, L50, M|
+expect |poke|p2|Slowbro, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|2
+expect |teamsize|p2|2
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Zangoose|Zangoose, L50, F|148/148
+expect |switch|p1a: Zangoose|Zangoose, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Blissey|Blissey, L50, F|330/330
+expect |switch|p1b: Blissey|Blissey, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Snorlax|Snorlax, L50, M|235/235
+expect |switch|p2a: Snorlax|Snorlax, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Slowbro|Slowbro, L50, M|170/170
+expect |switch|p2b: Slowbro|Slowbro, L50, M|100/100
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|1
+expect |turn|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Zangoose|Crush Claw|p2a: Snorlax
+expect |rng|100|52
+expect |rng|24|19
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2a: Snorlax|157/235
+expect |-damage|p2a: Snorlax|66/100
+expect |rng|100|68
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Blissey|Splash|p1b: Blissey
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2a: Snorlax|Splash|p2a: Snorlax
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2b: Slowbro|Splash|p2b: Slowbro
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |-status|p1a: Zangoose|tox|[from] item: Toxic Orb
+expect |upkeep
+expect |rng|2|0
+expect |turn|2
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1a: Zangoose|Crush Claw|p2b: Slowbro
+expect |rng|100|11
+expect |rng|24|23
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2b: Slowbro|68/170
+expect |-damage|p2b: Slowbro|40/100
+expect |rng|100|57
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p1b: Blissey|Splash|p1b: Blissey
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2a: Snorlax|Splash|p2a: Snorlax
+expect |-nothing
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p2b: Slowbro|Splash|p2b: Slowbro
+expect |-nothing
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |split|p1
+expect |-damage|p1a: Zangoose|139/148 tox|[from] psn
+expect |-damage|p1a: Zangoose|93/100 tox|[from] psn
+expect |upkeep
+expect |rng|2|1
+expect |turn|3

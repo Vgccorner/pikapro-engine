@@ -14,6 +14,7 @@ use pikapro_validate::ValidationFormat;
 /// What a battle of `a` has that the stream, which doesn't validate
 /// teams, keeps of the preset `b` (it plays sets at their own levels,
 /// without clauses, for any team of one to six).
+/// (A Champions format's regulation is one of its rules.)
 fn same_battle(a: &Format, b: &Format) -> bool {
     use pikapro::format::{Clauses, LevelRule};
     let open =
@@ -39,7 +40,7 @@ fn every_preset_is_in_every_table() {
             assert_eq!(stream.debug, info.report_exact_hp, "the stream: {name}");
             // The channel reader reads both as the preset.
             let read = channel::showdown_format(name).unwrap_or_else(|| panic!("the channel reader: {name}"));
-            assert!(read.format.same_rules(preset), "the channel reader reads {name} as {}", read.format.id);
+            assert!(same_battle(&read.format, preset), "the channel reader reads {name} as {}", read.format.id);
         }
         // Showdown's own format shows HP as its header says.
         assert_eq!(channel::showdown_format(showdown).unwrap().exact_hp, info.report_exact_hp, "{showdown}");
@@ -52,7 +53,10 @@ fn every_preset_is_in_every_table() {
         // plays it; validated as the validator's table says, if at all.
         let own = formats::find(id).unwrap_or_else(|| panic!("the server doesn't offer {id}"));
         assert!(same_battle(own.format(), preset), "the server plays {id} as {:?}", own.format());
-        let listed: Vec<_> = FORMATS.iter().filter(|f| f.listed && f.format().id == id).collect();
+        let listed: Vec<_> = FORMATS
+            .iter()
+            .filter(|f| f.listed && f.format().id == id && f.format().regulation == preset.regulation)
+            .collect();
         assert!(!listed.is_empty(), "the server lists no format played as {id}");
         for f in listed.iter().copied().chain([own]) {
             assert!(f.validation.is_none_or(|v| v == validation.id), "{}: validated as {:?}", f.id, f.validation);
@@ -64,7 +68,7 @@ fn every_preset_is_in_every_table() {
     // And no table names a format that isn't a preset.
     for f in FORMATS {
         let played = f.format().id;
-        assert!(presets.iter().any(|p| p.id == played), "{} is played as {played}", f.id);
+        assert!(Format::by_id(played).is_some(), "{} is played as {played}", f.id);
         // The channel reader reads each of the server's ids as the preset
         // the server plays, but for its plain custom games: Showdown's
         // have team preview, so a reader can't take those ids for the
@@ -76,5 +80,53 @@ fn every_preset_is_in_every_table() {
     }
     for v in ValidationFormat::all() {
         assert!(presets.iter().any(|p| ValidationFormat::preset_id(p.id) == Some(v.id)), "{}: no preset", v.id);
+    }
+}
+
+/// Each Champions regulation's Showdown ids resolve to the family id
+/// (`championsvgc`, `championsbss`) with that regulation in every table:
+/// the engine's formats, the stream, the channel reader, the validator, the
+/// conformance oracle and this server (listed, validated as itself), with
+/// no special case for any regulation. Reg M-B is refused everywhere.
+#[test]
+fn every_regulation_is_in_every_table() {
+    use pikapro::{Regulation, RegulationFormatKind};
+    for &r in Regulation::ALL {
+        for kind in RegulationFormatKind::ALL {
+            let id = r.showdown_id(kind);
+            // The channel reader: every format, the best-of-3 a series of
+            // its VGC format's games.
+            let series = kind == RegulationFormatKind::VgcBestOf3;
+            let game = Format::for_regulation(r, if series { RegulationFormatKind::Vgc } else { kind }).unwrap();
+            let read = channel::showdown_format(id).unwrap_or_else(|| panic!("the channel reader: {id}"));
+            assert!(read.format.same_rules(&game) && read.format.regulation == Some(r), "{id}");
+            assert_eq!(read.best_of.is_some(), series, "{id}");
+            // The validator: as the regulation (a series as its VGC format).
+            let validation = ValidationFormat::for_regulation(r, kind);
+            assert_eq!(validation.id, game.regulation_format().map(|(r, k)| r.showdown_id(k)).unwrap(), "{id}");
+            assert_eq!(ValidationFormat::by_id(id).map(|v| v.id), Some(validation.id), "{id}");
+            assert_eq!(ValidationFormat::for_preset(id).map(|v| v.id), Some(validation.id), "{id}");
+            if series {
+                assert!(Format::by_id(id).is_none() && formats::find(id).is_none(), "{id}");
+                continue;
+            }
+            // The engine, the stream, the oracle and this server.
+            let format = Format::by_id(id).unwrap_or_else(|| panic!("Format::by_id({id})"));
+            assert!(format.same_rules(&game), "{id}");
+            assert_eq!(format.regulation_format(), Some((r, kind)));
+            let stream = pikapro_server::format::resolve(id).unwrap_or_else(|| panic!("the stream: {id}"));
+            assert!(same_battle(&stream.format, &format) && stream.info.tier == r.format(kind).name, "{id}");
+            assert_eq!(pikapro_conformance::showdown_format(&format), Some(id));
+            assert_eq!(ValidationFormat::for_format(&format).map(|v| v.id), Some(id));
+            let ours = formats::find(id).unwrap_or_else(|| panic!("the server doesn't offer {id}"));
+            let played = ours.format();
+            assert!(ours.listed && ours.validation == Some(id), "{id}");
+            assert_eq!((played.id, played.regulation), (game.id, Some(r)), "{id}");
+        }
+    }
+    for id in ["gen9championsvgc2026regmb", "gen9championsvgc2026regmbbo3", "gen9championsbssregmb"] {
+        assert!(Format::by_id(id).is_none() && ValidationFormat::by_id(id).is_none(), "{id}");
+        assert!(pikapro_server::format::resolve(id).is_none() && channel::showdown_format(id).is_none(), "{id}");
+        assert!(formats::find(id).is_none(), "{id}");
     }
 }

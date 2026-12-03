@@ -36,8 +36,8 @@
 //!
 //! | preset | validated as | [`Mode::Sets`] data |
 //! |---|---|---|
-//! | `championsvgc` | `gen9championsvgc2026regmc` | Champions random battles |
-//! | `championsbss` | `gen9championsbssregmc` | Champions random battles |
+//! | `championsvgc` | `gen9championsvgc2026regmd` (the current regulation) | Champions random battles |
+//! | `championsbss` | `gen9championsbssregmd` (the current regulation) | Champions random battles |
 //! | `gen9vgc` | `gen9vgc2025regi` | Gen 9 random doubles |
 //! | `gen9doubles` | `gen9anythinggoes@@@Species Clause` (Smogon's legality floor) | Gen 9 random doubles |
 //! | `gen9singles` | `gen9anythinggoes@@@Species Clause` (Smogon's legality floor) | Gen 9 random battles |
@@ -376,11 +376,11 @@ impl TeamGenerator {
         TeamGenerator::with_options(format, mode, Options::default())
     }
 
-    /// A generator for a pikapro preset, picked by [`Format::id`]
-    /// (see [`Options`] for what it rejects).
+    /// A generator for a pikapro preset, picked by
+    /// [`ValidationFormat::for_format`] (its id and Champions regulation;
+    /// see [`Options`] for what it rejects).
     pub fn with_options(format: &Format, mode: Mode, options: Options) -> Result<TeamGenerator, Error> {
-        let vformat =
-            ValidationFormat::for_preset(format.id).ok_or_else(|| Error::UnknownFormat(format.id.to_owned()))?;
+        let vformat = ValidationFormat::for_format(format).ok_or_else(|| Error::UnknownFormat(format.id.to_owned()))?;
         // The VGC rulesets adjust levels to 50; Anything Goes and OU keep 100.
         let level = options.level.unwrap_or(vformat.adjust_level.map_or(100, |l| l as u8));
         // The engine takes levels 1 to 100 too.

@@ -11,6 +11,7 @@ use pikapro_data::{AbilityId, BoostId, MoveCategory, MoveData, MoveFlags, MoveTa
 use super::{boost, immune, still};
 use crate::battle::Battle;
 use crate::event::{BattleEvent, EffectName, MoveFrom};
+use crate::format::Mechanics;
 use crate::resolve::events::{self, Effect, EventCtx, Relay};
 use crate::resolve::{actor, heal_by, manipulation, moves as pipeline, multiturn, order, power, targeting};
 use crate::state::{MoveResult, Position, Volatiles};
@@ -62,9 +63,13 @@ pub(super) fn try_hit(
             // `move.accuracy = true`.
             battle.move_state.accuracy_true = true;
             // `addVolatile('flashfire')`: `-start|<holder>|ability: Flash
-            // Fire`; already up, `-immune`.
+            // Fire` (the Champions mod's condition has no `onStart`: no
+            // line); already up, `-immune`.
             let effect = Effect::Ability(ability);
             if events::add_volatile_flag(battle, holder, Volatiles::FLASH_FIRE, "flashfire", Some(source), effect) {
+                if battle.format.mechanics == Mechanics::Champions {
+                    return Some(Relay::Null);
+                }
                 let actor = actor(battle, holder);
                 battle.emit(BattleEvent::EffectStartEnd {
                     actor,
@@ -363,10 +368,20 @@ pub(super) fn redirect_target(
 }
 
 /// Flash Fire's `onEnd`: `removeVolatile('flashfire')` (`-end|<holder>|ability:
-/// Flash Fire|[silent]`).
+/// Flash Fire|[silent]`). The Champions mod's keeps it on a Mega (`if
+/// (!pokemon.species.isMega)`): Mega Evolution, which changes the species
+/// before the ability, doesn't end the boost.
 pub(super) fn flash_fire_end(battle: &mut Battle, holder: Position) -> Option<Relay> {
-    // `removeVolatile` does nothing without HP.
-    if events::remove_volatile_flag(battle, holder, Volatiles::FLASH_FIRE) {
+    if battle.format.mechanics == Mechanics::Champions
+        && battle.state.at(holder).is_some_and(|m| crate::resolve::mega::is_mega(battle, m))
+    {
+        return None;
+    }
+    // `removeVolatile` does nothing without HP. The Champions mod's
+    // condition has no `onEnd`: no line.
+    if events::remove_volatile_flag(battle, holder, Volatiles::FLASH_FIRE)
+        && battle.format.mechanics != Mechanics::Champions
+    {
         let actor = actor(battle, holder);
         battle.emit(BattleEvent::EffectStartEnd {
             actor,

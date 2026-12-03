@@ -63,6 +63,8 @@ expect |-boost|p1a: Falinks|def|1
 expect |-boost|p1a: Falinks|spa|1
 expect |-boost|p1a: Falinks|spd|1
 expect |-boost|p1a: Falinks|spe|1
+expect |-activate|p1a: Falinks|trapped
+expect |-start|p1a: Falinks|move: No Retreat
 expect |move|p2a: Snorlax|Splash|p2a: Snorlax
 expect |-nothing
 expect |
@@ -70,12 +72,8 @@ expect |upkeep
 expect |turn|2
 expect |
 expect |t:|
-expect |move|p1a: Falinks|No Retreat|p1a: Falinks
-expect |-boost|p1a: Falinks|atk|1
-expect |-boost|p1a: Falinks|def|1
-expect |-boost|p1a: Falinks|spa|1
-expect |-boost|p1a: Falinks|spd|1
-expect |-boost|p1a: Falinks|spe|1
+expect |move|p1a: Falinks|No Retreat||[still]
+expect |-fail|p1a: Falinks
 expect |move|p2a: Snorlax|Splash|p2a: Snorlax
 expect |-nothing
 expect |

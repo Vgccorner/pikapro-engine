@@ -1,0 +1,502 @@
+# championsvgc-gen5-75900002-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"gen5,36eb29cf3a88cef5"}
+>player p1 {"name":"Alice","team":"Vivillon-High Plains||PayapaBerry|ShieldDust|Charge,Hurricane|Mild|4,19,16,27,,|F|||50|,,,,,Dark]Rampardos||LifeOrb|MoldBreaker|Charge,MachPunch|Calm|23,,1,27,11,4||||50|,,,,,Poison]Gourgeist||NormalGem|Frisk|Whirlwind,QuiverDance,Megahorn|Timid|1,32,26,1,5,1||||50|,,,,,Poison]Espeon||HeatRock|Synchronize|FrostBreath,Conversion2|Careful|12,10,5,23,10,|M|||50|,,,,,Fairy]Chomp|Corviknight|GrassySeed|Unnerve|Imprison,TeeterDance|Hasty|1,1,18,26,16,3|M|||50|,,,,,Ice]Sir Hops-a-Lot|Rillaboom||GrassySurge|SelfDestruct,SoftBoiled|Mild|16,12,30,,1,7|M|||50|,,,,,Stellar"}
+>reseed gen5,a45ea0db3dab4399
+>player p2 {"name":"Bob","team":"Zoë|Inteleon|MysticWater|Sniper|HelpingHand,NobleRoar|Naughty|3,17,10,24,,5||||50|,,,,,Psychic]Goodra|||Gooey|GuardSwap,Uproar,Counter|Naive|4,17,1,11,4,29|F|||50|,,,,,Bug]Vivillon-Marine||AssaultVest|CompoundEyes|Coaching,BulletSeed,Fling,Encore|Hardy|1,9,4,13,24,14||||50|,,ParkBall,,,Ice]Chomp|VivillonMonsoon|ScopeLens|CompoundEyes|DualWingbeat,WaterPulse,CottonGuard,Attract|Rash|12,1,11,24,13,2||||50|,,,,,Rock]ThisNameIsFarTooLongToKeep|Kommoo|AirBalloon|Overcoat|DoubleHit,Electroweb|Careful|2,14,30,19,,1|F|||50|,,HeavyBall,,,Poison]Big Tony's Pal|Grapploct|ShucaBerry|Technician|DynamicPunch,IcePunch,AquaTail|Bold|2,16,16,,30,2|M|||50|,,,,,Fighting","avatar":"lucas"}
+>p2 team 2641
+>p1 team 1542
+>p2 move Uproar -1 terastal
+>p1 move Teeter Dance 2 terastallize
+>p2 switch 3, move 3 1
+>p1 switch vivillonhighplains
+>p1 switch Rampardos ,  move imprison
+>p1 move 1, switch 4
+>p1 move 1, switch 4
+>p2 move 1 1, move 1 -1
+>p2 move Attract 2 ,  move Ice Punch +1
+>p1 move 1 ,  move 2 +2
+>p1 switch 3, pass
+>p1 move frostbreath -2,move 2 +2
+>p1 switch 3abc
+>p1 move 2 -2, move 2 -1
+>p2 switch Grapploct
+>p2 switch 3, move 1 2
+>p1 move 1 -2, move 2 1
+>p2 move 1 2, move 1 1
+>p1 pass, switch 4
+>p2 switch grapploct
+>p2 move 1 2, move 1 2
+>p1 move 1 1, move 1
+>p1 move Frost Breath -2,move teeterdance
+>p2 switch 3,move Dynamic Punch +1
+>p1 move 1 +2,move Teeter Dance
+>p2 move 4 2, move 3 -1
+>p2 move 4 -2, move icepunch -1
+>p1 
+>p1 undo
+>p1 move Frost Breath +1, move Teeter Dance
+>p2 switch 4, pass
+>p2 move 2 1, move 2 -1
+>p1 move 1 1, move 1
+>p2   skip ,   switch goodra  
+>p1 move Frost Breath +1, move 1
+>p2 move Guard Swap -2 terastallize
+>p2 move 2 1, move 3
+>p2 move 2 1, move 1 -1
+>p1 move 1 1, move 1
+>p1 default
+>p2 move Helping Hand -2 mega, move 2
+>p2 move 2 -2, move 3
+>p2 move 2 -2, move 1 1
+>p1 move 2 -2, move 2
+>p1 undo
+>p1 move frostbreath 2 ,  move Teeter Dance
+>p2 move 1 -2, move 1 1
+>p2 move nobleroar +1
+>p2 move 2 -2
+>p1 move 1 1, move 1
+>p1 move 1
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: You can't choose a target for Uproar
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Your Vivillon doesn't have a move matching teeterdance
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You can't switch to a fainted Pokémon
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+sideupdate
+p1
+|error|[Invalid choice] Unrecognized choice: 
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Your Zoë doesn't have a move matching guardswap
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Zoë can't mega evolve
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't do anything: The game is over
+@message
+update
+|t:|
+|gametype|doubles
+|player|p1|Alice||
+|message|The battle's RNG was reset.
+|player|p2|Bob|lucas|
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Vivillon-High Plains, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Gourgeist, L50, M|
+|poke|p1|Espeon, L50, M|
+|poke|p1|Corviknight, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p2|Inteleon, L50, F|
+|poke|p2|Goodra, L50, F|
+|poke|p2|Vivillon-Marine, L50, F|
+|poke|p2|Vivillon-Monsoon, L50, M|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Grapploct, L50, M|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Vivillon|Vivillon-High Plains, L50, F|159/159
+|switch|p1a: Vivillon|Vivillon-High Plains, L50, F|100/100
+|split|p1
+|switch|p1b: Chomp|Corviknight, L50, M|174/174
+|switch|p1b: Chomp|Corviknight, L50, M|100/100
+|split|p2
+|switch|p2a: Goodra|Goodra, L50, F|169/169
+|switch|p2a: Goodra|Goodra, L50, F|100/100
+|split|p2
+|switch|p2b: Big Tony's Pal|Grapploct, L50, M|157/157
+|switch|p2b: Big Tony's Pal|Grapploct, L50, M|100/100
+|-ability|p1b: Chomp|Unnerve
+|turn|1
+|
+|t:|
+|split|p2
+|switch|p2a: Chomp|Vivillon-Monsoon, L50, M|167/167
+|switch|p2a: Chomp|Vivillon-Monsoon, L50, M|100/100
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|195/195
+|switch|p1a: Rampardos|Rampardos, L50, F|100/100
+|-ability|p1a: Rampardos|Mold Breaker
+|move|p1b: Chomp|Imprison|p1b: Chomp
+|-start|p1b: Chomp|move: Imprison
+|move|p2b: Big Tony's Pal|Aqua Tail|p1a: Rampardos
+|-supereffective|p1a: Rampardos|1
+|split|p1
+|-damage|p1a: Rampardos|67/195
+|-damage|p1a: Rampardos|34/100
+|
+|upkeep
+|turn|2
+|
+|t:|
+|split|p1
+|switch|p1b: Vivillon|Vivillon-High Plains, L50, F|159/159
+|switch|p1b: Vivillon|Vivillon-High Plains, L50, F|100/100
+|move|p2a: Chomp|Dual Wingbeat|p1a: Rampardos
+|-resisted|p1a: Rampardos|1
+|split|p1
+|-damage|p1a: Rampardos|57/195
+|-damage|p1a: Rampardos|29/100
+|-resisted|p1a: Rampardos|1
+|split|p1
+|-damage|p1a: Rampardos|45/195
+|-damage|p1a: Rampardos|23/100
+|-hitcount|p1a: Rampardos|2
+|move|p1a: Rampardos|Charge|p1a: Rampardos
+|-boost|p1a: Rampardos|spd|1
+|-start|p1a: Rampardos|Charge
+|move|p2b: Big Tony's Pal|Dynamic Punch|p2a: Chomp|[miss]
+|-miss|p2b: Big Tony's Pal|p2a: Chomp
+|
+|upkeep
+|turn|3
+|
+|t:|
+|move|p2a: Chomp|Attract|p1b: Vivillon
+|-start|p1b: Vivillon|Attract
+|-activate|p1b: Vivillon|move: Attract|[of] p2a: Chomp
+|move|p1b: Vivillon|Hurricane|p2b: Big Tony's Pal
+|-supereffective|p2b: Big Tony's Pal|1
+|split|p2
+|-damage|p2b: Big Tony's Pal|13/157
+|-damage|p2b: Big Tony's Pal|8/100
+|move|p1a: Rampardos|Charge|p1a: Rampardos
+|-boost|p1a: Rampardos|spd|1
+|-start|p1a: Rampardos|Charge
+|move|p2b: Big Tony's Pal|Ice Punch|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|
+|upkeep
+|
+|t:|
+|split|p1
+|switch|p1a: Espeon|Espeon, L50, M|152/152
+|switch|p1a: Espeon|Espeon, L50, M|100/100
+|turn|4
+|
+|t:|
+|split|p2
+|switch|p2a: Goodra|Goodra, L50, F|169/169
+|switch|p2a: Goodra|Goodra, L50, F|100/100
+|-end|p1b: Vivillon|Attract|[silent]
+|move|p1a: Espeon|Conversion 2|p1b: Vivillon
+|-start|p1a: Espeon|typechange|Electric
+|move|p1b: Vivillon|Hurricane|p1a: Espeon
+|-resisted|p1a: Espeon|1
+|split|p1
+|-damage|p1a: Espeon|115/152
+|-damage|p1a: Espeon|75/100
+|move|p2b: Big Tony's Pal|Dynamic Punch|p1b: Vivillon
+|-resisted|p1b: Vivillon|2
+|split|p1
+|-damage|p1b: Vivillon|131/159
+|-damage|p1b: Vivillon|82/100
+|
+|upkeep
+|turn|5
+|
+|t:|
+|move|p2a: Goodra|Guard Swap|p1b: Vivillon
+|-swapboost|p2a: Goodra|p1b: Vivillon|def, spd|[from] move: Guard Swap
+|move|p1a: Espeon|Frost Breath|p1b: Vivillon
+|-supereffective|p1b: Vivillon|1
+|-crit|p1b: Vivillon
+|split|p1
+|-damage|p1b: Vivillon|0 fnt
+|-damage|p1b: Vivillon|0 fnt
+|faint|p1b: Vivillon
+|move|p2b: Big Tony's Pal|Dynamic Punch|p1a: Espeon|[miss]
+|-miss|p2b: Big Tony's Pal|p1a: Espeon
+|
+|upkeep
+|
+|t:|
+|split|p1
+|switch|p1b: Chomp|Corviknight, L50, M|174/174
+|switch|p1b: Chomp|Corviknight, L50, M|100/100
+|-ability|p1b: Chomp|Unnerve
+|turn|6
+|
+|t:|
+|move|p2a: Goodra|Guard Swap|p1b: Chomp
+|-swapboost|p2a: Goodra|p1b: Chomp|def, spd|[from] move: Guard Swap
+|move|p1a: Espeon|Frost Breath|p2a: Goodra
+|-supereffective|p2a: Goodra|1
+|-crit|p2a: Goodra
+|split|p2
+|-damage|p2a: Goodra|99/169
+|-damage|p2a: Goodra|58/100
+|move|p1b: Chomp|Imprison|p1b: Chomp
+|-start|p1b: Chomp|move: Imprison
+|move|p2b: Big Tony's Pal|Dynamic Punch|p1b: Chomp
+|split|p1
+|-damage|p1b: Chomp|107/174
+|-damage|p1b: Chomp|61/100
+|-start|p1b: Chomp|confusion
+|
+|upkeep
+|turn|7
+|
+|t:|
+|split|p2
+|switch|p2a: Chomp|Vivillon-Monsoon, L50, M|167/167
+|switch|p2a: Chomp|Vivillon-Monsoon, L50, M|100/100
+|move|p1a: Espeon|Frost Breath|p1b: Chomp
+|-crit|p1b: Chomp
+|split|p1
+|-damage|p1b: Chomp|60/174
+|-damage|p1b: Chomp|34/100
+|-activate|p1b: Chomp|confusion
+|move|p1b: Chomp|Teeter Dance|p2b: Big Tony's Pal|[spread] p1a,p2a,p2b
+|-start|p1a: Espeon|confusion
+|-start|p2a: Chomp|confusion
+|-start|p2b: Big Tony's Pal|confusion
+|-activate|p2b: Big Tony's Pal|confusion
+|move|p2b: Big Tony's Pal|Dynamic Punch|p1a: Espeon
+|split|p1
+|-damage|p1a: Espeon|19/152
+|-damage|p1a: Espeon|12/100
+|
+|upkeep
+|turn|8
+|
+|t:|
+|-activate|p1a: Espeon|confusion
+|split|p1
+|-damage|p1a: Espeon|1/152|[from] confusion
+|-damage|p1a: Espeon|1/100|[from] confusion
+|-activate|p2a: Chomp|confusion
+|split|p2
+|-damage|p2a: Chomp|152/167|[from] confusion
+|-damage|p2a: Chomp|91/100|[from] confusion
+|-activate|p1b: Chomp|confusion
+|split|p1
+|-damage|p1b: Chomp|46/174|[from] confusion
+|-damage|p1b: Chomp|26/100|[from] confusion
+|-end|p2b: Big Tony's Pal|confusion
+|move|p2b: Big Tony's Pal|Aqua Tail|p2a: Chomp
+|split|p2
+|-damage|p2a: Chomp|84/167
+|-damage|p2a: Chomp|50/100g
+|
+|upkeep
+|turn|9
+|
+|t:|
+|-activate|p1a: Espeon|confusion
+|move|p1a: Espeon|Frost Breath|p2a: Chomp
+|-supereffective|p2a: Chomp|1
+|-crit|p2a: Chomp
+|split|p2
+|-damage|p2a: Chomp|0 fnt
+|-damage|p2a: Chomp|0 fnt
+|faint|p2a: Chomp
+|-activate|p1b: Chomp|confusion
+|move|p1b: Chomp|Teeter Dance|p2b: Big Tony's Pal|[spread] p1a,p2b
+|-start|p2b: Big Tony's Pal|confusion
+|-activate|p2b: Big Tony's Pal|confusion
+|move|p2b: Big Tony's Pal|Ice Punch|p2: Chomp|[notarget]
+|-fail|p2b: Big Tony's Pal
+|
+|upkeep
+|
+|t:|
+|split|p2
+|switch|p2a: Zoë|Inteleon, L50, F|148/148
+|switch|p2a: Zoë|Inteleon, L50, F|100/100
+|turn|10
+|
+|t:|
+|move|p2a: Zoë|Noble Roar|p1a: Espeon
+|-unboost|p1a: Espeon|atk|1
+|-unboost|p1a: Espeon|spa|1
+|-end|p1a: Espeon|confusion
+|move|p1a: Espeon|Frost Breath|p2a: Zoë
+|-resisted|p2a: Zoë|1
+|-crit|p2a: Zoë
+|split|p2
+|-damage|p2a: Zoë|113/148
+|-damage|p2a: Zoë|76/100
+|-activate|p1b: Chomp|confusion
+|move|p1b: Chomp|Imprison||[still]
+|-fail|p1b: Chomp
+|-activate|p2b: Big Tony's Pal|confusion
+|split|p2
+|-damage|p2b: Big Tony's Pal|0 fnt|[from] confusion
+|-damage|p2b: Big Tony's Pal|0 fnt|[from] confusion
+|faint|p2b: Big Tony's Pal
+|
+|upkeep
+|
+|t:|
+|split|p2
+|switch|p2b: Goodra|Goodra, L50, F|99/169
+|switch|p2b: Goodra|Goodra, L50, F|58/100
+|turn|11
+|
+|t:|
+|move|p2a: Zoë|Noble Roar|p1a: Espeon
+|-unboost|p1a: Espeon|atk|1
+|-unboost|p1a: Espeon|spa|1
+|move|p1a: Espeon|Frost Breath|p2a: Zoë
+|-resisted|p2a: Zoë|1
+|-crit|p2a: Zoë
+|split|p2
+|-damage|p2a: Zoë|73/148
+|-damage|p2a: Zoë|49/100
+|-end|p1b: Chomp|confusion
+|move|p1b: Chomp|Imprison||[still]
+|-fail|p1b: Chomp
+|move|p2b: Goodra|Counter||[still]
+|-fail|p2b: Goodra
+|
+|upkeep
+|turn|12
+|
+|t:|
+|move|p2a: Zoë|Noble Roar|p1a: Espeon
+|-unboost|p1a: Espeon|atk|1
+|-unboost|p1a: Espeon|spa|1
+|move|p2b: Goodra|Guard Swap|p2a: Zoë
+|-swapboost|p2b: Goodra|p2a: Zoë|def, spd|[from] move: Guard Swap
+|move|p1a: Espeon|Frost Breath|p2a: Zoë
+|-resisted|p2a: Zoë|1
+|-crit|p2a: Zoë
+|split|p2
+|-damage|p2a: Zoë|38/148
+|-damage|p2a: Zoë|25/100
+|move|p1b: Chomp|Imprison||[still]
+|-fail|p1b: Chomp
+|
+|upkeep
+|turn|13
+|
+|t:|
+|move|p2a: Zoë|Noble Roar|p2b: Goodra
+|-unboost|p2b: Goodra|atk|1
+|-unboost|p2b: Goodra|spa|1
+|move|p1a: Espeon|Frost Breath|p2b: Goodra
+|-supereffective|p2b: Goodra|1
+|-crit|p2b: Goodra
+|split|p2
+|-damage|p2b: Goodra|19/169
+|-damage|p2b: Goodra|11/100
+|move|p1b: Chomp|Imprison||[still]
+|-fail|p1b: Chomp
+|move|p2b: Goodra|Counter||[still]
+|-fail|p2b: Goodra
+|
+|upkeep
+|turn|14
+|
+|t:|
+|move|p2a: Zoë|Noble Roar|p2b: Goodra
+|-unboost|p2b: Goodra|atk|1
+|-unboost|p2b: Goodra|spa|1
+|move|p2b: Goodra|Guard Swap|p1a: Espeon
+|-swapboost|p2b: Goodra|p1a: Espeon|def, spd|[from] move: Guard Swap
+|move|p1a: Espeon|Conversion 2|p1b: Chomp
+|-start|p1a: Espeon|typechange|Steel
+|move|p1b: Chomp|Teeter Dance|p2b: Goodra|[spread] p1a,p2a,p2b
+|-start|p1a: Espeon|confusion
+|-start|p2a: Zoë|confusion
+|-start|p2b: Goodra|confusion
+|
+|upkeep
+|turn|15
+|
+|t:|
+|-activate|p2a: Zoë|confusion
+|move|p2a: Zoë|Helping Hand|p2b: Goodra
+|-singleturn|p2b: Goodra|Helping Hand|[of] p2a: Zoë
+|-activate|p2b: Goodra|confusion
+|move|p2b: Goodra|Guard Swap|p1a: Espeon
+|-swapboost|p2b: Goodra|p1a: Espeon|def, spd|[from] move: Guard Swap
+|-activate|p1a: Espeon|confusion
+|move|p1a: Espeon|Frost Breath|p2b: Goodra
+|-supereffective|p2b: Goodra|1
+|-crit|p2b: Goodra
+|split|p2
+|-damage|p2b: Goodra|0 fnt
+|-damage|p2b: Goodra|0 fnt
+|faint|p2b: Goodra
+|move|p1b: Chomp|Teeter Dance||[still]|[spread] 
+|-fail|p1b: Chomp
+|
+|upkeep
+|turn|16
+|
+|t:|
+|-activate|p2a: Zoë|confusion
+|split|p2
+|-damage|p2a: Zoë|13/148|[from] confusion
+|-damage|p2a: Zoë|8/100|[from] confusion
+|-activate|p1a: Espeon|confusion
+|move|p1a: Espeon|Frost Breath|p2a: Zoë
+|-resisted|p2a: Zoë|1
+|-crit|p2a: Zoë
+|split|p2
+|-damage|p2a: Zoë|0 fnt
+|-damage|p2a: Zoë|0 fnt
+|faint|p2a: Zoë
+|
+|win|Alice
+@message
+sideupdate
+p1
+|request|null
+@message
+sideupdate
+p2
+|request|null
+@message
+end
+{"winner":"Alice","seed":"gen5,36eb29cf3a88cef5","turns":16,"p1":"Alice","p2":"Bob","p1team":[{"name":"Vivillon","species":"Vivillon-High Plains","item":"Payapa Berry","ability":"Shield Dust","moves":["Charge","Hurricane"],"nature":"Mild","evs":{"hp":4,"atk":19,"def":16,"spa":27,"spd":0,"spe":0},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Dark","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Rampardos","species":"Rampardos","item":"Life Orb","ability":"Mold Breaker","moves":["Charge","Mach Punch"],"nature":"Calm","evs":{"hp":23,"atk":0,"def":1,"spa":27,"spd":11,"spe":4},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Gourgeist","species":"Gourgeist","item":"Normal Gem","ability":"Frisk","moves":["Whirlwind","Quiver Dance","Megahorn"],"nature":"Timid","evs":{"hp":1,"atk":32,"def":26,"spa":1,"spd":5,"spe":1},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Espeon","species":"Espeon","item":"Heat Rock","ability":"Synchronize","moves":["Frost Breath","Conversion 2"],"nature":"Careful","evs":{"hp":12,"atk":10,"def":5,"spa":23,"spd":10,"spe":0},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Chomp","species":"Corviknight","item":"Grassy Seed","ability":"Unnerve","moves":["Imprison","Teeter Dance"],"nature":"Hasty","evs":{"hp":1,"atk":1,"def":18,"spa":26,"spd":16,"spe":3},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Ice","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Sir Hops-a-Lot","species":"Rillaboom","item":"","ability":"Grassy Surge","moves":["Self-Destruct","Soft-Boiled"],"nature":"Mild","evs":{"hp":16,"atk":12,"def":30,"spa":0,"spd":1,"spe":7},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Stellar","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Zoë","species":"Inteleon","item":"Mystic Water","ability":"Sniper","moves":["Helping Hand","Noble Roar"],"nature":"Naughty","evs":{"hp":3,"atk":17,"def":10,"spa":24,"spd":0,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Goodra","species":"Goodra","item":"","ability":"Gooey","moves":["Guard Swap","Uproar","Counter"],"nature":"Naive","evs":{"hp":4,"atk":17,"def":1,"spa":11,"spd":4,"spe":29},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Bug","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Vivillon","species":"Vivillon-Marine","item":"Assault Vest","ability":"Compound Eyes","moves":["Coaching","Bullet Seed","Fling","Encore"],"nature":"Hardy","evs":{"hp":1,"atk":9,"def":4,"spa":13,"spd":24,"spe":14},"level":50,"happiness":255,"hpType":"","pokeball":"Park Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ice","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Chomp","species":"Vivillon-Monsoon","item":"Scope Lens","ability":"Compound Eyes","moves":["Dual Wingbeat","Water Pulse","Cotton Guard","Attract"],"nature":"Rash","evs":{"hp":12,"atk":1,"def":11,"spa":24,"spd":13,"spe":2},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Rock","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"ThisNameIsFarTooLongToKeep","species":"Kommo-o","item":"Air Balloon","ability":"Overcoat","moves":["Double Hit","Electroweb"],"nature":"Careful","evs":{"hp":2,"atk":14,"def":30,"spa":19,"spd":0,"spe":1},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Heavy Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Big Tony's Pal","species":"Grapploct","item":"Shuca Berry","ability":"Technician","moves":["Dynamic Punch","Ice Punch","Aqua Tail"],"nature":"Bold","evs":{"hp":2,"atk":16,"def":16,"spa":0,"spd":30,"spe":2},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fighting","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[2,0],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmd\",\"seed\":\"gen5,36eb29cf3a88cef5\"}",">player p1 {\"name\":\"Alice\",\"team\":\"Vivillon-High Plains||PayapaBerry|ShieldDust|Charge,Hurricane|Mild|4,19,16,27,,|F|||50|,,,,,Dark]Rampardos||LifeOrb|MoldBreaker|Charge,MachPunch|Calm|23,,1,27,11,4||||50|,,,,,Poison]Gourgeist||NormalGem|Frisk|Whirlwind,QuiverDance,Megahorn|Timid|1,32,26,1,5,1||||50|,,,,,Poison]Espeon||HeatRock|Synchronize|FrostBreath,Conversion2|Careful|12,10,5,23,10,|M|||50|,,,,,Fairy]Chomp|Corviknight|GrassySeed|Unnerve|Imprison,TeeterDance|Hasty|1,1,18,26,16,3|M|||50|,,,,,Ice]Sir Hops-a-Lot|Rillaboom||GrassySurge|SelfDestruct,SoftBoiled|Mild|16,12,30,,1,7|M|||50|,,,,,Stellar\"}",">reseed 42078,41179,15787,17305",">player p2 {\"name\":\"Bob\",\"team\":\"Zoë|Inteleon|MysticWater|Sniper|HelpingHand,NobleRoar|Naughty|3,17,10,24,,5||||50|,,,,,Psychic]Goodra|||Gooey|GuardSwap,Uproar,Counter|Naive|4,17,1,11,4,29|F|||50|,,,,,Bug]Vivillon-Marine||AssaultVest|CompoundEyes|Coaching,BulletSeed,Fling,Encore|Hardy|1,9,4,13,24,14||||50|,,ParkBall,,,Ice]Chomp|VivillonMonsoon|ScopeLens|CompoundEyes|DualWingbeat,WaterPulse,CottonGuard,Attract|Rash|12,1,11,24,13,2||||50|,,,,,Rock]ThisNameIsFarTooLongToKeep|Kommoo|AirBalloon|Overcoat|DoubleHit,Electroweb|Careful|2,14,30,19,,1|F|||50|,,HeavyBall,,,Poison]Big Tony's Pal|Grapploct|ShucaBerry|Technician|DynamicPunch,IcePunch,AquaTail|Bold|2,16,16,,30,2|M|||50|,,,,,Fighting\",\"avatar\":\"lucas\"}",">p1 team 1, 5, 4, 2",">p2 team 2, 6, 4, 1",">p1 switch 4, move imprison",">p2 switch 3, move aquatail +1",">p1 move charge, switch 4",">p2 move dualwingbeat +1, move dynamicpunch -1",">p1 move charge, move hurricane +2",">p2 move attract +2, move icepunch +1",">p1 switch 3, pass",">p1 move conversion2 -2, move hurricane -1",">p2 switch 3, move dynamicpunch +2",">p1 move frostbreath -2, move hurricane +1",">p2 move guardswap +2, move dynamicpunch +1",">p1 pass, switch 4",">p1 move frostbreath +1, move imprison",">p2 move guardswap +2, move dynamicpunch +2",">p1 move frostbreath -2, move teeterdance",">p2 switch 3, move dynamicpunch +1",">p1 move frostbreath +2, move teeterdance",">p2 move attract +2, move aquatail -1",">p1 move frostbreath +1, move teeterdance",">p2 move attract -2, move icepunch -1",">p2 switch 4, pass",">p1 move frostbreath +1, move imprison",">p2 move nobleroar +1, move icepunch -1",">p2 pass, switch 3",">p1 move frostbreath +1, move imprison",">p2 move nobleroar +1, move counter",">p1 move frostbreath +1, move imprison",">p2 move nobleroar +1, move guardswap -1",">p1 move frostbreath, move imprison",">p2 move nobleroar -2, move counter",">p1 move conversion2 -2, move teeterdance",">p2 move nobleroar -2, move guardswap +1",">p1 move frostbreath +2, move teeterdance",">p2 move helpinghand -2, move guardswap +1",">p1 move frostbreath +1, move imprison",">p2 move nobleroar -2, pass"]}

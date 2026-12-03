@@ -208,7 +208,7 @@ fn one_game(g: &Game, o: &Game, side: SideId, seed: u64, ots: bool, dump: Option
             base
         }
         Err(_) => {
-            stats.panics.push(format!("plain {} seed {seed} {side:?}", g.format.id));
+            stats.panics.push(format!("plain {} seed {seed} {side:?}", g.format.lookup_id()));
             return stats;
         }
     };
@@ -231,7 +231,7 @@ fn one_game(g: &Game, o: &Game, side: SideId, seed: u64, ots: bool, dump: Option
         }));
         match r {
             Ok(st) => stats.extend(st),
-            Err(_) => stats.panics.push(format!("legal {l:?} {} seed {seed} {side:?}", g.format.id)),
+            Err(_) => stats.panics.push(format!("legal {l:?} {} seed {seed} {side:?}", g.format.lookup_id())),
         }
     }
     illegal(g, side, seed, o, &mut stats, dump);
@@ -243,7 +243,7 @@ fn one_game(g: &Game, o: &Game, side: SideId, seed: u64, ots: bool, dump: Option
         }));
         match r {
             Ok(st) => stats.extend(st),
-            Err(_) => stats.panics.push(format!("series {} seed {seed} {side:?}", g.format.id)),
+            Err(_) => stats.panics.push(format!("series {} seed {seed} {side:?}", g.format.lookup_id())),
         }
     }
     stats
@@ -424,9 +424,11 @@ fn feed_game(
             if crate::channel::named_alike(g.chunks[..=k].iter().flat_map(|c| &c.lines), &g.shared) {
                 excused = true;
             } else {
-                stats
-                    .unsound
-                    .push(format!("{tag} {} seed {seed} {side:?} chunk {k}: {v} <{}> {legal:?}", g.format.id, v.what));
+                stats.unsound.push(format!(
+                    "{tag} {} seed {seed} {side:?} chunk {k}: {v} <{}> {legal:?}",
+                    g.format.lookup_id(),
+                    v.what
+                ));
                 break;
             }
         }
@@ -443,9 +445,10 @@ fn feed_game(
             } else {
                 "needs_action"
             };
-            stats
-                .differs
-                .push(format!("{tag} {} seed {seed} {side:?} chunk {k}: {what} differs {legal:?}", g.format.id));
+            stats.differs.push(format!(
+                "{tag} {} seed {seed} {side:?} chunk {k}: {what} differs {legal:?}",
+                g.format.lookup_id()
+            ));
             break;
         }
         views.push(snap);
@@ -569,7 +572,7 @@ fn illegal(g: &Game, side: SideId, seed: u64, other: &Game, stats: &mut FuzzStat
             let _ = s.recorded_series().and_then(Series::next_game);
             check_consistent(s.tracker())
         }));
-        let tag = format!("{} seed {seed} {side:?} round {round}: {what:?}", g.format.id);
+        let tag = format!("{} seed {seed} {side:?} round {round}: {what:?}", g.format.lookup_id());
         match res {
             Ok(Ok(())) => continue,
             Ok(Err(v)) => stats.inconsistent.push(format!("{tag}: {v}")),
@@ -577,7 +580,7 @@ fn illegal(g: &Game, side: SideId, seed: u64, other: &Game, stats: &mut FuzzStat
         }
         if let Some(dir) = dump {
             let _ = std::fs::create_dir_all(dir);
-            let path = dir.join(format!("channel-fuzz-{}-{seed}-{side:?}-{round}.txt", g.format.id));
+            let path = dir.join(format!("channel-fuzz-{}-{seed}-{side:?}-{round}.txt", g.format.lookup_id()));
             let _ = std::fs::write(path, m.join("\n"));
         }
     }
@@ -593,12 +596,12 @@ fn series(g: &Game, side: SideId, seed: u64, stats: &mut FuzzStats) {
     let s0 = Series::new(3);
     let (s1, _) = feed_game(g, side, Legal::default(), seed, Some(&s0), None, stats, "series-g1");
     let Some(rec1) = s1.recorded_series().cloned() else {
-        stats.series.push(format!("{} seed {seed} {side:?}: game 1 not recorded", g.format.id));
+        stats.series.push(format!("{} seed {seed} {side:?}: game 1 not recorded", g.format.lookup_id()));
         return;
     };
     let winner = last.battle.result().and_then(|r| r.winner);
     if s1.winner() != winner {
-        stats.series.push(format!("{} seed {seed}: winner {:?} vs {winner:?}", g.format.id, s1.winner()));
+        stats.series.push(format!("{} seed {seed}: winner {:?} vs {winner:?}", g.format.lookup_id(), s1.winner()));
     }
     let Some(next) = rec1.next_game() else { return };
     // Game 2: the same channel, its `|win|` turned into `|tie`.
@@ -639,7 +642,9 @@ fn series(g: &Game, side: SideId, seed: u64, stats: &mut FuzzStats) {
                 && r.series_row() == full.series_row()
                 && r.obs() == full.obs();
             if !same {
-                stats.series.push(format!("{} seed {seed} {side:?}: rejoin at chunk {k} differs", g.format.id));
+                stats
+                    .series
+                    .push(format!("{} seed {seed} {side:?}: rejoin at chunk {k} differs", g.format.lookup_id()));
             }
         }
         if full.needs_action() {
@@ -649,14 +654,16 @@ fn series(g: &Game, side: SideId, seed: u64, stats: &mut FuzzStats) {
     match full.recorded_series() {
         Some(r) => {
             if r.ties != 1 || r.previous.len() != 2 || r.game != 2 {
-                stats.series.push(format!("{} seed {seed}: tie game recorded as {:?}", g.format.id, r.row()));
+                stats.series.push(format!("{} seed {seed}: tie game recorded as {:?}", g.format.lookup_id(), r.row()));
             }
             let row = full.series_row().unwrap_or_default();
             let (mine, theirs) = (rec1.wins[side.index()], rec1.wins[side.foe().index()]);
             if row[..3] != [2, mine, theirs] || r.result == SeriesResult::Ongoing && row[3] != 0 {
-                stats.series.push(format!("{} seed {seed}: row {row:?} after a tie (1-0 before)", g.format.id));
+                stats
+                    .series
+                    .push(format!("{} seed {seed}: row {row:?} after a tie (1-0 before)", g.format.lookup_id()));
             }
         }
-        None => stats.series.push(format!("{} seed {seed}: game 2 (tie) not recorded", g.format.id)),
+        None => stats.series.push(format!("{} seed {seed}: game 2 (tie) not recorded", g.format.lookup_id())),
     }
 }

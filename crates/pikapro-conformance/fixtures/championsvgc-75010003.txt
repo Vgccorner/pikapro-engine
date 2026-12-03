@@ -1,0 +1,754 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 0362 c813 822f f47a
+genders drawn
+team p1
+Big Tony's Pal (Gengar) (M) @ Gengarite
+Ability: Cursed Body
+Level: 50
+Tera Type: Fighting
+EVs: 1 HP / 1 Atk / 25 SpA / 16 SpD / 23 Spe
+Naughty Nature
+- Self-Destruct
+
+Clawitzer (F) @ Wacan Berry
+Ability: Mega Launcher
+Level: 50
+Tera Type: Normal
+EVs: 30 HP / 7 Atk / 16 Def / 3 SpA / 10 SpD
+Rash Nature
+- Will-O-Wisp
+- Clear Smog
+- Spiky Shield
+- Pin Missile
+
+Dedenne (M)
+Ability: Cheek Pouch
+Level: 50
+Tera Type: Electric
+EVs: 12 HP / 1 Atk / 15 Def / 21 SpA / 14 SpD
+Hasty Nature
+- Cotton Guard
+- Sky Attack
+
+Mr. Bubbles (Heracross)
+Ability: Guts
+Level: 50
+Shiny: Yes
+Tera Type: Ground
+EVs: 3 HP / 6 Atk / 5 Def / 24 SpA / 2 SpD / 26 Spe
+Jolly Nature
+- Aqua Tail
+
+Goodra-Hisui @ Chesto Berry
+Ability: Gooey
+Level: 50
+Shiny: Yes
+Tera Type: Ghost
+EVs: 10 HP / 1 Atk / 6 Def / 17 SpA / 17 SpD / 14 Spe
+Timid Nature
+- Water Pulse
+- Wood Hammer
+
+Chomp (Perrserker) (M)
+Ability: Battle Armor
+Level: 50
+Tera Type: Ghost
+EVs: 1 HP / 24 Atk / 2 Def / 1 SpA / 22 SpD / 15 Spe
+Modest Nature
+- Apple Acid
+- Wood Hammer
+- Moonblast
+- Ceaseless Edge
+end
+team p2
+Nibbles (Quaquaval) (M) @ Leek
+Ability: Torrent
+Level: 50
+Tera Type: Fire
+EVs: 6 HP / 12 Def / 23 SpA / 20 SpD / 5 Spe
+Careful Nature
+- Snap Trap
+
+Heatran (M) @ Heatranite
+Ability: Flash Fire
+Level: 50
+Tera Type: Steel
+EVs: 7 HP / 7 Atk / 1 SpA / 23 SpD / 21 Spe
+Careful Nature
+- Ice Spinner
+- Quiver Dance
+- Toxic Thread
+- Iron Head
+
+Polteageist @ Haban Berry
+Ability: Cursed Body
+Level: 50
+Tera Type: Bug
+EVs: 20 Atk / 27 Def / 19 SpD
+Sassy Nature
+- Comeuppance
+- Ceaseless Edge
+- Glare
+
+Zangoose @ Bright Powder
+Ability: Toxic Boost
+Level: 50
+Tera Type: Water
+EVs: 4 HP / 17 Atk / 1 Def / 13 SpA / 5 SpD / 25 Spe
+Mild Nature
+- Hex
+- Baby-Doll Eyes
+- Body Slam
+- Light Screen
+
+Milotic (M) @ Tanga Berry
+Ability: Cute Charm
+Level: 50
+Tera Type: Rock
+EVs: 11 HP / 24 SpA / 31 SpD
+Docile Nature
+- Spikes
+- Trick Room
+- Reversal
+
+Chomp (Simisear)
+Ability: Gluttony
+Level: 50
+Tera Type: Fairy
+EVs: 15 HP / 1 Atk / 12 SpA / 14 SpD / 14 Spe
+Bashful Nature
+- Terrain Pulse
+- Scorching Sands
+- Aqua Ring
+end
+choice p1 team 4123
+choice p2 team 6143
+choice p1 switch 4, switch 3
+choice p2 move 1 2, switch 4
+choice p1 move 1, move 1 1
+choice p2 switch zangoose,move Comeuppance
+choice p1 move skyattack 1,move Pin Missile 2
+choice p2 move 4, move 2 1
+choice p1 move 1,move will-o-wisp 2
+choice p2 move bodyslam +1 ,  move ceaselessedge -1
+choice p1 move 1, move 3
+choice p2 move 1 -2, move 3 2
+choice p1 switch 3, switch 4
+choice p2 move 1 -2, move 2 -1
+choice p2 default
+choice p1 move 1, move 1 -1
+choice p2 move Aqua Ring, move Glare 2
+choice p1 switch 3, pass
+choice p2 move 1 -2, move 2 1
+choice p1 move Sky Attack -2 ,  move aquatail +2
+choice p2 pass,switch 4
+choice p1 default
+choice p2 move 1 -2 ,  move Snap Trap 2
+choice p1 pass, switch 4
+choice p2 move Aqua Ring, move 1 -1
+choice p1 move 2 2, move 4 1
+choice p2 move 2 2, move Snap Trap -1
+choice p1 move 1,move Pin Missile 1
+choice p2 move 3, move 1 1
+choice p1 move 1, move 2 -1
+choice p2 move Scorching Sands -2 ,  move 1 2
+choice p1 default
+choice p2 move 1 -2, move snaptrap -1
+choice p1 default
+choice p2 move 3, pass
+choice p1 skip, move 2 1
+expect |t:|
+expect |gametype|doubles
+expect |rng|2|1
+expect |rng|2|1
+expect |player|p1|p1||
+expect |rng|2|0
+expect |rng|2|0
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Gengar, L50, M|
+expect |poke|p1|Clawitzer, L50, F|
+expect |poke|p1|Dedenne, L50, M|
+expect |poke|p1|Heracross, L50, F, shiny|
+expect |poke|p1|Goodra-Hisui, L50, F, shiny|
+expect |poke|p1|Perrserker, L50, M|
+expect |poke|p2|Quaquaval, L50, M|
+expect |poke|p2|Heatran, L50, M|
+expect |poke|p2|Polteageist, L50|
+expect |poke|p2|Zangoose, L50, M|
+expect |poke|p2|Milotic, L50, M|
+expect |poke|p2|Simisear, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Mr. Bubbles|Heracross, L50, F, shiny|158/158
+expect |switch|p1a: Mr. Bubbles|Heracross, L50, F, shiny|100/100
+expect |split|p1
+expect |switch|p1b: Big Tony's Pal|Gengar, L50, M|136/136
+expect |switch|p1b: Big Tony's Pal|Gengar, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Chomp|Simisear, L50, M|165/165
+expect |switch|p2a: Chomp|Simisear, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Nibbles|Quaquaval, L50, M|166/166
+expect |switch|p2b: Nibbles|Quaquaval, L50, M|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|176/176
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|100/100
+expect |split|p1
+expect |switch|p1a: Dedenne|Dedenne, L50, M|154/154
+expect |switch|p1a: Dedenne|Dedenne, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Polteageist|Polteageist, L50|135/135
+expect |switch|p2b: Polteageist|Polteageist, L50|100/100
+expect |move|p2a: Chomp|Terrain Pulse|p1b: Clawitzer
+expect |rng|100|22
+expect |rng|24|9
+expect |rng|16|1
+expect |split|p1
+expect |-damage|p1b: Clawitzer|149/176
+expect |-damage|p1b: Clawitzer|84/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Zangoose|Zangoose, L50, M|152/152
+expect |switch|p2a: Zangoose|Zangoose, L50, M|100/100
+expect |move|p1a: Dedenne|Cotton Guard|p1a: Dedenne
+expect |-boost|p1a: Dedenne|def|3
+expect |move|p2b: Polteageist|Comeuppance||[still]
+expect |-fail|p2b: Polteageist
+expect |move|p1b: Clawitzer|Will-O-Wisp|p2a: Zangoose
+expect |rng|100|55
+expect |-status|p2a: Zangoose|brn
+expect |
+expect |split|p2
+expect |-damage|p2a: Zangoose|143/152 brn|[from] brn
+expect |-damage|p2a: Zangoose|94/100 brn|[from] brn
+expect |upkeep
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p2a: Zangoose|Light Screen|p2a: Zangoose
+expect |-sidestart|p2: p2|move: Light Screen
+expect |move|p1a: Dedenne|Sky Attack||[still]
+expect |-prepare|p1a: Dedenne|Sky Attack
+expect |move|p2b: Polteageist|Ceaseless Edge|p1a: Dedenne
+expect |rng|100|17
+expect |rng|24|3
+expect |rng|16|7
+expect |-resisted|p1a: Dedenne|1
+expect |split|p1
+expect |-damage|p1a: Dedenne|147/154
+expect |-damage|p1a: Dedenne|95/100
+expect |rng|100|2
+expect |-sidestart|p1: p1|Spikes
+expect |move|p1b: Clawitzer|Pin Missile|p2b: Polteageist
+expect |rng|100|68
+expect |rng|20|3
+expect |rng|24|6
+expect |rng|16|12
+expect |-resisted|p2b: Polteageist|1
+expect |split|p2
+expect |-damage|p2b: Polteageist|131/135
+expect |-damage|p2b: Polteageist|97/100
+expect |rng|10|7
+expect |rng|24|0
+expect |rng|16|11
+expect |-resisted|p2b: Polteageist|1
+expect |-crit|p2b: Polteageist
+expect |split|p2
+expect |-damage|p2b: Polteageist|124/135
+expect |-damage|p2b: Polteageist|91/100
+expect |rng|10|9
+expect |-hitcount|p2b: Polteageist|2
+expect |
+expect |split|p2
+expect |-damage|p2a: Zangoose|134/152 brn|[from] brn
+expect |-damage|p2a: Zangoose|88/100 brn|[from] brn
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p2a: Zangoose|Body Slam|p1a: Dedenne
+expect |rng|100|29
+expect |rng|24|16
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Dedenne|129/154
+expect |-damage|p1a: Dedenne|83/100
+expect |rng|100|95
+expect |move|p1a: Dedenne|Sky Attack|p2a: Zangoose|[from] lockedmove
+expect |rng|100|74
+expect |rng|8|7
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Zangoose|73/152 brn
+expect |-damage|p2a: Zangoose|48/100 brn
+expect |rng|100|59
+expect |move|p2b: Polteageist|Ceaseless Edge|p2a: Zangoose
+expect |rng|100|31
+expect |rng|24|8
+expect |rng|16|1
+expect |split|p2
+expect |-damage|p2a: Zangoose|31/152 brn
+expect |-damage|p2a: Zangoose|20/100y brn
+expect |rng|100|33
+expect |-sidestart|p1: p1|Spikes
+expect |move|p1b: Clawitzer|Will-O-Wisp|p2b: Polteageist
+expect |rng|100|75
+expect |-status|p2b: Polteageist|brn
+expect |
+expect |split|p2
+expect |-damage|p2a: Zangoose|22/152 brn|[from] brn
+expect |-damage|p2a: Zangoose|14/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2b: Polteageist|116/135 brn|[from] brn
+expect |-damage|p2b: Polteageist|85/100 brn|[from] brn
+expect |upkeep
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1b: Clawitzer|Spiky Shield|p1b: Clawitzer
+expect |-singleturn|p1b: Clawitzer|move: Protect
+expect |move|p2a: Zangoose|Hex|p2b: Polteageist
+expect |rng|100|85
+expect |rng|24|21
+expect |rng|16|9
+expect |-supereffective|p2b: Polteageist|1
+expect |split|p2
+expect |-damage|p2b: Polteageist|73/135 brn
+expect |-damage|p2b: Polteageist|54/100 brn
+expect |rng|10|5
+expect |move|p1a: Dedenne|Cotton Guard|p1a: Dedenne
+expect |-boost|p1a: Dedenne|def|3
+expect |move|p2b: Polteageist|Glare|p1b: Clawitzer
+expect |-activate|p1b: Clawitzer|move: Protect
+expect |
+expect |rng|2|0
+expect |split|p2
+expect |-damage|p2a: Zangoose|13/152 brn|[from] brn
+expect |-damage|p2a: Zangoose|8/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2b: Polteageist|65/135 brn|[from] brn
+expect |-damage|p2b: Polteageist|48/100 brn|[from] brn
+expect |upkeep
+expect |turn|6
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Big Tony's Pal|Gengar, L50, M|136/136
+expect |switch|p1a: Big Tony's Pal|Gengar, L50, M|100/100
+expect |split|p1
+expect |-damage|p1a: Big Tony's Pal|114/136|[from] Spikes
+expect |-damage|p1a: Big Tony's Pal|83/100|[from] Spikes
+expect |split|p1
+expect |switch|p1b: Mr. Bubbles|Heracross, L50, F, shiny|158/158
+expect |switch|p1b: Mr. Bubbles|Heracross, L50, F, shiny|100/100
+expect |split|p1
+expect |-damage|p1b: Mr. Bubbles|132/158|[from] Spikes
+expect |-damage|p1b: Mr. Bubbles|83/100|[from] Spikes
+expect |move|p2a: Zangoose|Hex|p2b: Polteageist
+expect |rng|100|74
+expect |rng|24|12
+expect |rng|16|3
+expect |-supereffective|p2b: Polteageist|1
+expect |split|p2
+expect |-damage|p2b: Polteageist|20/135 brn
+expect |-damage|p2b: Polteageist|14/100 brn
+expect |rng|10|7
+expect |move|p2b: Polteageist|Ceaseless Edge|p2a: Zangoose
+expect |rng|100|70
+expect |rng|24|15
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Zangoose|0 fnt
+expect |-damage|p2a: Zangoose|0 fnt
+expect |rng|100|69
+expect |-sidestart|p1: p1|Spikes
+expect |faint|p2a: Zangoose
+expect |
+expect |split|p2
+expect |-damage|p2b: Polteageist|12/135 brn|[from] brn
+expect |-damage|p2b: Polteageist|8/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Chomp|Simisear, L50, M|165/165
+expect |switch|p2a: Chomp|Simisear, L50, M|100/100
+expect |turn|7
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1a: Big Tony's Pal|Self-Destruct|p2a: Chomp|[spread] p1b,p2a
+expect |-immune|p2b: Polteageist
+expect |rng|100|29
+expect |rng|100|89
+expect |rng|24|18
+expect |rng|16|15
+expect |rng|24|11
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: Mr. Bubbles|79/158
+expect |-damage|p1b: Mr. Bubbles|50/100y
+expect |split|p2
+expect |-damage|p2a: Chomp|99/165
+expect |-damage|p2a: Chomp|60/100
+expect |faint|p1a: Big Tony's Pal
+expect |move|p1b: Mr. Bubbles|Aqua Tail|p1: Big Tony's Pal|[notarget]
+expect |-fail|p1b: Mr. Bubbles
+expect |move|p2a: Chomp|Aqua Ring|p2a: Chomp
+expect |-start|p2a: Chomp|Aqua Ring
+expect |move|p2b: Polteageist|Glare|p1b: Mr. Bubbles
+expect |rng|100|32
+expect |-status|p1b: Mr. Bubbles|par
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|109/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|66/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2b: Polteageist|4/135 brn|[from] brn
+expect |-damage|p2b: Polteageist|2/100 brn|[from] brn
+expect |-sideend|p2: p2|move: Light Screen
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Dedenne|Dedenne, L50, M|129/154
+expect |switch|p1a: Dedenne|Dedenne, L50, M|83/100
+expect |split|p1
+expect |-damage|p1a: Dedenne|91/154|[from] Spikes
+expect |-damage|p1a: Dedenne|59/100|[from] Spikes
+expect |turn|8
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Terrain Pulse|p2b: Polteageist
+expect |-immune|p2b: Polteageist
+expect |move|p1a: Dedenne|Sky Attack||[still]
+expect |-prepare|p1a: Dedenne|Sky Attack
+expect |move|p2b: Polteageist|Ceaseless Edge|p1a: Dedenne|[miss]
+expect |rng|100|92
+expect |-miss|p2b: Polteageist|p1a: Dedenne
+expect |rng|8|2
+expect |move|p1b: Mr. Bubbles|Aqua Tail|p2b: Polteageist
+expect |rng|100|47
+expect |rng|24|15
+expect |rng|16|4
+expect |split|p2
+expect |-damage|p2b: Polteageist|0 fnt
+expect |-damage|p2b: Polteageist|0 fnt
+expect |rng|10|2
+expect |-start|p1b: Mr. Bubbles|Disable|Aqua Tail|[from] ability: Cursed Body|[of] p2b: Polteageist
+expect |faint|p2b: Polteageist
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|119/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|72/100|[from] Aqua Ring
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Nibbles|Quaquaval, L50, M|166/166
+expect |switch|p2b: Nibbles|Quaquaval, L50, M|100/100
+expect |turn|9
+expect |rng|2|1
+expect |rng|2|0
+expect |
+expect |t:|
+expect |rng|2|1
+expect |move|p2a: Chomp|Terrain Pulse|p2b: Nibbles
+expect |rng|100|55
+expect |rng|24|9
+expect |rng|16|5
+expect |split|p2
+expect |-damage|p2b: Nibbles|144/166
+expect |-damage|p2b: Nibbles|86/100
+expect |rng|2|1
+expect |move|p1a: Dedenne|Sky Attack|p1b: Mr. Bubbles|[from] lockedmove
+expect |rng|100|7
+expect |rng|8|1
+expect |rng|16|4
+expect |-supereffective|p1b: Mr. Bubbles|2
+expect |split|p1
+expect |-damage|p1b: Mr. Bubbles|0 fnt
+expect |-damage|p1b: Mr. Bubbles|0 fnt
+expect |rng|100|57
+expect |faint|p1b: Mr. Bubbles
+expect |rng|1|0
+expect |rng|2|1
+expect |rng|1|0
+expect |move|p2b: Nibbles|Snap Trap|p1a: Dedenne
+expect |rng|100|99
+expect |rng|24|23
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Dedenne|67/154
+expect |-damage|p1a: Dedenne|43/100
+expect |rng|2|1
+expect |-activate|p1a: Dedenne|move: Snap Trap|[of] p2b: Nibbles
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|129/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|78/100|[from] Aqua Ring
+expect |split|p1
+expect |-damage|p1a: Dedenne|48/154|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p1a: Dedenne|31/100|[from] move: Snap Trap|[partiallytrapped]
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|149/176
+expect |switch|p1b: Clawitzer|Clawitzer, L50, F|84/100
+expect |split|p1
+expect |-damage|p1b: Clawitzer|105/176|[from] Spikes
+expect |-damage|p1b: Clawitzer|59/100|[from] Spikes
+expect |turn|10
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Aqua Ring||[still]
+expect |-fail|p2a: Chomp
+expect |move|p1a: Dedenne|Sky Attack||[still]
+expect |-prepare|p1a: Dedenne|Sky Attack
+expect |move|p2b: Nibbles|Snap Trap|p2a: Chomp
+expect |rng|100|54
+expect |rng|24|0
+expect |rng|16|2
+expect |-resisted|p2a: Chomp|1
+expect |-crit|p2a: Chomp
+expect |split|p2
+expect |-damage|p2a: Chomp|110/165
+expect |-damage|p2a: Chomp|66/100
+expect |rng|2|1
+expect |-activate|p2a: Chomp|move: Snap Trap|[of] p2b: Nibbles
+expect |move|p1b: Clawitzer|Pin Missile|p2a: Chomp
+expect |rng|100|29
+expect |rng|20|11
+expect |rng|24|19
+expect |rng|16|11
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|104/165
+expect |-damage|p2a: Chomp|63/100
+expect |rng|24|10
+expect |rng|16|2
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|97/165
+expect |-damage|p2a: Chomp|58/100
+expect |rng|24|16
+expect |rng|16|5
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|90/165
+expect |-damage|p2a: Chomp|54/100
+expect |-hitcount|p2a: Chomp|3
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|100/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|60/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2a: Chomp|80/165|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p2a: Chomp|48/100|[from] move: Snap Trap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1a: Dedenne|29/154|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p1a: Dedenne|18/100|[from] move: Snap Trap|[partiallytrapped]
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Scorching Sands|p1b: Clawitzer
+expect |rng|100|4
+expect |rng|24|14
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Clawitzer|66/176
+expect |-damage|p1b: Clawitzer|37/100
+expect |rng|100|54
+expect |move|p1a: Dedenne|Sky Attack|p2b: Nibbles|[from] lockedmove
+expect |rng|100|29
+expect |rng|8|3
+expect |rng|16|12
+expect |-supereffective|p2b: Nibbles|1
+expect |split|p2
+expect |-damage|p2b: Nibbles|66/166
+expect |-damage|p2b: Nibbles|39/100
+expect |rng|100|41
+expect |move|p2b: Nibbles|Snap Trap|p2a: Chomp
+expect |rng|100|67
+expect |rng|24|12
+expect |rng|16|4
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|68/165
+expect |-damage|p2a: Chomp|41/100
+expect |move|p1b: Clawitzer|Pin Missile|p2a: Chomp
+expect |rng|100|27
+expect |rng|20|1
+expect |rng|24|1
+expect |rng|16|2
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|61/165
+expect |-damage|p2a: Chomp|36/100
+expect |rng|24|18
+expect |rng|16|4
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|54/165
+expect |-damage|p2a: Chomp|32/100
+expect |-hitcount|p2a: Chomp|2
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|64/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|38/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2a: Chomp|44/165|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p2a: Chomp|26/100|[from] move: Snap Trap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1a: Dedenne|10/154|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p1a: Dedenne|6/100|[from] move: Snap Trap|[partiallytrapped]
+expect |upkeep
+expect |turn|12
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Aqua Ring||[still]
+expect |-fail|p2a: Chomp
+expect |move|p1a: Dedenne|Cotton Guard|p1a: Dedenne
+expect |-boost|p1a: Dedenne|def|3
+expect |move|p2b: Nibbles|Snap Trap|p1a: Dedenne
+expect |rng|100|29
+expect |rng|24|8
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1a: Dedenne|0 fnt
+expect |-damage|p1a: Dedenne|0 fnt
+expect |faint|p1a: Dedenne
+expect |move|p1b: Clawitzer|Clear Smog|p1: Dedenne|[notarget]
+expect |-fail|p1b: Clawitzer
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|54/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|32/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2a: Chomp|34/165|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p2a: Chomp|20/100y|[from] move: Snap Trap|[partiallytrapped]
+expect |upkeep
+expect |turn|13
+expect |rng|2|1
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Scorching Sands|p2b: Nibbles
+expect |rng|100|54
+expect |rng|24|5
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Nibbles|36/166
+expect |-damage|p2b: Nibbles|21/100
+expect |rng|100|25
+expect |-status|p2b: Nibbles|brn
+expect |move|p2b: Nibbles|Snap Trap|p1b: Clawitzer
+expect |rng|100|92
+expect |rng|24|4
+expect |rng|16|8
+expect |-resisted|p1b: Clawitzer|1
+expect |split|p1
+expect |-damage|p1b: Clawitzer|62/176
+expect |-damage|p1b: Clawitzer|35/100
+expect |rng|2|0
+expect |-activate|p1b: Clawitzer|move: Snap Trap|[of] p2b: Nibbles
+expect |move|p1b: Clawitzer|Will-O-Wisp|p2b: Nibbles|[miss]
+expect |rng|100|88
+expect |-miss|p1b: Clawitzer|p2b: Nibbles
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|44/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|26/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2b: Nibbles|26/166 brn|[from] brn
+expect |-damage|p2b: Nibbles|15/100 brn|[from] brn
+expect |split|p2
+expect |-damage|p2a: Chomp|24/165|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p2a: Chomp|14/100|[from] move: Snap Trap|[partiallytrapped]
+expect |split|p1
+expect |-damage|p1b: Clawitzer|40/176|[from] move: Snap Trap|[partiallytrapped]
+expect |-damage|p1b: Clawitzer|22/100|[from] move: Snap Trap|[partiallytrapped]
+expect |upkeep
+expect |turn|14
+expect |rng|2|1
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Terrain Pulse|p2b: Nibbles
+expect |rng|100|37
+expect |rng|24|7
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2b: Nibbles|5/166 brn
+expect |-damage|p2b: Nibbles|3/100 brn
+expect |move|p2b: Nibbles|Snap Trap|p2a: Chomp
+expect |rng|100|45
+expect |rng|24|3
+expect |rng|16|9
+expect |-resisted|p2a: Chomp|1
+expect |split|p2
+expect |-damage|p2a: Chomp|18/165
+expect |-damage|p2a: Chomp|10/100
+expect |move|p1b: Clawitzer|Will-O-Wisp|p2b: Nibbles|[miss]
+expect |rng|100|86
+expect |-miss|p1b: Clawitzer|p2b: Nibbles
+expect |
+expect |split|p2
+expect |-heal|p2a: Chomp|28/165|[from] Aqua Ring
+expect |-heal|p2a: Chomp|16/100|[from] Aqua Ring
+expect |split|p2
+expect |-damage|p2b: Nibbles|0 fnt|[from] brn
+expect |-damage|p2b: Nibbles|0 fnt|[from] brn
+expect |faint|p2b: Nibbles
+expect |-end|p2a: Chomp|Snap Trap|[partiallytrapped]|[silent]
+expect |-end|p1b: Clawitzer|Snap Trap|[partiallytrapped]|[silent]
+expect |upkeep
+expect |turn|15
+expect |
+expect |t:|
+expect |move|p2a: Chomp|Aqua Ring||[still]
+expect |-fail|p2a: Chomp
+expect |move|p1b: Clawitzer|Clear Smog|p2a: Chomp
+expect |rng|24|12
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Chomp|0 fnt
+expect |-damage|p2a: Chomp|0 fnt
+expect |-clearboost|p2a: Chomp
+expect |faint|p2a: Chomp
+expect |
+expect |win|p1

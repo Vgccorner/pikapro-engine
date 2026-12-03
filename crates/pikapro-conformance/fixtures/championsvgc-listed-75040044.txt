@@ -1,0 +1,372 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 7e40 9386 963e 9c89
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Liepard (F) @ Leftovers
+Ability: Prankster
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Encore
+- U-turn
+- Thunder Wave
+- Knock Off
+
+Chimecho-Mega (F) @ Chimechite
+Ability: Levitate
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Flash Cannon
+- Stored Power
+- Cosmic Power
+- Recover
+
+Chomp (Houndoom) (M) @ Life Orb
+Ability: Flash Fire
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Sludge Bomb
+- Dark Pulse
+- Fire Blast
+- Sucker Punch
+
+Hawlucha-Mega (F) @ Hawluchanite
+Ability: Limber
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Brave Bird
+- Encore
+- Swords Dance
+
+Toxtricity (F) @ Choice Scarf
+Ability: Punk Rock
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Boomburst
+- Overdrive
+- Gunk Shot
+- Volt Switch
+
+Big Tony's Pal (Chandelure) (F) @ Chandelurite
+Ability: Flash Fire
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Calm Mind
+- Shadow Ball
+- Fire Blast
+- Energy Ball
+end
+team p2
+Tyrantrum (M) @ Lum Berry
+Ability: Rock Head
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Close Combat
+- Dragon Dance
+- Head Smash
+- Outrage
+
+Sneasler (M) @ White Herb
+Ability: Unburden
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Throat Chop
+- Dire Claw
+- Swords Dance
+- Close Combat
+
+Infernape (M) @ Life Orb
+Ability: Blaze
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Close Combat
+- Overheat
+- Mach Punch
+- Stealth Rock
+
+Big Tony's Pal (Incineroar) (M) @ Choice Scarf
+Ability: Intimidate
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Flare Blitz
+- Darkest Lariat
+- Earthquake
+- Parting Shot
+
+Mr. Bubbles (Gourgeist-Large) (M) @ Leftovers
+Ability: Frisk
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Poltergeist
+- Pain Split
+- Leech Seed
+- Power Whip
+
+Venusaur-Mega (M) @ Venusaurite
+Ability: Chlorophyll
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Giga Drain
+- Sleep Powder
+- Sludge Bomb
+- Synthesis
+end
+choice p1 team 1, 5, 3, 2
+choice p2 team 4253
+choice p1 switch chimecho, move gunkshot +1
+choice p2 move 2 2, move 1 1
+choice p1 move 3, move 3 2
+choice p2 move 2 -2, move 4 2
+choice p1 pass, switch 4
+choice p2 default
+choice p1 switch Chomp,move encore -1
+choice p2 move 2 1, move 3
+choice p1 move 1 -2, move 4 1
+choice p1 switch 3, pass
+choice p2 move 1 2, move 1 2
+choice p1 move 1 -2 mega, move Knock Off -1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Liepard, L50, F|
+expect |poke|p1|Chimecho, L50, F|
+expect |poke|p1|Houndoom, L50, M|
+expect |poke|p1|Hawlucha, L50, F|
+expect |poke|p1|Toxtricity, L50, F|
+expect |poke|p1|Chandelure, L50, F|
+expect |poke|p2|Tyrantrum, L50, M|
+expect |poke|p2|Sneasler, L50, M|
+expect |poke|p2|Infernape, L50, M|
+expect |poke|p2|Incineroar, L50, M|
+expect |poke|p2|Gourgeist-Large, L50, M|
+expect |poke|p2|Venusaur, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Liepard|Liepard, L50, F|171/171
+expect |switch|p1a: Liepard|Liepard, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Toxtricity|Toxtricity, L50, F|152/152
+expect |switch|p1b: Toxtricity|Toxtricity, L50, F|100/100
+expect |split|p2
+expect |switch|p2a: Big Tony's Pal|Incineroar, L50, M|172/172
+expect |switch|p2a: Big Tony's Pal|Incineroar, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Sneasler|Sneasler, L50, M|157/157
+expect |switch|p2b: Sneasler|Sneasler, L50, M|100/100
+expect |-ability|p2a: Big Tony's Pal|Intimidate|boost
+expect |-unboost|p1a: Liepard|atk|1
+expect |-unboost|p1b: Toxtricity|atk|1
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chimecho|Chimecho, L50, F|182/182
+expect |switch|p1a: Chimecho|Chimecho, L50, F|100/100
+expect |move|p1b: Toxtricity|Gunk Shot|p2a: Big Tony's Pal
+expect |rng|100|3
+expect |rng|24|21
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|123/172
+expect |-damage|p2a: Big Tony's Pal|71/100
+expect |rng|100|35
+expect |move|p2a: Big Tony's Pal|Darkest Lariat|p1b: Toxtricity
+expect |rng|100|21
+expect |rng|24|12
+expect |rng|16|12
+expect |split|p1
+expect |-damage|p1b: Toxtricity|49/152
+expect |-damage|p1b: Toxtricity|32/100
+expect |move|p2b: Sneasler|Throat Chop|p1a: Chimecho
+expect |rng|100|45
+expect |rng|24|16
+expect |rng|16|14
+expect |-supereffective|p1a: Chimecho|1
+expect |split|p1
+expect |-damage|p1a: Chimecho|60/182
+expect |-damage|p1a: Chimecho|32/100
+expect |rng|100|92
+expect |-start|p1a: Chimecho|Throat Chop|[silent]
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1b: Toxtricity|Gunk Shot|p2b: Sneasler
+expect |rng|100|27
+expect |rng|24|8
+expect |rng|16|13
+expect |-resisted|p2b: Sneasler|1
+expect |split|p2
+expect |-damage|p2b: Sneasler|123/157
+expect |-damage|p2b: Sneasler|78/100
+expect |rng|100|90
+expect |move|p2a: Big Tony's Pal|Darkest Lariat|p2b: Sneasler
+expect |rng|100|60
+expect |rng|24|22
+expect |rng|16|2
+expect |-resisted|p2b: Sneasler|1
+expect |split|p2
+expect |-damage|p2b: Sneasler|65/157
+expect |-damage|p2b: Sneasler|41/100
+expect |move|p2b: Sneasler|Close Combat|p1b: Toxtricity
+expect |rng|100|31
+expect |rng|24|16
+expect |rng|16|5
+expect |-resisted|p1b: Toxtricity|1
+expect |split|p1
+expect |-damage|p1b: Toxtricity|0 fnt
+expect |-damage|p1b: Toxtricity|0 fnt
+expect |rng|100|25
+expect |-unboost|p2b: Sneasler|def|1
+expect |-unboost|p2b: Sneasler|spd|1
+expect |faint|p1b: Toxtricity
+expect |-enditem|p2b: Sneasler|White Herb
+expect |-clearnegativeboost|p2b: Sneasler|[silent]
+expect |move|p1a: Chimecho|Cosmic Power|p1a: Chimecho
+expect |-boost|p1a: Chimecho|def|1
+expect |-boost|p1a: Chimecho|spd|1
+expect |
+expect |-end|p1a: Chimecho|Throat Chop|[silent]
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Liepard|Liepard, L50, F|171/171
+expect |switch|p1b: Liepard|Liepard, L50, F|100/100
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|0
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chomp|Houndoom, L50, M|152/152
+expect |switch|p1a: Chomp|Houndoom, L50, M|100/100
+expect |move|p1b: Liepard|Encore||[still]
+expect |rng|100|57
+expect |-fail|p1b: Liepard
+expect |move|p2b: Sneasler|Throat Chop|p1a: Chomp
+expect |rng|100|72
+expect |rng|24|11
+expect |rng|16|8
+expect |-resisted|p1a: Chomp|1
+expect |split|p1
+expect |-damage|p1a: Chomp|101/152
+expect |-damage|p1a: Chomp|66/100
+expect |rng|100|93
+expect |-start|p1a: Chomp|Throat Chop|[silent]
+expect |move|p2a: Big Tony's Pal|Darkest Lariat|p1a: Chomp
+expect |rng|100|95
+expect |rng|24|19
+expect |rng|16|8
+expect |-resisted|p1a: Chomp|1
+expect |split|p1
+expect |-damage|p1a: Chomp|32/152
+expect |-damage|p1a: Chomp|21/100
+expect |
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |move|p2b: Sneasler|Swords Dance|p2b: Sneasler
+expect |-boost|p2b: Sneasler|atk|2
+expect |move|p2a: Big Tony's Pal|Darkest Lariat|p1a: Chomp
+expect |rng|100|88
+expect |rng|24|3
+expect |rng|16|3
+expect |-resisted|p1a: Chomp|1
+expect |split|p1
+expect |-damage|p1a: Chomp|0 fnt
+expect |-damage|p1a: Chomp|0 fnt
+expect |faint|p1a: Chomp
+expect |move|p1b: Liepard|Knock Off|p2a: Big Tony's Pal
+expect |rng|100|15
+expect |rng|24|1
+expect |rng|16|10
+expect |-resisted|p2a: Big Tony's Pal|1
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|83/172
+expect |-damage|p2a: Big Tony's Pal|48/100
+expect |-enditem|p2a: Big Tony's Pal|Choice Scarf|[from] move: Knock Off|[of] p1b: Liepard
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Chimecho|Chimecho, L50, F|60/182
+expect |switch|p1a: Chimecho|Chimecho, L50, F|32/100
+expect |turn|5
+expect |
+expect |t:|
+expect |detailschange|p1a: Chimecho|Chimecho-Mega, L50, F
+expect |-mega|p1a: Chimecho|Chimecho|Chimechite
+expect |move|p2b: Sneasler|Throat Chop|p1b: Liepard
+expect |rng|100|46
+expect |rng|24|23
+expect |rng|16|4
+expect |-resisted|p1b: Liepard|1
+expect |split|p1
+expect |-damage|p1b: Liepard|77/171
+expect |-damage|p1b: Liepard|45/100
+expect |rng|100|49
+expect |-start|p1b: Liepard|Throat Chop|[silent]
+expect |move|p1b: Liepard|Knock Off|p1a: Chimecho
+expect |rng|100|0
+expect |rng|24|7
+expect |rng|16|1
+expect |-supereffective|p1a: Chimecho|1
+expect |split|p1
+expect |-damage|p1a: Chimecho|0 fnt
+expect |-damage|p1a: Chimecho|0 fnt
+expect |faint|p1a: Chimecho
+expect |move|p2a: Big Tony's Pal|Flare Blitz|p1b: Liepard
+expect |rng|100|4
+expect |rng|24|11
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1b: Liepard|0 fnt
+expect |-damage|p1b: Liepard|0 fnt
+expect |rng|100|91
+expect |faint|p1b: Liepard
+expect |split|p2
+expect |-damage|p2a: Big Tony's Pal|58/172|[from] Recoil
+expect |-damage|p2a: Big Tony's Pal|33/100|[from] Recoil
+expect |
+expect |win|p2

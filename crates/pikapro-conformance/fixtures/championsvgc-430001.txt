@@ -164,7 +164,7 @@ expect |gametype|doubles
 expect |player|p1|p1||
 expect |player|p2|p2||
 expect |gen|9
-expect |tier|[Gen 9 Champions] VGC 2026 Reg M-C
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
 expect |rule|Species Clause: Limit one of each Pokemon
 expect |rule|Item Clause: Limit 1 of each item
 expect |clearpoke
@@ -560,7 +560,6 @@ expect |-damage|p1b: Avalugg|71/100
 expect |rng|100|67
 expect |-unboost|p1b: Avalugg|spa|1
 expect |move|p2a: Decidueye|Inferno|p2b: Houndoom
-expect |-start|p2b: Houndoom|ability: Flash Fire
 expect |move|p1b: Avalugg|Swallow||[still]
 expect |-fail|p1b: Avalugg
 expect |move|p1a: Infernape|Steel Roller||[still]

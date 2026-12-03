@@ -1,0 +1,391 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 8255 fcb5 79c6 3b6c
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Malamar-Mega (F) @ Malamarite
+Ability: Contrary
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Superpower
+- Knock Off
+- Poison Jab
+- Zen Headbutt
+
+Mr. Bubbles (Flapple) (F) @ Wide Lens
+Ability: Hustle
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Grav Apple
+- Sucker Punch
+- Outrage
+- Dragon Dance
+
+Rhyperior (M) @ Leftovers
+Ability: Solid Rock
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Earthquake
+- Stone Edge
+- Megahorn
+- Stealth Rock
+
+Pawmot (F) @ Life Orb
+Ability: Iron Fist
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Hasty Nature
+- Revival Blessing
+- Volt Switch
+- Double Shock
+- Close Combat
+
+Starmie-Mega @ Starminite
+Ability: Natural Cure
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Bulk Up
+- Recover
+- Zen Headbutt
+- Liquidation
+
+Torterra (M) @ White Herb
+Ability: Overgrow
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Wood Hammer
+- Stone Edge
+- Headlong Rush
+- Shell Smash
+end
+team p2
+Whimsicott (F) @ Leftovers
+Ability: Prankster
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Stun Spore
+- Moonblast
+- U-turn
+- Giga Drain
+
+Mr. Bubbles (Emolga) (M)
+Ability: Motor Drive
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Lonely Nature
+- Acrobatics
+- Discharge
+- Roost
+- Encore
+
+Chomp (Politoed) (F) @ Chesto Berry
+Ability: Drizzle
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Rest
+- Haze
+- Ice Beam
+- Surf
+
+Quaquaval (M) @ Life Orb
+Ability: Moxie
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Aqua Step
+- Close Combat
+- Triple Axel
+- Swords Dance
+
+Samurott-Hisui (M) @ Choice Scarf
+Ability: Sharpness
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Sacred Sword
+- Razor Shell
+- Flip Turn
+- Ceaseless Edge
+
+Sparky (Heracross-Mega) (M) @ Heracronite
+Ability: Moxie
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Close Combat
+- Trailblaze
+- Rock Blast
+- Pin Missile
+end
+choice p1 team 4315
+choice p2 team 2641
+choice p1 switch 3, move 1
+choice p2 move 1 -2, switch 3
+choice p2 pass, switch 4
+choice p1 move 2 -2, move 3 -1
+choice p2 move 3, move 2 1
+choice p1 switch 4, pass
+choice p2 move 2, move 2 -1
+choice p1 move 3 2 mega, move 2 1
+choice p2 switch Sparky ,  skip
+choice p1 move 4 1, move 1
+choice p2 move 2 2 mega, move 2 -1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Malamar, L50, F, shiny|
+expect |poke|p1|Flapple, L50, F|
+expect |poke|p1|Rhyperior, L50, M|
+expect |poke|p1|Pawmot, L50, F|
+expect |poke|p1|Starmie, L50|
+expect |poke|p1|Torterra, L50, M|
+expect |poke|p2|Whimsicott, L50, F|
+expect |poke|p2|Emolga, L50, M|
+expect |poke|p2|Politoed, L50, F|
+expect |poke|p2|Quaquaval, L50, M|
+expect |poke|p2|Samurott-Hisui, L50, M|
+expect |poke|p2|Heracross, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |rng|2|0
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Pawmot|Pawmot, L50, F|147/147
+expect |switch|p1a: Pawmot|Pawmot, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Rhyperior|Rhyperior, L50, M|222/222
+expect |switch|p1b: Rhyperior|Rhyperior, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Mr. Bubbles|Emolga, L50, M|162/162
+expect |switch|p2a: Mr. Bubbles|Emolga, L50, M|100/100
+expect |split|p2
+expect |switch|p2b: Sparky|Heracross, L50, M|157/157
+expect |switch|p2b: Sparky|Heracross, L50, M|100/100
+expect |turn|1
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Malamar|Malamar, L50, F, shiny|163/163
+expect |switch|p1a: Malamar|Malamar, L50, F, shiny|100/100
+expect |split|p2
+expect |switch|p2b: Quaquaval|Quaquaval, L50, M|162/162
+expect |switch|p2b: Quaquaval|Quaquaval, L50, M|100/100
+expect |rng|2|1
+expect |rng|2|1
+expect |rng|2|0
+expect |rng|2|1
+expect |move|p2a: Mr. Bubbles|Acrobatics|p2b: Quaquaval
+expect |rng|100|90
+expect |rng|24|23
+expect |rng|16|4
+expect |-supereffective|p2b: Quaquaval|1
+expect |split|p2
+expect |-damage|p2b: Quaquaval|0 fnt
+expect |-damage|p2b: Quaquaval|0 fnt
+expect |rng|2|1
+expect |faint|p2b: Quaquaval
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Rhyperior|Earthquake|p2a: Mr. Bubbles|[spread] p1a
+expect |-immune|p2a: Mr. Bubbles
+expect |rng|100|30
+expect |rng|24|10
+expect |rng|16|7
+expect |split|p1
+expect |-damage|p1a: Malamar|73/163
+expect |-damage|p1a: Malamar|44/100
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Whimsicott|Whimsicott, L50, F|167/167
+expect |switch|p2b: Whimsicott|Whimsicott, L50, F|100/100
+expect |turn|2
+expect |
+expect |t:|
+expect |move|p1a: Malamar|Knock Off|p1b: Rhyperior
+expect |rng|100|42
+expect |rng|24|19
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Rhyperior|161/222
+expect |-damage|p1b: Rhyperior|72/100
+expect |-enditem|p1b: Rhyperior|Leftovers|[from] move: Knock Off|[of] p1a: Malamar
+expect |move|p2b: Whimsicott|Moonblast|p1a: Malamar
+expect |rng|100|6
+expect |rng|24|20
+expect |rng|16|1
+expect |-supereffective|p1a: Malamar|1
+expect |split|p1
+expect |-damage|p1a: Malamar|0 fnt
+expect |-damage|p1a: Malamar|0 fnt
+expect |rng|100|74
+expect |faint|p1a: Malamar
+expect |move|p2a: Mr. Bubbles|Roost||[still]
+expect |-fail|p2a: Mr. Bubbles|heal
+expect |move|p1b: Rhyperior|Megahorn|p1: Malamar|[notarget]
+expect |-fail|p1b: Rhyperior
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Starmie|Starmie, L50|137/137
+expect |switch|p1a: Starmie|Starmie, L50|100/100
+expect |turn|3
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |detailschange|p1a: Starmie|Starmie-Mega, L50
+expect |-mega|p1a: Starmie|Starmie|Starminite
+expect |rng|2|1
+expect |move|p1a: Starmie|Zen Headbutt|p2b: Whimsicott
+expect |rng|100|37
+expect |rng|24|23
+expect |rng|16|2
+expect |split|p2
+expect |-damage|p2b: Whimsicott|37/167
+expect |-damage|p2b: Whimsicott|22/100
+expect |rng|100|95
+expect |rng|2|0
+expect |move|p2b: Whimsicott|Moonblast|p2a: Mr. Bubbles
+expect |rng|100|95
+expect |rng|24|20
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|95/162
+expect |-damage|p2a: Mr. Bubbles|58/100
+expect |rng|100|63
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p2a: Mr. Bubbles|Discharge|p1b: Rhyperior|[spread] p2b,p1a
+expect |-immune|p1b: Rhyperior
+expect |rng|100|17
+expect |rng|100|2
+expect |rng|24|3
+expect |rng|16|5
+expect |-resisted|p2b: Whimsicott|1
+expect |rng|24|21
+expect |rng|16|14
+expect |-supereffective|p1a: Starmie|1
+expect |split|p2
+expect |-damage|p2b: Whimsicott|22/167
+expect |-damage|p2b: Whimsicott|13/100
+expect |split|p1
+expect |-damage|p1a: Starmie|83/137
+expect |-damage|p1a: Starmie|60/100
+expect |rng|100|19
+expect |-status|p2b: Whimsicott|par
+expect |rng|100|79
+expect |move|p1b: Rhyperior|Stone Edge|p2a: Mr. Bubbles
+expect |rng|100|57
+expect |rng|8|2
+expect |rng|16|8
+expect |-supereffective|p2a: Mr. Bubbles|1
+expect |split|p2
+expect |-damage|p2a: Mr. Bubbles|0 fnt
+expect |-damage|p2a: Mr. Bubbles|0 fnt
+expect |faint|p2a: Mr. Bubbles
+expect |
+expect |split|p2
+expect |-heal|p2b: Whimsicott|32/167 par|[from] item: Leftovers
+expect |-heal|p2b: Whimsicott|19/100 par|[from] item: Leftovers
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Sparky|Heracross, L50, M|157/157
+expect |switch|p2a: Sparky|Heracross, L50, M|100/100
+expect |turn|4
+expect |rng|2|1
+expect |rng|2|1
+expect |
+expect |t:|
+expect |detailschange|p2a: Sparky|Heracross-Mega, L50, M
+expect |-mega|p2a: Sparky|Heracross|Heracronite
+expect |rng|2|1
+expect |move|p1a: Starmie|Liquidation|p2a: Sparky
+expect |rng|100|25
+expect |rng|24|1
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Sparky|39/157
+expect |-damage|p2a: Sparky|24/100
+expect |rng|100|27
+expect |rng|2|1
+expect |move|p2a: Sparky|Trailblaze|p1b: Rhyperior
+expect |rng|100|81
+expect |rng|24|16
+expect |rng|16|6
+expect |-supereffective|p1b: Rhyperior|2
+expect |split|p1
+expect |-damage|p1b: Rhyperior|62/222
+expect |-damage|p1b: Rhyperior|27/100
+expect |rng|100|29
+expect |-boost|p2a: Sparky|spe|1
+expect |rng|2|1
+expect |rng|8|5
+expect |move|p2b: Whimsicott|Moonblast|p2a: Sparky
+expect |rng|100|40
+expect |rng|24|15
+expect |rng|16|6
+expect |-supereffective|p2a: Sparky|1
+expect |split|p2
+expect |-damage|p2a: Sparky|0 fnt
+expect |-damage|p2a: Sparky|0 fnt
+expect |rng|100|67
+expect |faint|p2a: Sparky
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p1b: Rhyperior|Earthquake|p2b: Whimsicott|[spread] p1a,p2b
+expect |rng|100|53
+expect |rng|100|35
+expect |rng|24|19
+expect |rng|16|5
+expect |rng|24|0
+expect |rng|16|2
+expect |-resisted|p2b: Whimsicott|1
+expect |-crit|p2b: Whimsicott
+expect |split|p1
+expect |-damage|p1a: Starmie|2/137
+expect |-damage|p1a: Starmie|1/100
+expect |split|p2
+expect |-damage|p2b: Whimsicott|0 fnt
+expect |-damage|p2b: Whimsicott|0 fnt
+expect |faint|p2b: Whimsicott
+expect |
+expect |win|p1

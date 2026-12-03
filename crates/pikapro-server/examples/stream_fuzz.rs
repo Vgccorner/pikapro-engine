@@ -230,8 +230,11 @@ fn generate(
         id.to_string()
     } else if rng.random(6) == 0 {
         match format.id {
-            "championsvgc" => "[Gen 9 Champions] VGC 2026 Reg M-C",
-            "championsbss" => "[Gen 9 Champions] BSS Reg M-C",
+            // A Champions format's regulation's name.
+            "championsvgc" | "championsbss" => {
+                let (r, kind) = format.regulation_format().expect("a regulation");
+                r.format(kind).name
+            }
             "gen9vgc" => "Gen9DoublesCustomGame@@@Adjust Level Down = 50,Picked Team Size = 4",
             "gen9doubles" => "[Gen 9] Doubles Custom Game@@@!Team Preview",
             "gen9singles" => " gen9customgame@@@!Team Preview",
@@ -836,7 +839,20 @@ fn edge_cases() -> Vec<Case> {
 /// The comment a recorded transcript starts with: its name, how it was
 /// recorded, and the Showdown it was recorded from.
 fn provenance(name: &str) -> String {
-    format!("{name}: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master 5b88c47")
+    format!("{name}: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master {}", showdown_pin())
+}
+
+/// The pinned Showdown commit, short: the one `tools/showdown-oracle/package.json`
+/// installs (`...pokemon-showdown.git#<commit>`).
+fn showdown_pin() -> String {
+    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../tools/showdown-oracle/package.json");
+    let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
+    let commit = text
+        .split("pokemon-showdown.git#")
+        .nth(1)
+        .and_then(|rest| rest.get(..7))
+        .unwrap_or_else(|| panic!("{}: no pinned commit", path.display()));
+    commit.to_string()
 }
 
 /// Whether `comment` is a transcript's [`provenance`] line, as this or an

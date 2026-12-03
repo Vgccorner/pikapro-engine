@@ -175,7 +175,13 @@ pub fn write(f: &Fixture) -> String {
     let masks = if f.masks == MaskLayout::Joint { "joint" } else { "factored" };
     let by = if f.switch_by == SwitchBy::Position { "position" } else { "row" };
     let hp = if f.hp == HpReport::Exact { "exact" } else { "percent" };
-    let _ = writeln!(out, "format {}\nsource {}\nseed {}\noptions {masks} {by} {hp}", f.format.id, f.source, f.seed);
+    let _ = writeln!(
+        out,
+        "format {}\nsource {}\nseed {}\noptions {masks} {by} {hp}",
+        f.format.lookup_id(),
+        f.source,
+        f.seed
+    );
     for side in SideId::BOTH {
         let _ = writeln!(out, "player {}", pikapro_protocol::side_id(side));
         for (line, d) in &f.players[side.index()] {

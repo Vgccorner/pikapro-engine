@@ -1,0 +1,439 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 5361 6872 4dad 5ecb
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Goodra (F) @ Leftovers
+Ability: Sap Sipper
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Draco Meteor
+- Toxic
+- Scald
+- Fire Blast
+
+Altaria-Mega (F) @ Altarianite
+Ability: Natural Cure
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Earthquake
+- Dragon Dance
+- Double-Edge
+- Roost
+
+Garganacl (M) @ Rocky Helmet
+Ability: Purifying Salt
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Recover
+- Stone Edge
+- Stealth Rock
+- Body Press
+
+Grimmsnarl (M) @ Light Clay
+Ability: Prankster
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 17 Def / 17 SpD
+Impish Nature
+- Spirit Break
+- Reflect
+- Light Screen
+- Parting Shot
+
+X (Jolteon) (M) @ Life Orb
+Ability: Volt Absorb
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Shadow Ball
+- Alluring Voice
+- Thunderbolt
+- Calm Mind
+
+Houndoom-Mega (M) @ Houndoominite
+Ability: Flash Fire
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Dark Pulse
+- Fire Blast
+- Nasty Plot
+- Taunt
+end
+team p2
+Passimian (M) @ Leftovers
+Ability: Defiant
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Knock Off
+- Gunk Shot
+- Bulk Up
+- Drain Punch
+
+Skeledirge (M) @ Rocky Helmet
+Ability: Unaware
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Slack Off
+- Hex
+- Torch Song
+- Will-O-Wisp
+
+Venusaur-Mega (M) @ Venusaurite
+Ability: Chlorophyll
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Synthesis
+- Knock Off
+- Giga Drain
+- Sludge Bomb
+
+Simisage (M) @ Life Orb
+Ability: Overgrow
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Lonely Nature
+- Superpower
+- Gunk Shot
+- Leaf Storm
+- Rock Slide
+
+Camerupt-Mega (M) @ Cameruptite
+Ability: Solid Rock
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Earth Power
+- Stealth Rock
+- Fire Blast
+- Ancient Power
+
+X (Aerodactyl-Mega) (M) @ Aerodactylite
+Ability: Unnerve
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Dual Wingbeat
+- Roost
+- Stone Edge
+end
+choice p1 team 6523
+choice p2 team 5326
+choice p1 move 4 2 mega, move 2 -1
+choice p2 move 1 -2 mega, move 4 2
+choice p1 move Dark Pulse -2, switch 4
+choice p2 switch skeledirge,move 3 2
+choice p1 skip,switch jolteon
+choice p2 move 1, move 4 -1
+choice p1 move 2 2, move 4
+choice p2 pass, switch 3
+choice p1 default
+choice p2 move 2 2, move 3 2
+choice p1 pass, switch 3
+choice p2 move 4 2, move 4 -1
+choice p1 pass,move 3 2
+choice p2 switch aerodactyl ,  skip
+choice p1 pass, move 3 2
+choice p2 move 2 2, move 3 -1
+choice p1 pass, move 3 1
+choice p2 move 2 2, move 3 2
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Goodra, L50, F|
+expect |poke|p1|Altaria, L50, F|
+expect |poke|p1|Garganacl, L50, M|
+expect |poke|p1|Grimmsnarl, L50, M, shiny|
+expect |poke|p1|Jolteon, L50, M|
+expect |poke|p1|Houndoom, L50, M|
+expect |poke|p2|Passimian, L50, M|
+expect |poke|p2|Skeledirge, L50, M|
+expect |poke|p2|Venusaur, L50, M|
+expect |poke|p2|Simisage, L50, M|
+expect |poke|p2|Camerupt, L50, M, shiny|
+expect |poke|p2|Aerodactyl, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Houndoom|Houndoom, L50, M|152/152
+expect |switch|p1a: Houndoom|Houndoom, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: X|Jolteon, L50, M|142/142
+expect |switch|p1b: X|Jolteon, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Camerupt|Camerupt, L50, M, shiny|177/177
+expect |switch|p2a: Camerupt|Camerupt, L50, M, shiny|100/100
+expect |split|p2
+expect |switch|p2b: Venusaur|Venusaur, L50, M|187/187
+expect |switch|p2b: Venusaur|Venusaur, L50, M|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |detailschange|p1a: Houndoom|Houndoom-Mega, L50, M
+expect |-mega|p1a: Houndoom|Houndoom|Houndoominite
+expect |detailschange|p2a: Camerupt|Camerupt-Mega, L50, M, shiny
+expect |-mega|p2a: Camerupt|Camerupt|Cameruptite
+expect |move|p1b: X|Alluring Voice|p1a: Houndoom
+expect |rng|100|21
+expect |rng|24|12
+expect |rng|16|10
+expect |split|p1
+expect |-damage|p1a: Houndoom|84/152
+expect |-damage|p1a: Houndoom|55/100
+expect |rng|100|54
+expect |split|p1
+expect |-damage|p1b: X|128/142|[from] item: Life Orb
+expect |-damage|p1b: X|90/100|[from] item: Life Orb
+expect |move|p1a: Houndoom|Taunt|p2b: Venusaur
+expect |rng|100|75
+expect |-start|p2b: Venusaur|move: Taunt
+expect |move|p2b: Venusaur|Sludge Bomb|p1b: X
+expect |rng|100|92
+expect |rng|24|4
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: X|43/142
+expect |-damage|p1b: X|30/100
+expect |rng|100|45
+expect |move|p2a: Camerupt|Earth Power|p2b: Venusaur
+expect |rng|100|75
+expect |rng|24|13
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Venusaur|60/187
+expect |-damage|p2b: Venusaur|32/100
+expect |
+expect |upkeep
+expect |turn|2
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Garganacl|Garganacl, L50, M|207/207
+expect |switch|p1b: Garganacl|Garganacl, L50, M|100/100
+expect |split|p2
+expect |switch|p2a: Skeledirge|Skeledirge, L50, M|211/211
+expect |switch|p2a: Skeledirge|Skeledirge, L50, M|100/100
+expect |move|p1a: Houndoom|Dark Pulse|p1b: Garganacl
+expect |rng|100|86
+expect |rng|24|17
+expect |rng|16|3
+expect |split|p1
+expect |-damage|p1b: Garganacl|108/207
+expect |-damage|p1b: Garganacl|52/100
+expect |rng|100|20
+expect |move|p2b: Venusaur|Giga Drain|p1b: Garganacl
+expect |rng|100|96
+expect |rng|24|2
+expect |rng|16|9
+expect |-supereffective|p1b: Garganacl|1
+expect |split|p1
+expect |-damage|p1b: Garganacl|0 fnt
+expect |-damage|p1b: Garganacl|0 fnt
+expect |split|p2
+expect |-heal|p2b: Venusaur|114/187|[from] drain|[of] p1b: Garganacl
+expect |-heal|p2b: Venusaur|60/100|[from] drain|[of] p1b: Garganacl
+expect |faint|p1b: Garganacl
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: X|Jolteon, L50, M|43/142
+expect |switch|p1b: X|Jolteon, L50, M|30/100
+expect |turn|3
+expect |
+expect |t:|
+expect |move|p1b: X|Calm Mind|p1b: X
+expect |-boost|p1b: X|spa|1
+expect |-boost|p1b: X|spd|1
+expect |move|p1a: Houndoom|Fire Blast|p2b: Venusaur
+expect |rng|100|19
+expect |rng|24|13
+expect |rng|16|3
+expect |-supereffective|p2b: Venusaur|1
+expect |split|p2
+expect |-damage|p2b: Venusaur|0 fnt
+expect |-damage|p2b: Venusaur|0 fnt
+expect |rng|100|44
+expect |faint|p2b: Venusaur
+expect |move|p2a: Skeledirge|Slack Off||[still]
+expect |-fail|p2a: Skeledirge|heal
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Camerupt|Camerupt-Mega, L50, M, shiny|177/177
+expect |switch|p2b: Camerupt|Camerupt-Mega, L50, M, shiny|100/100
+expect |turn|4
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |move|p1b: X|Shadow Ball|p2b: Camerupt
+expect |rng|100|94
+expect |rng|24|1
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Camerupt|86/177
+expect |-damage|p2b: Camerupt|48/100
+expect |rng|100|67
+expect |split|p1
+expect |-damage|p1b: X|29/142|[from] item: Life Orb
+expect |-damage|p1b: X|20/100y|[from] item: Life Orb
+expect |move|p1a: Houndoom|Dark Pulse|p2a: Skeledirge
+expect |rng|100|0
+expect |rng|24|22
+expect |rng|16|9
+expect |-supereffective|p2a: Skeledirge|1
+expect |split|p2
+expect |-damage|p2a: Skeledirge|29/211
+expect |-damage|p2a: Skeledirge|13/100
+expect |rng|100|23
+expect |move|p2a: Skeledirge|Hex|p1b: X
+expect |rng|100|55
+expect |rng|24|16
+expect |rng|16|4
+expect |split|p1
+expect |-damage|p1b: X|0 fnt
+expect |-damage|p1b: X|0 fnt
+expect |faint|p1b: X
+expect |rng|1|0
+expect |rng|1|0
+expect |move|p2b: Camerupt|Fire Blast|p1a: Houndoom
+expect |rng|100|64
+expect |rng|24|20
+expect |rng|16|1
+expect |-resisted|p1a: Houndoom|1
+expect |split|p1
+expect |-damage|p1a: Houndoom|0 fnt
+expect |-damage|p1a: Houndoom|0 fnt
+expect |faint|p1a: Houndoom
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1b: Altaria|Altaria, L50, F|152/152
+expect |switch|p1b: Altaria|Altaria, L50, F|100/100
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p1b: Altaria|Double-Edge|p2b: Camerupt
+expect |rng|100|56
+expect |rng|24|2
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2b: Camerupt|29/177
+expect |-damage|p2b: Camerupt|16/100
+expect |split|p1
+expect |-damage|p1b: Altaria|133/152|[from] Recoil
+expect |-damage|p1b: Altaria|87/100|[from] Recoil
+expect |move|p2a: Skeledirge|Will-O-Wisp|p1b: Altaria
+expect |rng|100|1
+expect |-status|p1b: Altaria|brn
+expect |move|p2b: Camerupt|Ancient Power|p2a: Skeledirge
+expect |rng|100|82
+expect |rng|24|9
+expect |rng|16|0
+expect |-supereffective|p2a: Skeledirge|1
+expect |split|p2
+expect |-damage|p2a: Skeledirge|0 fnt
+expect |-damage|p2a: Skeledirge|0 fnt
+expect |faint|p2a: Skeledirge
+expect |
+expect |split|p1
+expect |-damage|p1b: Altaria|124/152 brn|[from] brn
+expect |-damage|p1b: Altaria|81/100 brn|[from] brn
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: X|Aerodactyl, L50, M|157/157
+expect |switch|p2a: X|Aerodactyl, L50, M|100/100
+expect |-ability|p2a: X|Unnerve
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: X|Dual Wingbeat|p1b: Altaria
+expect |rng|100|82
+expect |rng|24|12
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Altaria|85/152 brn
+expect |-damage|p1b: Altaria|55/100 brn
+expect |rng|24|14
+expect |rng|16|2
+expect |split|p1
+expect |-damage|p1b: Altaria|46/152 brn
+expect |-damage|p1b: Altaria|30/100 brn
+expect |-hitcount|p1b: Altaria|2
+expect |move|p1b: Altaria|Double-Edge|p2b: Camerupt
+expect |rng|100|17
+expect |rng|24|10
+expect |rng|16|3
+expect |split|p2
+expect |-damage|p2b: Camerupt|1/177
+expect |-damage|p2b: Camerupt|1/100
+expect |split|p1
+expect |-damage|p1b: Altaria|37/152 brn|[from] Recoil
+expect |-damage|p1b: Altaria|24/100 brn|[from] Recoil
+expect |move|p2b: Camerupt|Fire Blast|p2a: X
+expect |rng|100|35
+expect |rng|24|15
+expect |rng|16|12
+expect |-resisted|p2a: X|1
+expect |split|p2
+expect |-damage|p2a: X|62/157
+expect |-damage|p2a: X|39/100
+expect |
+expect |split|p1
+expect |-damage|p1b: Altaria|28/152 brn|[from] brn
+expect |-damage|p1b: Altaria|18/100 brn|[from] brn
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |move|p2a: X|Dual Wingbeat|p1b: Altaria
+expect |rng|100|79
+expect |rng|24|22
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1b: Altaria|0 fnt
+expect |-damage|p1b: Altaria|0 fnt
+expect |faint|p1b: Altaria
+expect |-hitcount|p1: Altaria|1
+expect |
+expect |win|p2

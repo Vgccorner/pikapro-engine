@@ -166,8 +166,11 @@ impl BattleInfo {
     /// (see `docs/CONFORMANCE.md`), with players `p1` and `p2`:
     /// `gen9singles` and `gen9doubles` are custom games without team
     /// preview, `gen9vgc` a doubles custom game with `Picked Team Size = 4`
-    /// and `Adjust Level Down = 50`, `championsvgc` `[Gen 9 Champions] VGC
-    /// 2026 Reg M-C`, `championsbss` `[Gen 9 Champions] BSS Reg M-C`,
+    /// and `Adjust Level Down = 50`, the Champions formats their
+    /// regulation's VGC or BSS format (`championsvgc` and `championsbss` the
+    /// current regulation's, [`pikapro::Regulation::CURRENT`]: `[Gen 9
+    /// Champions] VGC 2026 Reg …` and `[Gen 9 Champions] BSS Reg …`; BSS
+    /// without Open Team Sheets),
     /// `gen9ou` `[Gen 9] OU` (with its eight `|rule|` lines), `gen9randombattle`
     /// and `gen9randomdoublesbattle` Showdown's random battles. Other
     /// formats get their id as the tier.
@@ -188,13 +191,17 @@ impl BattleInfo {
             info.custom_rules = rules.iter().map(|r| r.to_string()).collect();
             info.report_exact_hp = true;
         };
+        // Champions: the regulation's format (`championsvgc` and
+        // `championsbss` are the current regulation's).
+        if let Some((r, kind)) = format.regulation_format() {
+            return info.with_flat_rules(r.format(kind).name, kind == pikapro::RegulationFormatKind::Vgc);
+        }
         match format.id {
             "gen9singles" => custom(&mut info, "[Gen 9] Custom Game", &["!Team Preview"]),
             "gen9doubles" => custom(&mut info, "[Gen 9] Doubles Custom Game", &["!Team Preview"]),
             "gen9vgc" => {
                 custom(&mut info, "[Gen 9] Doubles Custom Game", &["Picked Team Size = 4", "Adjust Level Down = 50"])
             }
-            "championsvgc" => return info.with_flat_rules("[Gen 9 Champions] VGC 2026 Reg M-C", true),
             "gen9ou" => {
                 // The `onBegin` messages of its rules, in the rule table's
                 // order (HP Percentage Mod and Endless Battle Clause from
@@ -238,8 +245,6 @@ impl BattleInfo {
                 .map(String::from)
                 .to_vec();
             }
-            // Flat Rules and VGC Timer, without Open Team Sheets.
-            "championsbss" => return info.with_flat_rules("[Gen 9 Champions] BSS Reg M-C", false),
             _ => {}
         }
         info

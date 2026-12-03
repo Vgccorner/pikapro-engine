@@ -1,0 +1,1010 @@
+# championsvgc-sodium-75900106-batch: `cargo run -p pikapro-server --example stream_fuzz`, Showdown master fa76963
+@write
+>start {"formatid":"gen9championsvgc2026regmd","seed":"sodium,ab37a0b1fb0e5f49"}
+>player p1 {"name":"Alice","team":"Clawitzer|||MegaLauncher|SyrupBomb|Careful|10,3,15,3,23,3|F|||50|,,,,,Ground]Arcanine-Hisui||AspearBerry|FlashFire|HornLeech,FlareBlitz,SludgeWave,Poltergeist|Sassy|,17,7,28,10,3|F|||50|,,,,,Dragon]Pikachu|Gourgeist||Insomnia|FinalGambit,UpperHand,SeismicToss|Naive|29,4,14,11,,8||||50|,,,,,Water]Mr. Bubbles|Thievul|MuscleBand|Stakeout|LockOn,MeanLook|Quirky|1,9,,9,28,17||||50|,,,,,Steel]Torkoal|||ShellArmor|Conversion2,Transform,StruggleBug|Modest|15,19,8,5,1,5||||50|,,NetBall,,,Ghost]Goodra-Hisui|||Gooey|Recover,DrumBeating,KnockOff|Modest|26,4,6,14,3,5||||50|,,,,,Fighting"}
+>reseed sodium,f8605a6bab70d104fb19c3476e565f64
+>player p2 {"name":"Bob","team":"Garbodor|||Stench|MetalSound,BodyPress,Uturn|Timid|8,23,1,27,,6|F|||50|,,,,,Psychic]Vivillon-Sun||RawstBerry|FriendGuard|SpicyExtract,SuckerPunch,PowerGem|Careful|10,27,14,5,,4|F|||50|,,LureBall,,,Water]X|FloetteEternal|Floettite|Symbiosis|AquaRing|Serious|2,27,13,20,2,2|F|||50|,,,,,Psychic]Maushold|||Technician|Charge,Roar,KingsShield|Gentle|,24,10,22,4,5||||50|,,,,,Fairy]Beartic||NormalGem|SlushRush|Toxic,IronHead,MetalSound,TeeterDance|Gentle|13,6,29,8,,10|F|||50|,,PokeBall,,,Poison]Rillaboom|||Overgrow|BulkUp|Mild|27,8,8,14,1,6|M|||50|,,,,,Flying"}
+>p2 team 1534
+@write
+>p1 team 😀1
+>p1 team 4563
+@write
+>p2 move 2 -2, move 2 -1
+@write
+>p1 switch 3, move 2 -1
+# a comment
+>p1 move 3 2, move 2 -1
+>p2 move bodypress +1, move toxic +1
+@write
+>p1 default
+>p2 move 1 +1, switch 3
+>p2 Move 1
+>p2 switch 1e1
+@write
+>p2 move 2 1, switch 4
+
+>p2 move 2 1, switch 4
+>p1 move 2 2, move knockoff -1
+@write
+>p2 move 1 -2, move 2 2
+>p1 move 3 2, move 2 1
+>p1 move Knock Off 1 ,  move lock-on +2
+>p2 default
+# a comment
+>p1 move 1, move 1, move 1
+>p2 switch 3, move 2 -1
+>p1 move 2 -2, move 1 1
+@write
+>p2 switch 3, move 2 2
+>p1 move 2 3 terastal
+>p1 switch Pikachu, move meanlook 2
+@write
+>p1 switch 4, move 3 -1
+>p2 move metalsound -1 terastallize
+>p2 move 2 1, move 2 2
+>p1 switch 3, pass
+>p1 move Recover ,  move Conversion 2 2
+@write
+
+>p2 testfight
+# a comment
+>p2 switch 3, move 3
+>p1 move 2 1, move 2 1
+@write
+>p2 default
+# a comment
+>p1 switch 4, move 1
+>p2 switch 3, move 2 -1
+@write
+>p1 switch 3
+>p1 skip
+>p2 move 1 mega, move 3
+
+>p1 move 2 -2, switch 4
+>p2 switch 4, move 2 1
+>p1 move 1 1, switch 4
+>p2 switch 3, move 1 2
+>p1 switch Goodra
+@write
+>p1 switch 4, pass
+>p1 move 1 +2,move 2 +2
+@write
+>p2 default
+@write
+>p1 move 3, move 2 1 terastal
+>p2 move 2 -2, switch 4
+>p1 move 1 -2, move 1
+>p1 move conversion2 2,move 3 2
+>p2 move metalsound 2, move aquaring 2 terastal
+>p2 move bodypress 3 terastallize
+@write
+>p2 move 3 -2, switch 4
+>p2 switch 4, pass
+>p2 pass, switch 4
+>p1 move 1 2, move 3 2
+@write
+>p2 move 1, move 3 -1
+>p1 move 1 -2, move 3 1
+>p2 move aquaring ,  move u-turn -1
+>p1 move 2 -2, move 1
+>p2 move 1, move 1 2
+>p2 move 1 ,  move 2 1
+
+>p1 move Recover ,  move Recover
+# a comment
+>p1 move 2 -2, move 3 2
+@write
+>p2 move Aqua Ring, move 1 1
+>p2 move 1, move 2 -1
+>p1 move drumbeating -2,move 3 1
+>p1 move drumbeating +1,move Drum Beating -1
+>p2 move Aqua Ring, move 3 1
+@write
+>p2 move 1, move 2 -1
+>p1 move 3 1, move 2 2
+>p1 move 3 1, move 3 1
+>p2 
+@write
+# a comment
+>p2 move 1,skip
+>p2 move 1, pass
+>p1 move 3 1, move 1
+>p2 move aquaring
+>p1 move 2 1, move 2 1
+@message
+update
+|t:|
+|gametype|doubles
+|player|p1|Alice||
+|message|The battle's RNG was reset.
+|player|p2|Bob||
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-D
+|rule|Species Clause: Limit one of each Pokemon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Clawitzer, L50, F|
+|poke|p1|Arcanine-Hisui, L50, F|
+|poke|p1|Gourgeist, L50, F|
+|poke|p1|Thievul, L50, F|
+|poke|p1|Torkoal, L50, M|
+|poke|p1|Goodra-Hisui, L50, M|
+|poke|p2|Garbodor, L50, F|
+|poke|p2|Vivillon-Sun, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Maushold, L50|
+|poke|p2|Beartic, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|teampreview|4
+|split|p1
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+|split|p2
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+
+@message
+sideupdate
+p1
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Clawitzer","details":"Clawitzer, L50, F","condition":"156/156","active":true,"stats":{"atk":96,"def":123,"spa":128,"spd":145,"spe":82},"moves":["syrupbomb"],"baseAbility":"megalauncher","item":"","pokeball":"pokeball","ability":"megalauncher","commanding":false,"reviving":false},{"ident":"p1: Arcanine","details":"Arcanine-Hisui, L50, F","condition":"170/170","active":true,"stats":{"atk":152,"def":107,"spa":143,"spd":121,"spe":101},"moves":["hornleech","flareblitz","sludgewave","poltergeist"],"baseAbility":"flashfire","item":"aspearberry","pokeball":"pokeball","ability":"flashfire","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"146/146","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":false,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":false,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"teamPreview":true,"maxChosenTeamSize":4,"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"163/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Vivillon","details":"Vivillon-Sun, L50, F","condition":"165/165","active":true,"stats":{"atk":99,"def":84,"spa":103,"spd":77,"spe":113},"moves":["spicyextract","suckerpunch","powergem"],"baseAbility":"friendguard","item":"rawstberry","pokeball":"lureball","ability":"friendguard","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"149/149","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"183/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"normalgem","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Rillaboom","details":"Rillaboom, L50, M","condition":"202/202","active":false,"stats":{"atk":153,"def":106,"spa":103,"spd":91,"spe":111},"moves":["bulkup"],"baseAbility":"overgrow","item":"","pokeball":"pokeball","ability":"overgrow","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't choose for Team Preview: You do not have a Pokémon in slot NaN
+@message
+update
+|
+|t:|
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|uhtmlchange|otsrequest|
+
+|split|p2
+|uhtmlchange|otsrequest|
+
+|split|p1
+|switch|p1a: Mr. Bubbles|Thievul, L50, F|146/146
+|switch|p1a: Mr. Bubbles|Thievul, L50, F|100/100
+|split|p1
+|switch|p1b: Torkoal|Torkoal, L50, M|160/160
+|switch|p1b: Torkoal|Torkoal, L50, M|100/100
+|split|p2
+|switch|p2a: Garbodor|Garbodor, L50, F|163/163
+|switch|p2a: Garbodor|Garbodor, L50, F|100/100
+|split|p2
+|switch|p2b: Beartic|Beartic, L50, F|183/183
+|switch|p2b: Beartic|Beartic, L50, F|100/100
+|turn|1
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Lock-On","id":"lockon","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Mean Look","id":"meanlook","pp":8,"maxpp":8,"target":"normal","disabled":false}]},{"moves":[{"move":"Conversion 2","id":"conversion2","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"146/146","active":true,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":false,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Toxic","id":"toxic","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Iron Head","id":"ironhead","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Metal Sound","id":"metalsound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Teeter Dance","id":"teeterdance","pp":20,"maxpp":20,"target":"allAdjacent","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"163/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"183/183","active":true,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"normalgem","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"149/149","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Goodra|Goodra-Hisui, L50, M|181/181
+|switch|p1a: Goodra|Goodra-Hisui, L50, M|100/100
+|move|p2a: Garbodor|Body Press|p2b: Beartic
+|-supereffective|p2b: Beartic|1
+|split|p2
+|-damage|p2b: Beartic|119/183
+|-damage|p2b: Beartic|65/100
+|move|p2b: Beartic|Iron Head|p2a: Garbodor
+|split|p2
+|-damage|p2a: Garbodor|112/163
+|-damage|p2a: Garbodor|68/100
+|move|p1b: Torkoal|Transform|p1a: Goodra
+|-transform|p1b: Torkoal|p1a: Goodra
+|
+|upkeep
+|turn|2
+|
+|t:|
+|move|p2a: Garbodor|Body Press|p1a: Goodra
+|-supereffective|p1a: Goodra|1
+|split|p1
+|-damage|p1a: Goodra|123/181
+|-damage|p1a: Goodra|67/100
+|-ability|p1a: Goodra|Gooey
+|-unboost|p2a: Garbodor|spe|1
+|move|p1b: Torkoal|Drum Beating|p1a: Goodra
+|-resisted|p1a: Goodra|2
+|split|p1
+|-damage|p1a: Goodra|116/181
+|-damage|p1a: Goodra|64/100
+|-unboost|p1a: Goodra|spe|1
+|move|p2b: Beartic|Toxic|p1a: Goodra
+|-immune|p1a: Goodra
+|move|p1a: Goodra|Knock Off|p2b: Beartic
+|split|p2
+|-damage|p2b: Beartic|83/183
+|-damage|p2b: Beartic|45/100
+|-enditem|p2b: Beartic|Normal Gem|[from] move: Knock Off|[of] p1a: Goodra
+|
+|upkeep
+|turn|3
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":8,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":19,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":5,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":4,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":5,"maxpp":5,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"116/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"146/146","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Toxic","id":"toxic","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Iron Head","id":"ironhead","pp":15,"maxpp":16,"target":"normal","disabled":false},{"move":"Metal Sound","id":"metalsound","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Teeter Dance","id":"teeterdance","pp":20,"maxpp":20,"target":"allAdjacent","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"112/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":true,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"149/149","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Unrecognized choice: Move 1
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: X|Floette-Eternal, L50, F|151/151
+|switch|p2b: X|Floette-Eternal, L50, F|100/100
+|move|p1b: Torkoal|Recover||[still]
+|-fail|p1b: Torkoal|heal
+|move|p2a: Garbodor|Metal Sound|p1a: Goodra
+|-unboost|p1a: Goodra|spd|2
+|move|p1a: Goodra|Recover|p1a: Goodra
+|split|p1
+|-heal|p1a: Goodra|181/181
+|-heal|p1a: Goodra|100/100
+|
+|upkeep
+|turn|4
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":12,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":19,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":4,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":4,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":5,"maxpp":5,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"146/146","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":20,"maxpp":20,"target":"self","disabled":false}],"canMegaEvo":true}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"112/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":true,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"149/149","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: Maushold|Maushold, L50|149/149
+|switch|p2b: Maushold|Maushold, L50|100/100
+|move|p1b: Torkoal|Knock Off|p1a: Goodra
+|split|p1
+|-damage|p1a: Goodra|157/181
+|-damage|p1a: Goodra|86/100
+|-ability|p1a: Goodra|Gooey
+|-unboost|p1b: Torkoal|spe|1
+|move|p2a: Garbodor|Body Press|p1a: Goodra
+|-supereffective|p1a: Goodra|1
+|split|p1
+|-damage|p1a: Goodra|107/181
+|-damage|p1a: Goodra|59/100
+|-ability|p1a: Goodra|Gooey
+|-unboost|p2a: Garbodor|spe|1
+|move|p1a: Goodra|Drum Beating|p2b: Maushold
+|split|p2
+|-damage|p2b: Maushold|109/149
+|-damage|p2b: Maushold|73/100
+|-unboost|p2b: Maushold|spe|1
+|
+|upkeep
+|turn|5
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":19,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":4,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":4,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":4,"maxpp":5,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"107/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"146/146","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":9,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Charge","id":"charge","pp":20,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"112/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"109/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't make choices: You sent choices for 3 Pokémon, but this is a doubles game!
+@message
+update
+|
+|t:|
+|move|p1b: Torkoal|Drum Beating|p2a: Garbodor
+|-resisted|p2a: Garbodor|1
+|split|p2
+|-damage|p2a: Garbodor|96/163
+|-damage|p2a: Garbodor|58/100
+|-unboost|p2a: Garbodor|spe|1
+|move|p1a: Goodra|Knock Off|p2b: Maushold
+|split|p2
+|-damage|p2b: Maushold|78/149
+|-damage|p2b: Maushold|52/100
+|move|p2a: Garbodor|Metal Sound|p2b: Maushold
+|-unboost|p2b: Maushold|spd|2
+|move|p2b: Maushold|Roar|p1b: Torkoal
+|split|p1
+|drag|p1b: Mr. Bubbles|Thievul, L50, F|146/146
+|drag|p1b: Mr. Bubbles|Thievul, L50, F|100/100
+|
+|upkeep
+|turn|6
+|
+|t:|
+|move|p1b: Mr. Bubbles|Lock-On|p2b: Maushold
+|-activate|p1b: Mr. Bubbles|move: Lock-On|[of] p2b: Maushold
+|move|p2b: Maushold|Charge|p2b: Maushold
+|-boost|p2b: Maushold|spd|1
+|-start|p2b: Maushold|Charge
+|move|p1a: Goodra|Knock Off|p2a: Garbodor
+|split|p2
+|-damage|p2a: Garbodor|65/163
+|-damage|p2a: Garbodor|39/100
+|move|p2a: Garbodor|Metal Sound|p1a: Goodra
+|-unboost|p1a: Goodra|spd|2
+|
+|upkeep
+|turn|7
+|
+|t:|
+|split|p2
+|switch|p2a: Beartic|Beartic, L50, F|83/183
+|switch|p2a: Beartic|Beartic, L50, F|45/100
+|move|p1b: Mr. Bubbles|Lock-On||[still]
+|-fail|p1b: Mr. Bubbles
+|move|p1a: Goodra|Drum Beating|p1b: Mr. Bubbles
+|split|p1
+|-damage|p1b: Mr. Bubbles|96/146
+|-damage|p1b: Mr. Bubbles|65/100
+|-unboost|p1b: Mr. Bubbles|spe|1
+|move|p2b: Maushold|Roar|p2a: Beartic
+|split|p2
+|drag|p2a: X|Floette-Eternal, L50, F|151/151
+|drag|p2a: X|Floette-Eternal, L50, F|100/100
+|
+|upkeep
+|turn|8
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":17,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Lock-On","id":"lockon","pp":6,"maxpp":8,"target":"normal","disabled":false},{"move":"Mean Look","id":"meanlook","pp":8,"maxpp":8,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"107/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"96/146","active":true,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":false,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":20,"maxpp":20,"target":"self","disabled":false}],"canMegaEvo":true},{"moves":[{"move":"Charge","id":"charge","pp":19,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":true,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":false,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Invalid target for Drum Beating
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: Garbodor|Garbodor, L50, F|65/163
+|switch|p2a: Garbodor|Garbodor, L50, F|39/100
+|split|p1
+|switch|p1a: Pikachu|Gourgeist, L50, F|169/169
+|switch|p1a: Pikachu|Gourgeist, L50, F|100/100
+|move|p1b: Mr. Bubbles|Mean Look|p2b: Maushold
+|-activate|p2b: Maushold|trapped
+|move|p2b: Maushold|Roar|p1b: Mr. Bubbles
+|split|p1
+|drag|p1b: Goodra|Goodra-Hisui, L50, M|107/181
+|drag|p1b: Goodra|Goodra-Hisui, L50, M|59/100
+|
+|upkeep
+|turn|9
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Final Gambit","id":"finalgambit","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Upper Hand","id":"upperhand","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Seismic Toss","id":"seismictoss","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":17,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":true,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"107/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":false,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"96/146","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"muscleband","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":17,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":9,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Charge","id":"charge","pp":19,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":17,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Invalid target for Metal Sound
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Mr. Bubbles|Thievul, L50, F|96/146
+|switch|p1a: Mr. Bubbles|Thievul, L50, F|65/100
+|move|p2a: Garbodor|Body Press|p1a: Mr. Bubbles
+|-supereffective|p1a: Mr. Bubbles|1
+|split|p1
+|-damage|p1a: Mr. Bubbles|14/146
+|-damage|p1a: Mr. Bubbles|9/100
+|move|p1b: Goodra|Knock Off|p1a: Mr. Bubbles
+|-resisted|p1a: Mr. Bubbles|1
+|split|p1
+|-damage|p1a: Mr. Bubbles|0 fnt
+|-damage|p1a: Mr. Bubbles|0 fnt
+|-enditem|p1a: Mr. Bubbles|Muscle Band|[from] move: Knock Off|[of] p1b: Goodra
+|faint|p1a: Mr. Bubbles
+|move|p2b: Maushold|Roar|p1b: Goodra
+|split|p1
+|drag|p1b: Torkoal|Torkoal, L50, M|160/160
+|drag|p1b: Torkoal|Torkoal, L50, M|100/100
+|
+|upkeep
+|
+|t:|
+|split|p1
+|switch|p1a: Goodra|Goodra-Hisui, L50, M|107/181
+|switch|p1a: Goodra|Goodra-Hisui, L50, M|59/100
+|turn|10
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":7,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":16,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Conversion 2","id":"conversion2","pp":20,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"107/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":17,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Charge","id":"charge","pp":19,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":8,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":false,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Garbodor's Fight button is known to be safe
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2a: X|Floette-Eternal, L50, F|151/151
+|switch|p2a: X|Floette-Eternal, L50, F|100/100
+|move|p2b: Maushold|King's Shield|p2b: Maushold
+|-singleturn|p2b: Maushold|Protect
+|move|p1a: Goodra|Recover|p1a: Goodra
+|split|p1
+|-heal|p1a: Goodra|181/181
+|-heal|p1a: Goodra|100/100
+|move|p1b: Torkoal|Conversion 2|p2b: Maushold
+|-start|p1b: Torkoal|typechange|Electric
+|
+|upkeep
+|turn|11
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":6,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":16,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Conversion 2","id":"conversion2","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":11,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":20,"maxpp":20,"target":"self","disabled":false}],"canMegaEvo":true},{"moves":[{"move":"Charge","id":"charge","pp":19,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":7,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"151/151","active":true,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":false,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2a: X|Aqua Ring|p2a: X
+|-start|p2a: X|Aqua Ring
+|move|p2b: Maushold|Charge|p2b: Maushold
+|-boost|p2b: Maushold|spd|1
+|-start|p2b: Maushold|Charge
+|move|p1a: Goodra|Drum Beating|p2a: X
+|split|p2
+|-damage|p2a: X|112/151
+|-damage|p2a: X|74/100
+|-unboost|p2a: X|spe|1
+|move|p1b: Torkoal|Transform|p2a: X
+|-transform|p1b: Torkoal|p2a: X
+|
+|split|p2
+|-heal|p2a: X|121/151|[from] Aqua Ring
+|-heal|p2a: X|80/100|[from] Aqua Ring
+|upkeep
+|turn|12
+|
+|t:|
+|split|p1
+|switch|p1a: Pikachu|Gourgeist, L50, F|169/169
+|switch|p1a: Pikachu|Gourgeist, L50, F|100/100
+|split|p2
+|switch|p2a: Garbodor|Garbodor, L50, F|65/163
+|switch|p2a: Garbodor|Garbodor, L50, F|39/100
+|move|p1b: Torkoal|Aqua Ring|p1b: Torkoal
+|-start|p1b: Torkoal|Aqua Ring
+|move|p2b: Maushold|Roar|p2a: Garbodor
+|split|p2
+|drag|p2a: X|Floette-Eternal, L50, F|121/151
+|drag|p2a: X|Floette-Eternal, L50, F|80/100
+|
+|upkeep
+|turn|13
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Final Gambit","id":"finalgambit","pp":8,"maxpp":8,"target":"normal","disabled":false},{"move":"Upper Hand","id":"upperhand","pp":16,"maxpp":16,"target":"normal","disabled":false},{"move":"Seismic Toss","id":"seismictoss","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":4,"maxpp":5,"target":"self","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"169/169","active":true,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["aquaring"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":false,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":19,"maxpp":20,"target":"self","disabled":false}],"canMegaEvo":true},{"moves":[{"move":"Charge","id":"charge","pp":18,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":15,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":7,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Eternal, L50, F","condition":"121/151","active":true,"stats":{"atk":112,"def":100,"spa":165,"spd":150,"spe":114},"moves":["aquaring"],"baseAbility":"symbiosis","item":"floettite","pokeball":"pokeball","ability":"symbiosis","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":false,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"83/183","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You do not have a Pokémon named "3" to switch to
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't pass: Your Pikachu must make a move (or switch)
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: You need a switch response
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't switch: You can't switch to an active Pokémon
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1b: Goodra|Goodra-Hisui, L50, M|181/181
+|switch|p1b: Goodra|Goodra-Hisui, L50, M|100/100
+|detailschange|p2a: X|Floette-Mega, L50, F
+|-mega|p2a: X|Floette|Floettite
+|-ability|p2a: X|Fairy Aura
+|move|p2b: Maushold|King's Shield|p2b: Maushold
+|-singleturn|p2b: Maushold|Protect
+|move|p1a: Pikachu|Upper Hand||[still]
+|-fail|p1a: Pikachu
+|move|p2a: X|Aqua Ring|p2a: X
+|-start|p2a: X|Aqua Ring
+|
+|split|p2
+|-heal|p2a: X|130/151|[from] Aqua Ring
+|-heal|p2a: X|86/100|[from] Aqua Ring
+|upkeep
+|turn|14
+|
+|t:|
+|split|p2
+|switch|p2a: Beartic|Beartic, L50, F|83/183
+|switch|p2a: Beartic|Beartic, L50, F|45/100
+|split|p1
+|switch|p1b: Torkoal|Torkoal, L50, M|160/160
+|switch|p1b: Torkoal|Torkoal, L50, M|100/100
+|move|p1a: Pikachu|Final Gambit|p2a: Beartic
+|split|p2
+|-damage|p2a: Beartic|0 fnt
+|-damage|p2a: Beartic|0 fnt
+|faint|p1a: Pikachu
+|faint|p2a: Beartic
+|move|p2b: Maushold|Roar|p1b: Torkoal
+|split|p1
+|drag|p1b: Goodra|Goodra-Hisui, L50, M|181/181
+|drag|p1b: Goodra|Goodra-Hisui, L50, M|100/100
+|
+|upkeep
+@message
+sideupdate
+p1
+|request|{"forceSwitch":[true,false],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":true,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":false,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"forceSwitch":[true,false],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":true,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":false,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"130/151","active":false,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p1
+|switch|p1a: Torkoal|Torkoal, L50, M|160/160
+|switch|p1a: Torkoal|Torkoal, L50, M|100/100
+|split|p2
+|switch|p2a: Garbodor|Garbodor, L50, F|65/163
+|switch|p2a: Garbodor|Garbodor, L50, F|39/100
+|turn|15
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Conversion 2","id":"conversion2","pp":19,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":6,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":9,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":16,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":17,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Charge","id":"charge","pp":18,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":14,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":6,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"78/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"130/151","active":false,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2a: Garbodor|Metal Sound|p1a: Torkoal
+|-unboost|p1a: Torkoal|spd|2
+|move|p2b: Maushold|Charge|p2b: Maushold
+|-boost|p2b: Maushold|spd|1
+|-start|p2b: Maushold|Charge
+|move|p1b: Goodra|Drum Beating|p2b: Maushold
+|split|p2
+|-damage|p2b: Maushold|37/149
+|-damage|p2b: Maushold|24/100
+|-unboost|p2b: Maushold|spe|1
+|move|p1a: Torkoal|Conversion 2|p2b: Maushold
+|-start|p1a: Torkoal|typechange|Dragon
+|
+|upkeep
+|turn|16
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Conversion 2","id":"conversion2","pp":18,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":6,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":16,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Charge","id":"charge","pp":17,"maxpp":20,"target":"self","disabled":false},{"move":"Roar","id":"roar","pp":14,"maxpp":20,"target":"normal","disabled":false},{"move":"King's Shield","id":"kingsshield","pp":6,"maxpp":8,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"37/149","active":true,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"130/151","active":false,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p1
+|error|[Invalid choice] Can't move: Goodra can't Terastallize.
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: You can't choose a target for Aqua Ring
+@message
+sideupdate
+p2
+|error|[Invalid choice] Can't move: Invalid target for Body Press
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: X|Floette-Mega, L50, F|130/151
+|switch|p2b: X|Floette-Mega, L50, F|86/100
+|-ability|p2b: X|Fairy Aura
+|move|p2a: Garbodor|Body Press|p2b: X
+|-resisted|p2b: X|1
+|split|p2
+|-damage|p2b: X|116/151
+|-damage|p2b: X|76/100
+|move|p1b: Goodra|Recover||[still]
+|-fail|p1b: Goodra|heal
+|move|p1a: Torkoal|Conversion 2|p1b: Goodra
+|-start|p1a: Torkoal|typechange|Steel
+|
+|upkeep
+|turn|17
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Conversion 2","id":"conversion2","pp":17,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":5,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":16,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Metal Sound","id":"metalsound","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":7,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":20,"maxpp":20,"target":"normal","disabled":false}]},{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":18,"maxpp":20,"target":"self","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"116/151","active":true,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"37/149","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|split|p2
+|switch|p2b: Maushold|Maushold, L50|37/149
+|switch|p2b: Maushold|Maushold, L50|24/100
+|move|p2a: Garbodor|U-turn|p2b: Maushold
+|split|p2
+|-damage|p2b: Maushold|0 fnt
+|-damage|p2b: Maushold|0 fnt
+|faint|p2b: Maushold
+|
+|t:|
+|split|p2
+|switch|p2a: X|Floette-Mega, L50, F|116/151|[from] U-turn
+|switch|p2a: X|Floette-Mega, L50, F|76/100|[from] U-turn
+|-ability|p2a: X|Fairy Aura
+|move|p1b: Goodra|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|103/151
+|-damage|p2a: X|68/100
+|move|p1a: Torkoal|Conversion 2||[still]
+|-fail|p1a: Torkoal
+|
+|upkeep
+|
+|t:|
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, F|65/163
+|switch|p2b: Garbodor|Garbodor, L50, F|39/100
+|turn|18
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Conversion 2","id":"conversion2","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"Transform","id":"transform","pp":10,"maxpp":12,"target":"normal","disabled":false},{"move":"Struggle Bug","id":"strugglebug","pp":20,"maxpp":20,"target":"allAdjacentFoes","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":5,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":15,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["conversion2","transform","strugglebug"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"shellarmor","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":18,"maxpp":20,"target":"self","disabled":false}]},{"moves":[{"move":"Metal Sound","id":"metalsound","pp":16,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":7,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":19,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"103/151","active":true,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"65/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"0 fnt","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2a: X|Aqua Ring|p2a: X
+|-start|p2a: X|Aqua Ring
+|move|p2b: Garbodor|U-turn|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|88/151
+|-damage|p2a: X|58/100
+|move|p1b: Goodra|Knock Off|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|36/163
+|-damage|p2b: Garbodor|22/100
+|move|p1a: Torkoal|Conversion 2|p2b: Garbodor
+|-start|p1a: Torkoal|typechange|Fire
+|
+|split|p2
+|-heal|p2a: X|97/151|[from] Aqua Ring
+|-heal|p2a: X|64/100|[from] Aqua Ring
+|upkeep
+|turn|19
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p2b: Garbodor|U-turn|p2a: X
+|-resisted|p2a: X|1
+|-crit|p2a: X
+|split|p2
+|-damage|p2a: X|73/151
+|-damage|p2a: X|48/100
+|move|p1b: Goodra|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|60/151
+|-damage|p2a: X|39/100
+|move|p1a: Torkoal|Conversion 2|p1b: Goodra
+|-start|p1a: Torkoal|typechange|Fairy
+|
+|split|p2
+|-heal|p2a: X|69/151|[from] Aqua Ring
+|-heal|p2a: X|45/100|[from] Aqua Ring
+|upkeep
+|turn|20
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p2b: Garbodor|Metal Sound|p1b: Goodra
+|-unboost|p1b: Goodra|spd|2
+|move|p1b: Goodra|Recover||[still]
+|-fail|p1b: Goodra|heal
+|move|p1a: Torkoal|Transform|p1b: Goodra
+|-transform|p1a: Torkoal|p1b: Goodra
+|
+|split|p2
+|-heal|p2a: X|78/151|[from] Aqua Ring
+|-heal|p2a: X|51/100|[from] Aqua Ring
+|upkeep
+|turn|21
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p2b: Garbodor|Body Press|p1a: Torkoal
+|-supereffective|p1a: Torkoal|1
+|split|p1
+|-damage|p1a: Torkoal|104/160
+|-damage|p1a: Torkoal|65/100
+|-ability|p1a: Torkoal|Gooey
+|-unboost|p2b: Garbodor|spe|1
+|move|p1a: Torkoal|Recover|p1a: Torkoal
+|split|p1
+|-heal|p1a: Torkoal|160/160
+|-heal|p1a: Torkoal|100/100
+|move|p1b: Goodra|Recover||[still]
+|-fail|p1b: Goodra|heal
+|
+|split|p2
+|-heal|p2a: X|87/151|[from] Aqua Ring
+|-heal|p2a: X|57/100|[from] Aqua Ring
+|upkeep
+|turn|22
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":4,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":5,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":5,"maxpp":5,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":3,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":8,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":13,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"160/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"181/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":14,"maxpp":20,"target":"self","disabled":false}]},{"moves":[{"move":"Metal Sound","id":"metalsound","pp":15,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":6,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":17,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"87/151","active":true,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"36/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"0 fnt","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1b: Goodra|Knock Off|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|6/163
+|-damage|p2b: Garbodor|3/100
+|move|p1a: Torkoal|Drum Beating|p1b: Goodra
+|-resisted|p1b: Goodra|2
+|split|p1
+|-damage|p1b: Goodra|174/181
+|-damage|p1b: Goodra|96/100
+|-unboost|p1b: Goodra|spe|1
+|move|p2b: Garbodor|Metal Sound|p1a: Torkoal
+|-unboost|p1a: Torkoal|spd|2
+|
+|split|p2
+|-heal|p2a: X|96/151|[from] Aqua Ring
+|-heal|p2a: X|63/100|[from] Aqua Ring
+|upkeep
+|turn|23
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Drum Beating|p1b: Goodra
+|-resisted|p1b: Goodra|2
+|split|p1
+|-damage|p1b: Goodra|166/181
+|-damage|p1b: Goodra|91/100
+|-unboost|p1b: Goodra|spe|1
+|move|p2b: Garbodor|Body Press|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|82/151
+|-damage|p2a: X|54/100
+|move|p1b: Goodra|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|70/151
+|-damage|p2a: X|46/100
+|
+|split|p2
+|-heal|p2a: X|79/151|[from] Aqua Ring
+|-heal|p2a: X|52/100|[from] Aqua Ring
+|upkeep
+|turn|24
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Drum Beating|p2a: X
+|split|p2
+|-damage|p2a: X|46/151
+|-damage|p2a: X|30/100
+|-unboost|p2a: X|spe|1
+|move|p2b: Garbodor|U-turn|p1a: Torkoal
+|-resisted|p1a: Torkoal|1
+|split|p1
+|-damage|p1a: Torkoal|145/160
+|-damage|p1a: Torkoal|90/100
+|-ability|p1a: Torkoal|Gooey
+|-unboost|p2b: Garbodor|spe|1
+|move|p1b: Goodra|Drum Beating|p1a: Torkoal
+|-resisted|p1a: Torkoal|2
+|split|p1
+|-damage|p1a: Torkoal|138/160
+|-damage|p1a: Torkoal|86/100
+|-unboost|p1a: Torkoal|spe|1
+|
+|split|p2
+|-heal|p2a: X|55/151|[from] Aqua Ring
+|-heal|p2a: X|36/100|[from] Aqua Ring
+|upkeep
+|turn|25
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":4,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":2,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":5,"maxpp":5,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":3,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":7,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":11,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"138/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"166/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":11,"maxpp":20,"target":"self","disabled":false}]},{"moves":[{"move":"Metal Sound","id":"metalsound","pp":14,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":5,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":16,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"55/151","active":true,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"6/163","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"0 fnt","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|error|[Invalid choice] Unrecognized choice: 
+@message
+update
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|42/151
+|-damage|p2a: X|27/100
+|move|p2b: Garbodor|Body Press|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|27/151
+|-damage|p2a: X|17/100
+|move|p1b: Goodra|Drum Beating|p2b: Garbodor
+|-resisted|p2b: Garbodor|1
+|split|p2
+|-damage|p2b: Garbodor|0 fnt
+|-damage|p2b: Garbodor|0 fnt
+|faint|p2b: Garbodor
+|
+|split|p2
+|-heal|p2a: X|36/151|[from] Aqua Ring
+|-heal|p2a: X|23/100|[from] Aqua Ring
+|upkeep
+|turn|26
+@message
+sideupdate
+p1
+|request|{"active":[{"moves":[{"move":"Recover","id":"recover","pp":4,"maxpp":5,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":2,"maxpp":5,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":4,"maxpp":5,"target":"normal","disabled":false}]},{"moves":[{"move":"Recover","id":"recover","pp":3,"maxpp":8,"target":"self","disabled":false},{"move":"Drum Beating","id":"drumbeating","pp":6,"maxpp":12,"target":"normal","disabled":false},{"move":"Knock Off","id":"knockoff","pp":11,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Alice","id":"p1","pokemon":[{"ident":"p1: Torkoal","details":"Torkoal, L50, M","condition":"138/160","active":true,"stats":{"atk":111,"def":168,"spa":121,"spd":91,"spe":45},"moves":["recover","drumbeating","knockoff"],"baseAbility":"shellarmor","item":"","pokeball":"netball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Goodra","details":"Goodra-Hisui, L50, M","condition":"166/181","active":true,"stats":{"atk":111,"def":126,"spa":158,"spd":173,"spe":85},"moves":["recover","drumbeating","knockoff"],"baseAbility":"gooey","item":"","pokeball":"pokeball","ability":"gooey","commanding":false,"reviving":false},{"ident":"p1: Mr. Bubbles","details":"Thievul, L50, F","condition":"0 fnt","active":false,"stats":{"atk":87,"def":78,"spa":116,"spd":140,"spe":127},"moves":["lockon","meanlook"],"baseAbility":"stakeout","item":"","pokeball":"pokeball","ability":"stakeout","commanding":false,"reviving":false},{"ident":"p1: Pikachu","details":"Gourgeist, L50, F","condition":"0 fnt","active":false,"stats":{"atk":114,"def":156,"spa":89,"spd":85,"spe":123},"moves":["finalgambit","upperhand","seismictoss"],"baseAbility":"insomnia","item":"","pokeball":"pokeball","ability":"insomnia","commanding":false,"reviving":false}]}}
+@message
+sideupdate
+p2
+|request|{"active":[{"moves":[{"move":"Aqua Ring","id":"aquaring","pp":10,"maxpp":20,"target":"self","disabled":false}]},{"moves":[{"move":"Metal Sound","id":"metalsound","pp":14,"maxpp":20,"target":"normal","disabled":false},{"move":"Body Press","id":"bodypress","pp":4,"maxpp":12,"target":"normal","disabled":false},{"move":"U-turn","id":"uturn","pp":16,"maxpp":20,"target":"normal","disabled":false}]}],"side":{"name":"Bob","id":"p2","pokemon":[{"ident":"p2: X","details":"Floette-Mega, L50, F","condition":"36/151","active":true,"stats":{"atk":132,"def":120,"spa":195,"spd":170,"spe":124},"moves":["aquaring"],"baseAbility":"fairyaura","item":"floettite","pokeball":"pokeball","ability":"fairyaura","commanding":false,"reviving":false},{"ident":"p2: Garbodor","details":"Garbodor, L50, F","condition":"0 fnt","active":true,"stats":{"atk":124,"def":103,"spa":107,"spd":102,"spe":111},"moves":["metalsound","bodypress","uturn"],"baseAbility":"stench","item":"","pokeball":"pokeball","ability":"stench","commanding":false,"reviving":false},{"ident":"p2: Beartic","details":"Beartic, L50, F","condition":"0 fnt","active":false,"stats":{"atk":156,"def":116,"spa":98,"spd":110,"spe":80},"moves":["toxic","ironhead","metalsound","teeterdance"],"baseAbility":"slushrush","item":"","pokeball":"pokeball","ability":"slushrush","commanding":false,"reviving":false},{"ident":"p2: Maushold","details":"Maushold, L50","condition":"0 fnt","active":false,"stats":{"atk":119,"def":90,"spa":107,"spd":108,"spe":136},"moves":["charge","roar","kingsshield"],"baseAbility":"technician","item":"","pokeball":"pokeball","ability":"technician","commanding":false,"reviving":false}]}}
+@message
+update
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|24/151
+|-damage|p2a: X|15/100
+|move|p1b: Goodra|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|11/151
+|-damage|p2a: X|7/100
+|
+|split|p2
+|-heal|p2a: X|20/151|[from] Aqua Ring
+|-heal|p2a: X|13/100|[from] Aqua Ring
+|upkeep
+|turn|27
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Knock Off|p2a: X
+|-resisted|p2a: X|1
+|split|p2
+|-damage|p2a: X|7/151
+|-damage|p2a: X|4/100
+|move|p1b: Goodra|Recover|p1b: Goodra
+|split|p1
+|-heal|p1b: Goodra|181/181
+|-heal|p1b: Goodra|100/100
+|
+|split|p2
+|-heal|p2a: X|16/151|[from] Aqua Ring
+|-heal|p2a: X|10/100|[from] Aqua Ring
+|upkeep
+|turn|28
+|
+|t:|
+|move|p2a: X|Aqua Ring||[still]
+|-fail|p2a: X
+|move|p1a: Torkoal|Drum Beating|p2a: X
+|split|p2
+|-damage|p2a: X|0 fnt
+|-damage|p2a: X|0 fnt
+|faint|p2a: X
+|
+|win|Alice
+@message
+sideupdate
+p1
+|request|null
+@message
+sideupdate
+p2
+|request|null
+@message
+end
+{"winner":"Alice","seed":"sodium,ab37a0b1fb0e5f49","turns":28,"p1":"Alice","p2":"Bob","p1team":[{"name":"Clawitzer","species":"Clawitzer","item":"","ability":"Mega Launcher","moves":["Syrup Bomb"],"nature":"Careful","evs":{"hp":10,"atk":3,"def":15,"spa":3,"spd":23,"spe":3},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Ground","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Arcanine","species":"Arcanine-Hisui","item":"Aspear Berry","ability":"Flash Fire","moves":["Horn Leech","Flare Blitz","Sludge Wave","Poltergeist"],"nature":"Sassy","evs":{"hp":0,"atk":17,"def":7,"spa":28,"spd":10,"spe":3},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Dragon","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Pikachu","species":"Gourgeist","item":"","ability":"Insomnia","moves":["Final Gambit","Upper Hand","Seismic Toss"],"nature":"Naive","evs":{"hp":29,"atk":4,"def":14,"spa":11,"spd":0,"spe":8},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Water","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Mr. Bubbles","species":"Thievul","item":"Muscle Band","ability":"Stakeout","moves":["Lock-On","Mean Look"],"nature":"Quirky","evs":{"hp":1,"atk":9,"def":0,"spa":9,"spd":28,"spe":17},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Steel","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Torkoal","species":"Torkoal","item":"","ability":"Shell Armor","moves":["Conversion 2","Transform","Struggle Bug"],"nature":"Modest","evs":{"hp":15,"atk":19,"def":8,"spa":5,"spd":1,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"Net Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Ghost","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Goodra","species":"Goodra-Hisui","item":"","ability":"Gooey","moves":["Recover","Drum Beating","Knock Off"],"nature":"Modest","evs":{"hp":26,"atk":4,"def":6,"spa":14,"spd":3,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fighting","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"p2team":[{"name":"Garbodor","species":"Garbodor","item":"","ability":"Stench","moves":["Metal Sound","Body Press","U-turn"],"nature":"Timid","evs":{"hp":8,"atk":23,"def":1,"spa":27,"spd":0,"spe":6},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Vivillon","species":"Vivillon-Sun","item":"Rawst Berry","ability":"Friend Guard","moves":["Spicy Extract","Sucker Punch","Power Gem"],"nature":"Careful","evs":{"hp":10,"atk":27,"def":14,"spa":5,"spd":0,"spe":4},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Lure Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Water","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"X","species":"Floette-Eternal","item":"Floettite","ability":"Symbiosis","moves":["Aqua Ring"],"nature":"Serious","evs":{"hp":2,"atk":27,"def":13,"spa":20,"spd":2,"spe":2},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Psychic","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Maushold","species":"Maushold","item":"","ability":"Technician","moves":["Charge","Roar","King's Shield"],"nature":"Gentle","evs":{"hp":0,"atk":24,"def":10,"spa":22,"spd":4,"spe":5},"level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Fairy","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Beartic","species":"Beartic","item":"Normal Gem","ability":"Slush Rush","moves":["Toxic","Iron Head","Metal Sound","Teeter Dance"],"nature":"Gentle","evs":{"hp":13,"atk":6,"def":29,"spa":8,"spd":0,"spe":10},"gender":"F","level":50,"happiness":255,"hpType":"","pokeball":"Poke Ball","gigantamax":false,"dynamaxLevel":10,"teraType":"Poison","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}},{"name":"Rillaboom","species":"Rillaboom","item":"","ability":"Overgrow","moves":["Bulk Up"],"nature":"Mild","evs":{"hp":27,"atk":8,"def":8,"spa":14,"spd":1,"spe":6},"gender":"M","level":50,"happiness":255,"hpType":"","pokeball":"","gigantamax":false,"dynamaxLevel":10,"teraType":"Flying","ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31}}],"score":[2,0],"inputLog":[">start {\"formatid\":\"gen9championsvgc2026regmd\",\"seed\":\"sodium,ab37a0b1fb0e5f49\"}",">player p1 {\"name\":\"Alice\",\"team\":\"Clawitzer|||MegaLauncher|SyrupBomb|Careful|10,3,15,3,23,3|F|||50|,,,,,Ground]Arcanine-Hisui||AspearBerry|FlashFire|HornLeech,FlareBlitz,SludgeWave,Poltergeist|Sassy|,17,7,28,10,3|F|||50|,,,,,Dragon]Pikachu|Gourgeist||Insomnia|FinalGambit,UpperHand,SeismicToss|Naive|29,4,14,11,,8||||50|,,,,,Water]Mr. Bubbles|Thievul|MuscleBand|Stakeout|LockOn,MeanLook|Quirky|1,9,,9,28,17||||50|,,,,,Steel]Torkoal|||ShellArmor|Conversion2,Transform,StruggleBug|Modest|15,19,8,5,1,5||||50|,,NetBall,,,Ghost]Goodra-Hisui|||Gooey|Recover,DrumBeating,KnockOff|Modest|26,4,6,14,3,5||||50|,,,,,Fighting\"}",">reseed sodium,f8605a6bab70d104fb19c3476e565f6400000000000000000000000000000000",">player p2 {\"name\":\"Bob\",\"team\":\"Garbodor|||Stench|MetalSound,BodyPress,Uturn|Timid|8,23,1,27,,6|F|||50|,,,,,Psychic]Vivillon-Sun||RawstBerry|FriendGuard|SpicyExtract,SuckerPunch,PowerGem|Careful|10,27,14,5,,4|F|||50|,,LureBall,,,Water]X|FloetteEternal|Floettite|Symbiosis|AquaRing|Serious|2,27,13,20,2,2|F|||50|,,,,,Psychic]Maushold|||Technician|Charge,Roar,KingsShield|Gentle|,24,10,22,4,5||||50|,,,,,Fairy]Beartic||NormalGem|SlushRush|Toxic,IronHead,MetalSound,TeeterDance|Gentle|13,6,29,8,,10|F|||50|,,PokeBall,,,Poison]Rillaboom|||Overgrow|BulkUp|Mild|27,8,8,14,1,6|M|||50|,,,,,Flying\"}",">p1 team 4, 5, 6, 3",">p2 team 1, 5, 3, 4",">p1 switch 3, move transform -1",">p2 move bodypress -2, move ironhead -1",">p1 move knockoff +2, move drumbeating -1",">p2 move bodypress +1, move toxic +1",">p1 move recover, move recover",">p2 move metalsound +1, switch 3",">p1 move drumbeating +2, move knockoff -1",">p2 move bodypress +1, switch 4",">p1 move knockoff +2, move drumbeating +1",">p2 move metalsound -2, move roar +2",">p1 move knockoff +1, move lockon +2",">p2 move metalsound, move charge",">p1 move drumbeating -2, move lockon +1",">p2 switch 3, move roar -1",">p1 switch 4, move meanlook +2",">p2 switch 3, move roar +2",">p1 switch 4, move knockoff -1",">p2 move bodypress +1, move roar +2",">p1 switch 3, pass",">p1 move recover, move conversion2 +2",">p2 switch 3, move kingsshield",">p1 move drumbeating +1, move transform +1",">p2 move aquaring, move charge",">p1 switch 4, move aquaring",">p2 switch 3, move roar -1",">p1 move upperhand -2, switch 4",">p2 move aquaring mega, move kingsshield",">p1 move finalgambit +1, switch 4",">p2 switch 4, move roar +1",">p1 switch 4, pass",">p2 switch 3, pass",">p1 move conversion2 +2, move drumbeating +2",">p2 move metalsound, move charge",">p1 move conversion2 -2, move recover",">p2 move bodypress -2, switch 4",">p1 move conversion2 +2, move knockoff +2",">p2 move uturn -2, switch 4",">p2 switch 4, pass",">p2 pass, switch 4",">p1 move conversion2 +2, move knockoff +2",">p2 move aquaring, move uturn -1",">p1 move conversion2 -2, move knockoff +1",">p2 move aquaring, move uturn -1",">p1 move transform -2, move recover",">p2 move aquaring, move metalsound +2",">p1 move recover, move recover",">p2 move aquaring, move bodypress +1",">p1 move drumbeating -2, move knockoff +2",">p2 move aquaring, move metalsound +1",">p1 move drumbeating -2, move knockoff +1",">p2 move aquaring, move bodypress -1",">p1 move drumbeating +1, move drumbeating -1",">p2 move aquaring, move uturn +1",">p1 move knockoff +1, move drumbeating +2",">p2 move aquaring, move bodypress -1",">p1 move knockoff +1, move knockoff +1",">p2 move aquaring, pass",">p1 move knockoff +1, move recover",">p2 move aquaring, pass",">p1 move drumbeating +1, move drumbeating +1",">p2 move aquaring, pass"]}

@@ -17,6 +17,7 @@ from typing import List, Tuple
 import pytest
 
 pytest.importorskip("websockets")
+from pikapro.rl import ChannelSession  # noqa: E402
 
 from pikapro.showdown import ARENA, LOCAL, RandomRequestHandler, ServerConfig, ShowdownClient  # noqa: E402
 from pikapro.showdown.client import _Scrub  # noqa: E402
@@ -311,8 +312,14 @@ def test_the_arena_plays_a_ladders_suffix_as_its_format():
     fmt = "gen9championsvgc2026regmc"
     for x in ("", "random", "ots", "otsrandom"):
         assert ARENA.play_format(fmt + x) == fmt
-    assert ARENA.play_format("gen9championsvgc2026regmbots") == "gen9championsvgc2026regmb"
-    assert ARENA.play_format("gen9championsvgc2026regmbotsrandom") == "gen9championsvgc2026regmb"
+    assert ARENA.play_format("gen9championsvgc2026regmdots") == "gen9championsvgc2026regmd"
+    assert ARENA.play_format("gen9championsvgc2026regmdotsrandom") == "gen9championsvgc2026regmd"
+    # Reg M-B isn't read (Showdown's frozen championsregmb mod): kept whole,
+    # and a session refuses it with the reason, suffix and all.
+    for x in ("", "ots", "otsrandom"):
+        assert ARENA.play_format("gen9championsvgc2026regmb" + x) == "gen9championsvgc2026regmb" + x
+        with pytest.raises(ValueError, match="Reg M-B runs on Showdown's frozen `championsregmb` mod"):
+            ChannelSession(ARENA.play_format("gen9championsvgc2026regmb" + x))
     assert ARENA.play_format("gen9nosuchformatots") == "gen9nosuchformatots"
     assert LOCAL.play_format(fmt + "ots") == fmt + "ots"
     assert replace(ARENA, format_aliases=((fmt + "ots", "x"),)).play_format(fmt + "ots") == "x"

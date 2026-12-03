@@ -1,0 +1,566 @@
+# Recorded from Pokémon Showdown by pikapro-conformance. Do not edit by hand.
+format championsvgc
+seed 5f1f 9781 910e 261a
+genders drawn
+validate gen9championsvgc2026regmd
+team p1
+Medicham-Mega (M) @ Medichamite
+Ability: Pure Power
+Level: 50
+Shiny: Yes
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Trailblaze
+- Zen Headbutt
+- Bulk Up
+- Drain Punch
+
+Glaceon (M) @ Leftovers
+Ability: Ice Body
+Level: 50
+EVs: 32 HP / 17 Def / 17 SpD
+Bold Nature
+- Protect
+- Wish
+- Mud Shot
+- Freeze-Dry
+
+Garchomp (F) @ Garchompite Z
+Ability: Rough Skin
+Level: 50
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Iron Head
+- Draco Meteor
+- Fire Blast
+- Earthquake
+
+Pinsir-Mega (M) @ Pinsirite
+Ability: Moxie
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Body Slam
+- Quick Attack
+- Close Combat
+- Swords Dance
+
+Aegislash-Blade (F) @ Life Orb
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Poltergeist
+- Close Combat
+- Shadow Sneak
+- Swords Dance
+
+Nibbles (Dragalge) (M) @ Dragalgite
+Ability: Poison Point
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- Flip Turn
+- Draco Meteor
+- Dragon Tail
+- Sludge Bomb
+end
+team p2
+Drampa-Mega (M) @ Drampanite
+Ability: Berserk
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Calm Mind
+- Hyper Voice
+- Roost
+- Draco Meteor
+
+Mr. Bubbles (Liepard) (M) @ Leftovers
+Ability: Prankster
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Encore
+- U-turn
+- Thunder Wave
+- Knock Off
+
+Basculegion-F (F) @ Mystic Water
+Ability: Adaptability
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Hasty Nature
+- Hydro Pump
+- Shadow Ball
+- Wave Crash
+- Flip Turn
+
+Pidgeot (F) @ Pidgeotite
+Ability: Big Pecks
+Level: 50
+Shiny: Yes
+EVs: 32 HP / 2 Def / 32 SpA
+Mild Nature
+- U-turn
+- Heat Wave
+- Roost
+- Hurricane
+
+Metagross-Mega @ Metagrossite
+Ability: Clear Body
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Body Press
+- Meteor Mash
+- Trailblaze
+- Psychic Fangs
+
+Machamp (M) @ Choice Scarf
+Ability: No Guard
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Dynamic Punch
+- Earthquake
+- Knock Off
+- Stone Edge
+end
+choice p1 team 3164
+choice p2 team 4651
+choice p1 move 3 2 ,  move Trailblaze 1 mega
+choice p2 move Hurricane -2, switch 4
+choice p1 move 4, move 2 -1
+choice p2 move 1 1, move 2 mega
+choice p2 switch machamp ,  skip
+choice p1 switch 3, switch 4
+choice p2 move 3 -2, switch 4
+choice p1 move 4 1, move 2 2
+choice p2 move 3 1, switch 4
+choice p1 move 3 -2, move 3 1
+choice p2 switch 4, pass
+choice p1 move flipturn -2, move 1 +2
+choice p2 move 4 +2,move 4 -1
+choice p2 switch 3, pass
+choice p1 move 1 2, move 1 1
+choice p2 move 1 +2 ,  move Draco Meteor +2
+choice p1 move 4 1, pass
+choice p2 move 1 -2, move 4 1
+choice p1 move 3 1, pass
+choice p2 move 2 1, pass
+choice p1 move 3 1, pass
+choice p2 move 3 1, pass
+choice p1 default
+choice p2 move psychicfangs +1 ,  pass
+choice p1 move 2 1, pass
+choice p2 move meteormash 1
+expect |t:|
+expect |gametype|doubles
+expect |player|p1|p1||
+expect |player|p2|p2||
+expect |gen|9
+expect |tier|[Gen 9 Champions] VGC 2026 Reg M-D
+expect |rule|Species Clause: Limit one of each Pokemon
+expect |rule|Item Clause: Limit 1 of each item
+expect |clearpoke
+expect |poke|p1|Medicham, L50, M, shiny|
+expect |poke|p1|Glaceon, L50, M|
+expect |poke|p1|Garchomp, L50, F|
+expect |poke|p1|Pinsir, L50, M|
+expect |poke|p1|Aegislash, L50, F|
+expect |poke|p1|Dragalge, L50, M|
+expect |poke|p2|Drampa, L50, M|
+expect |poke|p2|Liepard, L50, M|
+expect |poke|p2|Basculegion-F, L50, F|
+expect |poke|p2|Pidgeot, L50, F, shiny|
+expect |poke|p2|Metagross, L50|
+expect |poke|p2|Machamp, L50, M|
+expect |teampreview|4
+expect |split|p1
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |split|p2
+expect |uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+expect
+expect |
+expect |t:|
+expect |teamsize|p1|4
+expect |teamsize|p2|4
+expect |start
+expect |split|p1
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p2
+expect |uhtmlchange|otsrequest|
+expect
+expect |split|p1
+expect |switch|p1a: Garchomp|Garchomp, L50, F|215/215
+expect |switch|p1a: Garchomp|Garchomp, L50, F|100/100
+expect |split|p1
+expect |switch|p1b: Medicham|Medicham, L50, M, shiny|137/137
+expect |switch|p1b: Medicham|Medicham, L50, M, shiny|100/100
+expect |split|p2
+expect |switch|p2a: Pidgeot|Pidgeot, L50, F, shiny|190/190
+expect |switch|p2a: Pidgeot|Pidgeot, L50, F, shiny|100/100
+expect |split|p2
+expect |switch|p2b: Machamp|Machamp, L50, M|167/167
+expect |switch|p2b: Machamp|Machamp, L50, M|100/100
+expect |turn|1
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Drampa|Drampa, L50, M|185/185
+expect |switch|p2b: Drampa|Drampa, L50, M|100/100
+expect |detailschange|p1b: Medicham|Medicham-Mega, L50, M, shiny
+expect |-mega|p1b: Medicham|Medicham|Medichamite
+expect |move|p1a: Garchomp|Fire Blast|p2b: Drampa
+expect |rng|100|69
+expect |rng|24|3
+expect |rng|16|10
+expect |-resisted|p2b: Drampa|1
+expect |split|p2
+expect |-damage|p2b: Drampa|165/185
+expect |-damage|p2b: Drampa|89/100
+expect |rng|100|26
+expect |move|p1b: Medicham|Trailblaze|p2a: Pidgeot
+expect |rng|100|29
+expect |rng|24|3
+expect |rng|16|7
+expect |-resisted|p2a: Pidgeot|1
+expect |split|p2
+expect |-damage|p2a: Pidgeot|151/190
+expect |-damage|p2a: Pidgeot|79/100
+expect |rng|100|56
+expect |-boost|p1b: Medicham|spe|1
+expect |move|p2a: Pidgeot|Hurricane|p2b: Drampa|[miss]
+expect |rng|100|92
+expect |-miss|p2a: Pidgeot|p2b: Drampa
+expect |
+expect |upkeep
+expect |turn|2
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|0
+expect |rng|2|1
+expect |
+expect |t:|
+expect |detailschange|p2b: Drampa|Drampa-Mega, L50, M
+expect |-mega|p2b: Drampa|Drampa|Drampanite
+expect |rng|2|0
+expect |rng|2|0
+expect |move|p1b: Medicham|Zen Headbutt|p1a: Garchomp
+expect |rng|100|24
+expect |rng|24|14
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1a: Garchomp|80/215
+expect |-damage|p1a: Garchomp|37/100
+expect |rng|100|52
+expect |split|p1
+expect |-damage|p1b: Medicham|120/137|[from] ability: Rough Skin|[of] p1a: Garchomp
+expect |-damage|p1b: Medicham|87/100|[from] ability: Rough Skin|[of] p1a: Garchomp
+expect |rng|2|0
+expect |rng|2|1
+expect |rng|2|1
+expect |move|p1a: Garchomp|Earthquake|p2b: Drampa|[spread] p1b,p2b
+expect |-immune|p2a: Pidgeot
+expect |rng|100|17
+expect |rng|100|82
+expect |rng|24|2
+expect |rng|16|13
+expect |rng|24|6
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Medicham|65/137
+expect |-damage|p1b: Medicham|47/100
+expect |split|p2
+expect |-damage|p2b: Drampa|120/185
+expect |-damage|p2b: Drampa|64/100
+expect |rng|2|0
+expect |move|p2a: Pidgeot|U-turn|p1a: Garchomp
+expect |rng|100|51
+expect |rng|24|20
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Garchomp|54/215
+expect |-damage|p1a: Garchomp|25/100
+expect |split|p2
+expect |-damage|p2a: Pidgeot|128/190|[from] ability: Rough Skin|[of] p1a: Garchomp
+expect |-damage|p2a: Pidgeot|67/100|[from] ability: Rough Skin|[of] p1a: Garchomp
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Machamp|Machamp, L50, M|167/167|[from] U-turn
+expect |switch|p2a: Machamp|Machamp, L50, M|100/100|[from] U-turn
+expect |rng|2|1
+expect |rng|2|0
+expect |move|p2b: Drampa|Hyper Voice|p1a: Garchomp|[spread] p1a,p1b
+expect |rng|100|30
+expect |rng|100|50
+expect |rng|24|5
+expect |rng|16|7
+expect |rng|24|12
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1a: Garchomp|0 fnt
+expect |-damage|p1a: Garchomp|0 fnt
+expect |split|p1
+expect |-damage|p1b: Medicham|0 fnt
+expect |-damage|p1b: Medicham|0 fnt
+expect |faint|p1a: Garchomp
+expect |faint|p1b: Medicham
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p1
+expect |switch|p1a: Nibbles|Dragalge, L50, M|172/172
+expect |switch|p1a: Nibbles|Dragalge, L50, M|100/100
+expect |split|p1
+expect |switch|p1b: Pinsir|Pinsir, L50, M|172/172
+expect |switch|p1b: Pinsir|Pinsir, L50, M|100/100
+expect |turn|3
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Pidgeot|Pidgeot, L50, F, shiny|128/190
+expect |switch|p2b: Pidgeot|Pidgeot, L50, F, shiny|67/100
+expect |move|p1b: Pinsir|Quick Attack|p2b: Pidgeot
+expect |rng|100|43
+expect |rng|24|16
+expect |rng|16|9
+expect |split|p2
+expect |-damage|p2b: Pidgeot|91/190
+expect |-damage|p2b: Pidgeot|47/100
+expect |move|p2a: Machamp|Knock Off|p2b: Pidgeot
+expect |rng|24|3
+expect |rng|16|14
+expect |split|p2
+expect |-damage|p2b: Pidgeot|39/190
+expect |-damage|p2b: Pidgeot|20/100y
+expect |move|p1a: Nibbles|Sludge Bomb|p2a: Machamp
+expect |rng|24|1
+expect |rng|16|15
+expect |split|p2
+expect |-damage|p2a: Machamp|88/167
+expect |-damage|p2a: Machamp|52/100
+expect |rng|100|36
+expect |
+expect |upkeep
+expect |turn|4
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2b: Drampa|Drampa-Mega, L50, M|120/185
+expect |switch|p2b: Drampa|Drampa-Mega, L50, M|64/100
+expect |move|p2a: Machamp|Knock Off|p1a: Nibbles
+expect |rng|24|5
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Nibbles|122/172
+expect |-damage|p1a: Nibbles|70/100
+expect |rng|10|8
+expect |move|p1b: Pinsir|Close Combat|p2a: Machamp
+expect |rng|24|14
+expect |rng|16|11
+expect |split|p2
+expect |-damage|p2a: Machamp|0 fnt
+expect |-damage|p2a: Machamp|0 fnt
+expect |rng|100|84
+expect |-unboost|p1b: Pinsir|def|1
+expect |-unboost|p1b: Pinsir|spd|1
+expect |faint|p2a: Machamp
+expect |-ability|p1b: Pinsir|Moxie|boost
+expect |-boost|p1b: Pinsir|atk|1
+expect |move|p1a: Nibbles|Dragon Tail|p1b: Pinsir
+expect |rng|100|46
+expect |rng|24|9
+expect |rng|16|0
+expect |split|p1
+expect |-damage|p1b: Pinsir|124/172
+expect |-damage|p1b: Pinsir|72/100
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Pidgeot|Pidgeot, L50, F, shiny|39/190
+expect |switch|p2a: Pidgeot|Pidgeot, L50, F, shiny|20/100y
+expect |turn|5
+expect |
+expect |t:|
+expect |move|p2a: Pidgeot|Hurricane|p1b: Pinsir|[miss]
+expect |rng|100|83
+expect |-miss|p2a: Pidgeot|p1b: Pinsir
+expect |move|p1b: Pinsir|Body Slam|p2b: Drampa
+expect |rng|100|83
+expect |rng|24|21
+expect |rng|16|6
+expect |split|p2
+expect |-damage|p2b: Drampa|42/185
+expect |-damage|p2b: Drampa|22/100
+expect |rng|100|31
+expect |-ability|p2b: Drampa|Berserk|boost
+expect |-boost|p2b: Drampa|spa|1
+expect |move|p1a: Nibbles|Flip Turn|p1b: Pinsir
+expect |rng|100|62
+expect |rng|24|23
+expect |rng|16|11
+expect |split|p1
+expect |-damage|p1b: Pinsir|96/172
+expect |-damage|p1b: Pinsir|55/100
+expect |move|p2b: Drampa|Draco Meteor|p2a: Pidgeot
+expect |rng|100|38
+expect |rng|24|17
+expect |rng|16|10
+expect |split|p2
+expect |-damage|p2a: Pidgeot|0 fnt
+expect |-damage|p2a: Pidgeot|0 fnt
+expect |rng|100|21
+expect |-unboost|p2b: Drampa|spa|2
+expect |faint|p2a: Pidgeot
+expect |
+expect |upkeep
+expect |
+expect |t:|
+expect |split|p2
+expect |switch|p2a: Metagross|Metagross, L50|157/157
+expect |switch|p2a: Metagross|Metagross, L50|100/100
+expect |turn|6
+expect |
+expect |t:|
+expect |move|p2a: Metagross|Body Press|p1b: Pinsir
+expect |rng|100|80
+expect |rng|24|9
+expect |rng|16|6
+expect |-resisted|p1b: Pinsir|1
+expect |split|p1
+expect |-damage|p1b: Pinsir|65/172
+expect |-damage|p1b: Pinsir|37/100
+expect |move|p1b: Pinsir|Body Slam|p2a: Metagross
+expect |rng|100|59
+expect |rng|24|12
+expect |rng|16|11
+expect |-resisted|p2a: Metagross|1
+expect |split|p2
+expect |-damage|p2a: Metagross|125/157
+expect |-damage|p2a: Metagross|79/100
+expect |rng|100|6
+expect |-status|p2a: Metagross|par
+expect |move|p1a: Nibbles|Flip Turn|p2b: Drampa
+expect |rng|100|10
+expect |rng|24|5
+expect |rng|16|8
+expect |-resisted|p2b: Drampa|1
+expect |split|p2
+expect |-damage|p2b: Drampa|33/185
+expect |-damage|p2b: Drampa|17/100
+expect |move|p2b: Drampa|Draco Meteor|p1b: Pinsir
+expect |rng|100|57
+expect |rng|24|17
+expect |rng|16|14
+expect |split|p1
+expect |-damage|p1b: Pinsir|0 fnt
+expect |-damage|p1b: Pinsir|0 fnt
+expect |rng|100|91
+expect |-unboost|p2b: Drampa|spa|2
+expect |faint|p1b: Pinsir
+expect |
+expect |upkeep
+expect |turn|7
+expect |
+expect |t:|
+expect |rng|8|2
+expect |move|p2a: Metagross|Body Press|p2b: Drampa
+expect |rng|100|15
+expect |rng|24|19
+expect |rng|16|11
+expect |-supereffective|p2b: Drampa|1
+expect |split|p2
+expect |-damage|p2b: Drampa|0 fnt
+expect |-damage|p2b: Drampa|0 fnt
+expect |faint|p2b: Drampa
+expect |move|p1a: Nibbles|Sludge Bomb|p2a: Metagross
+expect |-immune|p2a: Metagross
+expect |
+expect |upkeep
+expect |turn|8
+expect |
+expect |t:|
+expect |rng|8|5
+expect |move|p2a: Metagross|Meteor Mash|p1a: Nibbles
+expect |rng|100|52
+expect |rng|24|4
+expect |rng|16|5
+expect |split|p1
+expect |-damage|p1a: Nibbles|14/172
+expect |-damage|p1a: Nibbles|8/100
+expect |rng|100|43
+expect |rng|10|8
+expect |move|p1a: Nibbles|Dragon Tail|p2a: Metagross
+expect |rng|100|49
+expect |rng|24|1
+expect |rng|16|5
+expect |-resisted|p2a: Metagross|1
+expect |split|p2
+expect |-damage|p2a: Metagross|113/157 par
+expect |-damage|p2a: Metagross|71/100 par
+expect |
+expect |upkeep
+expect |turn|9
+expect |
+expect |t:|
+expect |rng|8|7
+expect |move|p2a: Metagross|Trailblaze|p1a: Nibbles
+expect |rng|100|94
+expect |rng|24|8
+expect |rng|16|5
+expect |-resisted|p1a: Nibbles|2
+expect |split|p1
+expect |-damage|p1a: Nibbles|4/172
+expect |-damage|p1a: Nibbles|2/100
+expect |rng|100|76
+expect |-boost|p2a: Metagross|spe|1
+expect |rng|10|9
+expect |move|p1a: Nibbles|Dragon Tail|p2a: Metagross
+expect |rng|100|57
+expect |rng|24|10
+expect |rng|16|14
+expect |-resisted|p2a: Metagross|1
+expect |split|p2
+expect |-damage|p2a: Metagross|102/157 par
+expect |-damage|p2a: Metagross|64/100 par
+expect |
+expect |upkeep
+expect |turn|10
+expect |rng|1|0
+expect |
+expect |t:|
+expect |rng|8|0
+expect |cant|p2a: Metagross|par
+expect |move|p1a: Nibbles|Flip Turn|p2a: Metagross
+expect |rng|100|49
+expect |rng|24|4
+expect |rng|16|12
+expect |split|p2
+expect |-damage|p2a: Metagross|87/157 par
+expect |-damage|p2a: Metagross|55/100 par
+expect |
+expect |upkeep
+expect |turn|11
+expect |
+expect |t:|
+expect |rng|8|3
+expect |move|p2a: Metagross|Meteor Mash|p1a: Nibbles
+expect |rng|100|76
+expect |rng|24|19
+expect |rng|16|6
+expect |split|p1
+expect |-damage|p1a: Nibbles|0 fnt
+expect |-damage|p1a: Nibbles|0 fnt
+expect |rng|100|27
+expect |rng|10|1
+expect |faint|p1a: Nibbles
+expect |
+expect |win|p2
