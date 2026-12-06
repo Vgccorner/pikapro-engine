@@ -347,14 +347,21 @@ pub(crate) fn redirect_and_smart_targets(
     if !battle.order.smart_target {
         return (target, None);
     }
-    // `getSmartTargets`: the target's first adjacent ally.
+    // `getSmartTargets`: the target's first adjacent ally. The Champions
+    // mod's passes over a commanding Tatsugiri, as over a fainted one.
     let side = battle.state.side(target.side);
     let second = (0..battle.format.active_per_side().min(side.team.len()))
         .map(|slot| Position::new(target.side, slot as u8))
         .find(|&p| p != target && is_active(battle, p) && is_active(battle, target));
     match second {
-        Some(second) if second != user && battle.state.side(second.side).team[second.slot as usize].hp > 0 => {
-            if battle.state.side(target.side).team[target.slot as usize].hp == 0 {
+        Some(second)
+            if second != user
+                && battle.state.side(second.side).team[second.slot as usize].hp > 0
+                && !targeting::commanding_skipped(battle, second) =>
+        {
+            if battle.state.side(target.side).team[target.slot as usize].hp == 0
+                || targeting::commanding_skipped(battle, target)
+            {
                 battle.order.smart_target = false;
                 (second, None)
             } else {
