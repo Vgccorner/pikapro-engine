@@ -2203,6 +2203,17 @@ pub fn random_legal_scenario(generator: &pikapro_teams::TeamGenerator, seed: u64
     play_random(generator.format(), seed, rng, teams)
 }
 
+/// A battle between two different teams of `pool`, with random choices
+/// (`cargo conformance --teams FILE`): `seed` picks the teams, then draws
+/// the battle as [`random_legal_scenario`] does.
+pub fn pool_scenario(format: &Format, pool: &[Team], seed: u64) -> Scenario {
+    assert!(pool.len() >= 2, "a pool of two teams or more");
+    let mut rng = BattleRng::new(Seed::fast(seed));
+    let a = rng.random(pool.len() as u32) as usize;
+    let b = (a + 1 + rng.random(pool.len() as u32 - 1) as usize) % pool.len();
+    play_random(format, seed, rng, [pool[a].clone(), pool[b].clone()])
+}
+
 /// A random battle between the teams Showdown's generator draws for two
 /// players' seeds (p1's a `gen5` seed, p2's a `sodium` one, both drawn from
 /// `seed`), with random choices: pikapro plays pikapro-teams' teams for the
