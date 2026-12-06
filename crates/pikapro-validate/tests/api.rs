@@ -205,9 +205,9 @@ fn each_reg_mc_banned_item_is_rejected_in_mc_and_allowed_in_md() {
         .info()
         .bans
         .iter()
-        .map(|b| match b {
-            pikapro_data::Ban::Item(i) => *i,
-            other => panic!("{other:?}"),
+        .filter_map(|b| match b {
+            pikapro_data::Ban::Item(i) => Some(*i),
+            _ => None,
         })
         .collect();
     assert_eq!(banned.len(), 12);
