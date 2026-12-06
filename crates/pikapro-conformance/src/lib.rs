@@ -2585,7 +2585,8 @@ mod tests {
         assert_eq!(random_legal_scenario(&g, 2_400_197).teams, s.teams);
         assert!(scenario_json(&s, "x").contains("\"validate\":\"gen9championsvgc2026regmd\""));
         let text = fixture::write(&s, &["|start".into()]);
-        assert!(text.contains("-Mega @ "), "{text}");
+        // A set listed as its Mega (`Victreebel-Mega (F) @ Victreebelite`).
+        assert!(text.lines().any(|l| l.contains("-Mega") && l.contains(" @ ")), "{text}");
         let (parsed, _) = fixture::parse(&text).unwrap();
         assert_eq!(parsed.teams, s.teams);
         assert_eq!(parsed.listed, s.listed);
