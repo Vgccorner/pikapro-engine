@@ -46,7 +46,6 @@ use super::targeting::{self, Loc, Targets};
 use super::{HealSource, actor, apply_heal, position_of_mon, switching};
 use crate::battle::Battle;
 use crate::event::{Actor, BattleEvent, FailNote, MoveFrom};
-use crate::format::Mechanics;
 use crate::state::{Boosts, MoveSlot, PokemonState, Position, SideId, Status, TransformBase, Volatiles};
 use crate::stats::calc_stat;
 use crate::util::StackVec;
@@ -1414,19 +1413,12 @@ pub(crate) struct Passed {
 
 /// The outgoing Pokémon's stat stages and copyable volatiles, if it leaves
 /// through Baton Pass (`from` is the move that switched it out).
-/// The Champions mod's `flashfire` condition replaces Scarlet/Violet's
-/// whole (`condition: {onModifyAtk, onModifySpA}`), so it isn't `noCopy`:
-/// a Mega keeps it through Baton Pass.
-pub(crate) fn passed_volatiles(mon: &PokemonState, from: Option<MoveId>, mechanics: Mechanics) -> Option<Passed> {
+pub(crate) fn passed_volatiles(mon: &PokemonState, from: Option<MoveId>) -> Option<Passed> {
     if from != Some(ids::BATON_PASS) {
         return None;
     }
     let mut volatiles = mon.volatiles;
-    let no_copy = match mechanics {
-        Mechanics::Champions => NO_COPY & !Volatiles::FLASH_FIRE,
-        _ => NO_COPY,
-    };
-    volatiles.clear(no_copy);
+    volatiles.clear(NO_COPY);
     Some(Passed {
         boosts: mon.boosts,
         volatiles,
@@ -1678,8 +1670,7 @@ mod tests {
             let source = Position::new(SideId::P1, 0);
             let recipient = Position::new(SideId::P2, 0);
             b.state.at_mut(source).unwrap().volatiles.add(Volatiles::GASTRO_ACID);
-            let passed =
-                passed_volatiles(b.state.at(source).unwrap(), Some(m::BATON_PASS), b.format.mechanics).unwrap();
+            let passed = passed_volatiles(b.state.at(source).unwrap(), Some(m::BATON_PASS)).unwrap();
             copy_volatiles(b.state.at_mut(recipient).unwrap(), passed, b.format.dex);
             assert_eq!(b.state.at(recipient).unwrap().volatiles.has(Volatiles::GASTRO_ACID), keeps_acid);
 
