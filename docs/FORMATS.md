@@ -256,7 +256,7 @@ Pokémon Champions is the official VGC game from the 2026 season on. It
 runs a Gen 9 battle engine with its own rules. pikapro models it as
 `Mechanics::Champions` plus `StatSystem::StatPoints`, with its own `Dex`
 (`pikapro_data::champions`). Showdown's `champions` mod at the pinned
-commit `fa76963` (Reg M-D) is the reference.
+commit `7aa073f` (Reg M-D) is the reference.
 
 | area | Scarlet/Violet | Champions |
 |---|---|---|

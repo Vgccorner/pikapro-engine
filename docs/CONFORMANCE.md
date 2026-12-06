@@ -6,7 +6,7 @@ through both simulators and the output has to match, down to each random
 draw.
 
 Showdown is pinned to master commit
-`fa76963dc18f29769c412915476caec2864aff5a` (2026-12-02), since Champions
+`7aa073fb2e466ad984fa24619312f87e42543a46` (2026-12-04), since Champions
 Reg M-D exists only on master. [SHOWDOWN_REPIN.md](SHOWDOWN_REPIN.md) says
 how the pin is moved.
 
