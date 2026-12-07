@@ -92,6 +92,9 @@ cargo conformance --format gen9vgc --battles 200 --choices 10
 # legal teams (pikapro-teams' generators) instead of the fuzzer's own
 cargo conformance --format gen9ou --legal sets --battles 200 --trace
 
+# given teams: export texts separated by `===` lines (a Showdown backup works)
+cargo conformance --format championsvgc --teams teams.txt --battles 200 --trace
+
 # gen9ou's Endless Battle Clause, which other battles rarely reach
 cargo conformance --format gen9ou --target endless --battles 300 --trace
 

@@ -70,10 +70,11 @@
 //! (`pikapro_conformance::silent_replay_differs`): it must reach the same
 //! state after every choice as with them.
 //!
-//! `--teams FILE` plays teams given in Showdown's export format, separated
-//! by lines of `===`: each battle pits two different teams of the file,
-//! picked by its seed (`pool_scenario`); `--record` names the fixtures
-//! `<format>-teams-<seed>.txt`.
+//! `--teams FILE` plays teams in Showdown's export format, separated by
+//! lines starting with `===`, such as a backup's `=== [format] name ===`
+//! headers (`pikapro_conformance::team_texts`). Each battle pits two
+//! different teams of the file, picked by its seed (`pool_scenario`);
+//! `--record` names the fixtures `<format>-teams-<seed>.txt`.
 //!
 //! `--choices N` checks choice strings instead: before each choice
 //! of each scenario, N other spellings are tried on both simulators, whose
@@ -246,17 +247,16 @@ struct Draw<'a> {
     pool: Option<&'a [pikapro::Team]>,
 }
 
-/// The teams of a `--teams` file: Showdown export texts separated by lines
-/// of `===`, at least two.
+/// The teams of a `--teams` file ([`pikapro_conformance::team_texts`]):
+/// at least two, each one the engine plays in `format` (`Team::validate`).
 fn read_pool(path: &std::path::Path, format: &Format) -> Result<Vec<pikapro::Team>, String> {
     let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
     let mut pool = Vec::new();
-    for (i, chunk) in text.split("\n===\n").enumerate() {
-        if chunk.trim().is_empty() {
-            continue;
-        }
-        let sheet = pikapro_protocol::import_sheet(chunk, format).map_err(|e| format!("team {}: {e}", i + 1))?;
-        pool.push(sheet.team);
+    for (i, (name, text)) in pikapro_conformance::team_texts(&text).into_iter().enumerate() {
+        let which = if name.is_empty() { format!("team {}", i + 1) } else { format!("team {} ({name})", i + 1) };
+        let team = pikapro_protocol::import_team(&text, format).map_err(|e| format!("{which}: {e}"))?;
+        team.validate(format).map_err(|e| format!("{which}: {e}"))?;
+        pool.push(team);
     }
     if pool.len() < 2 {
         return Err(format!("{}: {} team(s), need two or more", path.display(), pool.len()));
