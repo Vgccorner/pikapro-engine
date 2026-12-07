@@ -1417,7 +1417,8 @@ end
 
 # Recorded on Showdown fa76963 (seeds 75,000,000-75,002,999):
 #   validate_fuzz --format F --teams 3000 --seed 75000000 --record crates/pikapro-validate/tests/cases.txt --record-max 12
-# for championsvgc (Reg M-D) and gen9championsvgc2026regmc (Reg M-C).
+# for championsvgc (Reg M-D) and gen9championsvgc2026regmc (Reg M-C); the
+# expectations re-checked on 7aa073f (`validate_fuzz --check`).
 case championsvgc-75000000
 format gen9championsvgc2026regmd
 set Malamar|Baxcalibrite|Contrary|Naive|50|24,22,9,3,6,2|31,31,31,31,31,31|Skill Swap,Switcheroo||A Very Long Nickname Indeed||0|sp
